@@ -126,6 +126,21 @@ export async function uploadFile(
   await request("/api/method/upload_file", { method: "POST", body: form });
 }
 
+export type SendOtp = { sent: boolean; otp_length: number; resend_after: number };
+
+// Same reply for a registered and an unregistered number, by design: the
+// endpoint does not tell the caller which numbers exist.
+export async function sendOtp(mobile: string): Promise<SendOtp> {
+  return call<SendOtp>("fellowship_tool.nyaaya_fellowship.otp.send_otp", { mobile });
+}
+
+export async function verifyOtp(
+  mobile: string,
+  otp: string
+): Promise<{ user: string; full_name: string }> {
+  return call("fellowship_tool.nyaaya_fellowship.otp.verify_otp", { mobile, otp });
+}
+
 export async function login(usr: string, pwd: string): Promise<void> {
   await request("/api/method/login", {
     method: "POST",

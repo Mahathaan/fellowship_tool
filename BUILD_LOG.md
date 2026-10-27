@@ -668,3 +668,93 @@ coordinators. Coordinators were already validating (Assumption 4, from the origi
 still able to. **Removing that is one entry in `permissions.VALIDATOR_ROLES` and one in
 `pwa.VALIDATOR_ROLES_UI`** — say the word. Leaving a capability in place and asking beat taking one
 away on a guess.
+
+---
+
+# MSG91 SMS OTP login
+
+WhatsApp OTP has been blocked on Meta error #402 since the billing problem on Nyaaya's WhatsApp
+Business account. SMS does not wait on that, so login now goes through MSG91: phone number, code,
+dashboard. The Glific path in `api.py` is untouched and still works if the billing clears — this is
+a second door, not a replacement.
+
+## What was built
+
+`nyaaya_fellowship/otp.py` — `send_otp(mobile)` and `verify_otp(mobile, otp)`, both guest-allowed
+POST endpoints with a per-IP rate limit on top of the per-number caps. MSG91 generates, stores and
+checks the code; we keep only the counters.
+
+- **Numbers normalise to ten digits.** `+91 80153 20210`, `918015320210`, `08015320210` and
+  `8015320210` are one number. `mobile_no` on User is free text and has been filled in several
+  shapes, so the user lookup matches on the **last ten digits**, not the stored string.
+- **An unknown number gets the identical response and no SMS.** Every check that can throw —
+  configuration, the send cap — runs *before* the user lookup, so the endpoint never reveals which
+  numbers belong to users. Two users on one number counts as unknown: nobody logs in until the data
+  is fixed.
+- **Caps:** 3 sends per number per 15 minutes; 5 wrong codes, then that number is locked for 15
+  minutes, the correct code included. Counters live in the cache, not the database, because
+  `frappe.throw` rolls the transaction back and would undo a recorded attempt.
+- **MSG91 answers HTTP 200 whether it worked or not**, so the code reads `body["type"]` and never
+  the status code. A status-code check would have read every failure as a success. "expired" in the
+  message means expired; anything else is read as a mistyped code.
+- **Nothing secret reaches a log.** The auth key travels in a header, never in the URL where it
+  would land in access logs, and the Error Log gets MSG91's message only — no key, no code.
+
+**Dev fallback:** with no `msg91_auth_key` and `developer_mode` on, the code is generated here and
+**printed to the bench console only**. Not in the API response, not in the Error Log — this site
+answers on a public Cloudflare tunnel, and a code in either place is a code an outsider can read.
+That is the fix for the debt item about the old `frappe.log_error` OTP fallback; this one does not
+repeat it. With no key and developer mode off, login says "OTP login is not set up yet."
+
+**Frontend:** `Login.tsx` is two steps in one component, same Tailwind classes as before — phone
+(fixed `+91`, ten digits, `tel-national`), then code (`one-time-code`, `maxLength` from the server's
+`otp_length`, 30-second resend countdown, "Change number"). Email and password stays behind a "Sign
+in with email instead" link for the users who have no `mobile_no` yet — which today is most of them.
+After verify: a full reload to `/fellowship`, so the page comes back with the logged-in CSRF token.
+20 new strings in `en.json` and `hi.json`, including the server's error sentences, so they are
+translated client-side rather than shown in English.
+
+## Verified
+
+13 new tests in `test_otp.py`, all passing — number normalisation, the user match across stored
+formats, Administrator and Guest never matching, two-users-one-number, and the MSG91 reply mapping
+driven with MSG91's own documented bodies. Run them with the module runner, **not** `bench
+run-tests` without `--skip-before-tests`: on this site that fires erpnext's and hrms's `before_tests`
+hooks, which create records.
+
+Against the live dev site over curl: send, wrong code, correct code (a real `sid` cookie and the
+right user), the used code refused on replay, bad numbers rejected, the sixth attempt locked, the
+fourth send inside 15 minutes refused, and an unknown number returning a byte-identical response
+with nothing printed to the console.
+
+In Chrome against `/fellowship`: phone login as `fellow.karnataka.demo` lands on the Fellow
+dashboard — "Good afternoon, Demo Fellow · Samvidhaan Fellow · Karnataka". Email and password still
+signs in and loads its own dashboard. Hindi renders both screens and the server's error sentences.
+The resend countdown runs down and the button appears.
+
+`tsc` clean; build 345.4 kB (102.1 kB gzipped), CSS 61.7 kB (11.9 kB gzipped). No DocType changes,
+no migrate, no records touched.
+
+## Before this can carry real users
+
+**Three accounts out of 49 have a `mobile_no`, and all three are demo or test accounts.** Every real
+fellow — all 46 of them — has an empty `mobile_no` and **cannot log in by phone at all**. They get
+the same "code sent" screen and no SMS, by design, because the endpoint will not say who is
+registered. Filling in those numbers is the gate, and it is yours: this build touched no user
+records.
+
+Then set the account keys and the SMS goes out instead of the console:
+
+```bash
+bench --site samvidhaan.localhost set-config msg91_auth_key "YOUR_KEY"
+bench --site samvidhaan.localhost set-config msg91_template_id "YOUR_TEMPLATE_ID"
+bench --site samvidhaan.localhost set-config msg91_otp_length 6   # optional, 6 is the default
+```
+
+The template must be an approved DLT template on the MSG91 panel; an unapproved one returns
+`type: error` and the fellow sees "Couldn't send the code."
+
+**Known residue:** `verify_otp` on a number that never requested a code answers "incorrect" for an
+unknown number and "expired" for a known one, which is a thin oracle. The five-attempt lockout caps
+it at five guesses per number per fifteen minutes. Closing it fully needs a per-number "a code is
+outstanding" marker, which is worth doing only if the numbers themselves become worth protecting.
