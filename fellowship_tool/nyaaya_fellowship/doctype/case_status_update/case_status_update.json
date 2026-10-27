@@ -1,0 +1,270 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "autoname": "CSU-.YYYY.-.#####.",
+ "creation": "2026-09-03 00:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "update_section",
+  "fellow",
+  "case_title",
+  "client_name",
+  "column_break_update",
+  "forum",
+  "case_number",
+  "onboarding",
+  "progress_section",
+  "update_comment",
+  "client_informed",
+  "column_break_progress",
+  "next_date",
+  "documentation",
+  "record_section",
+  "state",
+  "district",
+  "column_break_record",
+  "validation_status",
+  "validated_by",
+  "validated_on",
+  "import_section",
+  "reported_on",
+  "column_break_import",
+  "source_reference"
+ ],
+ "fields": [
+  {
+   "fieldname": "update_section",
+   "fieldtype": "Section Break",
+   "label": "Case"
+  },
+  {
+   "fieldname": "fellow",
+   "fieldtype": "Link",
+   "label": "Fellow",
+   "options": "User",
+   "reqd": 1
+  },
+  {
+   "fieldname": "case_title",
+   "fieldtype": "Small Text",
+   "label": "Case Title",
+   "reqd": 1
+  },
+  {
+   "fieldname": "client_name",
+   "fieldtype": "Data",
+   "label": "Name of the Client"
+  },
+  {
+   "fieldname": "column_break_update",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "High Court, or the district court hearing the matter.",
+   "fieldname": "forum",
+   "fieldtype": "Data",
+   "label": "Forum",
+   "reqd": 1
+  },
+  {
+   "fieldname": "case_number",
+   "fieldtype": "Data",
+   "label": "Case Number",
+   "reqd": 1
+  },
+  {
+   "description": "The onboarding record this update belongs to, where the case number matched one.",
+   "fieldname": "onboarding",
+   "fieldtype": "Link",
+   "label": "Client Onboarding",
+   "options": "New Client Onboarding"
+  },
+  {
+   "fieldname": "progress_section",
+   "fieldtype": "Section Break",
+   "label": "Update"
+  },
+  {
+   "fieldname": "update_comment",
+   "fieldtype": "Small Text",
+   "label": "Update / Comment",
+   "reqd": 1
+  },
+  {
+   "fieldname": "client_informed",
+   "fieldtype": "Select",
+   "label": "Client Informed of the Update",
+   "options": "\nYes\nNo"
+  },
+  {
+   "fieldname": "column_break_progress",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "next_date",
+   "fieldtype": "Date",
+   "label": "Next Date"
+  },
+  {
+   "fieldname": "documentation",
+   "fieldtype": "Small Text",
+   "label": "Relevant Documentation"
+  },
+  {
+   "fieldname": "record_section",
+   "fieldtype": "Section Break",
+   "label": "Record"
+  },
+  {
+   "fieldname": "state",
+   "fieldtype": "Link",
+   "label": "State",
+   "options": "State",
+   "reqd": 1
+  },
+  {
+   "fieldname": "district",
+   "fieldtype": "Link",
+   "label": "District",
+   "options": "District"
+  },
+  {
+   "fieldname": "column_break_record",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Pending",
+   "fieldname": "validation_status",
+   "fieldtype": "Select",
+   "label": "Validation Status",
+   "options": "Pending\nValidated"
+  },
+  {
+   "description": "Stamped by the app when the record is marked Validated.",
+   "fieldname": "validated_by",
+   "fieldtype": "Link",
+   "label": "Validated by",
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "fieldname": "validated_on",
+   "fieldtype": "Datetime",
+   "label": "Validated on",
+   "read_only": 1
+  },
+  {
+   "fieldname": "import_section",
+   "fieldtype": "Section Break",
+   "label": "Source"
+  },
+  {
+   "fieldname": "reported_on",
+   "fieldtype": "Datetime",
+   "label": "Reported On"
+  },
+  {
+   "fieldname": "column_break_import",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "Identity of the imported reporting-form row. Blank for records created in the app.",
+   "fieldname": "source_reference",
+   "fieldtype": "Data",
+   "label": "Source Reference",
+   "read_only": 1,
+   "unique": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-09-03 12:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Nyaaya Fellowship",
+ "name": "Case Status Update",
+ "naming_rule": "Expression (Old Style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 0,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "State Manager",
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 0,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Samvidhaan Fellow",
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Coordinator",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Central Team",
+   "share": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Central Team IT",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Project Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "search_fields": "fellow,case_number,case_title",
+ "sort_field": "next_date",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "case_title",
+ "track_changes": 1
+}

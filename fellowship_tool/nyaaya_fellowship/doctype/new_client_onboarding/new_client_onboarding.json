@@ -1,0 +1,547 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "autoname": "ONB-.YYYY.-.#####.",
+ "creation": "2026-08-19 00:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "onboarding_section",
+  "fellow",
+  "date_of_allotment",
+  "column_break_onboarding",
+  "case_referred_by",
+  "district_block_location",
+  "contact_section",
+  "mode_of_interaction",
+  "mode_other",
+  "client_section",
+  "client",
+  "client_name",
+  "client_phone",
+  "client_address",
+  "gender",
+  "column_break_client",
+  "client_description",
+  "disability",
+  "disability_type",
+  "occupation",
+  "literacy",
+  "age_or_dob",
+  "alternative_contact",
+  "case_section",
+  "case_support_required",
+  "subject_matter",
+  "applicable_law",
+  "other_counsel",
+  "column_break_case",
+  "adr_scope",
+  "immediate_next_steps",
+  "tentative_timeline",
+  "partner_coordination",
+  "partner_name",
+  "court_section",
+  "case_type",
+  "forum_type",
+  "cnr_number",
+  "court_name",
+  "case_number",
+  "court_column",
+  "date_of_filing",
+  "case_stage",
+  "next_hearing_date",
+  "parties_column",
+  "petitioner",
+  "respondent",
+  "documents_section",
+  "vakalatnama_executed",
+  "consent_form_signed",
+  "documents_collected",
+  "column_break_documents",
+  "consent_form_url",
+  "vakalatnama_url",
+  "case_documents_url",
+  "import_section",
+  "reported_on",
+  "column_break_import",
+  "source_reference",
+  "record_section",
+  "state",
+  "column_break_record",
+  "validation_status",
+  "validated_by",
+  "validated_on",
+  "calendar_event"
+ ],
+ "fields": [
+  {
+   "fieldname": "onboarding_section",
+   "fieldtype": "Section Break",
+   "label": "Onboarding"
+  },
+  {
+   "default": "__user",
+   "fieldname": "fellow",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Fellow",
+   "options": "User",
+   "reqd": 1
+  },
+  {
+   "fieldname": "date_of_allotment",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Date of allotment of case",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_onboarding",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "Partner organisation, e.g. CNLU, Jeevika.",
+   "fieldname": "case_referred_by",
+   "fieldtype": "Data",
+   "label": "Case referred by"
+  },
+  {
+   "fieldname": "district_block_location",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "District",
+   "options": "District",
+   "reqd": 1
+  },
+  {
+   "fieldname": "contact_section",
+   "fieldtype": "Section Break",
+   "label": "How the Client Reached Us"
+  },
+  {
+   "fieldname": "mode_of_interaction",
+   "fieldtype": "Select",
+   "in_standard_filter": 1,
+   "label": "Mode of interaction",
+   "options": "\nIn-Person\nMobile/Telephone\nDidi Adhikar Kendra\nCNLU Legal Aid Clinic\nLegal Help Desk\nMukta Counselling Centre\nOnline\nReferral\nOther",
+   "reqd": 1
+  },
+  {
+   "depends_on": "eval:doc.mode_of_interaction == \"Other\"",
+   "fieldname": "mode_other",
+   "fieldtype": "Data",
+   "label": "Mode, if other",
+   "mandatory_depends_on": "eval:doc.mode_of_interaction == \"Other\""
+  },
+  {
+   "fieldname": "client_section",
+   "fieldtype": "Section Break",
+   "label": "Client"
+  },
+  {
+   "fieldname": "client",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Client",
+   "options": "Client",
+   "reqd": 1
+  },
+  {
+   "description": "Undisclosed where the client asked not to be named.",
+   "fieldname": "client_name",
+   "fieldtype": "Data",
+   "label": "Name of the Client"
+  },
+  {
+   "fieldname": "client_phone",
+   "fieldtype": "Data",
+   "label": "Phone Number"
+  },
+  {
+   "fieldname": "client_address",
+   "fieldtype": "Small Text",
+   "label": "Address"
+  },
+  {
+   "fieldname": "gender",
+   "fieldtype": "Select",
+   "label": "Gender",
+   "options": "\nFemale\nMale\nTransgender\nPrefer not to say"
+  },
+  {
+   "fieldname": "column_break_client",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "Community, age group, or other description the fellow recorded.",
+   "fieldname": "client_description",
+   "fieldtype": "Data",
+   "label": "Client's Description"
+  },
+  {
+   "fieldname": "disability",
+   "fieldtype": "Select",
+   "label": "Disability",
+   "options": "\nYes\nNo\nNot Disclosed/NA"
+  },
+  {
+   "fieldname": "disability_type",
+   "fieldtype": "Data",
+   "label": "Type of Disability"
+  },
+  {
+   "fieldname": "occupation",
+   "fieldtype": "Data",
+   "label": "Occupation / Source of Livelihood"
+  },
+  {
+   "fieldname": "literacy",
+   "fieldtype": "Select",
+   "label": "Able to Read and Write Unassisted",
+   "options": "\nYes\nNo\nMaybe"
+  },
+  {
+   "fieldname": "age_or_dob",
+   "fieldtype": "Data",
+   "label": "Age / Date of Birth"
+  },
+  {
+   "fieldname": "alternative_contact",
+   "fieldtype": "Data",
+   "label": "Alternative Contact / Reference Person"
+  },
+  {
+   "fieldname": "case_section",
+   "fieldtype": "Section Break",
+   "label": "Case"
+  },
+  {
+   "fieldname": "case_support_required",
+   "fieldtype": "Data",
+   "label": "Case Support Required"
+  },
+  {
+   "fieldname": "subject_matter",
+   "fieldtype": "Small Text",
+   "label": "Subject Matter of the Case"
+  },
+  {
+   "fieldname": "applicable_law",
+   "fieldtype": "Small Text",
+   "label": "Applicable Law"
+  },
+  {
+   "fieldname": "other_counsel",
+   "fieldtype": "Small Text",
+   "label": "Any Other Engaged Counsel"
+  },
+  {
+   "fieldname": "column_break_case",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "adr_scope",
+   "fieldtype": "Select",
+   "label": "Scope for Alternative Dispute Resolution",
+   "options": "\nYes\nNo\nMaybe"
+  },
+  {
+   "fieldname": "immediate_next_steps",
+   "fieldtype": "Small Text",
+   "label": "Immediate Next Steps"
+  },
+  {
+   "fieldname": "tentative_timeline",
+   "fieldtype": "Data",
+   "label": "Tentative Timeline for Next Steps"
+  },
+  {
+   "fieldname": "partner_coordination",
+   "fieldtype": "Select",
+   "label": "Coordination Needed with Partner Organisation",
+   "options": "\nYes\nNo"
+  },
+  {
+   "fieldname": "partner_name",
+   "fieldtype": "Data",
+   "label": "Partner Organisation"
+  },
+  {
+   "fieldname": "court_section",
+   "fieldtype": "Section Break",
+   "label": "Court Case Details (eCourts)"
+  },
+  {
+   "description": "16-character CNR from the case papers. Fetch fills the fields below; all stay editable for manual entry.",
+   "fieldname": "cnr_number",
+   "fieldtype": "Data",
+   "label": "CNR Number"
+  },
+  {
+   "fieldname": "court_name",
+   "fieldtype": "Data",
+   "label": "Court Name"
+  },
+  {
+   "fieldname": "case_number",
+   "fieldtype": "Data",
+   "label": "Case Number"
+  },
+  {
+   "fieldname": "court_column",
+   "fieldtype": "Column Break",
+   "label": null
+  },
+  {
+   "fieldname": "date_of_filing",
+   "fieldtype": "Date",
+   "label": "Date of Filing"
+  },
+  {
+   "fieldname": "case_stage",
+   "fieldtype": "Data",
+   "label": "Stage of Case"
+  },
+  {
+   "fieldname": "next_hearing_date",
+   "fieldtype": "Date",
+   "label": "Next Hearing Date"
+  },
+  {
+   "fieldname": "parties_column",
+   "fieldtype": "Column Break",
+   "label": null
+  },
+  {
+   "fieldname": "petitioner",
+   "fieldtype": "Data",
+   "label": "Petitioner"
+  },
+  {
+   "fieldname": "respondent",
+   "fieldtype": "Data",
+   "label": "Respondent"
+  },
+  {
+   "fieldname": "documents_section",
+   "fieldtype": "Section Break",
+   "label": "Documents"
+  },
+  {
+   "fieldname": "vakalatnama_executed",
+   "fieldtype": "Select",
+   "label": "Vakalatnama Executed",
+   "options": "\nYes\nNo\nNot Applicable"
+  },
+  {
+   "fieldname": "consent_form_signed",
+   "fieldtype": "Select",
+   "label": "Consent Form Signed",
+   "options": "\nYes\nNo"
+  },
+  {
+   "fieldname": "documents_collected",
+   "fieldtype": "Small Text",
+   "label": "List of Documents Collected"
+  },
+  {
+   "fieldname": "column_break_documents",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "consent_form_url",
+   "fieldtype": "Small Text",
+   "label": "Consent Form"
+  },
+  {
+   "fieldname": "vakalatnama_url",
+   "fieldtype": "Small Text",
+   "label": "Vakalatnama"
+  },
+  {
+   "fieldname": "case_documents_url",
+   "fieldtype": "Small Text",
+   "label": "Relevant Case Documents"
+  },
+  {
+   "fieldname": "import_section",
+   "fieldtype": "Section Break",
+   "label": "Source"
+  },
+  {
+   "description": "When the fellow submitted the reporting form.",
+   "fieldname": "reported_on",
+   "fieldtype": "Datetime",
+   "label": "Reported On"
+  },
+  {
+   "fieldname": "column_break_import",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "Identity of the imported reporting-form row. Blank for records created in the app.",
+   "fieldname": "source_reference",
+   "fieldtype": "Data",
+   "label": "Source Reference",
+   "read_only": 1,
+   "unique": 1
+  },
+  {
+   "collapsible": 1,
+   "description": "Not on the fellow's form. Kept because reporting and state scoping read these.",
+   "fieldname": "record_section",
+   "fieldtype": "Section Break",
+   "label": "Record Keeping"
+  },
+  {
+   "description": "Filled from the fellow's assigned state when left blank.",
+   "fieldname": "state",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "State",
+   "options": "State",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_record",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Pending",
+   "description": "State Manager marks this record Validated after review.",
+   "fieldname": "validation_status",
+   "fieldtype": "Select",
+   "label": "Validation Status",
+   "options": "Pending\nValidated"
+  },
+  {
+   "description": "Stamped by the app when the record is marked Validated.",
+   "fieldname": "validated_by",
+   "fieldtype": "Link",
+   "label": "Validated by",
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "fieldname": "validated_on",
+   "fieldtype": "Datetime",
+   "label": "Validated on",
+   "read_only": 1
+  },
+  {
+   "fieldname": "calendar_event",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Calendar Event",
+   "no_copy": 1,
+   "options": "Event",
+   "read_only": 1
+  },
+  {
+   "description": "Criminal, matrimonial, consumer, service \u2014 as the forum classifies it.",
+   "fieldname": "case_type",
+   "fieldtype": "Data",
+   "label": "Case Type"
+  },
+  {
+   "description": "Which system the case sits in. eCourts covers the courts; consumer commissions have to be entered by hand.",
+   "fieldname": "forum_type",
+   "fieldtype": "Select",
+   "label": "Forum",
+   "options": "\nDistrict Court\nHigh Court\nFamily Court\nTribunal\nDistrict Consumer Commission\nState Consumer Commission\nNCDRC\nOther"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-09-03 12:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Nyaaya Fellowship",
+ "name": "New Client Onboarding",
+ "naming_rule": "Expression (Old Style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 0,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "State Manager",
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 0,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Samvidhaan Fellow",
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Coordinator",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Central Team",
+   "share": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Central Team IT",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Project Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "search_fields": "fellow,client_name,case_number",
+ "sort_field": "date_of_allotment",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "client_name",
+ "track_changes": 1
+}

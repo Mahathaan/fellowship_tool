@@ -1,0 +1,308 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "autoname": "PLS-.YYYY.-.#####.",
+ "creation": "2026-08-21 05:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "request_section",
+  "fellow",
+  "date_of_request",
+  "column_break_request",
+  "client",
+  "client_name",
+  "partner_organisation",
+  "client_age",
+  "client_gender",
+  "client_phone",
+  "support_section",
+  "support_requested",
+  "approval_status",
+  "column_break_support",
+  "action_taken",
+  "outcome",
+  "task_status",
+  "follow_up_required",
+  "follow_up_notes",
+  "follow_up_date",
+  "documents_section",
+  "supporting_documents",
+  "record_section",
+  "validation_status",
+  "validated_by",
+  "validated_on",
+  "column_break_record",
+  "state",
+  "district"
+ ],
+ "fields": [
+  {
+   "fieldname": "request_section",
+   "fieldtype": "Section Break",
+   "label": "Request"
+  },
+  {
+   "fieldname": "fellow",
+   "fieldtype": "Link",
+   "label": "Fellow",
+   "options": "User",
+   "reqd": 1
+  },
+  {
+   "fieldname": "date_of_request",
+   "fieldtype": "Date",
+   "label": "Date of Request",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_request",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "client",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Client",
+   "options": "Client",
+   "reqd": 1
+  },
+  {
+   "fieldname": "client_name",
+   "fieldtype": "Data",
+   "label": "Client Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "partner_organisation",
+   "fieldtype": "Data",
+   "label": "Partner Organisation (If Any)"
+  },
+  {
+   "fieldname": "support_section",
+   "fieldtype": "Section Break",
+   "label": "Support"
+  },
+  {
+   "fieldname": "support_requested",
+   "fieldtype": "Small Text",
+   "label": "Support Requested",
+   "reqd": 1
+  },
+  {
+   "default": "Pending",
+   "description": "State Manager approves the support request before action is taken.",
+   "fieldname": "approval_status",
+   "fieldtype": "Select",
+   "label": "Approval Status",
+   "options": "Pending\nApproved\nRejected"
+  },
+  {
+   "fieldname": "column_break_support",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "action_taken",
+   "fieldtype": "Small Text",
+   "label": "Action Taken"
+  },
+  {
+   "default": "Ongoing",
+   "fieldname": "outcome",
+   "fieldtype": "Select",
+   "label": "Outcome",
+   "options": "Ongoing\nMoved to Litigation\nClosed"
+  },
+  {
+   "fieldname": "documents_section",
+   "fieldtype": "Section Break",
+   "label": "Documents"
+  },
+  {
+   "fieldname": "supporting_documents",
+   "fieldtype": "Attach",
+   "label": "Supporting Documents"
+  },
+  {
+   "fieldname": "record_section",
+   "fieldtype": "Section Break",
+   "label": "Record"
+  },
+  {
+   "default": "Pending",
+   "description": "State Manager marks this record Validated after review.",
+   "fieldname": "validation_status",
+   "fieldtype": "Select",
+   "label": "Validation Status",
+   "options": "Pending\nValidated"
+  },
+  {
+   "description": "Stamped by the app when the record is marked Validated.",
+   "fieldname": "validated_by",
+   "fieldtype": "Link",
+   "label": "Validated by",
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "fieldname": "validated_on",
+   "fieldtype": "Datetime",
+   "label": "Validated on",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_record",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "state",
+   "fieldtype": "Link",
+   "label": "State",
+   "options": "State",
+   "reqd": 1
+  },
+  {
+   "fieldname": "district",
+   "fieldtype": "Link",
+   "label": "District",
+   "options": "District"
+  },
+  {
+   "fieldname": "client_age",
+   "fieldtype": "Data",
+   "label": "Age"
+  },
+  {
+   "fieldname": "client_gender",
+   "fieldtype": "Select",
+   "label": "Gender",
+   "options": "\nFemale\nMale\nTransgender\nPrefer not to say"
+  },
+  {
+   "fieldname": "client_phone",
+   "fieldtype": "Data",
+   "label": "Contact Number"
+  },
+  {
+   "default": "Open",
+   "fieldname": "task_status",
+   "fieldtype": "Select",
+   "label": "Task Status",
+   "options": "Open\nIn Progress\nCompleted\nDropped"
+  },
+  {
+   "fieldname": "follow_up_required",
+   "fieldtype": "Select",
+   "label": "Follow-up Required",
+   "options": "\nYes\nNo"
+  },
+  {
+   "depends_on": "eval:doc.follow_up_required=='Yes'",
+   "fieldname": "follow_up_notes",
+   "fieldtype": "Small Text",
+   "label": "Follow-up Notes"
+  },
+  {
+   "depends_on": "eval:doc.follow_up_required == \"Yes\"",
+   "description": "Shows on the fellow's calendar and on their home under Upcoming.",
+   "fieldname": "follow_up_date",
+   "fieldtype": "Date",
+   "label": "Follow up on"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-08-21 05:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Nyaaya Fellowship",
+ "name": "Pre Litigation Support",
+ "naming_rule": "Expression (Old Style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "State Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Samvidhaan Fellow",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Coordinator",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Central Team",
+   "share": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Central Team IT",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Project Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "search_fields": "fellow,client_name",
+ "sort_field": "date_of_request",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

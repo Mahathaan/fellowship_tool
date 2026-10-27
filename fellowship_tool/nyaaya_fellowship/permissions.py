@@ -1,0 +1,295 @@
+"""Row-level scoping for the Awareness layer.
+
+A Fellow sees only sessions they conducted. A State Manager sees only their own
+state. Nobody below Central Team IT can delete anything. This is a legal-records
+system holding data on vulnerable people, so every rule here is enforced
+server-side and fails closed: an unrecognised role, or a manager with no state
+assigned, sees nothing rather than everything.
+
+`permission_query_conditions` filters lists and reports; `has_permission` guards
+a single document opened directly by name. Both are needed.
+"""
+
+import frappe
+from frappe import _
+
+from fellowship_tool.nyaaya_fellowship.setup import (
+	CENTRAL_ROLE,
+	COORDINATOR_ROLE,
+	FELLOW_ROLE,
+	IT_ROLE,
+	MANAGER_ROLE,
+	PARTNER_ROLE,
+	PM_ROLE,
+	VIDEO_EDITOR_ROLE,
+)
+
+# A Project Manager sees the national picture like the Central Team; deletion
+# still belongs to IT alone, so PM is not in `is_unrestricted`.
+NATIONAL_ROLES = (CENTRAL_ROLE, PM_ROLE)
+
+# A condition string, not False — Frappe joins these with " and ".
+DENY_ALL = "1 = 0"
+
+# The column naming the fellow who owns the row. Every layer DocType calls it
+# `fellow`; Client calls it `first_fellow`, because a client can be picked up by
+# a second fellow later and the scoping must still point at the one who met them.
+FELLOW_FIELD = {"Client": "first_fellow"}
+
+
+def llp_session_query_conditions(user=None, doctype=None):
+	return fellow_owned_query_conditions(user, "LLP Session")
+
+
+def fellow_owned_query_conditions(user=None, doctype=None):
+	"""One rule for every DocType carrying `fellow` and `state`.
+
+	Frappe passes the doctype in, so one function covers all four layer DocTypes
+	without a copy each. Central Team sees the national picture (DocPerm keeps
+	them read-only); Coordinators see their assigned fellows' records.
+	"""
+	user = user or frappe.session.user
+	if is_unrestricted(user):
+		return ""
+
+	roles = frappe.get_roles(user)
+	if set(NATIONAL_ROLES) & set(roles):
+		return ""
+	if MANAGER_ROLE in roles:
+		return _state_condition(doctype, user)
+	if COORDINATOR_ROLE in roles:
+		return _coordinator_condition(doctype, user)
+	if FELLOW_ROLE in roles:
+		field = FELLOW_FIELD.get(doctype, "fellow")
+		return f"`tab{doctype}`.`{field}` = {frappe.db.escape(user)}"
+	return DENY_ALL
+
+
+def fellow_owned_has_permission(doc, ptype=None, user=None):
+	user = user or frappe.session.user
+	if is_unrestricted(user):
+		return True
+	if ptype == "delete":
+		return False
+
+	roles = frappe.get_roles(user)
+	if set(NATIONAL_ROLES) & set(roles):
+		return True
+	if MANAGER_ROLE in roles:
+		return _matches_assigned_state(doc, user)
+	if COORDINATOR_ROLE in roles:
+		return frappe.db.get_value("User", _owner_of(doc), "assigned_coordinator") == user
+	if FELLOW_ROLE in roles:
+		return _owner_of(doc) == user
+	return False
+
+
+def _owner_of(doc):
+	return doc.get(FELLOW_FIELD.get(doc.doctype, "fellow"))
+
+
+def video_query_conditions(user=None, doctype=None):
+	"""Videos are fellow-owned, plus the Video Editor sees every one of them.
+
+	The editor is one person cutting videos for all three states — scoping them to
+	a state would hide most of their own queue.
+	"""
+	user = user or frappe.session.user
+	if VIDEO_EDITOR_ROLE in frappe.get_roles(user):
+		return ""
+	return fellow_owned_query_conditions(user, doctype)
+
+
+def video_has_permission(doc, ptype=None, user=None):
+	user = user or frappe.session.user
+	if VIDEO_EDITOR_ROLE in frappe.get_roles(user):
+		return ptype != "delete"
+	return fellow_owned_has_permission(doc, ptype, user)
+
+
+def partner_organisation_query_conditions(user=None, doctype=None):
+	"""Partners are shared reference data, so both roles are scoped by state.
+
+	Partner Organisation has no `fellow` column to match a Fellow against, and a
+	Fellow needs to see every partner in their own state to link one to a session.
+	"""
+	user = user or frappe.session.user
+	if is_unrestricted(user):
+		return ""
+
+	roles = frappe.get_roles(user)
+	if set(NATIONAL_ROLES) & set(roles):
+		return ""
+	if MANAGER_ROLE in roles or FELLOW_ROLE in roles or COORDINATOR_ROLE in roles:
+		return _state_condition("Partner Organisation", user)
+	if PARTNER_ROLE in roles:
+		return _own_partner_condition(user)
+	return DENY_ALL
+
+
+def llp_session_has_permission(doc, ptype=None, user=None):
+	return fellow_owned_has_permission(doc, ptype, user)
+
+
+def partner_organisation_has_permission(doc, ptype=None, user=None):
+	user = user or frappe.session.user
+	if is_unrestricted(user):
+		return True
+	if ptype == "delete":
+		return False
+
+	roles = frappe.get_roles(user)
+	if set(NATIONAL_ROLES) & set(roles):
+		return True
+	if MANAGER_ROLE in roles or FELLOW_ROLE in roles or COORDINATOR_ROLE in roles:
+		return _matches_assigned_state(doc, user)
+	if PARTNER_ROLE in roles:
+		return doc.name == frappe.db.get_value("User", user, "partner_organisation")
+	return False
+
+
+def block_delete(doctype):
+	"""Last line of defence, called from `on_trash`.
+
+	DocPerm already sets delete=0 for both field roles, but permission config can
+	drift and these records are evidence. Deletion stays structurally unavailable.
+	"""
+	if is_unrestricted(frappe.session.user):
+		return
+	frappe.throw(
+		_("{0} records cannot be deleted. Mark them corrected instead.").format(_(doctype)),
+		frappe.PermissionError,
+	)
+
+
+def is_unrestricted(user):
+	roles = frappe.get_roles(user)
+	return user == "Administrator" or "System Manager" in roles or IT_ROLE in roles
+
+
+def _state_condition(doctype, user):
+	# `state` is a Link to State and State is named by `state_name`, so the column
+	# holds the state's name and `User.assigned_state` (also a Link to State) holds
+	# the same value. The comparison stays a plain string match — no join needed.
+	state = assigned_state(user)
+	if not state:
+		return DENY_ALL
+	return f"`tab{doctype}`.`state` = {frappe.db.escape(state)}"
+
+
+def _coordinator_condition(doctype, user):
+	# ponytail: correlated subquery per list load; fine at 150 fellows.
+	field = FELLOW_FIELD.get(doctype, "fellow")
+	return (
+		f"`tab{doctype}`.`{field}` in "
+		f"(select `name` from `tabUser` where `assigned_coordinator` = {frappe.db.escape(user)})"
+	)
+
+
+def _own_partner_condition(user):
+	"""A partner point of contact sees one row: their own organisation."""
+	org = frappe.db.get_value("User", user, "partner_organisation")
+	if not org:
+		return DENY_ALL
+	return f"`tabPartner Organisation`.`name` = {frappe.db.escape(org)}"
+
+
+def _matches_assigned_state(doc, user):
+	state = assigned_state(user)
+	return bool(state) and doc.state == state
+
+
+def assigned_state(user):
+	return frappe.db.get_value("User", user, "assigned_state")
+
+
+# Records that carry a validation comment thread. Client is in the list: a
+# coordinator questioning a client's details needs somewhere to say so.
+COMMENTABLE = (
+	"LLP Session",
+	"Client Counselling",
+	"New Client Onboarding",
+	"Pre Litigation Support",
+	"Client",
+	"Video Documentation",
+	"Ask Nyaaya Question",
+)
+
+
+def record_comment_query_conditions(user=None, doctype=None):
+	"""A comment is visible to whoever can see the record it is on.
+
+	Built from the same conditions the parent DocTypes use, so a fellow reading
+	comments sees exactly the threads on their own records and a manager sees their
+	state's. Falls closed: a role that can see no parent sees no comment.
+	"""
+	user = user or frappe.session.user
+	if is_unrestricted(user):
+		return ""
+
+	roles = frappe.get_roles(user)
+	if set(NATIONAL_ROLES) & set(roles):
+		return ""
+
+	clauses = []
+	for parent in COMMENTABLE:
+		condition = fellow_owned_query_conditions(user, parent)
+		if condition == DENY_ALL:
+			continue
+		where = f" where {condition}" if condition else ""
+		clauses.append(
+			f"(`tabRecord Comment`.`parent_doctype` = {frappe.db.escape(parent)}"
+			f" and `tabRecord Comment`.`parent_name` in (select `name` from `tab{parent}`{where}))"
+		)
+	return f"({' or '.join(clauses)})" if clauses else DENY_ALL
+
+
+def record_comment_has_permission(doc, ptype=None, user=None):
+	"""Read and create follow the parent record. Editing and deleting are IT's."""
+	user = user or frappe.session.user
+	if is_unrestricted(user):
+		return True
+	if ptype in ("write", "delete"):
+		return False
+	if not frappe.db.exists(doc.parent_doctype, doc.parent_name):
+		return False
+	return bool(frappe.has_permission(doc.parent_doctype, doc=doc.parent_name, user=user))
+
+
+# --- Who may validate ------------------------------------------------------
+#
+# From the 4 September review: validation belongs to State Managers, and the
+# central team is explicitly out of it — they read the data, they do not sign it
+# off. Coordinators are left in because they were already validating and the
+# review did not name them either way; see the open question in BUILD_LOG.
+#
+# This is a server-side rule, not a hidden button. Central Team has no `write`
+# DocPerm on these records anyway, but a Project Manager does — for the Ask
+# Nyaaya review — and that write must not become a validation.
+VALIDATOR_ROLES = (MANAGER_ROLE, COORDINATOR_ROLE)
+
+VALIDATED = "Validated"
+
+
+def stamp_validation(doc, method=None):
+	"""`before_save` on every DocType carrying `validation_status`.
+
+	Records who signed a record off and when, and refuses the change to anyone
+	who is not entitled to make it.
+	"""
+	if doc.is_new() or not doc.has_value_changed("validation_status"):
+		return
+
+	user = frappe.session.user
+	if not (is_unrestricted(user) or set(VALIDATOR_ROLES) & set(frappe.get_roles(user))):
+		frappe.throw(
+			_("Only a State Manager or a Coordinator can validate a record."), frappe.PermissionError
+		)
+
+	if doc.validation_status == VALIDATED:
+		doc.validated_by = user
+		doc.validated_on = frappe.utils.now_datetime()
+	else:
+		# Sent back for correction: the old signature no longer stands.
+		doc.validated_by = None
+		doc.validated_on = None

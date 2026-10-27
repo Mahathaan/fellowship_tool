@@ -1,0 +1,312 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "autoname": "ANQ-.YYYY.-.#####.",
+ "creation": "2026-09-03 00:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "question_section",
+  "question",
+  "source",
+  "source_link",
+  "llp_session",
+  "column_break_question",
+  "received_on",
+  "asker_name",
+  "asker_contact",
+  "assignment_section",
+  "fellow",
+  "assigned_by",
+  "due_date",
+  "column_break_assignment",
+  "tags",
+  "status",
+  "answer_section",
+  "answer",
+  "answered_on",
+  "column_break_answer",
+  "reviewer",
+  "review_comment",
+  "reviewed_on",
+  "sent_on",
+  "thread_section",
+  "parent_question",
+  "record_section",
+  "state",
+  "district",
+  "column_break_record",
+  "answer_language"
+ ],
+ "fields": [
+  {
+   "fieldname": "question_section",
+   "fieldtype": "Section Break",
+   "label": "Question"
+  },
+  {
+   "fieldname": "question",
+   "fieldtype": "Text",
+   "label": "Question",
+   "reqd": 1
+  },
+  {
+   "fieldname": "source",
+   "fieldtype": "Select",
+   "label": "Where It Came From",
+   "options": "\nWebsite comment\nAsk Nyaaya form\nWhatsApp helpline\nSocial media\nLLP session\nOther"
+  },
+  {
+   "fieldname": "source_link",
+   "fieldtype": "Data",
+   "label": "Source Link or Reference"
+  },
+  {
+   "depends_on": "eval:doc.source=='LLP session'",
+   "fieldname": "llp_session",
+   "fieldtype": "Link",
+   "label": "LLP Session",
+   "options": "LLP Session"
+  },
+  {
+   "fieldname": "column_break_question",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "received_on",
+   "fieldtype": "Date",
+   "label": "Received On"
+  },
+  {
+   "fieldname": "asker_name",
+   "fieldtype": "Data",
+   "label": "Asked By"
+  },
+  {
+   "description": "Where the reviewed answer has to be sent back.",
+   "fieldname": "asker_contact",
+   "fieldtype": "Data",
+   "label": "Contact of the Person Asking"
+  },
+  {
+   "fieldname": "assignment_section",
+   "fieldtype": "Section Break",
+   "label": "Assignment"
+  },
+  {
+   "fieldname": "fellow",
+   "fieldtype": "Link",
+   "label": "Assigned Fellow",
+   "options": "User",
+   "reqd": 1
+  },
+  {
+   "fieldname": "assigned_by",
+   "fieldtype": "Link",
+   "label": "Assigned By",
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "fieldname": "due_date",
+   "fieldtype": "Date",
+   "label": "Answer By"
+  },
+  {
+   "fieldname": "column_break_assignment",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "Comma separated, e.g. domestic violence, maintenance.",
+   "fieldname": "tags",
+   "fieldtype": "Data",
+   "label": "Tags"
+  },
+  {
+   "default": "Assigned",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Assigned\nDraft Answer\nUnder Review\nNeeds Revision\nApproved\nSent to Asker\nClosed"
+  },
+  {
+   "fieldname": "answer_section",
+   "fieldtype": "Section Break",
+   "label": "Answer"
+  },
+  {
+   "fieldname": "answer",
+   "fieldtype": "Text",
+   "label": "Answer"
+  },
+  {
+   "fieldname": "answered_on",
+   "fieldtype": "Datetime",
+   "label": "Answered On",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_answer",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "reviewer",
+   "fieldtype": "Link",
+   "label": "Reviewed By",
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "fieldname": "review_comment",
+   "fieldtype": "Small Text",
+   "label": "Review Comment"
+  },
+  {
+   "fieldname": "reviewed_on",
+   "fieldtype": "Datetime",
+   "label": "Reviewed On",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sent_on",
+   "fieldtype": "Date",
+   "label": "Answer Sent On"
+  },
+  {
+   "fieldname": "thread_section",
+   "fieldtype": "Section Break",
+   "label": "Thread"
+  },
+  {
+   "description": "Set when this question follows from an earlier one, so the thread stays together.",
+   "fieldname": "parent_question",
+   "fieldtype": "Link",
+   "label": "Follow-up To",
+   "options": "Ask Nyaaya Question"
+  },
+  {
+   "fieldname": "record_section",
+   "fieldtype": "Section Break",
+   "label": "Record"
+  },
+  {
+   "fieldname": "state",
+   "fieldtype": "Link",
+   "label": "State",
+   "options": "State",
+   "reqd": 1
+  },
+  {
+   "fieldname": "district",
+   "fieldtype": "Link",
+   "label": "District",
+   "options": "District"
+  },
+  {
+   "fieldname": "column_break_record",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "answer_language",
+   "fieldtype": "Data",
+   "label": "Language of the Answer"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 0,
+ "links": [],
+ "modified": "2026-09-03 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Nyaaya Fellowship",
+ "name": "Ask Nyaaya Question",
+ "naming_rule": "Expression (Old Style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "State Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Samvidhaan Fellow",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Coordinator",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Central Team",
+   "share": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Central Team IT",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Project Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "search_fields": "fellow,status,tags",
+ "sort_field": "due_date",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "question",
+ "track_changes": 1
+}

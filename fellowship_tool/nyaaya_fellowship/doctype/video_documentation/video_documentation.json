@@ -1,0 +1,273 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "autoname": "VID-.YYYY.-.#####.",
+ "creation": "2026-09-03 00:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "video_section",
+  "fellow",
+  "video_title",
+  "topic",
+  "column_break_video",
+  "deadline",
+  "status",
+  "files_section",
+  "raw_video_url",
+  "raw_video",
+  "caption_suggestions",
+  "column_break_files",
+  "final_video_url",
+  "final_video",
+  "review_section",
+  "feedback",
+  "column_break_review",
+  "published_url",
+  "published_on",
+  "record_section",
+  "state",
+  "district",
+  "column_break_record",
+  "validation_status"
+ ],
+ "fields": [
+  {
+   "fieldname": "video_section",
+   "fieldtype": "Section Break",
+   "label": "Video"
+  },
+  {
+   "fieldname": "fellow",
+   "fieldtype": "Link",
+   "label": "Fellow",
+   "options": "User",
+   "reqd": 1
+  },
+  {
+   "fieldname": "video_title",
+   "fieldtype": "Data",
+   "label": "Title of the Video",
+   "reqd": 1
+  },
+  {
+   "fieldname": "topic",
+   "fieldtype": "Small Text",
+   "label": "Topic Covered"
+  },
+  {
+   "fieldname": "column_break_video",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "The date the fellow sets for themselves to upload this video.",
+   "fieldname": "deadline",
+   "fieldtype": "Date",
+   "label": "Deadline",
+   "reqd": 1
+  },
+  {
+   "default": "Planned",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Planned\nRaw Uploaded\nFeedback Given\nRevised\nFinal Uploaded\nPublished"
+  },
+  {
+   "fieldname": "files_section",
+   "fieldtype": "Section Break",
+   "label": "Files"
+  },
+  {
+   "description": "Link to the raw video in the shared Drive folder.",
+   "fieldname": "raw_video_url",
+   "fieldtype": "Data",
+   "label": "Raw Video Link"
+  },
+  {
+   "fieldname": "raw_video",
+   "fieldtype": "Attach",
+   "label": "Raw Video (small files only)"
+  },
+  {
+   "fieldname": "caption_suggestions",
+   "fieldtype": "Small Text",
+   "label": "Caption Suggestions"
+  },
+  {
+   "fieldname": "column_break_files",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "final_video_url",
+   "fieldtype": "Data",
+   "label": "Edited Video Link"
+  },
+  {
+   "fieldname": "final_video",
+   "fieldtype": "Attach",
+   "label": "Edited Video (small files only)"
+  },
+  {
+   "fieldname": "review_section",
+   "fieldtype": "Section Break",
+   "label": "Review"
+  },
+  {
+   "fieldname": "feedback",
+   "fieldtype": "Table",
+   "label": "Feedback",
+   "options": "Video Feedback"
+  },
+  {
+   "fieldname": "column_break_review",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "published_url",
+   "fieldtype": "Data",
+   "label": "Published Link"
+  },
+  {
+   "fieldname": "published_on",
+   "fieldtype": "Date",
+   "label": "Published On"
+  },
+  {
+   "fieldname": "record_section",
+   "fieldtype": "Section Break",
+   "label": "Record"
+  },
+  {
+   "fieldname": "state",
+   "fieldtype": "Link",
+   "label": "State",
+   "options": "State",
+   "reqd": 1
+  },
+  {
+   "fieldname": "district",
+   "fieldtype": "Link",
+   "label": "District",
+   "options": "District"
+  },
+  {
+   "fieldname": "column_break_record",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Pending",
+   "fieldname": "validation_status",
+   "fieldtype": "Select",
+   "label": "Validation Status",
+   "options": "Pending\nValidated"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 0,
+ "links": [],
+ "modified": "2026-09-03 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Nyaaya Fellowship",
+ "name": "Video Documentation",
+ "naming_rule": "Expression (Old Style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "State Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Samvidhaan Fellow",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Coordinator",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Central Team",
+   "share": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Central Team IT",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Project Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Video Editor",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "search_fields": "fellow,video_title,status",
+ "sort_field": "deadline",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "video_title",
+ "track_changes": 1
+}

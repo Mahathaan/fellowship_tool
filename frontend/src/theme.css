@@ -1,0 +1,153 @@
+/* Oat first, Tailwind second. Both declare @layer theme/base/components/utilities,
+   so the layers merge by name and Tailwind's utilities still win over Oat's element
+   styling — which is exactly the arrangement we want: Oat dresses semantic tags and
+   its components, Tailwind classes handle layout. */
+@import "@knadh/oat/oat.min.css";
+@import "tailwindcss";
+
+/* Nyaaya green on white, laid out the way iOS lays out a settings screen: a
+   plain white page, content grouped into rounded cards, hairline separators
+   inside a card rather than a border around every row, and one accent colour.
+
+   White page, not the old tinted #f2f7f6: in sunlight a tinted ground and a
+   white card are hard to tell apart, and the tint was doing no work. Depth now
+   comes from the hairline and the inset fill, never from a shadow.
+
+   The green is Nyaaya's own #1c806f, unchanged — the brand guidelines are
+   contractual, so the accent is not a free choice. The layer ramp keeps its four
+   steps for the case journey; the event hues are separate and deliberately
+   distinct, because a calendar dot has to be identifiable, not on-brand. */
+@theme {
+  --color-page: #ffffff;
+  --color-surface: #ffffff;
+  /* Inset ground: search fields, legends, filter panels — iOS systemFill. */
+  --color-fill: #f4f5f7;
+  --color-ink: #16181c;
+  --color-ink-soft: #62676e;
+  --color-teal: #1c806f;
+  --color-teal-deep: #17685a;
+  --color-green: #1c806f;
+  --color-cyan: #37bdcc;
+  /* Hairline. Two of these stacked must still read as one line, so it is light. */
+  --color-line: #e3e5e9;
+  --color-danger: #b3261e;
+  --color-danger-soft: #fdf1ef;
+  --color-layer-1: #1c806f;
+  --color-layer-2: #23968f;
+  --color-layer-3: #2daab1;
+  --color-layer-4: #37bdcc;
+  /* Calendar event hues, one per kind of work. Every one is dark enough to pass
+     4.5:1 as text on white, not only to work as a 10px dot — the legend prints
+     the name in the same colour and a fellow reads it outdoors. */
+  --color-amber: #9a5f08;
+  --color-blue: #1f5f92;
+  --color-violet: #64459b;
+  --color-rose: #a3305a;
+  --color-slate: #55606b;
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
+    "Noto Sans", "Noto Sans Devanagari", sans-serif;
+}
+
+/* Oat's own variables, repointed at the same palette so an <button> and a
+   Tailwind-classed div can never disagree about what teal is.
+   Light only, deliberately: fellows work outdoors in sunlight, and Oat's dark
+   theme would otherwise switch under them on a phone set to dark mode. */
+@layer theme {
+  :root {
+    color-scheme: light;
+
+    --background: #ffffff;
+    --foreground: #16181c;
+    --card: #ffffff;
+    --card-foreground: #16181c;
+    --primary: #1c806f;
+    --primary-foreground: #ffffff;
+    --secondary: #e8f2ef;
+    --secondary-foreground: #17685a;
+    --muted: #f4f5f7;
+    --muted-foreground: #62676e;
+    --faint: #f4f5f7;
+    --faint-foreground: #62676e;
+    --accent: #e8f2ef;
+    --danger: #b3261e;
+    --danger-foreground: #ffffff;
+    --success: #1c806f;
+    --success-foreground: #ffffff;
+    --warning: #9a5f08;
+    --border: #e3e5e9;
+    --input: #e3e5e9;
+    --ring: #1c806f;
+
+    /* iOS corner radii: 10 on a control, 14 on a grouped card. */
+    --radius-medium: 0.625rem;
+    --radius-large: 0.875rem;
+
+    --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
+      "Noto Sans", "Noto Sans Devanagari", sans-serif;
+  }
+}
+
+@layer base {
+  /* Oat pads every <main>; this app's screens set their own padding. */
+  main {
+    padding-block-start: 0;
+  }
+
+  /* Visible focus everywhere, keyboard users included. */
+  :focus-visible {
+    outline: 2px solid var(--color-teal);
+    outline-offset: 2px;
+  }
+}
+
+@layer base {
+  /* iOS-ish type: tight tracking on the big sizes, normal below. Nothing here
+     changes size on a small phone — the scale is already the small one. */
+  h1 {
+    letter-spacing: -0.02em;
+  }
+
+  /* Controls sit on the inset fill rather than inside a box of their own, which
+     is what makes an iOS form look calm: one card, hairlines, no nested borders. */
+  input,
+  select,
+  textarea {
+    font-size: 1rem; /* 16px — anything smaller makes iOS Safari zoom on focus */
+  }
+
+  /* Every tap target clears 44pt. */
+  button,
+  [role="tab"],
+  a.button {
+    min-height: 2.75rem;
+  }
+}
+
+@layer components {
+  /* A grouped card: white, hairline border, rounded, and rows inside it are
+     separated by hairlines instead of each carrying its own box. */
+  .card {
+    background: var(--color-surface);
+    border: 1px solid var(--color-line);
+    border-radius: var(--radius-large);
+    overflow: hidden;
+  }
+
+  .card > * + * {
+    border-top: 1px solid var(--color-line);
+  }
+
+  /* One row of a grouped list: full-width tap target, chevron on the right. */
+  .row {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    min-height: 3rem;
+    padding: 0.625rem 1rem;
+    background: var(--color-surface);
+  }
+
+  .row:active {
+    background: var(--color-fill);
+  }
+}

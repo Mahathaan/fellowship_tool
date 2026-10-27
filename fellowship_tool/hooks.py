@@ -82,8 +82,22 @@ app_license = "mit"
 # Installation
 # ------------
 
-# before_install = "fellowship_tool.install.before_install"
-# after_install = "fellowship_tool.install.after_install"
+# Roles and User.assigned_state must exist before DocType permissions sync.
+before_migrate = "fellowship_tool.nyaaya_fellowship.setup.setup_roles_and_fields"
+
+# The State/District masters can only be seeded once their DocTypes exist, so the
+# seed (and the free-text → link migration it carries) runs after schema sync.
+# The client backfill runs after the location seed: it copies a record's state
+# onto the Client it creates, and that state has to be a valid link first.
+after_migrate = [
+	"fellowship_tool.nyaaya_fellowship.setup.seed_location_masters",
+	"fellowship_tool.nyaaya_fellowship.setup.backfill_clients",
+	"fellowship_tool.nyaaya_fellowship.setup.migrate_partner_organisations",
+]
+after_install = [
+	"fellowship_tool.nyaaya_fellowship.setup.setup_roles_and_fields",
+	"fellowship_tool.nyaaya_fellowship.setup.seed_location_masters",
+]
 
 # Uninstallation
 # ------------
@@ -117,13 +131,70 @@ app_license = "mit"
 # -----------
 # Permissions evaluated in scripted ways
 
-# permission_query_conditions = {
-# 	"Event": "frappe.desk.doctype.event.event.get_permission_query_conditions",
-# }
-#
-# has_permission = {
-# 	"Event": "frappe.desk.doctype.event.event.has_permission",
-# }
+_PERMISSIONS = "fellowship_tool.nyaaya_fellowship.permissions"
+
+# Filters lists and reports.
+permission_query_conditions = {
+	"LLP Session": f"{_PERMISSIONS}.llp_session_query_conditions",
+	"Partner Organisation": f"{_PERMISSIONS}.partner_organisation_query_conditions",
+	"Client Counselling": f"{_PERMISSIONS}.fellow_owned_query_conditions",
+	"New Client Onboarding": f"{_PERMISSIONS}.fellow_owned_query_conditions",
+	"Pre Litigation Support": f"{_PERMISSIONS}.fellow_owned_query_conditions",
+	"Case Status Update": f"{_PERMISSIONS}.fellow_owned_query_conditions",
+	"Video Documentation": f"{_PERMISSIONS}.video_query_conditions",
+	"Ask Nyaaya Question": f"{_PERMISSIONS}.fellow_owned_query_conditions",
+	"Client": f"{_PERMISSIONS}.fellow_owned_query_conditions",
+	"Record Comment": f"{_PERMISSIONS}.record_comment_query_conditions",
+}
+
+# Guards a single document opened directly by name.
+has_permission = {
+	"LLP Session": f"{_PERMISSIONS}.llp_session_has_permission",
+	"Partner Organisation": f"{_PERMISSIONS}.partner_organisation_has_permission",
+	"Client Counselling": f"{_PERMISSIONS}.fellow_owned_has_permission",
+	"New Client Onboarding": f"{_PERMISSIONS}.fellow_owned_has_permission",
+	"Pre Litigation Support": f"{_PERMISSIONS}.fellow_owned_has_permission",
+	"Case Status Update": f"{_PERMISSIONS}.fellow_owned_has_permission",
+	"Video Documentation": f"{_PERMISSIONS}.video_has_permission",
+	"Ask Nyaaya Question": f"{_PERMISSIONS}.fellow_owned_has_permission",
+	"Client": f"{_PERMISSIONS}.fellow_owned_has_permission",
+	"Record Comment": f"{_PERMISSIONS}.record_comment_has_permission",
+}
+
+# Hearing dates become calendar Events (and Google Calendar entries once OAuth
+# creds exist in site_config).
+# Every record with a validation queue records who signed it off, and refuses the
+# change to anyone who may not make it.
+_VALIDATED_DOCTYPES = (
+	"LLP Session",
+	"Client Counselling",
+	"New Client Onboarding",
+	"Pre Litigation Support",
+	"Case Status Update",
+)
+
+doc_events = {
+	doctype: {"before_save": f"{_PERMISSIONS}.stamp_validation"} for doctype in _VALIDATED_DOCTYPES
+}
+
+doc_events.update({
+	"User": {
+		"validate": "fellowship_tool.nyaaya_fellowship.onboarding.validate_user",
+	},
+	"New Client Onboarding": {
+		"before_save": f"{_PERMISSIONS}.stamp_validation",
+		"on_update": "fellowship_tool.nyaaya_fellowship.gcal.sync_hearing_event",
+	},
+	"LLP Session": {
+		"before_save": f"{_PERMISSIONS}.stamp_validation",
+		"on_update": "fellowship_tool.nyaaya_fellowship.gcal.sync_llp_event",
+	},
+})
+
+# The React PWA lives at /fellowship; client-side routes fall through to it.
+website_route_rules = [
+	{"from_route": "/fellowship/<path:app_path>", "to_route": "fellowship"},
+]
 
 # DocType Class
 # ---------------

@@ -5,3 +5,8 @@
 tags
 node_modules
 __pycache__
+fellowship_tool/public/distfellowship_tool/public/frontend
+fellowship_tool/www/fellowship.html
+
+# Reporting-form exports hold real client data. Never commit them.
+*.csv

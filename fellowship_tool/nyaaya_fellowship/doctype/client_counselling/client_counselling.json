@@ -1,0 +1,440 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "autoname": "CC-.YYYY.-.#####.",
+ "creation": "2026-08-19 00:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "counselling_section",
+  "fellow",
+  "date_of_counselling",
+  "column_break_counselling",
+  "partner_organisation",
+  "setting_section",
+  "venue_location",
+  "venue_other",
+  "column_break_setting",
+  "mode_of_interaction",
+  "mode_other",
+  "client_section",
+  "client",
+  "client_name",
+  "client_phone",
+  "client_address",
+  "gender",
+  "column_break_client",
+  "client_description",
+  "disability",
+  "disability_type",
+  "occupation",
+  "literacy",
+  "case_section",
+  "nature_of_support",
+  "subject_matter",
+  "adr_scope",
+  "column_break_case",
+  "immediate_outcome",
+  "follow_up_required",
+  "follow_up_steps",
+  "follow_up_date",
+  "narrative_section",
+  "case_description",
+  "case_description_english",
+  "column_break_narrative",
+  "client_feedback",
+  "supporting_documents",
+  "import_section",
+  "reported_on",
+  "column_break_import",
+  "source_reference",
+  "record_section",
+  "state",
+  "column_break_record",
+  "validation_status",
+  "validated_by",
+  "validated_on",
+  "district"
+ ],
+ "fields": [
+  {
+   "fieldname": "counselling_section",
+   "fieldtype": "Section Break",
+   "label": "Counselling"
+  },
+  {
+   "default": "__user",
+   "fieldname": "fellow",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Fellow",
+   "options": "User",
+   "reqd": 1
+  },
+  {
+   "fieldname": "date_of_counselling",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Date of counselling",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_counselling",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "If any.",
+   "fieldname": "partner_organisation",
+   "fieldtype": "Link",
+   "label": "Partner organisation",
+   "options": "Partner Organisation"
+  },
+  {
+   "fieldname": "setting_section",
+   "fieldtype": "Section Break",
+   "label": "Where and How"
+  },
+  {
+   "fieldname": "venue_location",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Venue or location",
+   "options": "\nCNLU Legal Aid Clinic\nDidi Adhikaar Kendra\nLegal Help Desk\nMukta Counselling Centre\nCourt\nChamber/Office\nAwareness Session\nField visit\nOther"
+  },
+  {
+   "depends_on": "eval:doc.venue_location == \"Other\"",
+   "fieldname": "venue_other",
+   "fieldtype": "Data",
+   "label": "Venue, if other",
+   "mandatory_depends_on": "eval:doc.venue_location == \"Other\""
+  },
+  {
+   "fieldname": "column_break_setting",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "mode_of_interaction",
+   "fieldtype": "Select",
+   "in_standard_filter": 1,
+   "label": "Mode of interaction",
+   "options": "\nIn-Person\nPhone\nOnline\nOther"
+  },
+  {
+   "depends_on": "eval:doc.mode_of_interaction == \"Other\"",
+   "fieldname": "mode_other",
+   "fieldtype": "Data",
+   "label": "Mode, if other",
+   "mandatory_depends_on": "eval:doc.mode_of_interaction == \"Other\""
+  },
+  {
+   "fieldname": "client_section",
+   "fieldtype": "Section Break",
+   "label": "Client"
+  },
+  {
+   "fieldname": "client",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Client",
+   "options": "Client",
+   "reqd": 1
+  },
+  {
+   "description": "Undisclosed where the client asked not to be named.",
+   "fieldname": "client_name",
+   "fieldtype": "Data",
+   "label": "Name of the Client"
+  },
+  {
+   "fieldname": "client_phone",
+   "fieldtype": "Data",
+   "label": "Phone Number"
+  },
+  {
+   "fieldname": "client_address",
+   "fieldtype": "Small Text",
+   "label": "Address"
+  },
+  {
+   "fieldname": "gender",
+   "fieldtype": "Select",
+   "label": "Gender",
+   "options": "\nFemale\nMale\nTransgender\nPrefer not to say"
+  },
+  {
+   "fieldname": "column_break_client",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "Community, age group, or other description the fellow recorded.",
+   "fieldname": "client_description",
+   "fieldtype": "Data",
+   "label": "Client's Description"
+  },
+  {
+   "fieldname": "disability",
+   "fieldtype": "Select",
+   "label": "Disability",
+   "options": "\nYes\nNo\nNot Disclosed/NA"
+  },
+  {
+   "fieldname": "disability_type",
+   "fieldtype": "Data",
+   "label": "Type of Disability"
+  },
+  {
+   "fieldname": "occupation",
+   "fieldtype": "Data",
+   "label": "Occupation / Source of Livelihood"
+  },
+  {
+   "fieldname": "literacy",
+   "fieldtype": "Select",
+   "label": "Able to Read and Write Unassisted",
+   "options": "\nYes\nNo\nMaybe"
+  },
+  {
+   "fieldname": "case_section",
+   "fieldtype": "Section Break",
+   "label": "Case"
+  },
+  {
+   "fieldname": "nature_of_support",
+   "fieldtype": "Data",
+   "label": "Nature of Support"
+  },
+  {
+   "fieldname": "subject_matter",
+   "fieldtype": "Small Text",
+   "label": "Subject Matter of the Case"
+  },
+  {
+   "fieldname": "adr_scope",
+   "fieldtype": "Select",
+   "label": "Scope for Alternative Dispute Resolution",
+   "options": "\nYes\nNo\nMaybe"
+  },
+  {
+   "fieldname": "column_break_case",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "immediate_outcome",
+   "fieldtype": "Data",
+   "label": "Immediate Outcome"
+  },
+  {
+   "fieldname": "follow_up_required",
+   "fieldtype": "Select",
+   "label": "Follow-up Required",
+   "options": "\nYes\nNo"
+  },
+  {
+   "fieldname": "follow_up_steps",
+   "fieldtype": "Small Text",
+   "label": "Next Steps"
+  },
+  {
+   "depends_on": "eval:doc.follow_up_required == \"Yes\"",
+   "description": "Shows on the fellow's calendar and on their home under Upcoming.",
+   "fieldname": "follow_up_date",
+   "fieldtype": "Date",
+   "label": "Follow up on"
+  },
+  {
+   "fieldname": "narrative_section",
+   "fieldtype": "Section Break",
+   "label": "Description"
+  },
+  {
+   "fieldname": "case_description",
+   "fieldtype": "Text",
+   "label": "Brief Description of the Case or Impact"
+  },
+  {
+   "fieldname": "case_description_english",
+   "fieldtype": "Text",
+   "label": "Brief Description (English)"
+  },
+  {
+   "fieldname": "column_break_narrative",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "client_feedback",
+   "fieldtype": "Small Text",
+   "label": "Feedback from the Client"
+  },
+  {
+   "description": "Link to the documents filed with the reporting form.",
+   "fieldname": "supporting_documents",
+   "fieldtype": "Small Text",
+   "label": "Supporting Documents"
+  },
+  {
+   "fieldname": "import_section",
+   "fieldtype": "Section Break",
+   "label": "Source"
+  },
+  {
+   "description": "When the fellow submitted the reporting form.",
+   "fieldname": "reported_on",
+   "fieldtype": "Datetime",
+   "label": "Reported On"
+  },
+  {
+   "fieldname": "column_break_import",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "Identity of the imported reporting-form row. Blank for records created in the app.",
+   "fieldname": "source_reference",
+   "fieldtype": "Data",
+   "label": "Source Reference",
+   "read_only": 1,
+   "unique": 1
+  },
+  {
+   "collapsible": 1,
+   "description": "Not on the fellow's form. Kept because reporting and state scoping read these.",
+   "fieldname": "record_section",
+   "fieldtype": "Section Break",
+   "label": "Record Keeping"
+  },
+  {
+   "description": "Filled from the fellow's assigned state when left blank.",
+   "fieldname": "state",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "State",
+   "options": "State",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_record",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Pending",
+   "description": "State Manager marks this record Validated after review.",
+   "fieldname": "validation_status",
+   "fieldtype": "Select",
+   "label": "Validation Status",
+   "options": "Pending\nValidated"
+  },
+  {
+   "description": "Stamped by the app when the record is marked Validated.",
+   "fieldname": "validated_by",
+   "fieldtype": "Link",
+   "label": "Validated by",
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "fieldname": "validated_on",
+   "fieldtype": "Datetime",
+   "label": "Validated on",
+   "read_only": 1
+  },
+  {
+   "fieldname": "district",
+   "fieldtype": "Link",
+   "label": "District",
+   "options": "District"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-09-03 12:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Nyaaya Fellowship",
+ "name": "Client Counselling",
+ "naming_rule": "Expression (Old Style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 0,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "State Manager",
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 0,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Samvidhaan Fellow",
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Coordinator",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Central Team",
+   "share": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Central Team IT",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Project Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "search_fields": "fellow,client_name,subject_matter",
+ "sort_field": "date_of_counselling",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "client_name",
+ "track_changes": 1
+}

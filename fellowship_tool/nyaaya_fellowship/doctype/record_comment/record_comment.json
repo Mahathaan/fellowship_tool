@@ -1,0 +1,108 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "autoname": "CMT-.#####.",
+ "creation": "2026-09-08 07:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "parent_doctype",
+  "parent_name",
+  "parent_comment",
+  "column_break_target",
+  "author",
+  "posted_at",
+  "read_by_fellow",
+  "read_by_coordinator",
+  "comment_section",
+  "comment_text"
+ ],
+ "fields": [
+  {
+   "fieldname": "parent_doctype",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Record type",
+   "options": "DocType",
+   "reqd": 1
+  },
+  {
+   "fieldname": "parent_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Record",
+   "reqd": 1
+  },
+  {
+   "description": "Set on a reply. Replies are one level deep.",
+   "fieldname": "parent_comment",
+   "fieldtype": "Link",
+   "label": "In reply to",
+   "options": "Record Comment"
+  },
+  {
+   "fieldname": "column_break_target",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "author",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Author",
+   "options": "User",
+   "reqd": 1
+  },
+  {
+   "fieldname": "posted_at",
+   "fieldtype": "Datetime",
+   "label": "Posted at",
+   "reqd": 1
+  },
+  {
+   "fieldname": "read_by_fellow",
+   "fieldtype": "Check",
+   "label": "Read by the fellow"
+  },
+  {
+   "fieldname": "read_by_coordinator",
+   "fieldtype": "Check",
+   "label": "Read by the coordinator"
+  },
+  {
+   "fieldname": "comment_section",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "comment_text",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Comment",
+   "reqd": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 0,
+ "links": [],
+ "modified": "2026-09-08 07:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Nyaaya Fellowship",
+ "name": "Record Comment",
+ "naming_rule": "Expression (Old Style)",
+ "owner": "Administrator",
+ "permissions": [
+  {"create": 1, "delete": 1, "email": 1, "export": 1, "print": 1, "read": 1, "report": 1, "role": "System Manager", "share": 1, "write": 1},
+  {"create": 1, "delete": 0, "read": 1, "report": 1, "role": "State Manager"},
+  {"create": 1, "delete": 0, "read": 1, "report": 1, "role": "Samvidhaan Fellow"},
+  {"create": 1, "delete": 0, "read": 1, "report": 1, "role": "Coordinator"},
+  {"create": 1, "delete": 0, "read": 1, "report": 1, "role": "Central Team"},
+  {"create": 1, "delete": 1, "email": 1, "export": 1, "print": 1, "read": 1, "report": 1, "role": "Central Team IT", "share": 1, "write": 1},
+  {"create": 1, "delete": 0, "read": 1, "report": 1, "role": "Project Manager"}
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "search_fields": "parent_name,author",
+ "sort_field": "posted_at",
+ "sort_order": "ASC",
+ "states": [],
+ "track_changes": 0
+}

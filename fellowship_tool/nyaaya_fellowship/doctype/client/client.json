@@ -1,0 +1,201 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "autoname": "CLI-.YYYY.-.#####.",
+ "creation": "2026-09-08 06:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "person_section",
+  "client_name",
+  "contact_number",
+  "age",
+  "gender",
+  "column_break_person",
+  "religion",
+  "social_category",
+  "literacy_level",
+  "occupation",
+  "disability",
+  "disability_notes",
+  "location_section",
+  "state",
+  "district",
+  "column_break_location",
+  "location_notes",
+  "how_they_reached_us",
+  "journey_section",
+  "first_fellow",
+  "current_layer",
+  "column_break_journey",
+  "created_from_awareness",
+  "status_notes"
+ ],
+ "fields": [
+  {
+   "fieldname": "person_section",
+   "fieldtype": "Section Break",
+   "label": "Person"
+  },
+  {
+   "fieldname": "client_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Name",
+   "reqd": 1
+  },
+  {
+   "description": "Country code and number, no spaces.",
+   "fieldname": "contact_number",
+   "fieldtype": "Data",
+   "label": "Contact number"
+  },
+  {
+   "fieldname": "age",
+   "fieldtype": "Int",
+   "label": "Age"
+  },
+  {
+   "fieldname": "gender",
+   "fieldtype": "Select",
+   "label": "Gender",
+   "options": "\nFemale\nMale\nOther\nPrefer not to say"
+  },
+  {
+   "fieldname": "column_break_person",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "religion",
+   "fieldtype": "Data",
+   "label": "Religion"
+  },
+  {
+   "fieldname": "social_category",
+   "fieldtype": "Select",
+   "label": "Social category",
+   "options": "\nGeneral\nOBC\nSC\nST\nEWS\nNot disclosed"
+  },
+  {
+   "fieldname": "literacy_level",
+   "fieldtype": "Select",
+   "label": "Literacy level",
+   "options": "\nIlliterate\nPrimary\nSecondary\nHigher secondary\nGraduate\nPostgraduate\nNot disclosed"
+  },
+  {
+   "fieldname": "occupation",
+   "fieldtype": "Data",
+   "label": "Occupation"
+  },
+  {
+   "fieldname": "disability",
+   "fieldtype": "Check",
+   "label": "Person with disability"
+  },
+  {
+   "depends_on": "disability",
+   "fieldname": "disability_notes",
+   "fieldtype": "Small Text",
+   "label": "Disability notes"
+  },
+  {
+   "fieldname": "location_section",
+   "fieldtype": "Section Break",
+   "label": "Where they are"
+  },
+  {
+   "fieldname": "state",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "State",
+   "options": "State",
+   "reqd": 1
+  },
+  {
+   "fieldname": "district",
+   "fieldtype": "Link",
+   "label": "District",
+   "options": "District"
+  },
+  {
+   "fieldname": "column_break_location",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "Village, block or landmark.",
+   "fieldname": "location_notes",
+   "fieldtype": "Small Text",
+   "label": "Location notes"
+  },
+  {
+   "fieldname": "how_they_reached_us",
+   "fieldtype": "Select",
+   "label": "How they reached us",
+   "options": "\nAwareness Session\nPartner Referral\nWalk-in\nPhone\nOnline\nOther"
+  },
+  {
+   "fieldname": "journey_section",
+   "fieldtype": "Section Break",
+   "label": "Journey"
+  },
+  {
+   "description": "The fellow who first met this person.",
+   "fieldname": "first_fellow",
+   "fieldtype": "Link",
+   "label": "First fellow",
+   "options": "User",
+   "reqd": 1
+  },
+  {
+   "default": "Awareness",
+   "fieldname": "current_layer",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Current layer",
+   "options": "Awareness\nCounselling\nPre-Litigation\nLitigation\nClosed"
+  },
+  {
+   "fieldname": "column_break_journey",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "Set when a fellow flags a participant of an awareness session for follow-up.",
+   "fieldname": "created_from_awareness",
+   "fieldtype": "Link",
+   "label": "Created from awareness session",
+   "options": "LLP Session",
+   "read_only": 1
+  },
+  {
+   "fieldname": "status_notes",
+   "fieldtype": "Small Text",
+   "label": "Status notes"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-09-08 06:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Nyaaya Fellowship",
+ "name": "Client",
+ "naming_rule": "Expression (Old Style)",
+ "owner": "Administrator",
+ "permissions": [
+  {"create": 1, "delete": 1, "email": 1, "export": 1, "print": 1, "read": 1, "report": 1, "role": "System Manager", "share": 1, "write": 1},
+  {"create": 1, "delete": 0, "email": 1, "export": 1, "print": 1, "read": 1, "report": 1, "role": "State Manager", "share": 1, "write": 1},
+  {"create": 1, "delete": 0, "email": 1, "export": 1, "print": 1, "read": 1, "report": 1, "role": "Samvidhaan Fellow", "share": 1, "write": 1},
+  {"delete": 0, "email": 1, "export": 1, "print": 1, "read": 1, "report": 1, "role": "Coordinator", "share": 1, "write": 1},
+  {"delete": 0, "email": 1, "export": 1, "print": 1, "read": 1, "report": 1, "role": "Central Team", "share": 1},
+  {"create": 1, "delete": 1, "email": 1, "export": 1, "print": 1, "read": 1, "report": 1, "role": "Central Team IT", "share": 1, "write": 1},
+  {"create": 1, "delete": 0, "email": 1, "export": 1, "print": 1, "read": 1, "report": 1, "role": "Project Manager", "share": 1, "write": 1}
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "search_fields": "client_name,contact_number",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "client_name",
+ "track_changes": 1
+}

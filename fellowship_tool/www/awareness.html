@@ -1,0 +1,20 @@
+{% extends "templates/base.html" %}
+
+{% block title %}{{ _("Record an awareness session") }}{% endblock %}
+
+{# Field screen: no portal navbar or footer, the form owns the viewport. #}
+{% block navbar %}{% endblock %}
+{% block footer %}{% endblock %}
+
+{% block head_include %}
+<meta name="theme-color" content="#1C806F">
+{{ include_style('awareness.bundle.css') }}
+{% endblock %}
+
+{% block content %}
+<div id="awareness-root"></div>
+{% endblock %}
+
+{% block script %}
+{{ include_script('awareness.bundle.js') }}
+{% endblock %}

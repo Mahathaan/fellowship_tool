@@ -1,0 +1,485 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "autoname": "LLP-.YYYY.-.#####.",
+ "creation": "2026-07-28 00:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "session_section",
+  "fellow",
+  "scheduled_date",
+  "partner_organisation",
+  "point_of_contact",
+  "column_break_session",
+  "session_date",
+  "venue",
+  "number_of_attendees",
+  "topic",
+  "expected_attendees",
+  "engagement_section",
+  "kind_of_engagement",
+  "kind_of_engagement_other",
+  "column_break_engagement",
+  "participants_profile",
+  "participants_profile_other",
+  "outcome_section",
+  "participant_learnings",
+  "follow_up_required",
+  "follow_up_steps",
+  "column_break_outcome",
+  "challenges_learnings",
+  "systemic_issues",
+  "post_event_section",
+  "legal_questions_received",
+  "support_seekers",
+  "column_break_post_event",
+  "support_sought",
+  "participants_demography",
+  "documentation_section",
+  "photos",
+  "feedback_videos",
+  "column_break_documentation",
+  "attendance_sheet",
+  "consent_form",
+  "feedback_videos_url",
+  "photos_url",
+  "follow_up_steps_other",
+  "import_section",
+  "reported_on",
+  "column_break_import",
+  "source_reference",
+  "record_section",
+  "status",
+  "validation_status",
+  "validated_by",
+  "validated_on",
+  "column_break_record",
+  "state",
+  "district",
+  "calendar_event",
+  "flagged_section",
+  "flagged_participants"
+ ],
+ "fields": [
+  {
+   "fieldname": "session_section",
+   "fieldtype": "Section Break",
+   "label": "Session"
+  },
+  {
+   "default": "__user",
+   "fieldname": "fellow",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Fellow",
+   "options": "User",
+   "reqd": 1
+  },
+  {
+   "description": "When the session is planned for. `Session date` is when it actually happened.",
+   "fieldname": "scheduled_date",
+   "fieldtype": "Datetime",
+   "label": "Scheduled for"
+  },
+  {
+   "fieldname": "partner_organisation",
+   "fieldtype": "Link",
+   "label": "Partner organisation",
+   "options": "Partner Organisation"
+  },
+  {
+   "description": "Name and number.",
+   "fieldname": "point_of_contact",
+   "fieldtype": "Data",
+   "label": "Point of contact"
+  },
+  {
+   "fieldname": "column_break_session",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "session_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Date of session",
+   "mandatory_depends_on": "eval:doc.status != \"Planned\"",
+   "description": "The date the session was actually held."
+  },
+  {
+   "fieldname": "venue",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Venue",
+   "reqd": 1
+  },
+  {
+   "description": "Filled in after the session, with the rest of the post-event details.",
+   "fieldname": "number_of_attendees",
+   "fieldtype": "Int",
+   "label": "Number of attendees",
+   "non_negative": 1,
+   "mandatory_depends_on": "eval:doc.status != \"Planned\""
+  },
+  {
+   "fieldname": "topic",
+   "fieldtype": "Small Text",
+   "in_global_search": 1,
+   "label": "Topic of awareness session or discussion",
+   "reqd": 1
+  },
+  {
+   "description": "The fellow's estimate at planning time.",
+   "fieldname": "expected_attendees",
+   "fieldtype": "Int",
+   "label": "Expected attendees"
+  },
+  {
+   "fieldname": "engagement_section",
+   "fieldtype": "Section Break",
+   "label": "Scope of Engagement"
+  },
+  {
+   "fieldname": "kind_of_engagement",
+   "fieldtype": "Select",
+   "in_standard_filter": 1,
+   "label": "Kind of engagement",
+   "options": "\nCommunity Legal Awareness Session\nCommunity Champion Legal Awareness Session\nPanel Discussion Participation\nStakeholder Meeting/Consultation/Roundtable discussion\nOther",
+   "reqd": 1
+  },
+  {
+   "depends_on": "eval:doc.kind_of_engagement == \"Other\"",
+   "fieldname": "kind_of_engagement_other",
+   "fieldtype": "Data",
+   "label": "Kind of engagement, if other",
+   "mandatory_depends_on": "eval:doc.kind_of_engagement == \"Other\""
+  },
+  {
+   "fieldname": "column_break_engagement",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "participants_profile",
+   "fieldtype": "Select",
+   "in_standard_filter": 1,
+   "label": "Profile of participants",
+   "options": "\nStudents/Children\nWomen's group\nPersons with disability\nLocal Authorities\nSenior Citizens\nSC/ST/OBC communities\nMusahar community\nCommunity (Men, Women, Children- all together)\nOther",
+   "reqd": 1
+  },
+  {
+   "depends_on": "eval:doc.participants_profile == \"Other\"",
+   "fieldname": "participants_profile_other",
+   "fieldtype": "Data",
+   "label": "Profile of participants, if other",
+   "mandatory_depends_on": "eval:doc.participants_profile == \"Other\""
+  },
+  {
+   "fieldname": "outcome_section",
+   "fieldtype": "Section Break",
+   "label": "Immediate Outcome and Feedback"
+  },
+  {
+   "description": "What participants learned, asked or expressed.",
+   "fieldname": "participant_learnings",
+   "fieldtype": "Small Text",
+   "label": "Participant learnings"
+  },
+  {
+   "fieldname": "follow_up_required",
+   "fieldtype": "Select",
+   "label": "Is follow-up required?",
+   "options": "\nYes\nNo"
+  },
+  {
+   "depends_on": "eval:doc.follow_up_required == \"Yes\"",
+   "fieldname": "follow_up_steps",
+   "fieldtype": "Select",
+   "label": "Follow-up steps",
+   "options": "\nConnect to Legal Aid\nClient counselling\nSchedule follow-up session\nRefer to authority\nOther"
+  },
+  {
+   "fieldname": "column_break_outcome",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "challenges_learnings",
+   "fieldtype": "Small Text",
+   "label": "Challenges and learnings"
+  },
+  {
+   "fieldname": "systemic_issues",
+   "fieldtype": "Small Text",
+   "label": "Systemic issues identified"
+  },
+  {
+   "fieldname": "documentation_section",
+   "fieldtype": "Section Break",
+   "label": "Documentation"
+  },
+  {
+   "fieldname": "photos",
+   "fieldtype": "Attach",
+   "label": "Photos"
+  },
+  {
+   "fieldname": "feedback_videos",
+   "fieldtype": "Attach",
+   "label": "Feedback videos"
+  },
+  {
+   "fieldname": "column_break_documentation",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "attendance_sheet",
+   "fieldtype": "Attach",
+   "label": "Attendance sheet"
+  },
+  {
+   "fieldname": "follow_up_steps_other",
+   "fieldtype": "Data",
+   "label": "Other Next Steps"
+  },
+  {
+   "fieldname": "import_section",
+   "fieldtype": "Section Break",
+   "label": "Source"
+  },
+  {
+   "description": "When the fellow submitted the reporting form.",
+   "fieldname": "reported_on",
+   "fieldtype": "Datetime",
+   "label": "Reported On"
+  },
+  {
+   "fieldname": "column_break_import",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "Identity of the imported reporting-form row. Blank for records created in the app.",
+   "fieldname": "source_reference",
+   "fieldtype": "Data",
+   "label": "Source Reference",
+   "read_only": 1,
+   "unique": 1
+  },
+  {
+   "collapsible": 1,
+   "description": "Not on the fellow's form. Kept because reporting and state scoping read these.",
+   "fieldname": "record_section",
+   "fieldtype": "Section Break",
+   "label": "Record Keeping"
+  },
+  {
+   "default": "Planned",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_standard_filter": 1,
+   "label": "Status",
+   "options": "Planned\nConducted\nReported",
+   "reqd": 1
+  },
+  {
+   "default": "Pending",
+   "description": "State Manager marks this record Validated after review.",
+   "fieldname": "validation_status",
+   "fieldtype": "Select",
+   "label": "Validation Status",
+   "options": "Pending\nValidated"
+  },
+  {
+   "description": "Stamped by the app when the record is marked Validated.",
+   "fieldname": "validated_by",
+   "fieldtype": "Link",
+   "label": "Validated by",
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "fieldname": "validated_on",
+   "fieldtype": "Datetime",
+   "label": "Validated on",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_record",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "Filled from the fellow's assigned state when left blank.",
+   "fieldname": "state",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "State",
+   "options": "State",
+   "reqd": 1
+  },
+  {
+   "fieldname": "district",
+   "fieldtype": "Link",
+   "label": "District",
+   "options": "District"
+  },
+  {
+   "fieldname": "post_event_section",
+   "fieldtype": "Section Break",
+   "label": "After the Session"
+  },
+  {
+   "fieldname": "legal_questions_received",
+   "fieldtype": "Small Text",
+   "label": "Legal Questions Received"
+  },
+  {
+   "fieldname": "support_seekers",
+   "fieldtype": "Int",
+   "label": "People Seeking Legal Support"
+  },
+  {
+   "fieldname": "column_break_post_event",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "eval:doc.support_seekers > 0",
+   "fieldname": "support_sought",
+   "fieldtype": "Small Text",
+   "label": "Kind of Support Sought"
+  },
+  {
+   "description": "Beyond the participant profile above \u2014 age groups, castes, occupations present.",
+   "fieldname": "participants_demography",
+   "fieldtype": "Small Text",
+   "label": "Demography of Participants"
+  },
+  {
+   "description": "Signed by participants before photographs were taken.",
+   "fieldname": "consent_form",
+   "fieldtype": "Attach",
+   "label": "Consent Form"
+  },
+  {
+   "description": "Folder in the shared Drive holding the feedback videos.",
+   "fieldname": "feedback_videos_url",
+   "fieldtype": "Data",
+   "label": "Feedback Videos Link"
+  },
+  {
+   "description": "Folder in the shared Drive holding the session photographs.",
+   "fieldname": "photos_url",
+   "fieldtype": "Data",
+   "label": "Photos Link"
+  },
+  {
+   "fieldname": "calendar_event",
+   "fieldtype": "Link",
+   "label": "Calendar Event",
+   "options": "Event",
+   "read_only": 1
+  },
+  {
+   "fieldname": "flagged_section",
+   "fieldtype": "Section Break",
+   "label": "Participants seeking further support"
+  },
+  {
+   "description": "Each person flagged here becomes a Client record and moves to the layer chosen.",
+   "fieldname": "flagged_participants",
+   "fieldtype": "Table",
+   "label": "Flagged participants",
+   "options": "LLP Flagged Participant"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-09-03 13:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Nyaaya Fellowship",
+ "name": "LLP Session",
+ "naming_rule": "Expression (Old Style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 0,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "State Manager",
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 0,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Samvidhaan Fellow",
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Coordinator",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Central Team",
+   "share": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Central Team IT",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Project Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "search_fields": "topic,fellow,venue",
+ "sort_field": "session_date",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "topic",
+ "track_changes": 1
+}

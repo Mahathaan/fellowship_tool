@@ -1,0 +1,88 @@
+{
+ "charts": [
+  {
+   "chart_name": "Sessions by State",
+   "label": "Sessions by State"
+  },
+  {
+   "chart_name": "Sessions by Engagement",
+   "label": "Sessions by Engagement"
+  }
+ ],
+ "content": "[{\"id\":\"awr_h1\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>At a glance</b></span>\",\"col\":12}},{\"id\":\"awr_c1\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Awareness Sessions\",\"col\":4}},{\"id\":\"awr_c2\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"People Reached\",\"col\":4}},{\"id\":\"awr_c3\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Sessions This Month\",\"col\":4}},{\"id\":\"awr_s1\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"awr_g1\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Sessions by State\",\"col\":6}},{\"id\":\"awr_g2\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Sessions by Engagement\",\"col\":6}},{\"id\":\"awr_s2\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"awr_h2\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Recent work</b></span>\",\"col\":12}},{\"id\":\"awr_q1\",\"type\":\"quick_list\",\"data\":{\"quick_list_name\":\"Recent Sessions\",\"col\":4}},{\"id\":\"awr_k1\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"All Sessions\",\"col\":4}},{\"id\":\"awr_k2\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Partner Organisations\",\"col\":4}},{\"id\":\"awr_k3\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Client Counselling\",\"col\":4}},{\"id\":\"awr_k4\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Client Onboarding\",\"col\":4}},{\"id\":\"awr_k5\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Case Updates\",\"col\":4}}]",
+ "creation": "2026-07-28 00:00:00.000000",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "non-profit",
+ "idx": 0,
+ "is_hidden": 0,
+ "label": "Awareness",
+ "links": [],
+ "modified": "2026-09-03 12:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Nyaaya Fellowship",
+ "name": "Awareness",
+ "number_cards": [
+  {
+   "label": "Awareness Sessions",
+   "number_card_name": "Awareness Sessions"
+  },
+  {
+   "label": "People Reached",
+   "number_card_name": "People Reached"
+  },
+  {
+   "label": "Sessions This Month",
+   "number_card_name": "Sessions This Month"
+  }
+ ],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [
+  {
+   "document_type": "LLP Session",
+   "label": "Recent Sessions",
+   "quick_list_filter": "[]"
+  }
+ ],
+ "restrict_to_domain": "",
+ "roles": [],
+ "sequence_id": 1.0,
+ "shortcuts": [
+  {
+   "doc_view": "List",
+   "label": "All Sessions",
+   "link_to": "LLP Session",
+   "type": "DocType"
+  },
+  {
+   "doc_view": "List",
+   "label": "Partner Organisations",
+   "link_to": "Partner Organisation",
+   "type": "DocType"
+  },
+  {
+   "doc_view": "List",
+   "label": "Client Counselling",
+   "link_to": "Client Counselling",
+   "type": "DocType"
+  },
+  {
+   "doc_view": "List",
+   "label": "Client Onboarding",
+   "link_to": "New Client Onboarding",
+   "type": "DocType"
+  },
+  {
+   "doc_view": "List",
+   "label": "Case Updates",
+   "link_to": "Case Status Update",
+   "type": "DocType"
+  }
+ ],
+ "title": "Awareness"
+}
