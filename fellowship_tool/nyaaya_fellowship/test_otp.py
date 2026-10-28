@@ -1,4 +1,4 @@
-"""Number handling and the MSG91 reply mapping.
+"""Number handling, channel choice, and the MSG91 and WhatsApp reply mapping.
 
 	bench --site samvidhaan.localhost run-tests --module \
 		fellowship_tool.nyaaya_fellowship.test_otp
@@ -9,8 +9,8 @@ MSG91 answers HTTP 200 whether it worked or not, so a status-code check would
 read every failure as a success; and the auth key must never reach a log, URL
 or error message.
 
-Nothing here touches the database. `_log_msg91` is replaced in the MSG91 tests
-so the suite writes no Error Log rows.
+Nothing here touches the database. Logging is replaced in the MSG91 and
+WhatsApp tests so the suite writes no Error Log rows.
 """
 
 from unittest.mock import patch
@@ -133,25 +133,102 @@ class TestMsg91(FrappeTestCase):
 		self.assertNotIn(AUTH_KEY, self.logged[0][1]["message"])
 
 
-class TestModeSwitch(FrappeTestCase):
-	def test_a_key_without_a_template_is_not_configured(self):
-		with patch.dict(frappe.local.conf, {"msg91_auth_key": AUTH_KEY, "msg91_template_id": ""}):
-			with self.assertRaises(frappe.ValidationError) as cm:
-				otp._dev_mode()
-		self.assertEqual(str(cm.exception), otp.ERR_UNCONFIGURED)
+class TestChannel(FrappeTestCase):
+	def _conf(self, **kw):
+		base = {"otp_channel": "", "msg91_auth_key": "", "msg91_template_id": "", "whatsapp_token": "", "whatsapp_phone_number_id": "", "developer_mode": 0}
+		base.update(kw)
+		return patch.dict(frappe.local.conf, base)
 
-	def test_no_key_on_a_live_site_is_not_configured(self):
-		with patch.dict(frappe.local.conf, {"msg91_auth_key": "", "developer_mode": 0}):
-			with self.assertRaises(frappe.ValidationError) as cm:
-				otp._dev_mode()
-		self.assertEqual(str(cm.exception), otp.ERR_UNCONFIGURED)
+	def test_whatsapp_credentials_pick_whatsapp(self):
+		with self._conf(whatsapp_token="t", whatsapp_phone_number_id="1"):
+			self.assertEqual(otp._channel(), "whatsapp")
 
-	def test_no_key_on_a_dev_site_falls_back_to_the_console(self):
-		with patch.dict(frappe.local.conf, {"msg91_auth_key": "", "developer_mode": 1}):
-			self.assertTrue(otp._dev_mode())
+	def test_msg91_credentials_pick_msg91(self):
+		with self._conf(**CONF):
+			self.assertEqual(otp._channel(), "msg91")
+
+	def test_otp_channel_overrides_the_guess(self):
+		with self._conf(otp_channel="msg91", whatsapp_token="t", whatsapp_phone_number_id="1", **CONF):
+			self.assertEqual(otp._channel(), "msg91")
+
+	def test_a_chosen_channel_without_credentials_is_not_configured(self):
+		for kw in ({"otp_channel": "whatsapp"}, {"otp_channel": "msg91"}, {"msg91_auth_key": AUTH_KEY}):
+			with self.subTest(kw=kw), self._conf(**kw):
+				with self.assertRaises(frappe.ValidationError) as cm:
+					otp._channel()
+				self.assertEqual(str(cm.exception), otp.ERR_UNCONFIGURED)
+
+	def test_nothing_set_on_a_live_site_is_not_configured(self):
+		with self._conf():
+			with self.assertRaises(frappe.ValidationError):
+				otp._channel()
+
+	def test_nothing_set_on_a_dev_site_falls_back_to_the_console(self):
+		with self._conf(developer_mode=1):
+			self.assertEqual(otp._channel(), "dev")
 
 	def test_otp_length_defaults_to_six(self):
 		with patch.dict(frappe.local.conf, {"msg91_otp_length": None}):
 			self.assertEqual(otp._otp_length(), 6)
 		with patch.dict(frappe.local.conf, {"msg91_otp_length": 4}):
 			self.assertEqual(otp._otp_length(), 4)
+
+
+WA_CONF = {"whatsapp_token": "test-token-never-logged", "whatsapp_phone_number_id": "1440253765841626", "whatsapp_template_name": ""}
+
+
+class FakeHTTP(FakeResponse):
+	def __init__(self, body, ok=True):
+		super().__init__(body)
+		self.ok = ok
+
+
+class TestWhatsApp(FrappeTestCase):
+	def setUp(self):
+		self.logged = []
+		patcher = patch.object(otp.frappe, "log_error", lambda title, message: self.logged.append(message))
+		patcher.start()
+		self.addCleanup(patcher.stop)
+
+	def test_sends_plain_text_without_a_template(self):
+		with patch.dict(frappe.local.conf, WA_CONF), patch.object(
+			otp.requests, "post", return_value=FakeHTTP({"messages": [{"id": "wamid.1"}]})
+		) as post:
+			otp._whatsapp_send("8015320210", "482913")
+		sent = post.call_args.kwargs["json"]
+		self.assertEqual(sent["to"], "918015320210")
+		self.assertEqual(sent["type"], "text")
+		self.assertIn("482913", sent["text"]["body"])
+		self.assertIn("/1440253765841626/messages", post.call_args.args[0])
+		self.assertEqual(self.logged, [])
+
+	def test_sends_the_code_in_body_and_button_with_a_template(self):
+		conf = dict(WA_CONF, whatsapp_template_name="nyaaya_login_code")
+		with patch.dict(frappe.local.conf, conf), patch.object(
+			otp.requests, "post", return_value=FakeHTTP({"messages": [{"id": "wamid.1"}]})
+		) as post:
+			otp._whatsapp_send("8015320210", "482913")
+		tpl = post.call_args.kwargs["json"]["template"]
+		self.assertEqual(tpl["name"], "nyaaya_login_code")
+		self.assertEqual([c["parameters"][0]["text"] for c in tpl["components"]], ["482913", "482913"])
+
+	def test_a_refusal_is_logged_without_the_token_or_code(self):
+		body = {"error": {"code": 190, "message": "Invalid OAuth access token."}}
+		with patch.dict(frappe.local.conf, WA_CONF), patch.object(
+			otp.requests, "post", return_value=FakeHTTP(body, ok=False)
+		):
+			with self.assertRaises(frappe.ValidationError) as cm:
+				otp._whatsapp_send("8015320210", "482913")
+		self.assertEqual(str(cm.exception), otp.ERR_SEND)
+		self.assertIn("190", self.logged[0])
+		self.assertNotIn("test-token-never-logged", self.logged[0])
+		self.assertNotIn("482913", self.logged[0])
+
+	def test_the_24_hour_window_error_says_what_to_do(self):
+		body = {"error": {"code": 131047, "message": "Re-engagement message"}}
+		with patch.dict(frappe.local.conf, WA_CONF), patch.object(
+			otp.requests, "post", return_value=FakeHTTP(body, ok=False)
+		):
+			with self.assertRaises(frappe.ValidationError):
+				otp._whatsapp_send("8015320210", "482913")
+		self.assertIn("message the business number first", self.logged[0])

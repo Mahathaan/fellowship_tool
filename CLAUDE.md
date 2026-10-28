@@ -15,7 +15,7 @@ Read these before building any module. They are the source of truth over anythin
 
 ## Visual reference — wireframe
 
-`docs/wireframe-reference.png` is the design north star for the React PWA. It shows the intended look and screen flow. Treat it as **direction, not spec** — the field lists in docs/architecture.pdf and the build specs override it wherever they differ.
+`docs/wireframe-reference.png` is the design north star for the app (now Vue — the Figma file is the current design). It shows the intended look and screen flow. Treat it as **direction, not spec** — the field lists in docs/architecture.pdf and the build specs override it wherever they differ.
 
 **Two hard cautions:**
 - The wireframe is greyscale placeholder. It is NOT the Nyaaya palette. Real colours come from nyaaya.org and the Nyaaya style guide — pull them before styling anything.
@@ -27,7 +27,7 @@ Do NOT build all of this at once. Build the screen only when its milestone is ac
 
 **Milestone 1 — Awareness (current):** backend + Frappe desk forms only. None of the wireframe's phone screens. The wireframe does not change the M1 plan.
 
-**Milestone 2 — React PWA shell + auth + Fellow flow:**
+**Milestone 2 — app shell + auth + Fellow flow (Vue, replaced the React PWA):**
 - Auth flow (splash → phone → OTP → role loader) — wire to the existing send_otp/verify_otp
 - Bottom-tab navigation (Home, Cases, Add, Alerts, Profile)
 - Fellow Dashboard (2.1)
@@ -147,8 +147,8 @@ Role-based access server-side. Encrypted transmission. No personal data in logs,
 ## Stack and environment
 
 - **Backend:** Frappe v15 (Python), Docker via frappe_docker devcontainer
-- **Frontend:** React PWA (installable, no app store)
-- **WhatsApp OTP:** Glific (GraphQL)
+- **Frontend:** Vue 3 + vue-router + Oat CSS, in `frontend/`, served by Frappe at `/fellowship`. Build: `cd frontend && npm ci && npm run build` writes `fellowship_tool/public/app/` and `fellowship_tool/www/fellowship.html` (both committed, so the server needs no Node)
+- **Login OTP:** WhatsApp Cloud API (Meta) directly; MSG91 SMS as the other channel. Glific is dropped
 - **Court data:** eCourts via third-party API — **no official API exists**
 - App: `fellowship_tool` · Module: `nyaaya_fellowship` · Site: `samvidhaan.localhost:8000` · Python 3.14
 
@@ -162,11 +162,11 @@ After any Python edit: `bench --site samvidhaan.localhost clear-cache`, then res
 
 ## Current state
 
-**Done:** WhatsApp OTP authentication backend — generate, store, Glific send, verify, login. Working end to end.
+**Done:** Phone + OTP login, end to end: Vue login, code and success screens at `/fellowship/login`; `otp.py` sends by WhatsApp Cloud API, MSG91, or (developer mode only) the bench console.
 
-**Blocked externally:** WhatsApp delivery fails with Meta error **#402, a payment-method issue on Nyaaya's WhatsApp Business account**. Glific accepts and returns a message id; Meta refuses delivery. Client-side billing problem, not a code bug. Read OTPs from `/app/error-log` meanwhile.
+**WhatsApp test number:** free-form text only reaches a phone that messaged the business number in the last 24 h (Meta error 131047). For real users, get an approved authentication template and set `whatsapp_template_name`.
 
-**Next:** React PWA login screen, then Layer 1.
+**Next:** fellow home, then the forms. The `OTP Request` DocType is unused now; remove it with a migrate when convenient.
 
 ## Conventions
 
@@ -174,22 +174,19 @@ After any Python edit: `bench --site samvidhaan.localhost clear-cache`, then res
 - **Dates:** always `frappe.utils.now_datetime()` / `get_datetime()`. Never raw `datetime.now()` in Frappe
 - **Field types:** `mobile_number` must be **Data** (Phone rejects the bare format); `expires_at` must be **Datetime** (Date strips time → instant expiry)
 - **DocType field-type changes must be made in the UI** — console `set_value` on DocField does not persist
-- **Glific:** numeric template id `702095`, not the UUID (no `uuid` field on `SessionTemplate` in this version). Templates take **exactly one** parameter. No `isHsmWithButton` argument. Tokens are short-lived — re-fetch per operation
 - `login_manager` exists only in a real web request — guard with `hasattr(frappe.local, "login_manager")`
 - **eCourts has no official API.** Manual entry is a first-class path everywhere, never a hidden fallback
 
 ## Config keys (site_config.json)
 
-`glific_url` · `glific_phone` (must include `91`) · `glific_password` · `glific_template_id`
+`whatsapp_token` · `whatsapp_phone_number_id` · `whatsapp_template_name` (optional) · `whatsapp_template_lang` (optional, default `en`) · `msg91_auth_key` · `msg91_template_id` · `otp_channel` (optional: `whatsapp`, `msg91` or `dev`)
 
 Set with `bench --site samvidhaan.localhost set-config KEY "VALUE"`
 
 ## Debt before real users
 
-- Rate-limit `send_otp` (one per number per 60s), cap attempts
-- Cache the Glific token
-- Cleanup job for expired OTP rows
-- **Remove the `frappe.log_error` OTP dev fallback — it writes OTPs in plaintext**
+- Most real fellows have no `mobile_no`; they cannot log in until it is filled
+- WhatsApp: approved authentication template + permanent system-user token
 
 ## Working style
 

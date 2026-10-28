@@ -758,3 +758,23 @@ The template must be an approved DLT template on the MSG91 panel; an unapproved 
 unknown number and "expired" for a known one, which is a thin oracle. The five-attempt lockout caps
 it at five guesses per number per fifteen minutes. Closing it fully needs a per-number "a code is
 outstanding" marker, which is worth doing only if the numbers themselves become worth protecting.
+
+## Vue rebuild — phone + OTP login (branch `vue-app`)
+
+React is gone: `frontend/` (React), the root `package.json`/`yarn.lock`, `public/{frontend,dist,js,css}`, the
+awareness page and its spec, the Glific `api.py`, and the service worker. The new app is Vue 3 + vue-router +
+Oat CSS (about 36 kB of JS gzipped, fonts self-hosted), in `frontend/`, served at `/fellowship`.
+
+Screens, from the Figma design: Login (phone with +91), Verification code (6 boxes on one real input, so paste
+and autofill work; resend countdown), Success, and a placeholder home with Log out. Errors are words, tap
+targets are 48 px or more, contrast is AA.
+
+`otp.py` now sends by the WhatsApp Cloud API (`/v23.0/{phone_number_id}/messages`): a template when
+`whatsapp_template_name` is set, else plain text (works only inside the 24 h window, error 131047 otherwise).
+MSG91 stays as the other channel; dev prints to the bench console only when developer mode is on. Codes we send
+ourselves are stored hashed in the cache for 5 minutes. Neither the token nor the code is ever logged.
+
+Checked: OTP unit stubs pass; the full flow ran in a headless browser against mocked API answers (valid
+number, wrong number, wrong code, right code, success, home). Not yet run against the live bench.
+
+Build: `cd frontend && npm ci && npm run build`. The build output is committed so the server needs no Node.

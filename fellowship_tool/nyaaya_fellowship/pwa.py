@@ -56,7 +56,7 @@ VALIDATOR_ROLES_UI = (MANAGER_ROLE, COORDINATOR_ROLE, IT_ROLE)
 
 @frappe.whitelist()
 def bootstrap():
-	"""Who am I: the PWA decides its landing page from `role`."""
+	"""Who am I: the app decides its landing page from `role`."""
 	user = frappe.session.user
 	roles = frappe.get_roles(user)
 	return {
@@ -232,28 +232,6 @@ def _join(parties):
 def _as_date(value):
 	"""Both plain dates and ISO timestamps appear; the fields are Date."""
 	return str(value)[:10] if value else ""
-
-
-@frappe.whitelist(allow_guest=True)
-def service_worker():
-	"""Serve the built Workbox SW from a path that may control /fellowship.
-
-	A worker served from /assets could only control /assets/*; serving it here
-	with Service-Worker-Allowed widens its scope to the app shell.
-	"""
-	from werkzeug.wrappers import Response
-
-	path = frappe.get_app_path("fellowship_tool", "public", "frontend", "sw.js")
-	try:
-		with open(path) as f:
-			js = f.read()
-	except FileNotFoundError:
-		js = "// service worker not built yet"
-	return Response(
-		js,
-		mimetype="text/javascript",
-		headers={"Service-Worker-Allowed": "/fellowship", "Cache-Control": "no-cache"},
-	)
 
 
 def _app_role(roles):

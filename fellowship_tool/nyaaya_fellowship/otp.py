@@ -1,8 +1,13 @@
-"""SMS OTP login over MSG91.
+"""Phone-number login with a one-time code.
 
-MSG91 generates, stores and verifies the code; we only keep the counters that
-cap abuse. The older Glific/WhatsApp flow in api.py is untouched and still
-owns the `OTP Request` DocType — nothing here reads or writes it.
+The code reaches the fellow by one of three channels, picked by `otp_channel`
+in site config (or by which credentials are set):
+
+- whatsapp: we generate the code and send it through Meta's WhatsApp Cloud API.
+- msg91: MSG91 generates, sends (SMS) and verifies the code itself.
+- dev: we generate the code and print it to the bench console (developer_mode only).
+
+Either way we keep the counters that cap abuse.
 
 Two rules this module exists to keep:
 
@@ -14,6 +19,7 @@ Two rules this module exists to keep:
    Error Log is readable by any System Manager.
 """
 
+import hashlib
 import re
 import secrets
 
@@ -26,6 +32,13 @@ from frappe.utils import cint
 MSG91_SEND = "https://control.msg91.com/api/v5/otp"
 MSG91_VERIFY = "https://control.msg91.com/api/v5/otp/verify"
 MSG91_TIMEOUT = 10
+
+GRAPH_URL = "https://graph.facebook.com"
+GRAPH_VERSION = "v23.0"
+WHATSAPP_TIMEOUT = 10
+# Meta's "re-engagement" error: free-form text only reaches someone who has
+# messaged the business number in the last 24 hours. Templates are exempt.
+WA_OUTSIDE_WINDOW = 131047
 
 OTP_MINUTES = 5
 RESEND_AFTER = 30
@@ -56,19 +69,28 @@ def send_otp(mobile):
 	"""
 	number = _normalise(mobile)
 	otp_length = _otp_length()
-	dev = _dev_mode()
+	channel = _channel()
 
 	if _bump("sends", number, SEND_WINDOW) > MAX_SENDS:
 		frappe.throw(_(ERR_LOCKED))
 
 	user = _find_user(number)
 	if user:
-		if dev:
-			_dev_send(number, otp_length)
-		else:
+		if channel == "msg91":
 			_msg91_send(number, otp_length)
+		else:
+			code = _new_code(number, otp_length)
+			if channel == "whatsapp":
+				_whatsapp_send(number, code)
+			else:
+				print(f"\n[dev OTP] ...{number[-4:]} -> {code}  (valid {OTP_MINUTES} min)\n", flush=True)
 
-	return {"sent": True, "otp_length": otp_length, "resend_after": RESEND_AFTER}
+	return {
+		"sent": True,
+		"channel": "sms" if channel == "msg91" else channel,
+		"otp_length": otp_length,
+		"resend_after": RESEND_AFTER,
+	}
 
 
 @frappe.whitelist(allow_guest=True, methods=["POST"])
@@ -77,7 +99,7 @@ def verify_otp(mobile, otp):
 	"""Check `otp` against `mobile` and, on a match, start the user's session."""
 	number = _normalise(mobile)
 	code = re.sub(r"\D", "", str(otp or ""))
-	dev = _dev_mode()
+	channel = _channel()
 
 	if _count("attempts", number) >= MAX_ATTEMPTS:
 		frappe.throw(_(ERR_LOCKED))
@@ -90,10 +112,10 @@ def verify_otp(mobile, otp):
 		_bump("attempts", number, ATTEMPT_WINDOW)
 		frappe.throw(_(ERR_WRONG))
 
-	if dev:
-		_dev_verify(number, code)
-	else:
+	if channel == "msg91":
 		_msg91_verify(number, code)
+	else:
+		_check_code(number, code)
 
 	if not hasattr(frappe.local, "login_manager"):
 		# login_as needs a real web request; these endpoints only have one.
@@ -159,19 +181,38 @@ def _otp_length():
 	return cint(frappe.conf.get("msg91_otp_length")) or 6
 
 
-def _dev_mode():
-	"""True when there is no MSG91 account but this is a dev site.
+def _conf(key):
+	return str(frappe.conf.get(key) or "").strip()
 
-	Throws when neither path is available, so an unconfigured site says so
+
+def _whatsapp_ready():
+	return bool(_conf("whatsapp_token") and _conf("whatsapp_phone_number_id"))
+
+
+def _msg91_ready():
+	return bool(_auth_key() and _template_id())
+
+
+def _channel():
+	"""'whatsapp', 'msg91' or 'dev'.
+
+	`otp_channel` in site config picks one; without it, the first channel with
+	credentials wins. Throws when the picked channel is not set up, or when
+	nothing is and this is not a dev site, so an unconfigured site says so
 	instead of silently claiming to have sent a code.
 	"""
-	if _auth_key():
-		if not _template_id():
+	chosen = _conf("otp_channel").lower()
+	if chosen == "whatsapp" or (not chosen and _whatsapp_ready()):
+		if not _whatsapp_ready():
 			frappe.throw(_(ERR_UNCONFIGURED))
-		return False
-	if not frappe.conf.get("developer_mode"):
+		return "whatsapp"
+	if chosen == "msg91" or (not chosen and _auth_key()):
+		if not _msg91_ready():
+			frappe.throw(_(ERR_UNCONFIGURED))
+		return "msg91"
+	if chosen not in ("", "dev") or not frappe.conf.get("developer_mode"):
 		frappe.throw(_(ERR_UNCONFIGURED))
-	return True
+	return "dev"
 
 
 # ---------- MSG91 ----------
@@ -234,28 +275,94 @@ def _log_msg91(stage, body):
 	frappe.log_error(title=f"MSG91 OTP {stage} failed", message=f"MSG91 said: {said}")
 
 
-# ---------- dev fallback ----------
+# ---------- WhatsApp (Meta Cloud API) ----------
 
 
-def _dev_send(number, otp_length):
-	"""Print a code to the bench console instead of sending an SMS.
+def _whatsapp_send(number, code):
+	"""Send `code` on WhatsApp.
 
-	Deliberately not returned by the API and not written to the Error Log:
-	this site answers on a public tunnel, so a code in either place is a code
-	an outsider can read.
+	With `whatsapp_template_name` set this sends an approved Authentication
+	template (the code fills its body and its copy-code button). Without one it
+	sends plain text, which Meta only delivers to someone who messaged the
+	business number in the last 24 hours: enough for the test number, not for
+	real fellows.
 	"""
+	template = _conf("whatsapp_template_name")
+	if template:
+		message = {
+			"type": "template",
+			"template": {
+				"name": template,
+				"language": {"code": _conf("whatsapp_template_lang") or "en"},
+				"components": [
+					{"type": "body", "parameters": [{"type": "text", "text": code}]},
+					{
+						"type": "button",
+						"sub_type": "url",
+						"index": "0",
+						"parameters": [{"type": "text", "text": code}],
+					},
+				],
+			},
+		}
+	else:
+		message = {
+			"type": "text",
+			"text": {
+				"body": f"{code} is your Nyaaya Samvidhaan login code. "
+				f"It expires in {OTP_MINUTES} minutes. Do not share it with anyone."
+			},
+		}
+
+	url = f"{GRAPH_URL}/{_conf('whatsapp_api_version') or GRAPH_VERSION}/{_conf('whatsapp_phone_number_id')}/messages"
+	try:
+		res = requests.post(
+			url,
+			json={"messaging_product": "whatsapp", "to": f"91{number}", **message},
+			headers={"Authorization": f"Bearer {_conf('whatsapp_token')}"},
+			timeout=WHATSAPP_TIMEOUT,
+		)
+		body = res.json()
+	except (requests.RequestException, ValueError) as e:
+		_log_whatsapp({"error": {"message": type(e).__name__}})
+		frappe.throw(_(ERR_SEND))
+
+	if res.ok and body.get("messages"):
+		return
+	_log_whatsapp(body)
+	frappe.throw(_(ERR_SEND))
+
+
+def _log_whatsapp(body):
+	"""Record why Meta refused. Never the token, never a code."""
+	err = body.get("error") or {}
+	said = f"{err.get('code', '')} {err.get('message', '')}".strip()[:500]
+	if err.get("code") == WA_OUTSIDE_WINDOW:
+		said += " (the person must message the business number first, or set whatsapp_template_name)"
+	frappe.log_error(title="WhatsApp OTP send failed", message=f"Meta said: {said}")
+
+
+# ---------- codes we generate (WhatsApp and dev) ----------
+
+
+def _new_code(number, otp_length):
+	"""Make a code and keep only its hash, for OTP_MINUTES."""
 	code = "".join(secrets.choice("0123456789") for _i in range(otp_length))
-	frappe.cache.set_value(_name("dev", number), code, expires_in_sec=OTP_MINUTES * 60)
-	print(f"\n[dev OTP] ...{number[-4:]} -> {code}  (valid {OTP_MINUTES} min)\n", flush=True)
+	frappe.cache.set_value(_name("code", number), _hash(number, code), expires_in_sec=OTP_MINUTES * 60)
+	return code
 
 
-def _dev_verify(number, code):
-	expected = frappe.cache.get_value(_name("dev", number))
+def _check_code(number, code):
+	expected = frappe.cache.get_value(_name("code", number))
 	if not expected:
 		frappe.throw(_(ERR_EXPIRED))
-	if not secrets.compare_digest(code, expected):
+	if not secrets.compare_digest(_hash(number, code), expected):
 		_bump("attempts", number, ATTEMPT_WINDOW)
 		frappe.throw(_(ERR_WRONG))
+
+
+def _hash(number, code):
+	return hashlib.sha256(f"{number}:{code}".encode()).hexdigest()
 
 
 # ---------- counters ----------
@@ -286,4 +393,4 @@ def _bump(kind, number, window):
 
 def _clear(number):
 	frappe.cache.delete_value([_raw("attempts", number), _raw("sends", number)], make_keys=False)
-	frappe.cache.delete_value(_name("dev", number))
+	frappe.cache.delete_value(_name("code", number))

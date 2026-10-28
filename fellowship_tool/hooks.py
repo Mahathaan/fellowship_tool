@@ -191,7 +191,7 @@ doc_events.update({
 	},
 })
 
-# The React PWA lives at /fellowship; client-side routes fall through to it.
+# The Vue app lives at /fellowship; client-side routes fall through to it.
 website_route_rules = [
 	{"from_route": "/fellowship/<path:app_path>", "to_route": "fellowship"},
 ]
