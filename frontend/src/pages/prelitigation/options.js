@@ -12,6 +12,8 @@ export const YES_NO = [
   { value: 'No', label: 'No' },
 ]
 
+// The request goes first and waits for a State Manager's approval; the action
+// taken is added to the same record once it is approved.
 export function blankDraft() {
   return {
     client: '',
@@ -19,6 +21,14 @@ export function blankDraft() {
     support_requested: '',
     partner_organisation: '',
     date_of_request: '',
+  }
+}
+
+export function blankAction(request = '') {
+  return {
+    request, // the approved Pre Litigation Support this action belongs to
+    client_name: '',
+    support_requested: '',
     action_taken: '',
     documents: [],
     status: '',
@@ -45,8 +55,6 @@ export function check(step, d) {
 }
 
 export function toDoc(d, user) {
-  const status = STATUS.find((s) => s.value === d.status) || STATUS[0]
-  const follow = d.follow_up_required === 'Yes'
   return {
     fellow: user,
     client: d.client,
@@ -54,6 +62,13 @@ export function toDoc(d, user) {
     date_of_request: d.date_of_request,
     partner_organisation: d.partner_organisation || null,
     support_requested: d.support_requested,
+  }
+}
+
+export function toActionDoc(d) {
+  const status = STATUS.find((s) => s.value === d.status) || STATUS[0]
+  const follow = d.follow_up_required === 'Yes'
+  return {
     action_taken: d.action_taken,
     task_status: status.task_status,
     outcome: status.outcome,

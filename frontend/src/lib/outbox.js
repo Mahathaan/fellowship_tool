@@ -7,6 +7,7 @@ import { insertDoc, uploadFile, setValue, isOffline } from '../api'
 export const outbox = reactive({ pending: 0, sending: false, progress: '' })
 
 // entry: { id, doctype, doc, files: [{ field, key, name }] } — file blobs live at `key`.
+// With `update: true` and a `name`, the doc's fields are written onto that existing record.
 // Sends this record now if there is signal. Resolves 'sent' or 'queued'; a server
 // refusal throws, and a record the server never accepted leaves the outbox.
 export async function queue(entry) {
@@ -19,7 +20,8 @@ export async function queue(entry) {
     return 'sent'
   } catch (e) {
     if (isOffline(e) || e instanceof Waiting) return 'queued'
-    if (!entry.name) await store.del(`outbox:${entry.id}`)
+    // Refused before the server kept anything: give it back to the form to fix.
+    if (!entry.name || (entry.update && !entry.applied)) await store.del(`outbox:${entry.id}`)
     throw e
   } finally {
     await count()
@@ -79,6 +81,12 @@ async function send(entry) {
   if (!entry.name) {
     entry.name = (await insertDoc({ doctype: entry.doctype, ...(await resolve(entry.doc)) })).name
     await store.set(`name:${entry.id}`, entry.name)
+    await store.set(`outbox:${entry.id}`, entry)
+  }
+  // Write once, like insert: a retry after a lost reply skips straight to the files.
+  if (entry.update && !entry.applied) {
+    await setValue(entry.doctype, entry.name, await resolve(entry.doc))
+    entry.applied = true
     await store.set(`outbox:${entry.id}`, entry)
   }
   const firstUrl = {}

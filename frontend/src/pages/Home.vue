@@ -11,7 +11,10 @@
           <strong>{{ a.approval_status === 'Approved' ? t('Request approved') : t('Request not approved') }}</strong>
           <span>{{ t('Pre-litigation support for {0}', a.client_name) }}{{ a.decided_by_name ? ` · ${t('by {0}', a.decided_by_name)}` : '' }}</span>
         </span>
-        <button type="button" class="link" @click="dismissApproval(a.name)">{{ t('OK') }}</button>
+        <RouterLink v-if="a.approval_status === 'Approved'" class="act" :to="actionLink(a.name)" @click="dismissApproval(a.name)">
+          {{ t('Add action taken') }}
+        </RouterLink>
+        <button v-else type="button" class="link" @click="dismissApproval(a.name)">{{ t('OK') }}</button>
       </li>
     </ul>
 
@@ -32,7 +35,22 @@
       <button class="link" type="button" @click="load">{{ t('Try again') }}</button>
     </p>
 
-    <section v-else :aria-busy="!data">
+    <section v-if="toAct.length">
+      <h2 class="section-title">{{ t('Waiting for you') }}</h2>
+      <ul class="rows">
+        <li v-for="r in toAct" :key="r.name">
+          <RouterLink :to="actionLink(r.name)" class="record">
+            <span class="text">
+              <strong>{{ r.client_name || r.name }}</strong>
+              <span class="muted small">{{ t('Approved · add what you did') }}</span>
+            </span>
+            <Icon name="chevron" class="muted" />
+          </RouterLink>
+        </li>
+      </ul>
+    </section>
+
+    <section v-if="!error" :aria-busy="!data">
       <div class="section-head">
         <h2 class="section-title">{{ t('Upcoming · next 7 days') }}</h2>
         <RouterLink to="/calendar" class="more">{{ t('Calendar') }}</RouterLink>
@@ -131,7 +149,12 @@ function badge(r) {
   return STATUS[r.validation_status]
 }
 
-const DRAFT_KINDS = { awareness: 'Awareness session', counselling: 'Client counselling', prelitigation: 'Pre-litigation support' }
+const DRAFT_KINDS = {
+  awareness: 'Awareness session',
+  counselling: 'Client counselling',
+  prelitigation: 'Pre-litigation support',
+  'prelitigation-action': 'Pre-litigation · action taken',
+}
 
 const user = session.user
 const drafts = ref([])
@@ -140,6 +163,14 @@ const data = ref(null)
 const error = ref('')
 
 const upcoming = computed(() => data.value?.upcoming || [])
+// Approved pre-litigation requests whose action the fellow has not added yet,
+// less any already filled in on this phone and waiting to send.
+const toAct = computed(() => (data.value?.prelitigation_to_act || []).filter((r) => !startedAction.value.includes(r.name)))
+const startedAction = ref([])
+const actionLink = (name) => {
+  const draft = drafts.value.find((x) => x.kind === 'prelitigation-action' && x.request === name)
+  return { path: '/add/prelitigation-action', query: draft ? { draft: draft.id } : { request: name } }
+}
 const counts = computed(() => {
   const s = data.value.stats
   return [
@@ -164,7 +195,10 @@ async function loadDrafts() {
   drafts.value = all
     .filter(Boolean)
     .sort((a, b) => b.updated - a.updated)
-    .map((x) => ({ id: x.id, kind: x.kind, date: x.d.date || x.d.date_of_counselling || x.d.date_of_request, title: x.d.venue || x.d.topic || x.d.client_name || t('Untitled') }))
+    .map((x) => ({ id: x.id, kind: x.kind, request: x.d.request, date: x.d.date || x.d.date_of_counselling || x.d.date_of_request, title: x.d.venue || x.d.topic || x.d.client_name || t('Untitled') }))
+  // An action already written and sent from this phone, still in the outbox.
+  const waiting = await Promise.all((await store.keys('outbox:')).map((k) => store.get(k)))
+  startedAction.value = waiting.filter((e) => e?.update && e.doctype === 'Pre Litigation Support').map((e) => e.name)
 }
 
 async function flush() {
@@ -277,7 +311,8 @@ section { display: flex; flex-direction: column; gap: 0.25rem; }
 .notice .text { flex: 1; display: flex; flex-direction: column; gap: 0.125rem; min-width: 0; }
 .notice strong { font-size: 1rem; }
 .notice .text span { color: var(--foreground); font-size: 0.875rem; }
-.notice button { flex: none; }
+.notice button, .notice .act { flex: none; }
+.notice .act { color: var(--primary); font-weight: 700; text-underline-offset: 3px; padding: 0.5rem 0; }
 .empty { color: var(--muted-foreground); padding: 0.875rem 0; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 </style>

@@ -142,6 +142,7 @@ def dashboard():
 		"upcoming": _upcoming(),
 		"videos_due": _videos_due(),
 		"questions_open": _questions_open(role),
+		"prelitigation_to_act": _prelitigation_to_act() if role == FELLOW_ROLE else [],
 	}
 	out["stats"]["videos_this_month"] = _count(
 		"Video Documentation", [["deadline", ">=", month_start]]
@@ -374,12 +375,27 @@ def _upcoming_hearings(limit=20):
 	]
 
 
+def _prelitigation_to_act(limit=20):
+	"""Approved requests the fellow has not yet said what they did about."""
+	return frappe.get_list(
+		"Pre Litigation Support",
+		filters=[["approval_status", "=", "Approved"], ["action_taken", "is", "not set"]],
+		fields=["name", "client_name", "support_requested", "date_of_request", "approval_decided_on"],
+		order_by="approval_decided_on asc",
+		limit=limit,
+	)
+
+
 def _pending_validations(limit=20):
 	rows = []
 	for doctype in LAYER_DOCTYPES:
+		filters = [["validation_status", "=", "Pending"]]
+		# A pre-litigation request has nothing to validate until its action is in.
+		if doctype == "Pre Litigation Support":
+			filters.append(["action_taken", "is", "set"])
 		for r in frappe.get_list(
 			doctype,
-			filters=[["validation_status", "=", "Pending"]],
+			filters=filters,
 			fields=["name", "fellow", "state", f"`{DATE_FIELD[doctype]}` as date"],
 			# Oldest first: the queue is a backlog, and the record that has waited
 			# longest is the one somebody is still waiting on.

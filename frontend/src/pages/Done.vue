@@ -9,7 +9,9 @@
       <p class="intro">
         {{ planned
           ? t('It is on your calendar. Fill in the outcome after the session.')
-          : t("Your state manager will check it. You'll get an alert if anything needs fixing.") }}
+          : kind === 'prelitigation'
+            ? t("Your state manager will approve it. You'll see the decision on your home screen, then add what you did.")
+            : t("Your state manager will check it. You'll get an alert if anything needs fixing.") }}
       </p>
       <p v-if="queued" class="small">{{ t("No signal right now. It's saved on this phone and will send when you're back online.") }}</p>
     </div>
@@ -30,7 +32,8 @@ import { t } from '../i18n'
 const TITLES = {
   awareness: 'Session submitted',
   counselling: 'Counselling submitted',
-  prelitigation: 'Pre-litigation support submitted',
+  prelitigation: 'Request sent for approval',
+  'prelitigation-action': 'Action taken saved',
 }
 
 const route = useRoute()

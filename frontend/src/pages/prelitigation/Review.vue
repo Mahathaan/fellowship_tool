@@ -25,7 +25,7 @@ const rows = computed(() => {
     ],
     action: [
       { label: t('What you did'), value: d.action_taken },
-      { label: t('Documents'), value: d.documents.map((f) => f.name).join(', ') },
+      { label: t('Documents'), value: (d.documents || []).map((f) => f.name).join(', ') },
       { label: t('Status'), value: t(labelOf(STATUS, d.status)) },
       { label: t('Follow-up'), value: d.follow_up_required === 'Yes'
         ? [t('Yes'), date(d.follow_up_date)].filter(Boolean).join(' · ')

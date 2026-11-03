@@ -11,7 +11,7 @@
       <header class="title">
         <p class="section-title">{{ eyebrow }}</p>
         <h1 ref="heading" tabindex="-1">{{ reviewing ? t('Check before you submit') : current.title }}</h1>
-        <template v-if="!reviewing">
+        <template v-if="!reviewing && steps.length > 1">
           <p class="step-of">{{ t('Step {0} of {1}', index + 1, steps.length) }}</p>
           <div class="progress" aria-hidden="true"><span :style="{ width: `${((index + 1) / steps.length) * 100}%` }"></span></div>
         </template>

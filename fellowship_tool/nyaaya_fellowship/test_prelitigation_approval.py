@@ -81,3 +81,29 @@ class TestPreLitigationApproval(FrappeTestCase):
 		doc = self.request()
 		frappe.set_user(MEERA)
 		self.assertRaises(frappe.PermissionError, pwa.mark_approval_seen, doc.name)
+
+	def test_the_action_comes_after_approval(self):
+		self.assertRaises(frappe.ValidationError, self.request, action_taken="Sent a notice.")
+
+		doc = self.request()
+		doc.action_taken = "Sent a notice."
+		self.assertRaises(frappe.ValidationError, doc.save)
+
+		frappe.set_user(MEERA)
+		decided = frappe.get_doc("Pre Litigation Support", doc.name)
+		decided.approval_status = "Approved"
+		decided.save()
+
+		frappe.set_user(ASHA)
+		self.assertIn(doc.name, [r.name for r in pwa._prelitigation_to_act()])
+		doc = frappe.get_doc("Pre Litigation Support", doc.name)
+		doc.action_taken = "Sent a notice by registered post."
+		doc.save()
+		self.assertNotIn(doc.name, [r.name for r in pwa._prelitigation_to_act()])
+
+	def test_only_a_request_with_its_action_can_be_validated(self):
+		doc = self.request()
+		frappe.set_user(MEERA)
+		doc = frappe.get_doc("Pre Litigation Support", doc.name)
+		doc.validation_status = "Validated"
+		self.assertRaises(frappe.ValidationError, doc.save)

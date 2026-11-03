@@ -8,7 +8,12 @@ from frappe.model.document import Document
 from fellowship_tool.nyaaya_fellowship.permissions import VALIDATOR_ROLES, block_delete, is_unrestricted
 
 PENDING = "Pending"
-DECIDED = ("Approved", "Rejected")
+APPROVED = "Approved"
+DECIDED = (APPROVED, "Rejected")
+
+# What the fellow adds once a manager has approved the request. Status fields are
+# left out: they carry defaults, so they are "set" on every new record.
+ACTION_FIELDS = ("action_taken", "supporting_documents")
 
 
 def can_decide(user=None):
@@ -24,6 +29,30 @@ class PreLitigationSupport(Document):
 		if not self.state:
 			self.state = frappe.db.get_value("User", self.fellow, "assigned_state")
 		self._guard_approval()
+		self._guard_action()
+		self._guard_validation()
+
+	def _guard_action(self):
+		"""The fellow asks first and acts once the request is approved.
+
+		Only the fellow's own edits are held to this: managers and imports of older
+		records (which carry an action and no approval) are left alone.
+		"""
+		if can_decide() or self.approval_status == APPROVED:
+			return
+		changed = [f for f in ACTION_FIELDS if self.get(f) and (self.is_new() or self.has_value_changed(f))]
+		if changed:
+			frappe.throw(_("Wait for the request to be approved before adding the action taken."))
+
+	def _guard_validation(self):
+		"""Validating signs off the work done, so there must be work, on a request
+		that was not turned down."""
+		if self.is_new() or not self.has_value_changed("validation_status") or self.validation_status != "Validated":
+			return
+		if self.approval_status == "Rejected":
+			frappe.throw(_("A rejected request cannot be validated."))
+		if not self.action_taken:
+			frappe.throw(_("The fellow has not added the action taken yet."))
 
 	def _guard_approval(self):
 		"""A request starts Pending; only a State Manager or Coordinator decides it.
