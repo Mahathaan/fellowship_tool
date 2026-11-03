@@ -30,6 +30,7 @@ import { t } from '../i18n'
 const TITLES = {
   awareness: 'Session submitted',
   counselling: 'Counselling submitted',
+  prelitigation: 'Pre-litigation support submitted',
 }
 
 const route = useRoute()

@@ -29,6 +29,7 @@ const routes = [
   { path: '/add', component: () => import('./pages/AddNew.vue'), meta: { auth: true } },
   { path: '/add/awareness', component: () => import('./pages/awareness/Form.vue'), meta: { auth: true } },
   { path: '/add/counselling', component: () => import('./pages/counselling/Form.vue'), meta: { auth: true } },
+  { path: '/add/prelitigation', component: () => import('./pages/prelitigation/Form.vue'), meta: { auth: true } },
   { path: '/add/:kind/done', component: () => import('./pages/Done.vue'), meta: { auth: true } },
   { path: '/clients/new', component: () => import('./pages/clients/NewClient.vue'), meta: { auth: true } },
   { path: '/add/client', redirect: '/clients/new' },
