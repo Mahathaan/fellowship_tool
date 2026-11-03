@@ -142,10 +142,10 @@
   },
   {
    "fieldname": "kind_of_engagement",
-   "fieldtype": "Select",
+   "fieldtype": "Link",
    "in_standard_filter": 1,
    "label": "Kind of engagement",
-   "options": "\nCommunity Legal Awareness Session\nCommunity Champion Legal Awareness Session\nPanel Discussion Participation\nStakeholder Meeting/Consultation/Roundtable discussion\nOther",
+   "options": "Engagement Kind",
    "reqd": 1
   },
   {
@@ -161,10 +161,10 @@
   },
   {
    "fieldname": "participants_profile",
-   "fieldtype": "Select",
+   "fieldtype": "Link",
    "in_standard_filter": 1,
    "label": "Profile of participants",
-   "options": "\nStudents/Children\nWomen's group\nPersons with disability\nLocal Authorities\nSenior Citizens\nSC/ST/OBC communities\nMusahar community\nCommunity (Men, Women, Children- all together)\nOther",
+   "options": "Participant Profile",
    "reqd": 1
   },
   {
@@ -347,7 +347,7 @@
    "label": "Kind of Support Sought"
   },
   {
-   "description": "Beyond the participant profile above \u2014 age groups, castes, occupations present.",
+   "description": "Beyond the participant profile above — age groups, castes, occupations present.",
    "fieldname": "participants_demography",
    "fieldtype": "Small Text",
    "label": "Demography of Participants"
@@ -393,7 +393,7 @@
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-09-03 13:00:00.000000",
+ "modified": "2026-11-03 12:40:00.000000",
  "modified_by": "Administrator",
  "module": "Nyaaya Fellowship",
  "name": "LLP Session",

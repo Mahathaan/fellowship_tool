@@ -83,6 +83,37 @@ def bootstrap():
 
 
 @frappe.whitelist()
+def form_options():
+	"""Choice lists for the awareness form, as Nyaaya keeps them in the desk.
+
+	Only enabled options, and only those offered in the user's state, so a
+	state-specific group (Musahar: Bihar) never reaches a fellow elsewhere.
+	"""
+	state = frappe.db.get_value("User", frappe.session.user, "assigned_state")
+	return {
+		"kind_of_engagement": _options("Engagement Kind", state),
+		"participants_profile": _options("Participant Profile", state),
+	}
+
+
+def _options(doctype, state):
+	rows = frappe.get_all(
+		doctype,
+		filters={"enabled": 1},
+		fields=["name", "label"],
+		order_by="display_order asc, name asc",
+	)
+	limited = {}
+	for r in frappe.get_all("Option State", filters={"parenttype": doctype}, fields=["parent", "state"]):
+		limited.setdefault(r.parent, set()).add(r.state)
+	return [
+		{"value": r.name, "label": _(r.label or r.name)}
+		for r in rows
+		if r.name not in limited or state in limited[r.name]
+	]
+
+
+@frappe.whitelist()
 def dashboard():
 	"""Stats, recent work, pending validations and upcoming hearings in one call."""
 	role = _app_role(frappe.get_roles())

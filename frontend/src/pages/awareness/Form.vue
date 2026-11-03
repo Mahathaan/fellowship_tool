@@ -18,7 +18,7 @@
 
       <Review v-if="reviewing" :d="d" :steps="steps" @edit="go" />
       <component :is="current.component" v-else :d="d" :errors="errors" :partners="partners"
-        :fellow-name="user.full_name" :state="user.state" />
+        :fellow-name="user.full_name" />
 
       <p v-if="failure" class="field-error" role="alert">{{ failure }}</p>
     </main>
@@ -43,6 +43,7 @@ import { blankDraft, check, toDoc } from './options'
 import * as store from '../../lib/store'
 import { queue } from '../../lib/outbox'
 import { getList } from '../../api'
+import { loadFormOptions } from '../../lib/formOptions'
 import { session } from '../../session'
 import { t } from '../../i18n'
 
@@ -78,6 +79,7 @@ onMounted(async () => {
   if (saved) Object.assign(d, saved.d)
   if (!route.query.draft) router.replace({ query: { ...route.query, draft: id } })
   loadPartners()
+  loadFormOptions()
 })
 
 // Every change is kept on the phone, so a closed app or a dead battery loses nothing.

@@ -1,24 +1,5 @@
 // Values are what the LLP Session DocType stores; labels are what fellows read.
-export const KIND = [
-  { value: 'Community Legal Awareness Session', label: 'Community legal awareness session' },
-  { value: 'Community Champion Legal Awareness Session', label: 'Community champion session (e.g. Jeevika cadres, partner staff)' },
-  { value: 'Panel Discussion Participation', label: 'Panel discussion' },
-  { value: 'Stakeholder Meeting/Consultation/Roundtable discussion', label: 'Stakeholder meeting, consultation or roundtable' },
-  { value: 'Other', label: 'Other' },
-]
-
-export const PROFILE = [
-  { value: 'Students/Children', label: 'Students or children' },
-  { value: "Women's group", label: "Women's group" },
-  { value: 'Persons with disability', label: 'Persons with disability' },
-  { value: 'Local Authorities', label: 'Local authorities' },
-  { value: 'Senior Citizens', label: 'Senior citizens' },
-  { value: 'SC/ST/OBC communities', label: 'SC/ST/OBC communities' },
-  { value: 'Musahar community', label: 'Musahar community', state: 'Bihar' },
-  { value: 'Community (Men, Women, Children- all together)', label: 'Community (men, women and children)' },
-  { value: 'Other', label: 'Other' },
-]
-
+// Kind of engagement and participants' profile come from the server (lib/formOptions).
 export const FOLLOW_UP = [
   { value: 'Connect to Legal Aid', label: 'Connect to legal aid' },
   { value: 'Client counselling', label: 'Client counselling' },

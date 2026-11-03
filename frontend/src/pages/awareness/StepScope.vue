@@ -1,6 +1,10 @@
 <template>
+  <p v-if="!formOptions.kind_of_engagement.length" class="callout">
+    {{ t('These choices load the first time you open the form with signal. Connect once, then they work offline.') }}
+  </p>
+
   <Field :label="t('Kind of engagement')" id="kind" required group :error="t(errors.kind_of_engagement || '')">
-    <Choices v-model="d.kind_of_engagement" name="kind" :options="local(KIND)" />
+    <Choices v-model="d.kind_of_engagement" name="kind" :options="formOptions.kind_of_engagement" />
   </Field>
   <div v-if="d.kind_of_engagement === 'Other'" class="reveal">
     <Field :label="t('Describe the engagement')" id="kind-other" required :error="t(errors.kind_of_engagement_other || '')">
@@ -9,7 +13,7 @@
   </div>
 
   <Field :label="t(`Participants' profile`)" id="profile" required group :error="t(errors.participants_profile || '')">
-    <Choices v-model="d.participants_profile" name="profile" :options="local(profiles)" />
+    <Choices v-model="d.participants_profile" name="profile" :options="formOptions.participants_profile" />
   </Field>
   <div v-if="d.participants_profile === 'Other'" class="reveal">
     <Field :label="t('Describe who took part')" id="profile-other" required :error="t(errors.participants_profile_other || '')">
@@ -19,14 +23,10 @@
 </template>
 
 <script setup>
-import { computed } from 'vue'
 import Field from '../../components/form/Field.vue'
 import Choices from '../../components/form/Choices.vue'
-import { KIND, PROFILE } from './options'
+import { formOptions } from '../../lib/formOptions'
 import { t } from '../../i18n'
 
-const props = defineProps({ d: Object, errors: Object, state: String })
-// Some groups exist only in some states (Musahar: Bihar).
-const profiles = computed(() => PROFILE.filter((o) => !o.state || o.state === props.state))
-const local = (list) => list.map((o) => ({ value: o.value, label: t(o.label) }))
+defineProps({ d: Object, errors: Object })
 </script>

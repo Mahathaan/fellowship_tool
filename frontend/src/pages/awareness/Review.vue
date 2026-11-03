@@ -15,7 +15,8 @@
 
 <script setup>
 import { computed } from 'vue'
-import { KIND, PROFILE, FOLLOW_UP, labelOf } from './options'
+import { FOLLOW_UP, labelOf } from './options'
+import { formOptions } from '../../lib/formOptions'
 import { t, fmt, day } from '../../i18n'
 
 const props = defineProps({ d: Object, steps: Array })
@@ -35,8 +36,8 @@ const all = computed(() => {
       { label: t('Topic'), value: d.topic },
     ],
     scope: [
-      { label: t('Kind of engagement'), value: other(d.kind_of_engagement, KIND, d.kind_of_engagement_other) },
-      { label: t(`Participants' profile`), value: other(d.participants_profile, PROFILE, d.participants_profile_other) },
+      { label: t('Kind of engagement'), value: other(d.kind_of_engagement, formOptions.kind_of_engagement, d.kind_of_engagement_other) },
+      { label: t(`Participants' profile`), value: other(d.participants_profile, formOptions.participants_profile, d.participants_profile_other) },
     ],
     outcome: [
       { label: t('Attendees'), value: d.number_of_attendees },
