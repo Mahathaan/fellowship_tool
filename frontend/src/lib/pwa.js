@@ -1,0 +1,61 @@
+// Install prompt + offline shell. The service worker is served by Frappe at
+// /fellowship-sw.js (www/fellowship-sw.js) so it can control the whole /fellowship scope.
+import { ref } from 'vue'
+
+export const canInstall = ref(false) // browser offered a native install prompt
+export const iosHint = ref(false) // iPhone/iPad Safari: no prompt, show how-to
+
+let deferred = null
+const KEY = 'install-prompt-dismissed'
+const WEEK = 7 * 24 * 3600 * 1000
+
+const standalone = () =>
+  window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true
+
+export function dismissed() {
+  try {
+    return Date.now() - Number(localStorage.getItem(KEY) || 0) < WEEK
+  } catch {
+    return false
+  }
+}
+
+export function dismissInstall() {
+  canInstall.value = false
+  iosHint.value = false
+  try {
+    localStorage.setItem(KEY, String(Date.now()))
+  } catch {}
+}
+
+export async function install() {
+  if (!deferred) return
+  deferred.prompt()
+  await deferred.userChoice.catch(() => {})
+  deferred = null
+  canInstall.value = false
+}
+
+export function setupPwa() {
+  if (standalone()) return
+  window.addEventListener('beforeinstallprompt', (e) => {
+    e.preventDefault()
+    deferred = e
+    if (!dismissed()) canInstall.value = true
+  })
+  window.addEventListener('appinstalled', () => {
+    deferred = null
+    canInstall.value = false
+  })
+  const ua = navigator.userAgent
+  const ios = /iPad|iPhone|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)
+  const safari = /Safari/.test(ua) && !/CriOS|FxiOS|EdgiOS/.test(ua)
+  if (ios && safari && !dismissed()) iosHint.value = true
+}
+
+export function registerServiceWorker() {
+  if (!('serviceWorker' in navigator)) return
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('/fellowship-sw.js', { scope: '/fellowship' }).catch(() => {})
+  })
+}

@@ -11,5 +11,9 @@ import '@knadh/oat/css/form.css'
 import './theme.css'
 import App from './App.vue'
 import { router } from './router'
+import { setupPwa, registerServiceWorker } from './lib/pwa'
+
+setupPwa()
+registerServiceWorker()
 
 createApp(App).use(router).mount('#app')
