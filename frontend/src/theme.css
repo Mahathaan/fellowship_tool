@@ -14,6 +14,7 @@
   --ring: #136e7c;
   --danger: #b3412f;
   --success: #12694d;
+  --warning: #946112;
   --font-sans: 'Source Sans 3', system-ui, sans-serif;
   --font-serif: 'Source Serif 4', Georgia, serif;
   --font-label: 'Poppins', var(--font-sans);
@@ -68,15 +69,21 @@ button.link:disabled { color: var(--muted-foreground); text-decoration: none; }
 
 button.back {
   align-self: flex-start;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
   min-height: 3rem;
-  padding: 0.625rem 1rem;
+  padding: 0.625rem 0.75rem;
   border-radius: 0.75rem;
   border: 0;
   background: var(--secondary);
-  color: var(--foreground);
+  color: #1a1a1a;
   font-size: 1rem;
   font-weight: 600;
 }
+
+.intro { color: var(--muted-foreground); margin-top: 0.25rem; }
+.section-title { font-family: var(--font-label); font-weight: 500; font-size: 1rem; line-height: 1.5; color: var(--primary); margin: 0; }
 
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; animation: none !important; }

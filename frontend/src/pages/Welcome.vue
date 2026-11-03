@@ -5,16 +5,17 @@
         <circle cx="48" cy="48" r="45" fill="none" stroke="currentColor" stroke-width="4" />
         <path d="M30 49l12 12 24-26" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
       </svg>
-      <h1>Success!</h1>
-      <p class="lede">You're signed in{{ name ? `, ${name}` : '' }}.</p>
+      <h1>{{ t('Success!') }}</h1>
+      <p class="lede">{{ name ? t("You're signed in, {0}.", name) : t("You're signed in.") }}</p>
     </div>
     <div class="bottom">
-      <button ref="go" class="primary" @click="router.replace('/')">Continue</button>
+      <button ref="go" class="primary" @click="router.replace('/')">{{ t('Continue') }}</button>
     </div>
   </main>
 </template>
 
 <script setup>
+import { t } from '../i18n'
 import { ref, computed, onMounted } from 'vue'
 import { useRouter } from 'vue-router'
 import { session } from '../session'

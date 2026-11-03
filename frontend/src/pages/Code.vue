@@ -1,18 +1,18 @@
 <template>
   <main class="screen">
-    <button class="back secondary" type="button" @click="router.replace('/login')">← Back</button>
+    <BackButton @back="router.replace('/login')" />
 
     <form class="form" novalidate @submit.prevent="submit()">
       <header>
-        <h1>Verification code</h1>
+        <h1>{{ t('Verification code') }}</h1>
         <p class="lede">
-          We sent a {{ session.otpLength }}-digit code {{ where }} to
+          {{ t(sentTo, session.otpLength) }}
           <span class="number">{{ pretty(session.mobile) }}</span>.
         </p>
       </header>
 
       <div>
-        <label for="code" class="label">Enter the code</label>
+        <label for="code" class="label">{{ t('Enter the code') }}</label>
         <OtpBoxes
           id="code"
           v-model="code"
@@ -26,17 +26,17 @@
       <p v-if="error" id="code-error" class="error" role="alert">{{ error }}</p>
 
       <p class="resend" aria-live="polite">
-        <span v-if="wait > 0">Didn't get it? You can ask for a new code in {{ wait }}s.</span>
+        <span v-if="wait > 0">{{ t("Didn't get it? You can ask for a new code in {0}s.", wait) }}</span>
         <template v-else>
-          Didn't get it?
-          <button class="link" type="button" :disabled="busy" @click="resend">Send a new code</button>
+          {{ t("Didn't get it?") }}
+          <button class="link" type="button" :disabled="busy" @click="resend">{{ t('Send a new code') }}</button>
         </template>
       </p>
-      <p v-if="sentAgain" class="note" role="status">A new code is on its way.</p>
+      <p v-if="sentAgain" class="note" role="status">{{ t('A new code is on its way.') }}</p>
 
       <div class="bottom">
         <button class="primary" :disabled="code.length !== session.otpLength || busy">
-          {{ busy ? 'Checking…' : 'Confirm' }}
+          {{ busy ? t('Checking…') : t('Confirm') }}
         </button>
       </div>
     </form>
@@ -44,9 +44,11 @@
 </template>
 
 <script setup>
+import { t } from '../i18n'
 import { ref, computed, onMounted, onBeforeUnmount } from 'vue'
 import { useRouter } from 'vue-router'
 import OtpBoxes from '../components/OtpBoxes.vue'
+import BackButton from '../components/BackButton.vue'
 import { sendCode, verifyCode } from '../api'
 import { session, pretty } from '../session'
 
@@ -58,7 +60,11 @@ const sentAgain = ref(false)
 const wait = ref(session.resendAfter)
 let timer
 
-const where = computed(() => ({ whatsapp: 'on WhatsApp', sms: 'by SMS' })[session.channel] || '')
+// Whole sentences per channel, so translators never assemble grammar from fragments.
+const sentTo = computed(() => ({
+  whatsapp: 'We sent a {0}-digit code on WhatsApp to',
+  sms: 'We sent a {0}-digit code by SMS to',
+})[session.channel] || 'We sent a {0}-digit code to')
 
 function tick() {
   clearInterval(timer)

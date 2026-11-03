@@ -1,4 +1,4 @@
-"""REST endpoints for the React PWA.
+"""REST endpoints for the Vue app at /fellowship.
 
 Everything here goes through frappe.get_list, so the row-level scoping in
 permissions.py applies automatically: a Fellow's dashboard counts only their own
@@ -38,6 +38,17 @@ DATE_FIELD = {
 	"Ask Nyaaya Question": "due_date",
 }
 
+# What a record row is called on screen: the person it is about, or for a
+# session, where it was held.
+TITLE_FIELD = {
+	"LLP Session": "venue",
+	"Client Counselling": "client_name",
+	"New Client Onboarding": "client_name",
+	"Pre Litigation Support": "client_name",
+	"Video Documentation": "video_title",
+	"Ask Nyaaya Question": "question",
+}
+
 # Work a fellow owns that is not a client layer: it has no validation queue and no
 # client attached, but it does belong in "recent work" and in the record list.
 SIDE_DOCTYPES = ("Video Documentation", "Ask Nyaaya Question")
@@ -65,6 +76,9 @@ def bootstrap():
 		"role": _app_role(roles),
 		"roles": roles,
 		"state": frappe.db.get_value("User", user, "assigned_state") or "",
+		"lang": frappe.local.lang,
+		# The app's own strings, in the user's language. English needs none.
+		"messages": {} if frappe.local.lang == "en" else frappe.translate.get_all_translations(frappe.local.lang),
 	}
 
 
@@ -88,6 +102,9 @@ def dashboard():
 				"Client Counselling", [["date_of_counselling", ">=", month_start]]
 			),
 			"prelitigation_open": _count("Pre Litigation Support", [["outcome", "=", "Ongoing"]]),
+			"prelitigation_this_month": _count(
+				"Pre Litigation Support", [["date_of_request", ">=", month_start]]
+			),
 		},
 		"recent": _recent_records(),
 		"upcoming_hearings": _upcoming_hearings(),
@@ -263,7 +280,7 @@ def _recent_records(limit=8):
 	for doctype in LAYER_DOCTYPES + SIDE_DOCTYPES:
 		date_field = DATE_FIELD[doctype]
 		# Ask Nyaaya questions carry their own status instead of a validation queue.
-		fields = ["name", f"`{date_field}` as date", "fellow", "state"]
+		fields = ["name", f"`{date_field}` as date", f"`{TITLE_FIELD[doctype]}` as title", "fellow", "state"]
 		if doctype != "Ask Nyaaya Question":
 			fields.append("validation_status")
 		for r in frappe.get_list(

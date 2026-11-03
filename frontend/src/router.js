@@ -1,15 +1,48 @@
 import { createRouter, createWebHistory } from 'vue-router'
 import { session, loadUser } from './session'
 
+const FORMS = {
+  awareness: 'Awareness session',
+  counselling: 'Client counselling',
+  prelitigation: 'Pre-litigation support',
+  onboarding: 'New client onboarding',
+  activity: 'Additional activity',
+  video: 'Upload a video',
+}
+
+const soon = (title) => ({ component: () => import('./pages/Soon.vue'), props: { title } })
+
 const routes = [
-  { path: '/', component: () => import('./pages/Home.vue'), meta: { auth: true } },
+  {
+    path: '/',
+    component: () => import('./layouts/Tabs.vue'),
+    meta: { auth: true },
+    children: [
+      { path: '', component: () => import('./pages/Home.vue') },
+      { path: 'records', ...soon('My records') },
+      { path: 'calendar', ...soon('Calendar') },
+      { path: 'alerts', ...soon('Alerts') },
+      { path: 'profile', component: () => import('./pages/Profile.vue') },
+    ],
+  },
+  { path: '/add', component: () => import('./pages/AddNew.vue'), meta: { auth: true } },
+  {
+    path: '/add/:kind',
+    component: () => import('./pages/Soon.vue'),
+    props: (route) => ({ title: FORMS[route.params.kind] || 'Add new' }),
+    meta: { auth: true, back: true },
+  },
   { path: '/welcome', component: () => import('./pages/Welcome.vue'), meta: { auth: true } },
   { path: '/login', component: () => import('./pages/Login.vue'), meta: { guest: true } },
   { path: '/login/code', component: () => import('./pages/Code.vue'), meta: { guest: true } },
   { path: '/:rest(.*)*', redirect: '/' },
 ]
 
-export const router = createRouter({ history: createWebHistory('/fellowship/'), routes })
+export const router = createRouter({
+  history: createWebHistory('/fellowship/'),
+  routes,
+  scrollBehavior: (to, from, saved) => saved || { top: 0 },
+})
 
 router.beforeEach(async (to) => {
   const user = await loadUser()

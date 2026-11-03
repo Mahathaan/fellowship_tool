@@ -1,29 +1,203 @@
-<!-- Placeholder until the fellow and manager home screens are built. -->
 <template>
-  <main class="screen">
+  <main class="screen home">
     <header>
-      <h1>Namaste, {{ first }}</h1>
-      <p class="lede">{{ [user.role, user.state].filter(Boolean).join(' · ') }}</p>
+      <h1>{{ t('Namaste, {0}', firstName) }}</h1>
+      <p class="intro">{{ [user.role, user.state].filter(Boolean).join(' · ') }}</p>
     </header>
-    <p>Your home screen is on its way.</p>
-    <div class="bottom">
-      <button class="primary outline" :disabled="busy" @click="out">{{ busy ? 'Logging out…' : 'Log out' }}</button>
-    </div>
+
+    <RouterLink to="/add" class="add">
+      <Icon name="plus" />
+      {{ t('Add new record') }}
+    </RouterLink>
+
+    <p v-if="error" class="error" role="alert">
+      {{ error }}
+      <button class="link" type="button" @click="load">{{ t('Try again') }}</button>
+    </p>
+
+    <section v-else :aria-busy="!data">
+      <div class="section-head">
+        <h2 class="section-title">{{ t('Upcoming · next 7 days') }}</h2>
+        <RouterLink to="/calendar" class="more">{{ t('Calendar') }}</RouterLink>
+      </div>
+      <ul v-if="upcoming.length" class="rows">
+        <li v-for="e in upcoming" :key="e.doctype + e.name + e.kind" class="event">
+          <span class="date" aria-hidden="true">
+            <small>{{ fmt(day(e.date), { weekday: 'short' }) }}</small>
+            <b>{{ day(e.date).getDate() }}</b>
+          </span>
+          <span class="text">
+            <span class="kind">{{ t(KINDS[e.kind] || e.kind) }}</span>
+            <span class="sr">{{ fmt(day(e.date), { weekday: 'long', day: 'numeric', month: 'long' }) }}</span>
+            <strong>{{ e.title }}</strong>
+            <span v-if="e.detail" class="muted">{{ e.detail }}</span>
+          </span>
+        </li>
+      </ul>
+      <p v-else-if="data" class="empty">{{ t('Nothing planned for the next 7 days.') }}</p>
+    </section>
+
+    <section v-if="data">
+      <h2 class="section-title">{{ t('This month · {0}', fmt(new Date(), { month: 'long' })) }}</h2>
+      <ul class="counts">
+        <li v-for="c in counts" :key="c.label">
+          <b>{{ c.value }}</b>
+          <span>{{ t(c.label) }}</span>
+        </li>
+      </ul>
+    </section>
+
+    <section v-if="data">
+      <div class="section-head">
+        <h2 class="section-title">{{ t('Recent records') }}</h2>
+        <RouterLink to="/records" class="more">{{ t('See all') }}</RouterLink>
+      </div>
+      <ul v-if="data.recent.length" class="rows">
+        <li v-for="r in data.recent.slice(0, 4)" :key="r.doctype + r.name" class="record">
+          <span class="text">
+            <strong>{{ r.title || r.name }}</strong>
+            <span class="muted small">{{ t(DOCTYPES[r.doctype] || r.doctype) }} · {{ fmt(day(r.date), { day: 'numeric', month: 'short' }) }}</span>
+          </span>
+          <span v-if="STATUS[r.validation_status]" class="status" :class="STATUS[r.validation_status].tone">
+            {{ t(STATUS[r.validation_status].label) }}
+          </span>
+        </li>
+      </ul>
+      <p v-else class="empty">{{ t('No records yet. Use Add new record to make your first one.') }}</p>
+    </section>
   </main>
 </template>
 
 <script setup>
-import { ref, computed } from 'vue'
-import { logout } from '../api'
+import { ref, computed, onMounted } from 'vue'
+import Icon from '../components/Icon.vue'
+import { dashboard } from '../api'
 import { session } from '../session'
+import { t, fmt, day } from '../i18n'
+
+const KINDS = { session: 'Awareness session', hearing: 'Hearing', follow_up: 'Follow-up' }
+const DOCTYPES = {
+  'LLP Session': 'Awareness session',
+  'Client Counselling': 'Client counselling',
+  'New Client Onboarding': 'New client onboarding',
+  'Pre Litigation Support': 'Pre-litigation',
+  'Video Documentation': 'Video',
+  'Ask Nyaaya Question': 'Ask Nyaaya question',
+}
+// "Pending" is how the server spells "waiting for the state manager".
+const STATUS = {
+  Pending: { label: 'Submitted', tone: 'neutral' },
+  Validated: { label: 'Validated', tone: 'good' },
+}
 
 const user = session.user
-const busy = ref(false)
-const first = computed(() => (user.full_name || '').split(' ')[0] || 'there')
+const firstName = (user.full_name || '').split(' ')[0]
+const data = ref(null)
+const error = ref('')
 
-async function out() {
-  busy.value = true
-  await logout().catch(() => {})
-  window.location.replace('/fellowship/login')
+const upcoming = computed(() => data.value?.upcoming || [])
+const counts = computed(() => {
+  const s = data.value.stats
+  return [
+    { label: 'Awareness sessions', value: s.sessions_this_month },
+    { label: 'Counselling', value: s.counsellings_this_month },
+    { label: 'Pre-litigation', value: s.prelitigation_this_month ?? s.prelitigation_open },
+    { label: 'Cases in court', value: s.cases_open },
+  ]
+})
+
+async function load() {
+  error.value = ''
+  try {
+    data.value = await dashboard()
+  } catch (e) {
+    error.value = e.message
+  }
 }
+onMounted(load)
 </script>
+
+<style scoped>
+.home { gap: 2rem; padding-bottom: 2rem; min-height: 0; }
+
+.add {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.625rem;
+  min-height: 4rem;
+  padding: 1.125rem 1.25rem;
+  border-radius: 0.625rem;
+  background: var(--primary);
+  color: var(--primary-foreground);
+  font-size: 1.25rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+.add:hover { background: #105e6a; }
+
+section { display: flex; flex-direction: column; gap: 0.25rem; }
+.section-head { display: flex; align-items: center; justify-content: space-between; }
+.more { color: var(--primary); font-weight: 600; text-underline-offset: 3px; padding: 0.5rem 0; }
+
+.rows { list-style: none; margin: 0; padding: 0; }
+.rows li + li { border-top: 1px solid var(--border); }
+.event, .record { display: flex; gap: 1rem; padding: 0.875rem 0; }
+.record { align-items: center; gap: 0.75rem; }
+
+.date {
+  flex-shrink: 0;
+  width: 3.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0.375rem 0;
+  border-radius: 0.5rem;
+  background: var(--secondary);
+}
+.date small { color: var(--muted-foreground); font-size: 0.875rem; font-weight: 600; line-height: 1.3; }
+.date b { font-size: 1.25rem; line-height: 1.2; }
+
+.text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; line-height: 1.4; }
+.text strong { font-weight: 600; }
+.record strong { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.kind { font-family: var(--font-label); font-weight: 500; font-size: 0.875rem; line-height: 1.5; color: var(--primary); }
+.muted { color: var(--muted-foreground); }
+.small { font-size: 0.875rem; }
+
+.counts {
+  list-style: none;
+  margin: 0.5rem 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+.counts li {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 0.875rem 1rem;
+  border: 1px solid var(--primary);
+  border-radius: 5px;
+}
+.counts b { font-family: var(--font-serif); font-size: 1.5rem; line-height: 1.3; }
+.counts span { color: var(--muted-foreground); font-size: 0.875rem; line-height: 1.4; }
+
+.status {
+  flex-shrink: 0;
+  padding: 2px 0.5rem;
+  border: 1px solid currentColor;
+  border-radius: 4px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+.status.neutral { color: var(--muted-foreground); }
+.status.good { color: var(--success); }
+.status.bad { color: var(--danger); }
+.status.draft { color: var(--warning); }
+
+.empty { color: var(--muted-foreground); padding: 0.875rem 0; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>

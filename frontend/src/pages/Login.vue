@@ -4,12 +4,12 @@
 
     <form class="form" novalidate @submit.prevent="submit">
       <header>
-        <h1>Login</h1>
-        <p class="lede">Enter your phone number to get a one-time code.</p>
+        <h1>{{ t('Login') }}</h1>
+        <p class="lede">{{ t('Enter your phone number to get a one-time code.') }}</p>
       </header>
 
       <fieldset class="phone" :class="{ invalid: error }">
-        <legend><label for="phone">Phone number</label></legend>
+        <legend><label for="phone">{{ t('Phone number') }}</label></legend>
         <span aria-hidden="true">+91</span>
         <input
           id="phone"
@@ -26,9 +26,9 @@
       <p v-if="error" id="phone-error" class="error" role="alert">{{ error }}</p>
 
       <div class="bottom">
-        <p class="note">Having trouble? Contact your coordinator.</p>
+        <p class="note">{{ t('Having trouble? Contact your coordinator.') }}</p>
         <button class="primary" :disabled="mobile.length !== 10 || busy">
-          {{ busy ? 'Sending code…' : 'Continue' }}
+          {{ busy ? t('Sending code…') : t('Continue') }}
         </button>
       </div>
     </form>
@@ -36,6 +36,7 @@
 </template>
 
 <script setup>
+import { t } from '../i18n'
 import { ref } from 'vue'
 import { useRouter } from 'vue-router'
 import { sendCode } from '../api'
@@ -56,7 +57,7 @@ function clean() {
 
 async function submit() {
   if (!/^[6-9]\d{9}$/.test(mobile.value)) {
-    error.value = 'Enter a valid 10-digit mobile number.'
+    error.value = t('Enter a valid 10-digit mobile number.')
     return
   }
   busy.value = true

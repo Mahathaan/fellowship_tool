@@ -11,7 +11,8 @@ function csrf() {
 function message(body) {
   try {
     const first = JSON.parse(JSON.parse(body._server_messages)[0])
-    return first.message
+    // Frappe wraps names in <strong>; show the words, never markup.
+    return new DOMParser().parseFromString(first.message, 'text/html').body.textContent
   } catch {
     return ''
   }
@@ -45,5 +46,8 @@ export async function call(method, args, { get = false } = {}) {
 const OTP = 'fellowship_tool.nyaaya_fellowship.otp'
 export const sendCode = (mobile) => call(`${OTP}.send_otp`, { mobile })
 export const verifyCode = (mobile, otp) => call(`${OTP}.verify_otp`, { mobile, otp })
-export const whoAmI = () => call('fellowship_tool.nyaaya_fellowship.pwa.bootstrap', null, { get: true })
+const PWA = 'fellowship_tool.nyaaya_fellowship.pwa'
+export const whoAmI = () => call(`${PWA}.bootstrap`, null, { get: true })
+export const dashboard = () => call(`${PWA}.dashboard`, null, { get: true })
+export const alerts = () => call(`${PWA}.alerts`, null, { get: true })
 export const logout = () => call('logout')
