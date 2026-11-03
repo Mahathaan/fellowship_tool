@@ -778,3 +778,20 @@ Checked: OTP unit stubs pass; the full flow ran in a headless browser against mo
 number, wrong number, wrong code, right code, success, home). Not yet run against the live bench.
 
 Build: `cd frontend && npm ci && npm run build`. The build output is committed so the server needs no Node.
+
+## Vue: app shell, fellow home, awareness session form
+
+- Tabs (Home, Records, Calendar, Alerts, Profile), fellow home on `pwa.dashboard`, Add new picker,
+  Profile with Log out. Unbuilt screens say so plainly.
+- Awareness session form from the Figma file: Details, Scope, Outcome, Documentation, Review,
+  Submitted. A planned session has two steps; the outcome is added after it is held.
+- Offline-first: every keystroke is kept on the phone (IndexedDB, files included) as a draft that
+  the home screen lists with a Draft label. Submitting puts the record in an outbox that sends now
+  if there is signal, or when the phone is back online. A record is inserted once, then its files
+  are uploaded and the first file of each kind is set on its Attach field.
+- Photos are shrunk on the phone to 1600px JPEG before upload (2G).
+- Status on submit: Planned, or Conducted for a held session (the photo rule only bites on a
+  status change, so the upload after insert is fine).
+- The Musahar option shows only for fellows whose state is Bihar.
+- Needs on the user: `assigned_state` set, or the form shows no partners and the server refuses
+  the record (state is mandatory and comes from the fellow).

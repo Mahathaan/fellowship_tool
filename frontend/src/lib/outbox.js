@@ -1,0 +1,83 @@
+// Finished records waiting to reach the server. A record is saved here first,
+// then sent; with no signal it stays and goes out when the phone is back online.
+import { reactive } from 'vue'
+import * as store from './store'
+import { insertDoc, uploadFile, setValue, isOffline } from '../api'
+
+export const outbox = reactive({ pending: 0, sending: false, progress: '' })
+
+// entry: { id, doctype, doc, files: [{ field, key, name }] } — file blobs live at `key`.
+// Sends this record now if there is signal. Resolves 'sent' or 'queued'; a server
+// refusal throws, and a record the server never accepted leaves the outbox.
+export async function queue(entry) {
+  await store.set(`outbox:${entry.id}`, entry)
+  await count()
+  try {
+    if (!navigator.onLine) return 'queued'
+    await sendOnce(entry)
+    return 'sent'
+  } catch (e) {
+    if (isOffline(e)) return 'queued'
+    if (!entry.name) await store.del(`outbox:${entry.id}`)
+    throw e
+  } finally {
+    await count()
+  }
+}
+
+// Everything still waiting. One refused record does not hold up the rest.
+export async function flush() {
+  if (outbox.sending || !navigator.onLine) return
+  outbox.sending = true
+  try {
+    for (const key of await store.keys('outbox:')) {
+      const entry = await store.get(key)
+      try {
+        await sendOnce(entry)
+      } catch (e) {
+        if (isOffline(e)) break
+        await store.set(key, { ...entry, error: e.message })
+      }
+    }
+  } finally {
+    outbox.sending = false
+    outbox.progress = ''
+    await count()
+  }
+}
+
+const inFlight = new Map()
+function sendOnce(entry) {
+  if (!inFlight.has(entry.id)) inFlight.set(entry.id, send(entry).finally(() => inFlight.delete(entry.id)))
+  return inFlight.get(entry.id)
+}
+
+async function send(entry) {
+  // Insert once: a retry after a lost reply must not make a second record.
+  if (!entry.name) {
+    entry.name = (await insertDoc({ doctype: entry.doctype, ...entry.doc })).name
+    await store.set(`outbox:${entry.id}`, entry)
+  }
+  const firstUrl = {}
+  for (const [i, f] of entry.files.entries()) {
+    outbox.progress = `${i + 1}/${entry.files.length}`
+    if (!f.url) {
+      const blob = await store.get(f.key)
+      f.url = blob ? (await uploadFile(blob, f.name, entry.doctype, entry.name, f.field)).file_url : ''
+      await store.set(`outbox:${entry.id}`, entry)
+    }
+    firstUrl[f.field] ||= f.url
+  }
+  // Each Attach field holds one file; the rest stay attached to the record.
+  const fields = Object.fromEntries(Object.entries(firstUrl).filter(([, url]) => url))
+  if (Object.keys(fields).length) await setValue(entry.doctype, entry.name, fields)
+  for (const f of entry.files) await store.del(f.key)
+  await store.del(`outbox:${entry.id}`)
+}
+
+async function count() {
+  outbox.pending = (await store.keys('outbox:')).length
+}
+
+window.addEventListener('online', () => flush().catch(() => {}))
+count().then(() => flush()).catch(() => {})

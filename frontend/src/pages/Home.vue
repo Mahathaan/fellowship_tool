@@ -10,6 +10,13 @@
       {{ t('Add new record') }}
     </RouterLink>
 
+    <p v-if="outbox.pending" class="waiting" role="status">
+      {{ t(outbox.pending === 1 ? '1 record is waiting to send.' : '{0} records are waiting to send.', outbox.pending) }}
+      <button class="link" type="button" :disabled="outbox.sending" @click="flush">
+        {{ outbox.sending ? t('Sending…') : t('Send now') }}
+      </button>
+    </p>
+
     <p v-if="error" class="error" role="alert">
       {{ error }}
       <button class="link" type="button" @click="load">{{ t('Try again') }}</button>
@@ -52,8 +59,17 @@
         <h2 class="section-title">{{ t('Recent records') }}</h2>
         <RouterLink to="/records" class="more">{{ t('See all') }}</RouterLink>
       </div>
-      <ul v-if="data.recent.length" class="rows">
-        <li v-for="r in data.recent.slice(0, 4)" :key="r.doctype + r.name" class="record">
+      <ul v-if="drafts.length || data.recent.length" class="rows">
+        <li v-for="r in drafts" :key="r.id">
+          <RouterLink :to="{ path: `/add/${r.kind}`, query: { draft: r.id } }" class="record">
+            <span class="text">
+              <strong>{{ r.title }}</strong>
+              <span class="muted small">{{ t(DRAFT_KINDS[r.kind]) }}{{ r.date ? ` · ${fmt(day(r.date), { day: 'numeric', month: 'short' })}` : '' }}</span>
+            </span>
+            <span class="status draft">{{ t('Draft') }}</span>
+          </RouterLink>
+        </li>
+        <li v-for="r in data.recent.slice(0, Math.max(0, 4 - drafts.length))" :key="r.doctype + r.name" class="record">
           <span class="text">
             <strong>{{ r.title || r.name }}</strong>
             <span class="muted small">{{ t(DOCTYPES[r.doctype] || r.doctype) }} · {{ fmt(day(r.date), { day: 'numeric', month: 'short' }) }}</span>
@@ -72,6 +88,8 @@
 import { ref, computed, onMounted } from 'vue'
 import Icon from '../components/Icon.vue'
 import { dashboard } from '../api'
+import * as store from '../lib/store'
+import { outbox, flush as sendWaiting } from '../lib/outbox'
 import { session } from '../session'
 import { t, fmt, day } from '../i18n'
 
@@ -90,7 +108,10 @@ const STATUS = {
   Validated: { label: 'Validated', tone: 'good' },
 }
 
+const DRAFT_KINDS = { awareness: 'Awareness session' }
+
 const user = session.user
+const drafts = ref([])
 const firstName = (user.full_name || '').split(' ')[0]
 const data = ref(null)
 const error = ref('')
@@ -114,7 +135,24 @@ async function load() {
     error.value = e.message
   }
 }
-onMounted(load)
+// Unfinished forms live on the phone; they lead the list until submitted.
+async function loadDrafts() {
+  const all = await Promise.all((await store.keys('draft:')).map((k) => store.get(k)))
+  drafts.value = all
+    .filter(Boolean)
+    .sort((a, b) => b.updated - a.updated)
+    .map((x) => ({ id: x.id, kind: x.kind, date: x.d.date, title: x.d.venue || x.d.topic || t('Untitled session') }))
+}
+
+async function flush() {
+  await sendWaiting().catch(() => {})
+  load()
+}
+
+onMounted(() => {
+  load()
+  loadDrafts().catch(() => {})
+})
 </script>
 
 <style scoped>
@@ -198,6 +236,8 @@ section { display: flex; flex-direction: column; gap: 0.25rem; }
 .status.bad { color: var(--danger); }
 .status.draft { color: var(--warning); }
 
+.rows a.record { color: inherit; text-decoration: none; }
+.waiting { color: var(--foreground); }
 .empty { color: var(--muted-foreground); padding: 0.875rem 0; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 </style>

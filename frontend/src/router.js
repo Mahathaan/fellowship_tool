@@ -8,6 +8,7 @@ const FORMS = {
   onboarding: 'New client onboarding',
   activity: 'Additional activity',
   video: 'Upload a video',
+  client: 'New client',
 }
 
 const soon = (title) => ({ component: () => import('./pages/Soon.vue'), props: { title } })
@@ -26,6 +27,8 @@ const routes = [
     ],
   },
   { path: '/add', component: () => import('./pages/AddNew.vue'), meta: { auth: true } },
+  { path: '/add/awareness', component: () => import('./pages/awareness/Form.vue'), meta: { auth: true } },
+  { path: '/add/awareness/done', component: () => import('./pages/awareness/Done.vue'), meta: { auth: true } },
   {
     path: '/add/:kind',
     component: () => import('./pages/Soon.vue'),

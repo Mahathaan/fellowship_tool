@@ -1,6 +1,14 @@
 // Frappe's REST API. Same origin in production (served by Frappe) and in dev (Vite proxy).
 
-export class ApiError extends Error {}
+export class ApiError extends Error {
+  constructor(message, { offline = false } = {}) {
+    super(message)
+    this.offline = offline
+  }
+}
+
+const NO_SIGNAL = 'No connection. Check your signal and try again.'
+export const isOffline = (e) => e instanceof ApiError && e.offline
 
 function csrf() {
   const t = window.csrf_token
@@ -31,7 +39,7 @@ export async function call(method, args, { get = false } = {}) {
       body: get ? undefined : JSON.stringify(args || {}),
     })
   } catch {
-    throw new ApiError('No connection. Check your signal and try again.')
+    throw new ApiError(NO_SIGNAL, { offline: true })
   }
   const body = await res.json().catch(() => ({}))
   if (!res.ok) {
@@ -51,3 +59,33 @@ export const whoAmI = () => call(`${PWA}.bootstrap`, null, { get: true })
 export const dashboard = () => call(`${PWA}.dashboard`, null, { get: true })
 export const alerts = () => call(`${PWA}.alerts`, null, { get: true })
 export const logout = () => call('logout')
+
+export const insertDoc = (doc) => call('frappe.client.insert', { doc })
+export const setValue = (doctype, name, fieldname) => call('frappe.client.set_value', { doctype, name, fieldname })
+export const getList = (doctype, fields, filters, limit = 500) =>
+  call('frappe.client.get_list', { doctype, fields, filters, limit_page_length: limit })
+
+// XHR rather than fetch: only XHR reports upload progress.
+export function uploadFile(blob, filename, doctype, docname, fieldname, onProgress) {
+  const form = new FormData()
+  form.append('file', blob, filename)
+  form.append('is_private', '1')
+  form.append('doctype', doctype)
+  form.append('docname', docname)
+  form.append('fieldname', fieldname)
+  return new Promise((resolve, reject) => {
+    const xhr = new XMLHttpRequest()
+    xhr.open('POST', '/api/method/upload_file')
+    xhr.setRequestHeader('Accept', 'application/json')
+    if (csrf()) xhr.setRequestHeader('X-Frappe-CSRF-Token', csrf())
+    xhr.upload.onprogress = (e) => e.lengthComputable && onProgress?.(e.loaded / e.total)
+    xhr.onerror = () => reject(new ApiError(NO_SIGNAL, { offline: true }))
+    xhr.onload = () => {
+      const body = JSON.parse(xhr.responseText || '{}')
+      if (xhr.status >= 200 && xhr.status < 300) resolve(body.message)
+      else reject(new ApiError(message(body) || 'The file could not be uploaded. Try again.'))
+    }
+    xhr.send(form)
+  })
+}
+
