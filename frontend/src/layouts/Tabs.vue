@@ -7,8 +7,8 @@
         :active-class="tab.to === '/' ? '' : 'on'">
         <span class="icon">
           <Icon :name="tab.icon" />
-          <span v-if="tab.icon === 'alerts' && alertCount" class="badge">
-            <span class="sr">{{ t('{0} new', alertCount) }}</span>
+          <span v-if="tab.icon === 'alerts' && attention.count" class="badge">
+            <span class="sr">{{ t('{0} new', attention.count) }}</span>
           </span>
         </span>
         {{ t(tab.label) }}
@@ -18,9 +18,9 @@
 </template>
 
 <script setup>
-import { ref, onMounted } from 'vue'
+import { onMounted } from 'vue'
 import Icon from '../components/Icon.vue'
-import { alerts } from '../api'
+import { attention, loadAlerts } from '../lib/alerts'
 import { t } from '../i18n'
 
 const tabs = [
@@ -31,8 +31,7 @@ const tabs = [
   { to: '/profile', icon: 'profile', label: 'Profile' },
 ]
 
-const alertCount = ref(0)
-onMounted(() => alerts().then((a) => (alertCount.value = a.count)).catch(() => {}))
+onMounted(() => loadAlerts().catch(() => {}))
 </script>
 
 <style scoped>

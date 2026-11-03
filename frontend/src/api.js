@@ -58,6 +58,7 @@ const PWA = 'fellowship_tool.nyaaya_fellowship.pwa'
 export const whoAmI = () => call(`${PWA}.bootstrap`, null, { get: true })
 export const dashboard = () => call(`${PWA}.dashboard`, null, { get: true })
 export const alerts = () => call(`${PWA}.alerts`, null, { get: true })
+export const markApprovalSeen = (name) => call(`${PWA}.mark_approval_seen`, { name })
 export const logout = () => call('logout')
 
 export const insertDoc = (doc) => call('frappe.client.insert', { doc })

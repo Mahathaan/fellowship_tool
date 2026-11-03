@@ -5,6 +5,16 @@
       <p class="intro">{{ [user.role, user.state].filter(Boolean).join(' · ') }}</p>
     </header>
 
+    <ul v-if="attention.approvals.length" class="notices">
+      <li v-for="a in attention.approvals" :key="a.name" class="notice" :class="a.approval_status === 'Approved' ? 'good' : 'bad'" role="status">
+        <span class="text">
+          <strong>{{ a.approval_status === 'Approved' ? t('Request approved') : t('Request not approved') }}</strong>
+          <span>{{ t('Pre-litigation support for {0}', a.client_name) }}{{ a.decided_by_name ? ` · ${t('by {0}', a.decided_by_name)}` : '' }}</span>
+        </span>
+        <button type="button" class="link" @click="dismissApproval(a.name)">{{ t('OK') }}</button>
+      </li>
+    </ul>
+
     <RouterLink to="/add" class="add">
       <Icon name="plus" />
       {{ t('Add new record') }}
@@ -74,9 +84,7 @@
             <strong>{{ r.title || r.name }}</strong>
             <span class="muted small">{{ t(DOCTYPES[r.doctype] || r.doctype) }}{{ r.date ? ` · ${fmt(day(r.date), { day: 'numeric', month: 'short' })}` : '' }}</span>
           </span>
-          <span v-if="STATUS[r.validation_status]" class="status" :class="STATUS[r.validation_status].tone">
-            {{ t(STATUS[r.validation_status].label) }}
-          </span>
+          <span v-if="badge(r)" class="status" :class="badge(r).tone">{{ t(badge(r).label) }}</span>
         </li>
       </ul>
       <p v-else class="empty">{{ t('No records yet. Use Add new record to make your first one.') }}</p>
@@ -88,6 +96,7 @@
 import { ref, computed, onMounted } from 'vue'
 import Icon from '../components/Icon.vue'
 import { dashboard } from '../api'
+import { attention, dismissApproval } from '../lib/alerts'
 import * as store from '../lib/store'
 import { outbox, flush as sendWaiting } from '../lib/outbox'
 import { session } from '../session'
@@ -106,6 +115,20 @@ const DOCTYPES = {
 const STATUS = {
   Pending: { label: 'Submitted', tone: 'neutral' },
   Validated: { label: 'Validated', tone: 'good' },
+}
+
+// A pre-litigation request waits for a manager's approval before its validation
+// matters; until it is approved (or turned down) that is what the fellow sees.
+const APPROVAL = {
+  Pending: { label: 'Waiting for approval', tone: 'neutral' },
+  Approved: { label: 'Approved', tone: 'good' },
+  Rejected: { label: 'Not approved', tone: 'bad' },
+}
+function badge(r) {
+  if (r.doctype === 'Pre Litigation Support' && r.validation_status !== 'Validated' && APPROVAL[r.approval_status]) {
+    return APPROVAL[r.approval_status]
+  }
+  return STATUS[r.validation_status]
 }
 
 const DRAFT_KINDS = { awareness: 'Awareness session', counselling: 'Client counselling', prelitigation: 'Pre-litigation support' }
@@ -238,6 +261,23 @@ section { display: flex; flex-direction: column; gap: 0.25rem; }
 
 .rows a.record { color: inherit; text-decoration: none; }
 .waiting { color: var(--foreground); }
+
+.notices { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0.5rem; }
+.notice {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 0.75rem 0.75rem 1rem;
+  border-radius: 0.625rem;
+  border-left: 4px solid currentColor;
+  background: var(--muted);
+}
+.notice.good { color: var(--success); }
+.notice.bad { color: var(--danger); }
+.notice .text { flex: 1; display: flex; flex-direction: column; gap: 0.125rem; min-width: 0; }
+.notice strong { font-size: 1rem; }
+.notice .text span { color: var(--foreground); font-size: 0.875rem; }
+.notice button { flex: none; }
 .empty { color: var(--muted-foreground); padding: 0.875rem 0; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 </style>

@@ -19,6 +19,9 @@
   "support_section",
   "support_requested",
   "approval_status",
+  "approval_decided_by",
+  "approval_decided_on",
+  "approval_seen",
   "column_break_support",
   "action_taken",
   "outcome",
@@ -96,6 +99,29 @@
    "fieldtype": "Select",
    "label": "Approval Status",
    "options": "Pending\nApproved\nRejected"
+  },
+  {
+   "fieldname": "approval_decided_by",
+   "fieldtype": "Link",
+   "label": "Approval Decided By",
+   "options": "User",
+   "read_only": 1,
+   "depends_on": "eval:doc.approval_status!='Pending'"
+  },
+  {
+   "fieldname": "approval_decided_on",
+   "fieldtype": "Datetime",
+   "label": "Approval Decided On",
+   "read_only": 1,
+   "depends_on": "eval:doc.approval_status!='Pending'"
+  },
+  {
+   "default": "0",
+   "description": "Cleared when a decision is made; set once the fellow has seen it in the app.",
+   "fieldname": "approval_seen",
+   "fieldtype": "Check",
+   "hidden": 1,
+   "label": "Fellow Has Seen The Decision"
   },
   {
    "fieldname": "column_break_support",
@@ -213,7 +239,7 @@
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-08-21 05:00:00.000000",
+ "modified": "2026-11-03 17:30:00.000000",
  "modified_by": "Administrator",
  "module": "Nyaaya Fellowship",
  "name": "Pre Litigation Support",

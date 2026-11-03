@@ -314,6 +314,8 @@ def _recent_records(limit=8):
 		fields = ["name", f"`{date_field}` as date", f"`{TITLE_FIELD[doctype]}` as title", "fellow", "state"]
 		if doctype != "Ask Nyaaya Question":
 			fields.append("validation_status")
+		if doctype == "Pre Litigation Support":
+			fields.append("approval_status")
 		for r in frappe.get_list(
 			doctype,
 			fields=fields,
@@ -858,15 +860,42 @@ def alerts():
 	validations = _pending_validations(limit=50) if role in VALIDATOR_ROLES_UI else []
 	today = nowdate()
 	hearings = _hearing_events(today, add_days(today, 1))
+	approvals = _approval_decisions() if role == FELLOW_ROLE else []
 	return {
 		"comments": comments,
 		"validations": validations,
 		"hearings": hearings,
+		"approvals": approvals,
 		# What the tab badge shows. Hearings are not counted: a hearing tomorrow is
 		# not something you clear, and a badge that never goes to zero stops meaning
 		# anything.
-		"count": len(comments) + len(validations),
+		"count": len(comments) + len(validations) + len(approvals),
 	}
+
+
+def _approval_decisions(limit=20):
+	"""Pre-litigation requests a manager has approved or rejected that the fellow
+	has not seen yet. Row-level scoping keeps it to the fellow's own requests."""
+	rows = frappe.get_list(
+		"Pre Litigation Support",
+		filters={"approval_status": ("in", ("Approved", "Rejected")), "approval_seen": 0},
+		fields=["name", "client_name", "support_requested", "approval_status", "approval_decided_by", "approval_decided_on"],
+		order_by="approval_decided_on desc",
+		limit=limit,
+	)
+	for r in rows:
+		r["decided_by_name"] = frappe.utils.get_fullname(r.approval_decided_by) if r.approval_decided_by else ""
+	return rows
+
+
+@frappe.whitelist()
+def mark_approval_seen(name):
+	"""The fellow has read the decision on their request; it leaves their alerts."""
+	doc = frappe.get_doc("Pre Litigation Support", name)
+	if doc.fellow != frappe.session.user:
+		frappe.throw(_("Only the fellow who made the request can mark it as seen."), frappe.PermissionError)
+	# A flag, not an edit: skip the save hooks and leave `modified` alone.
+	frappe.db.set_value("Pre Litigation Support", name, "approval_seen", 1, update_modified=False)
 
 
 def _unread_comment_alerts(limit=50):

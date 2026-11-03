@@ -1,0 +1,26 @@
+// What needs the fellow's attention, shared by the tab bar (the red dot) and Home
+// (the notices), so clearing a notice clears the dot too.
+import { reactive } from 'vue'
+import { alerts, markApprovalSeen } from '../api'
+
+export const attention = reactive({ count: 0, approvals: [] })
+
+export async function loadAlerts() {
+  const a = await alerts()
+  attention.count = a.count
+  attention.approvals = a.approvals || []
+}
+
+// The fellow has read a decision on their pre-litigation request.
+export async function dismissApproval(name) {
+  const before = attention.approvals
+  attention.approvals = before.filter((a) => a.name !== name)
+  attention.count = Math.max(0, attention.count - 1)
+  try {
+    await markApprovalSeen(name)
+  } catch {
+    // Offline or refused: show it again rather than lose it.
+    attention.approvals = before
+    attention.count += 1
+  }
+}
