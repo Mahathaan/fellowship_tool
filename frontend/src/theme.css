@@ -29,6 +29,9 @@ p { margin: 0; }
 
 /* One phone-width column; the main action sits at the bottom, in thumb reach. */
 .screen {
+  /* Full width up to the column: auto margins in a flex parent would otherwise
+     shrink it to its content, so each step would be a different width. */
+  width: 100%;
   max-width: 28rem;
   min-height: 100dvh;
   margin: 0 auto;
