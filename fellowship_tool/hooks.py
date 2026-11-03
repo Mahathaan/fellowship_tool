@@ -97,6 +97,8 @@ after_migrate = [
 after_install = [
 	"fellowship_tool.nyaaya_fellowship.setup.setup_roles_and_fields",
 	"fellowship_tool.nyaaya_fellowship.setup.seed_location_masters",
+	# After the State masters: some participant profiles are limited to a state.
+	"fellowship_tool.nyaaya_fellowship.patches.seed_form_options.execute",
 ]
 
 # Uninstallation
