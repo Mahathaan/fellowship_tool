@@ -90,8 +90,10 @@ async function submit() {
   border: 1px solid var(--input);
   border-radius: 0.375rem;
 }
-.phone:focus-within { border-color: var(--primary); box-shadow: inset 0 0 0 1px var(--primary); }
-.phone.invalid { border-color: var(--danger); box-shadow: inset 0 0 0 1px var(--danger); }
+/* A thicker border, not an inset shadow: only the border leaves a gap for the label. */
+.phone:focus-within, .phone.invalid { border-width: 2px; padding: 0.25rem calc(1.125rem - 1px) calc(0.75rem - 1px); }
+.phone:focus-within { border-color: var(--primary); }
+.phone.invalid { border-color: var(--danger); }
 .phone legend { padding: 0 0.375rem; margin-left: -0.375rem; }
 .phone label { font-family: var(--font-label); font-weight: 500; font-size: 1rem; color: var(--primary); }
 .phone.invalid label { color: var(--danger); }
