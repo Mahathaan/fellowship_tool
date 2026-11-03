@@ -1,0 +1,151 @@
+<!-- What needs the fellow, newest first: decisions on requests, comments, hearings
+     today or tomorrow, and records their manager has validated. -->
+<template>
+  <main class="screen alerts">
+    <h1>{{ t('Alerts') }}</h1>
+
+    <p v-if="error" class="error" role="alert">
+      {{ error }} <button class="link" type="button" @click="load">{{ t('Try again') }}</button>
+    </p>
+    <p v-else-if="!attention.loaded" class="empty" aria-busy="true">{{ t('Loading…') }}</p>
+
+    <section v-for="g in groups" :key="g.title">
+      <h2 class="section-title">{{ t(g.title) }}</h2>
+      <ul class="list">
+        <li v-for="a in g.items" :key="a.key">
+          <component :is="a.to ? RouterLink : 'div'" :to="a.to" class="alert" @click="a.onOpen && a.onOpen()">
+            <Icon :name="a.icon" class="icon" :class="a.tone" />
+            <span class="text">
+              <span class="head"><strong>{{ a.title }}</strong><span v-if="g.fresh" class="new">{{ t('New') }}</span></span>
+              <span class="body">{{ a.body }}</span>
+              <span v-if="a.when" class="when">{{ a.when }}</span>
+            </span>
+          </component>
+        </li>
+      </ul>
+    </section>
+
+    <p v-if="attention.loaded && !error && !groups.length" class="empty">{{ t('Nothing needs your attention right now.') }}</p>
+  </main>
+</template>
+
+<script setup>
+import { ref, computed, onMounted, onBeforeUnmount } from 'vue'
+import { RouterLink } from 'vue-router'
+import Icon from '../../components/Icon.vue'
+import { attention, loadAlerts, dismissApproval } from '../../lib/alerts'
+import { KIND_LABEL, DOCTYPE_SLUG, recordLink } from '../../lib/records'
+import { t, fmt, day } from '../../i18n'
+
+const SEEN = 'alerts:seen'
+const error = ref('')
+let lastSeen = ''
+try { lastSeen = localStorage.getItem(SEEN) || '' } catch {}
+// On a first visit, only the last two days count as new.
+const firstVisit = new Date(Date.now() - 2 * 864e5).toISOString().slice(0, 19).replace('T', ' ')
+const openedAt = new Date().toISOString().slice(0, 19).replace('T', ' ')
+
+const stamp = (s) => new Date(String(s).replace(' ', 'T'))
+const todayIso = new Date().toLocaleDateString('en-CA')
+function when(s) {
+  if (!s) return ''
+  const d = stamp(s)
+  const date = d.toLocaleDateString('en-CA')
+  const yesterday = new Date(Date.now() - 864e5).toLocaleDateString('en-CA')
+  const time = String(s).length > 10 ? fmt(d, { hour: 'numeric', minute: '2-digit' }) : ''
+  if (date === todayIso) return [t('Today'), time].filter(Boolean).join(', ')
+  if (date === yesterday) return [t('Yesterday'), time].filter(Boolean).join(', ')
+  return fmt(d, { day: 'numeric', month: 'short' })
+}
+const kindOf = (doctype) => t(KIND_LABEL[DOCTYPE_SLUG[doctype]] || doctype).toLowerCase()
+const quote = (s, n = 90) => (s.length > n ? `${s.slice(0, n - 1)}…` : s)
+
+const items = computed(() => {
+  const out = []
+  for (const a of attention.approvals) {
+    const ok = a.approval_status === 'Approved'
+    out.push({
+      key: 'a' + a.name, fresh: true, at: a.approval_decided_on,
+      icon: ok ? 'check' : 'cross', tone: ok ? 'good' : 'bad',
+      title: ok ? t('Request approved') : t('Request not approved'),
+      body: [t('Pre-litigation support for {0}', a.client_name), a.decided_by_name && t('by {0}', a.decided_by_name)].filter(Boolean).join(' · ') +
+        (ok ? `. ${t('Add what you did.')}` : ''),
+      to: ok ? { path: '/add/prelitigation-action', query: { request: a.name } } : recordLink('Pre Litigation Support', a.name),
+      onOpen: () => dismissApproval(a.name),
+    })
+  }
+  for (const c of attention.comments) {
+    out.push({
+      key: 'c' + c.name, fresh: true, at: c.posted_at, icon: 'comment', tone: 'info',
+      title: t('New comment'), body: `${c.author_name}: “${quote(c.comment_text)}”`,
+      to: recordLink(c.parent_doctype, c.parent_name),
+    })
+  }
+  for (const h of attention.hearings) {
+    out.push({
+      // Sorted as of this morning, after anything that arrived today.
+      key: 'h' + h.doctype + h.name, fresh: true, at: `${todayIso} 00:00:00`, icon: 'calendar', tone: 'amber',
+      title: h.date === todayIso ? t('Hearing today') : t('Hearing tomorrow'),
+      body: [h.title, h.detail].filter(Boolean).join(' · '),
+      to: recordLink(h.doctype, h.name),
+    })
+  }
+  for (const v of attention.validated) {
+    out.push({
+      key: 'v' + v.doctype + v.name, fresh: v.validated_on > (lastSeen || firstVisit), at: v.validated_on, icon: 'check', tone: 'good',
+      title: t('Record validated'),
+      body: v.validated_by_name
+        ? t('“{0}” ({1}) was validated by {2}.', v.title, kindOf(v.doctype), v.validated_by_name)
+        : t('“{0}” ({1}) was validated.', v.title, kindOf(v.doctype)),
+      to: recordLink(v.doctype, v.name),
+    })
+  }
+  // Hearings show their day, not a time they were "posted".
+  return out.map((a) => ({ ...a, when: a.key[0] === 'h' ? '' : when(a.at) }))
+    .sort((x, y) => String(y.at).localeCompare(String(x.at)))
+})
+
+const groups = computed(() => {
+  const fresh = items.value.filter((a) => a.fresh)
+  const earlier = items.value.filter((a) => !a.fresh)
+  return [
+    fresh.length && { title: 'New', fresh: true, items: fresh },
+    earlier.length && { title: 'Earlier', fresh: false, items: earlier },
+  ].filter(Boolean)
+})
+
+async function load() {
+  error.value = ''
+  try {
+    await loadAlerts()
+  } catch (e) {
+    error.value = e.message
+  }
+}
+
+onMounted(load)
+// What was on screen has been seen; next time it moves to Earlier.
+onBeforeUnmount(() => {
+  try { localStorage.setItem(SEEN, openedAt) } catch {}
+})
+</script>
+
+<style scoped>
+.alerts { gap: 1.75rem; padding-bottom: 2rem; min-height: 0; }
+section { display: flex; flex-direction: column; gap: 0.5rem; }
+.list { list-style: none; margin: 0; padding: 0; }
+.list li + li { border-top: 1px solid var(--border); }
+.alert { display: flex; gap: 0.875rem; padding: 1rem 0; color: inherit; text-decoration: none; }
+.icon { flex: none; margin-top: 1px; }
+.icon.good { color: var(--success); }
+.icon.bad { color: var(--danger); }
+.icon.info { color: var(--primary); }
+.icon.amber { color: var(--warning); }
+.text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px; line-height: 1.45; }
+.head { display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap; }
+.head strong { font-weight: 700; }
+.new { padding: 0 0.4rem; border: 1px solid var(--primary); border-radius: 4px; color: var(--primary); font-size: 0.8125rem; font-weight: 600; line-height: 1.5; }
+.body { color: var(--muted-foreground); overflow-wrap: anywhere; }
+.when { color: var(--muted-foreground); font-size: 0.8125rem; }
+.empty { color: var(--muted-foreground); }
+</style>

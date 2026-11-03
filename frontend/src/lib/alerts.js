@@ -3,12 +3,16 @@
 import { reactive } from 'vue'
 import { alerts, markApprovalSeen } from '../api'
 
-export const attention = reactive({ count: 0, approvals: [] })
+export const attention = reactive({ count: 0, approvals: [], comments: [], hearings: [], validated: [], loaded: false })
 
 export async function loadAlerts() {
   const a = await alerts()
   attention.count = a.count
   attention.approvals = a.approvals || []
+  attention.comments = a.comments || []
+  attention.hearings = a.hearings || []
+  attention.validated = a.validated || []
+  attention.loaded = true
 }
 
 // The fellow has read a decision on their pre-litigation request.

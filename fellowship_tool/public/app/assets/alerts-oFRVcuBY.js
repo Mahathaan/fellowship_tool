@@ -1,1 +1,0 @@
-import{v as n,x as p,y as r}from"./index-pgX-_H11.js";const a=n({count:0,approvals:[]});async function l(){const o=await r();a.count=o.count,a.approvals=o.approvals||[]}async function e(o){const t=a.approvals;a.approvals=t.filter(s=>s.name!==o),a.count=Math.max(0,a.count-1);try{await p(o)}catch{a.approvals=t,a.count+=1}}export{a,e as d,l};

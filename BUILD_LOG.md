@@ -840,3 +840,10 @@ Build: `cd frontend && npm ci && npm run build`. The build output is committed s
 - Server: new `records.py` — `records(kind, search, start, limit)` and `record(slug, name)`, read-only, scoped by `get_list` / `check_permission` like the dashboard.
 - **Not built, needs the manager side first:** the design's **Flagged** status, per-field flags with the reviewer's note, and **Fix and resubmit**. The server has only Pending/Validated today; flagging belongs with the manager's "Validate a record" screen (829:1194), and editing a submitted record with it.
 - Tests: `test_records` (4) — reads only.
+
+### Calendar and Alerts tabs (3 Nov 2026, night)
+- **Calendar** (`/fellowship/calendar`, Figma 819:990): Month / Agenda switch (remembered on the phone). Month: Monday-first grid, today circled, chosen day filled, up to three dots per day — teal for sessions, counselling and follow-ups, amber for hearings, grey for video and question deadlines — and the chosen day's list below. Agenda: the next 60 days grouped by day. Rows open their record page where there is one. "Plan a session" opens the awareness form. Each range is cached on the phone for no signal. Uses the existing `pwa.calendar`.
+- **Alerts** (`/fellowship/alerts`, Figma 825:1112): New / Earlier. Decisions on pre-litigation requests (opening one marks it seen, as on Home), unread comments (open the record; opening marks them read), hearings today or tomorrow, and records validated in the last 14 days. "New" for validated records is judged against the last visit, kept on the phone. The tab's red dot is unchanged (comments + approvals + validations to do).
+- Server (`pwa.py`): planned sessions carry `time` ("11:00") from `scheduled_date`; `alerts()` adds `validated` (`_recently_validated`, fellows only, not counted in the badge).
+- **Not built:** the design's "Record flagged" alert (needs flagging, see Records) and "New question assigned" (Ask Nyaaya has no app screen yet).
+- Tests: `test_calendar_alerts` (3) — reads only.

@@ -663,12 +663,20 @@ def _planned_sessions(start, end):
 			"doctype": "LLP Session",
 			"name": r.name,
 			"date": str(r.date)[:10],
+			"time": _time_of(r.date),
 			"title": r.topic or r.name,
 			"detail": r.venue or "",
 			"fellow": r.fellow,
 		}
 		for r in _session_rows(start, end)
 	]
+
+
+def _time_of(value):
+	""""11:00" for a planned session's scheduled time; nothing for a bare date or midnight,
+	which is what the app stores when the fellow chose only a day."""
+	text = str(value or "")
+	return text[11:16] if len(text) > 10 and text[11:16] != "00:00" else ""
 
 
 def _hearing_rows(start, end, limit=200):
@@ -889,16 +897,47 @@ def alerts():
 	today = nowdate()
 	hearings = _hearing_events(today, add_days(today, 1))
 	approvals = _approval_decisions() if role == FELLOW_ROLE else []
+	validated = _recently_validated() if role == FELLOW_ROLE else []
 	return {
 		"comments": comments,
 		"validations": validations,
 		"hearings": hearings,
 		"approvals": approvals,
+		# News, not a task: shown in the list but never counted in the badge.
+		"validated": validated,
 		# What the tab badge shows. Hearings are not counted: a hearing tomorrow is
 		# not something you clear, and a badge that never goes to zero stops meaning
 		# anything.
 		"count": len(comments) + len(validations) + len(approvals),
 	}
+
+
+VALIDATED_WINDOW_DAYS = 14
+
+
+def _recently_validated(limit=20):
+	"""The fellow's records a manager signed off in the last two weeks."""
+	since = add_days(nowdate(), -VALIDATED_WINDOW_DAYS)
+	rows = []
+	for doctype in LAYER_DOCTYPES:
+		for r in frappe.get_list(
+			doctype,
+			filters=[["validation_status", "=", "Validated"], ["validated_on", ">=", since]],
+			fields=["name", f"`{TITLE_FIELD[doctype]}` as title", "validated_by", "validated_on"],
+			order_by="validated_on desc",
+			limit=limit,
+		):
+			rows.append(
+				{
+					"doctype": doctype,
+					"name": r.name,
+					"title": r.title or r.name,
+					"validated_by_name": frappe.utils.get_fullname(r.validated_by) if r.validated_by else "",
+					"validated_on": str(r.validated_on),
+				}
+			)
+	rows.sort(key=lambda r: r["validated_on"], reverse=True)
+	return rows[:limit]
 
 
 def _approval_decisions(limit=20):

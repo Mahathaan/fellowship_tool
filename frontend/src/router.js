@@ -21,8 +21,8 @@ const routes = [
     children: [
       { path: '', component: () => import('./pages/Home.vue') },
       { path: 'records', component: () => import('./pages/records/List.vue') },
-      { path: 'calendar', ...soon('Calendar') },
-      { path: 'alerts', ...soon('Alerts') },
+      { path: 'calendar', component: () => import('./pages/calendar/Calendar.vue') },
+      { path: 'alerts', component: () => import('./pages/alerts/Alerts.vue') },
       { path: 'profile', component: () => import('./pages/Profile.vue') },
     ],
   },

@@ -1,5 +1,16 @@
 // How a record is named and badged wherever it appears: home, records, detail.
 
+// Where a record of each DocType opens in the Records tab.
+export const DOCTYPE_SLUG = {
+  'LLP Session': 'session',
+  'Client Counselling': 'counselling',
+  'Pre Litigation Support': 'prelitigation',
+  'New Client Onboarding': 'onboarding',
+  'Video Documentation': 'video',
+}
+export const recordLink = (doctype, name) =>
+  DOCTYPE_SLUG[doctype] && name ? `/records/${DOCTYPE_SLUG[doctype]}/${encodeURIComponent(name)}` : null
+
 // The app's kinds of record. A draft's kind is the form it came from.
 export const KIND_LABEL = {
   awareness: 'Awareness session',
