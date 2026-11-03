@@ -7,6 +7,7 @@ import { computed } from 'vue'
 import Answers from '../../components/form/Answers.vue'
 import { MODE } from './options'
 import { labelOf } from '../awareness/options'
+import { formOptions } from '../../lib/formOptions'
 import { t, fmt, day } from '../../i18n'
 
 const props = defineProps({ d: Object, steps: Array, ctx: Object })
@@ -27,7 +28,7 @@ const rows = computed(() => {
       { label: t('Mode of interaction'), value: d.mode_of_interaction === 'Other' ? d.mode_other : t(labelOf(MODE, d.mode_of_interaction)) },
     ],
     court: [
-      { label: t('Case type'), value: d.case_type === 'Other' ? d.case_type_other : t(d.case_type) },
+      { label: t('Case type'), value: d.case_type === 'Other' ? d.case_type_other : labelOf(formOptions.case_type, d.case_type) },
       { label: t('CNR number'), value: d.cnr_number.toUpperCase() },
       { label: t('Court / jurisdiction'), value: d.court_name },
       { label: t('Parties'), value: d.parties },

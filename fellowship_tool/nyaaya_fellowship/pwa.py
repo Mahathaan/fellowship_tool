@@ -84,7 +84,7 @@ def bootstrap():
 
 @frappe.whitelist()
 def form_options():
-	"""Choice lists for the awareness form, as Nyaaya keeps them in the desk.
+	"""Choice lists for the forms (awareness, onboarding), as Nyaaya keeps them in the desk.
 
 	Only enabled options, and only those offered in the user's state, so a
 	state-specific group (Musahar: Bihar) never reaches a fellow elsewhere.
@@ -93,6 +93,7 @@ def form_options():
 	return {
 		"kind_of_engagement": _options("Engagement Kind", state),
 		"participants_profile": _options("Participant Profile", state),
+		"case_type": _options("Case Type", state),
 	}
 
 
@@ -202,6 +203,12 @@ def _within(date_field, period):
 def fetch_ecourts_case(cnr):
 	"""Pull case details for a CNR. Manual entry stays first-class: the caller
 	fills form fields with whatever comes back and leaves everything editable."""
+	return ecourts_case(cnr)
+
+
+def ecourts_case(cnr):
+	"""The lookup itself, shared by the form's button and the daily refresh in
+	hearings.py. Raises (frappe.throw) with a message a fellow can act on."""
 	token = frappe.conf.get("ecourts_api_token")
 	if not token:
 		frappe.throw(_("eCourts lookup is not configured. Enter the case details manually."))

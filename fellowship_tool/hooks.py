@@ -99,6 +99,7 @@ after_install = [
 	"fellowship_tool.nyaaya_fellowship.setup.seed_location_masters",
 	# After the State masters: some participant profiles are limited to a state.
 	"fellowship_tool.nyaaya_fellowship.patches.seed_form_options.execute",
+	"fellowship_tool.nyaaya_fellowship.patches.seed_case_types.execute",
 ]
 
 # Uninstallation
@@ -220,6 +221,11 @@ website_route_rules = [
 
 # Scheduled Tasks
 # ---------------
+
+# Next hearings from eCourts, so the calendar does not wait for a fellow to retype them.
+scheduler_events = {
+	"daily": ["fellowship_tool.nyaaya_fellowship.hearings.refresh_hearings"],
+}
 
 # scheduler_events = {
 # 	"all": [

@@ -3,7 +3,7 @@
 
   <Field :label="t('Case type')" id="case-type">
     <SelectBox id="case-type" v-model="d.case_type" :placeholder="t('Choose one')"
-      :options="CASE_TYPES.map((o) => ({ value: o.value, label: t(o.label) }))" />
+      :options="formOptions.case_type" />
   </Field>
   <div v-if="d.case_type === 'Other'" class="reveal">
     <Field :label="t('What kind of case?')" id="case-type-other" required :error="t(errors.case_type_other || '')">
@@ -46,7 +46,8 @@ import { ref, computed } from 'vue'
 import Field from '../../components/form/Field.vue'
 import SelectBox from '../../components/form/SelectBox.vue'
 import Icon from '../../components/Icon.vue'
-import { CASE_TYPES, joinParties } from './options'
+import { joinParties } from './options'
+import { formOptions } from '../../lib/formOptions'
 import { call, isOffline } from '../../api'
 import { t } from '../../i18n'
 

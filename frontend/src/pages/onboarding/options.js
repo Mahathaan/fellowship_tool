@@ -11,21 +11,6 @@ export const MODE = [
   { value: 'Other', label: 'Other' },
 ]
 
-// ASSUMPTION: the DocType keeps case type as free text and Nyaaya has not given a
-// list. These are the kinds of case the programme takes up; "Other" stays free text.
-export const CASE_TYPES = [
-  'Maintenance (Section 125 CrPC)',
-  'Domestic violence (PWDVA)',
-  'Divorce or separation',
-  'Child custody',
-  'Dowry harassment',
-  'Property or land dispute',
-  'Unpaid wages',
-  'Bail',
-  'Consumer complaint',
-  'Other',
-].map((v) => ({ value: v, label: v }))
-
 export function blankDraft() {
   return {
     client: '',
@@ -88,7 +73,8 @@ export function toDoc(d, user) {
     block_location: d.block_location,
     mode_of_interaction: d.mode_of_interaction,
     mode_other: d.mode_of_interaction === 'Other' ? d.mode_other : '',
-    case_type: d.case_type === 'Other' ? d.case_type_other : d.case_type,
+    case_type: d.case_type || null,
+    case_type_other: d.case_type === 'Other' ? d.case_type_other : '',
     cnr_number: d.cnr_number.trim().toUpperCase(),
     court_name: d.court_name,
     case_number: d.case_number,

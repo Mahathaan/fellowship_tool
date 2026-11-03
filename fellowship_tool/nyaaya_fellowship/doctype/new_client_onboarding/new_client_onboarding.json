@@ -43,6 +43,7 @@
   "partner_name",
   "court_section",
   "case_type",
+  "case_type_other",
   "forum_type",
   "cnr_number",
   "court_name",
@@ -447,8 +448,15 @@
   {
    "description": "Criminal, matrimonial, consumer, service — as the forum classifies it.",
    "fieldname": "case_type",
+   "fieldtype": "Link",
+   "label": "Case Type",
+   "options": "Case Type"
+  },
+  {
+   "fieldname": "case_type_other",
    "fieldtype": "Data",
-   "label": "Case Type"
+   "label": "Case Type, if other",
+   "depends_on": "eval:doc.case_type == \"Other\""
   },
   {
    "description": "Which system the case sits in. eCourts covers the courts; consumer commissions have to be entered by hand.",
@@ -461,7 +469,7 @@
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-11-03 18:00:00.000000",
+ "modified": "2026-11-03 18:10:00.000000",
  "modified_by": "Administrator",
  "module": "Nyaaya Fellowship",
  "name": "New Client Onboarding",

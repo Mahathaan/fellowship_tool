@@ -4,6 +4,7 @@
 </template>
 
 <script setup>
+import { onMounted } from 'vue'
 import Wizard from '../../components/form/Wizard.vue'
 import StepAllotment from './StepAllotment.vue'
 import StepCourt from './StepCourt.vue'
@@ -11,6 +12,7 @@ import StepDocs from './StepDocs.vue'
 import Review from './Review.vue'
 import { blankDraft, check, toDoc } from './options'
 import { partnerList, cachedList } from '../../lib/lists'
+import { loadFormOptions } from '../../lib/formOptions'
 import { session } from '../../session'
 import { t } from '../../i18n'
 
@@ -20,6 +22,9 @@ const ctx = {
   districts: cachedList(`districts:${state}`, 'District', ['name', 'district_name'], state ? { state } : null),
   fellowName: session.user.full_name,
 }
+
+// Case types are kept by Nyaaya in the desk (Case Type); the last list seen works offline.
+onMounted(loadFormOptions)
 
 const stepsFor = () => [
   { step: 'allotment', title: t('Case allotment'), component: StepAllotment },
