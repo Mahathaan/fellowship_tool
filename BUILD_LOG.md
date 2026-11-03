@@ -795,3 +795,26 @@ Build: `cd frontend && npm ci && npm run build`. The build output is committed s
 - The Musahar option shows only for fellows whose state is Bihar.
 - Needs on the user: `assigned_state` set, or the form shows no partners and the server refuses
   the record (state is mandatory and comes from the fellow).
+
+## Vue: counselling, pre-litigation with approval, new client onboarding (3 Nov 2026)
+
+- Shared form frame (`Wizard.vue`) for every multi-step record; client counselling and new
+  client screens on it. Option lists Nyaaya edits in the desk: Engagement Kind, Participant
+  Profile, Case Type (each with Enabled, Display order, States).
+- Pre-litigation is two moments on one record: the fellow sends the request; a State Manager
+  or Coordinator approves or rejects it (desk buttons, refused server-side for anyone else,
+  stamped with who and when); then the fellow adds the action taken, and validation follows.
+  A fellow cannot add the action before approval; a request without its action, or rejected,
+  cannot be validated. The fellow's Home shows the decision as a notice, the approval on each
+  request, and a "Waiting for you" list. The outbox can now update an existing record.
+- New client onboarding: case allotment, court details with the eCourts lookup (all fields
+  editable), documents (case papers, consent form, vakalatnama). New field `block_location`.
+- `hearings.refresh_hearings` runs daily: re-asks eCourts for open cases with a CNR and writes
+  back a moved hearing, stage or court, then updates the calendar. Needs `ecourts_api_token`.
+- Install prompt (manifest, icons, service worker for the offline shell); Firefox and iPhone
+  get how-to text instead of the native prompt.
+- Checked: each flow in a headless browser at 390px against mocked answers; the eCourts lookup
+  against the live API on the dev bench. Server tests written (`test_prelitigation_approval`,
+  `test_hearings`) but not yet run here. Needs `bench migrate`.
+- Open with Nyaaya: the case type list; whether "Moved to litigation" should move the client
+  to the court layer.
