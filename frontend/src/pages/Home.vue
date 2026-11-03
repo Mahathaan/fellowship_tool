@@ -72,7 +72,7 @@
         <li v-for="r in data.recent.slice(0, Math.max(0, 4 - drafts.length))" :key="r.doctype + r.name" class="record">
           <span class="text">
             <strong>{{ r.title || r.name }}</strong>
-            <span class="muted small">{{ t(DOCTYPES[r.doctype] || r.doctype) }} · {{ fmt(day(r.date), { day: 'numeric', month: 'short' }) }}</span>
+            <span class="muted small">{{ t(DOCTYPES[r.doctype] || r.doctype) }}{{ r.date ? ` · ${fmt(day(r.date), { day: 'numeric', month: 'short' })}` : '' }}</span>
           </span>
           <span v-if="STATUS[r.validation_status]" class="status" :class="STATUS[r.validation_status].tone">
             {{ t(STATUS[r.validation_status].label) }}

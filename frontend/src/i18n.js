@@ -23,4 +23,5 @@ export function day(iso) {
   return new Date(y, m - 1, d)
 }
 
-export const fmt = (date, opts) => new Intl.DateTimeFormat(locale, opts).format(date)
+// A record without a date (or with a bad one) shows nothing instead of breaking the screen.
+export const fmt = (date, opts) => (date instanceof Date && !isNaN(date) ? new Intl.DateTimeFormat(locale, opts).format(date) : '')
