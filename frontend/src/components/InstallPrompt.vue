@@ -34,8 +34,10 @@ import { t } from '../i18n'
   border-radius: 0.75rem;
   box-shadow: 0 6px 24px rgb(33 46 49 / 0.18);
 }
-.install img { border-radius: 0.5rem; flex: none; }
-.text { flex: 1; display: flex; flex-direction: column; font-size: 0.875rem; line-height: 1.3; min-width: 0; }
+.install img { border-radius: 0.5rem; flex: none; width: 2.5rem; height: 2.5rem; }
+.text { flex: 1 1 8rem; display: flex; flex-direction: column; font-size: 0.875rem; line-height: 1.3; min-width: 0; }
 .text span { color: var(--muted-foreground); }
-.install button { flex: none; }
+.install button { flex: none; width: auto; margin: 0; }
+.install button.primary { min-height: 2.75rem; padding: 0 1.25rem; font-size: 1rem; }
+.install button.link { min-height: 2.75rem; padding: 0 0.5rem; font-size: 0.875rem; }
 </style>
