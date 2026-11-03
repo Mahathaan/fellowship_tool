@@ -154,6 +154,9 @@ def dashboard():
 	)
 	if role in VALIDATOR_ROLES_UI:
 		out["pending_validations"] = _pending_validations()
+		out["stats"]["validations_waiting"] = _count_pending()
+		out["hearings_week"] = _hearings_week()
+		out["team"] = _team(role)
 	if role in (CENTRAL_ROLE, MANAGER_ROLE, IT_ROLE):
 		out["by_state"] = _sessions_by_state()
 	return out
@@ -426,6 +429,80 @@ def _pending_validations(limit=20):
 			rows.append(r)
 	rows.sort(key=lambda r: str(r.get("date") or ""))
 	return rows[:limit]
+
+
+def _count_pending():
+	"""How many records wait for a check — the true number, not the queue's page."""
+	total = 0
+	for doctype in LAYER_DOCTYPES:
+		filters = [["validation_status", "=", "Pending"]]
+		if doctype == "Pre Litigation Support":
+			filters.append(["action_taken", "is", "set"])
+		total += _count(doctype, filters)
+	return total
+
+
+def _hearings_week():
+	"""Hearings in the next seven days, with whose case each one is."""
+	today = nowdate()
+	rows = _hearing_rows(today, add_days(today, 7), limit=50)
+	for r in rows:
+		r["fellow_name"] = frappe.utils.get_fullname(r["fellow"]) if r.get("fellow") else ""
+	return rows
+
+
+# A fellow with nothing new for this long is someone the manager should call.
+INACTIVE_DAYS = 10
+
+
+def _team(role):
+	"""The fellows this manager looks after, and which of them have gone quiet."""
+	fellows = _team_fellows(role)
+	if not fellows:
+		return {"fellows": 0, "inactive": []}
+	names = tuple(f.name for f in fellows)
+	last = {}
+	for doctype in LAYER_DOCTYPES:
+		for fellow, latest in frappe.db.sql(
+			f"select `fellow`, max(`creation`) from `tab{doctype}` where `fellow` in %(names)s group by `fellow`",
+			{"names": names},
+		):
+			if latest and (fellow not in last or latest > last[fellow]):
+				last[fellow] = latest
+	now = frappe.utils.now_datetime()
+	inactive = []
+	for f in fellows:
+		latest = last.get(f.name)
+		days = (now - latest).days if latest else None
+		if days is None or days >= INACTIVE_DAYS:
+			inactive.append(
+				{
+					"user": f.name,
+					"full_name": f.full_name or f.name,
+					"mobile_no": f.mobile_no or "",
+					"days": days,
+				}
+			)
+	# Never filed anything first, then the longest quiet.
+	inactive.sort(key=lambda r: -1 if r["days"] is None else r["days"], reverse=True)
+	inactive.sort(key=lambda r: r["days"] is not None)
+	return {"fellows": len(fellows), "inactive": inactive[:20]}
+
+
+def _team_fellows(role):
+	user = frappe.session.user
+	filters = {"enabled": 1}
+	if role == MANAGER_ROLE:
+		filters["assigned_state"] = frappe.db.get_value("User", user, "assigned_state") or "-"
+	elif role == COORDINATOR_ROLE:
+		filters["assigned_coordinator"] = user
+	elif role != IT_ROLE:
+		return []
+	fellow_users = set(
+		frappe.get_all("Has Role", filters={"role": FELLOW_ROLE, "parenttype": "User"}, pluck="parent")
+	)
+	users = frappe.get_all("User", filters=filters, fields=["name", "full_name", "mobile_no"])
+	return [u for u in users if u.name in fellow_users]
 
 
 def _sessions_by_state(period=None):

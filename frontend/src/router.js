@@ -19,7 +19,7 @@ const routes = [
     component: () => import('./layouts/Tabs.vue'),
     meta: { auth: true },
     children: [
-      { path: '', component: () => import('./pages/Home.vue') },
+      { path: '', component: () => import('./pages/HomeSwitch.vue') },
       { path: 'records', component: () => import('./pages/records/List.vue') },
       { path: 'calendar', component: () => import('./pages/calendar/Calendar.vue') },
       { path: 'alerts', component: () => import('./pages/alerts/Alerts.vue') },

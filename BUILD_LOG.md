@@ -859,3 +859,10 @@ Build: `cd frontend && npm ci && npm run build`. The build output is committed s
 - **App, fellow**: a Flagged record's page says how many fields need fixing and shows each flagged field as an input in red with the note under it, then "Fix and resubmit" (file fields take a new upload). "Flagged" badge everywhere, a Flagged filter on My records, and "Record flagged" in Alerts.
 - The full manager home (Figma 829:1100: stats, hearings this week, inactive fellows) is not built; only its validation queue is.
 - Tests: `test_flagging` (6) — in-memory and refusals only, nothing saved. `test_calendar_alerts` updated for `flagged`.
+
+### Manager's home (3 Nov 2026, night)
+- State Managers, Coordinators and Central Team IT now land on their own home (Figma 829:1100); fellows keep theirs. `HomeSwitch.vue` picks by role.
+- Four counts (waiting for you to validate — opens the queue — sessions and counselling this month, cases in court), the first three records waiting for a check with "See all", hearings in the next seven days with the fellow's first name, and **Needs attention**: fellows with no new record for 10 days or more (never filed first, then the longest quiet), each with a call link when their mobile number is on file.
+- Server (`pwa.dashboard`, validators only): `stats.validations_waiting` (the true count, not the queue's page of 20), `hearings_week`, `team` = { fellows, inactive }. A State Manager's fellows are enabled users with the Samvidhaan Fellow role in their assigned state; a Coordinator's are those with them as `assigned_coordinator`; IT sees all.
+- Labels say "this month" where the design leaves the period unsaid.
+- Tests: `test_manager_home` (3) — reads only.
