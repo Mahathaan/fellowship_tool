@@ -832,3 +832,11 @@ Build: `cd frontend && npm ci && npm run build`. The build output is committed s
 - Saved as Video Documentation with status **Raw Uploaded** (the link is there at insert, so the evidence guard passes); `deadline` = "My target date", `caption_suggestions`.
 - **Video Topic**: new managed list (same shape as Case Type), 13 starting topics in `patches/seed_video_topics.py` for Nyaaya to edit; served by `form_options().video_topic`. `Video Documentation.topic` stays Small Text, so the existing video record cannot break a migrate.
 - Tests: `test_video_upload` (3) — reads and in-memory validation only, nothing saved.
+
+### Records tab and record page (3 Nov 2026, night)
+- **My records** (`/fellowship/records`, Figma 818:822): search ("client, venue or topic", debounced), kind chips (All, Awareness, Counselling, Pre-litigation, Onboarding, Activities, **Videos** — added; the design's Videos screen is not built), status chips (Any status, Drafts, Waiting to sync). Drafts and unsent records come from the phone; server records are grouped Coming up / This week / Earlier this month / by month, 30 at a time with "Show more". The first page is cached on the phone and shown with a note when there is no signal.
+- **Record page** (`/fellowship/records/<kind>/<name>`, Figma 818:932): header with status and "Checked by … · date", the record's fields in labelled cards (sections and labels from the DocType, bookkeeping fields hidden, managed lists shown by their label), every attached file and Drive link, and the comment thread with one level of replies and a reply box (uses the existing `get_comments`/`add_comment`). An approved pre-litigation request without an action shows "Add action taken".
+- Home's recent records now open their record page.
+- Server: new `records.py` — `records(kind, search, start, limit)` and `record(slug, name)`, read-only, scoped by `get_list` / `check_permission` like the dashboard.
+- **Not built, needs the manager side first:** the design's **Flagged** status, per-field flags with the reviewer's note, and **Fix and resubmit**. The server has only Pending/Validated today; flagging belongs with the manager's "Validate a record" screen (829:1194), and editing a submitted record with it.
+- Tests: `test_records` (4) — reads only.

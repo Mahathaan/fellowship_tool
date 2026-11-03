@@ -1,0 +1,192 @@
+<!-- Every record the fellow has made: drafts and unsent ones from the phone first,
+     then what the server holds, searchable and filtered by kind. -->
+<template>
+  <main class="screen records">
+    <header>
+      <h1>{{ t('My records') }}</h1>
+      <p v-if="total !== null" class="intro">{{ t(total === 1 ? '1 record' : '{0} records', total) }}</p>
+    </header>
+
+    <div class="search">
+      <Icon name="search" />
+      <input v-model="search" type="search" class="box" :placeholder="t('Search by client, venue or topic')"
+        :aria-label="t('Search records')" enterkeyhint="search" />
+    </div>
+
+    <div class="chips" role="group" :aria-label="t('Kind of record')">
+      <button v-for="k in KINDS" :key="k.value" type="button" class="chip" :aria-pressed="kind === k.value"
+        @click="kind = k.value">{{ t(k.label) }}</button>
+    </div>
+    <div class="chips" role="group" :aria-label="t('Status')">
+      <button v-for="s in SHOW" :key="s.value" type="button" class="chip" :aria-pressed="show === s.value"
+        @click="show = s.value">{{ t(s.label) }}</button>
+    </div>
+
+    <section v-if="show !== 'waiting' && myDrafts.length">
+      <h2 class="section-title">{{ t('Drafts · {0}', myDrafts.length) }}</h2>
+      <ul class="rows">
+        <li v-for="r in myDrafts" :key="r.id">
+          <RecordRow :to="{ path: `/add/${r.kind}`, query: { draft: r.id } }" :title="r.title || t('Untitled')"
+            :sub="sub(r)" :status="{ label: 'Draft', tone: 'draft' }" />
+        </li>
+      </ul>
+    </section>
+
+    <section v-if="show !== 'drafts' && myWaiting.length">
+      <h2 class="section-title">{{ t('Waiting to sync · {0}', myWaiting.length) }}</h2>
+      <ul class="rows">
+        <li v-for="r in myWaiting" :key="r.id">
+          <RecordRow :title="r.title || t('Untitled')" :sub="sub(r)" :note="r.error"
+            :status="{ label: r.error ? 'Not sent' : 'Waiting to sync', tone: r.error ? 'bad' : 'neutral' }" />
+        </li>
+      </ul>
+    </section>
+
+    <template v-if="show === 'all'">
+      <p v-if="error" class="error" role="alert">
+        {{ error }}
+        <button class="link" type="button" @click="load()">{{ t('Try again') }}</button>
+      </p>
+      <p v-if="stale" class="note">{{ t('No signal. Showing the records loaded last time.') }}</p>
+
+      <section v-for="g in groups" :key="g.title">
+        <h2 class="section-title">{{ t(g.title) }}</h2>
+        <ul class="rows">
+          <li v-for="r in g.rows" :key="r.doctype + r.name">
+            <RecordRow :to="`/records/${r.slug}/${encodeURIComponent(r.name)}`" :title="r.title" :sub="sub(r)" :status="badge(r)" />
+          </li>
+        </ul>
+      </section>
+
+      <p v-if="loading" class="empty" aria-busy="true">{{ t('Loading…') }}</p>
+      <p v-else-if="!error && !rows.length && !myDrafts.length && !myWaiting.length" class="empty">
+        {{ search ? t('Nothing matches “{0}”.', search) : t('No records yet. Use Add new record on the home screen.') }}
+      </p>
+      <button v-if="rows.length < total && !loading" type="button" class="primary outline more" @click="load(true)">
+        {{ t('Show more') }}
+      </button>
+    </template>
+  </main>
+</template>
+
+<script setup>
+import { ref, computed, watch, onMounted } from 'vue'
+import Icon from '../../components/Icon.vue'
+import RecordRow from '../../components/RecordRow.vue'
+import { listRecords, isOffline } from '../../api'
+import * as store from '../../lib/store'
+import { KIND_LABEL, badge, draftSummary, outboxSummary, groupByWhen } from '../../lib/records'
+import { t, fmt, day } from '../../i18n'
+
+const KINDS = [
+  { value: '', label: 'All' },
+  { value: 'awareness', label: 'Awareness' },
+  { value: 'counselling', label: 'Counselling' },
+  { value: 'prelitigation', label: 'Pre-litigation' },
+  { value: 'onboarding', label: 'Onboarding' },
+  { value: 'activity', label: 'Activities' },
+  { value: 'video', label: 'Videos' },
+]
+const SHOW = [
+  { value: 'all', label: 'Any status' },
+  { value: 'drafts', label: 'Drafts' },
+  { value: 'waiting', label: 'Waiting to sync' },
+]
+const PAGE = 30
+const CACHE = 'records:last'
+
+const search = ref('')
+const kind = ref('')
+const show = ref('all')
+const rows = ref([])
+const total = ref(null)
+const loading = ref(false)
+const error = ref('')
+const stale = ref(false)
+const drafts = ref([])
+const waiting = ref([])
+
+// A draft of a pre-litigation action belongs with pre-litigation.
+const sameKind = (k) => !kind.value || k === kind.value || (kind.value === 'prelitigation' && k === 'prelitigation-action')
+const matches = (r) => !search.value.trim() || (r.title || '').toLowerCase().includes(search.value.trim().toLowerCase())
+const myDrafts = computed(() => drafts.value.filter((r) => sameKind(r.kind) && matches(r)))
+const myWaiting = computed(() => waiting.value.filter((r) => sameKind(r.kind) && matches(r)))
+const groups = computed(() => groupByWhen(rows.value, fmt, day))
+
+const sub = (r) =>
+  [t(KIND_LABEL[r.kind] || r.kind), r.date && fmt(day(r.date), { day: 'numeric', month: 'short' })].filter(Boolean).join(' · ')
+
+let ticket = 0
+async function load(more = false) {
+  const mine = ++ticket
+  loading.value = true
+  error.value = ''
+  const args = { kind: kind.value || null, search: search.value.trim() || null, start: more ? rows.value.length : 0, limit: PAGE }
+  const plain = !args.kind && !args.search && !args.start
+  try {
+    const res = await listRecords(args)
+    if (mine !== ticket) return
+    rows.value = more ? [...rows.value, ...res.records] : res.records
+    total.value = res.total
+    stale.value = false
+    if (plain) store.set(CACHE, res).catch(() => {})
+  } catch (e) {
+    if (mine !== ticket) return
+    const cached = plain && isOffline(e) ? await store.get(CACHE).catch(() => null) : null
+    if (cached) {
+      rows.value = cached.records
+      total.value = cached.total
+      stale.value = true
+    } else {
+      error.value = e.message
+      if (!more) rows.value = []
+    }
+  } finally {
+    if (mine === ticket) loading.value = false
+  }
+}
+
+async function loadLocal() {
+  const read = async (prefix) => (await Promise.all((await store.keys(prefix)).map((k) => store.get(k)))).filter(Boolean)
+  drafts.value = (await read('draft:')).sort((a, b) => b.updated - a.updated).map(draftSummary)
+  waiting.value = (await read('outbox:')).filter((e) => e.doctype !== 'Client').map(outboxSummary)
+}
+
+let timer
+watch(search, () => {
+  clearTimeout(timer)
+  timer = setTimeout(() => load(), 350)
+})
+watch(kind, () => load())
+
+onMounted(() => {
+  load()
+  loadLocal().catch(() => {})
+})
+</script>
+
+<style scoped>
+.records { gap: 1.5rem; padding-bottom: 2rem; min-height: 0; }
+.search { position: relative; display: flex; }
+.search .box { padding-left: 3.25rem; font-size: 1rem; }
+.search svg { position: absolute; left: 1.125rem; top: 50%; translate: 0 -50%; color: var(--muted-foreground); pointer-events: none; }
+.chips { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: -0.5rem; }
+.chip {
+  width: auto;
+  min-height: 2.75rem;
+  padding: 0.5rem 0.875rem;
+  border: 1px solid var(--primary);
+  border-radius: 999px;
+  background: var(--background);
+  color: var(--primary);
+  font-family: var(--font-label);
+  font-weight: 600;
+  font-size: 0.9375rem;
+}
+.chip[aria-pressed='true'] { background: var(--primary); color: var(--primary-foreground); }
+section { display: flex; flex-direction: column; gap: 0.25rem; }
+.rows { list-style: none; margin: 0; padding: 0; }
+.rows li + li { border-top: 1px solid var(--border); }
+.empty { color: var(--muted-foreground); padding: 0.5rem 0; }
+.more { min-height: 3.25rem; }
+</style>

@@ -90,3 +90,9 @@ export function uploadFile(blob, filename, doctype, docname, fieldname, onProgre
   })
 }
 
+const RECORDS = 'fellowship_tool.nyaaya_fellowship.records'
+export const listRecords = (args) => call(`${RECORDS}.records`, args)
+export const getRecord = (slug, name) => call(`${RECORDS}.record`, { slug, name })
+export const getComments = (parent_doctype, parent_name) => call(`${PWA}.get_comments`, { parent_doctype, parent_name })
+export const addComment = (parent_doctype, parent_name, comment_text, parent_comment) =>
+  call(`${PWA}.add_comment`, { parent_doctype, parent_name, comment_text, parent_comment })

@@ -97,12 +97,14 @@
             <span class="status draft">{{ t('Draft') }}</span>
           </RouterLink>
         </li>
-        <li v-for="r in data.recent.slice(0, Math.max(0, 4 - drafts.length))" :key="r.doctype + r.name" class="record">
-          <span class="text">
-            <strong>{{ r.title || r.name }}</strong>
-            <span class="muted small">{{ t(kindOf(r)) }}{{ r.date ? ` · ${fmt(day(r.date), { day: 'numeric', month: 'short' })}` : '' }}</span>
-          </span>
-          <span v-if="badge(r)" class="status" :class="badge(r).tone">{{ t(badge(r).label) }}</span>
+        <li v-for="r in data.recent.slice(0, Math.max(0, 4 - drafts.length))" :key="r.doctype + r.name">
+          <component :is="SLUG[r.doctype] ? 'RouterLink' : 'div'" :to="SLUG[r.doctype] && `/records/${SLUG[r.doctype]}/${encodeURIComponent(r.name)}`" class="record">
+            <span class="text">
+              <strong>{{ r.title || r.name }}</strong>
+              <span class="muted small">{{ t(kindOf(r)) }}{{ r.date ? ` · ${fmt(day(r.date), { day: 'numeric', month: 'short' })}` : '' }}</span>
+            </span>
+            <span v-if="badge(r)" class="status" :class="badge(r).tone">{{ t(badge(r).label) }}</span>
+          </component>
         </li>
       </ul>
       <p v-else class="empty">{{ t('No records yet. Use Add new record to make your first one.') }}</p>
@@ -120,6 +122,14 @@ import { outbox, flush as sendWaiting } from '../lib/outbox'
 import { session } from '../session'
 import { t, fmt, day } from '../i18n'
 
+// Where a recent record opens in the Records tab.
+const SLUG = {
+  'LLP Session': 'session',
+  'Client Counselling': 'counselling',
+  'Pre Litigation Support': 'prelitigation',
+  'New Client Onboarding': 'onboarding',
+  'Video Documentation': 'video',
+}
 const KINDS = { session: 'Awareness session', hearing: 'Hearing', follow_up: 'Follow-up' }
 const DOCTYPES = {
   'LLP Session': 'Awareness session',
