@@ -35,6 +35,25 @@
       <button class="link" type="button" @click="load">{{ t('Try again') }}</button>
     </p>
 
+    <section v-if="queue">
+      <div class="section-head">
+        <h2 class="section-title">{{ t('Waiting for validation') }}</h2>
+        <RouterLink v-if="queue.length" to="/validate" class="more">{{ t('See all {0}', queue.length) }}</RouterLink>
+      </div>
+      <ul v-if="queue.length" class="rows">
+        <li v-for="r in queue.slice(0, 3)" :key="r.doctype + r.name">
+          <RouterLink :to="`/validate/${SLUG[r.doctype]}/${encodeURIComponent(r.name)}`" class="record">
+            <span class="text">
+              <strong>{{ r.title || r.name }}</strong>
+              <span class="muted small">{{ waitingLine(r, t, KIND_LABEL) }}</span>
+            </span>
+            <span class="status info">{{ t('Review') }}</span>
+          </RouterLink>
+        </li>
+      </ul>
+      <p v-else class="empty">{{ t('Nothing is waiting for you.') }}</p>
+    </section>
+
     <section v-if="toAct.length">
       <h2 class="section-title">{{ t('Waiting for you') }}</h2>
       <ul class="rows">
@@ -120,6 +139,7 @@ import { attention, dismissApproval } from '../lib/alerts'
 import * as store from '../lib/store'
 import { outbox, flush as sendWaiting } from '../lib/outbox'
 import { session } from '../session'
+import { waitingLine, KIND_LABEL } from '../lib/records'
 import { t, fmt, day } from '../i18n'
 
 // Where a recent record opens in the Records tab.
@@ -147,6 +167,7 @@ const kindOf = (r) =>
 // "Pending" is how the server spells "waiting for the state manager".
 const STATUS = {
   Pending: { label: 'Submitted', tone: 'neutral' },
+  Flagged: { label: 'Flagged', tone: 'bad' },
   Validated: { label: 'Validated', tone: 'good' },
 }
 
@@ -158,6 +179,7 @@ const APPROVAL = {
   Rejected: { label: 'Not approved', tone: 'bad' },
 }
 function badge(r) {
+  if (r.validation_status === 'Flagged') return STATUS.Flagged
   if (r.doctype === 'Pre Litigation Support' && r.validation_status !== 'Validated' && APPROVAL[r.approval_status]) {
     return APPROVAL[r.approval_status]
   }
@@ -181,6 +203,8 @@ const data = ref(null)
 const error = ref('')
 
 const upcoming = computed(() => data.value?.upcoming || [])
+// Only State Managers and Coordinators get a queue from the server.
+const queue = computed(() => data.value?.pending_validations || null)
 // Approved pre-litigation requests whose action the fellow has not added yet,
 // less any already filled in on this phone and waiting to send.
 const toAct = computed(() => (data.value?.prelitigation_to_act || []).filter((r) => !startedAction.value.includes(r.name)))
@@ -310,6 +334,7 @@ section { display: flex; flex-direction: column; gap: 0.25rem; }
 .status.good { color: var(--success); }
 .status.bad { color: var(--danger); }
 .status.draft { color: var(--warning); }
+.status.info { color: var(--primary); }
 
 .rows a.record { color: inherit; text-decoration: none; }
 .waiting { color: var(--foreground); }

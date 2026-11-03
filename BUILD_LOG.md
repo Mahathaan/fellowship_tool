@@ -847,3 +847,15 @@ Build: `cd frontend && npm ci && npm run build`. The build output is committed s
 - Server (`pwa.py`): planned sessions carry `time` ("11:00") from `scheduled_date`; `alerts()` adds `validated` (`_recently_validated`, fellows only, not counted in the badge).
 - **Not built:** the design's "Record flagged" alert (needs flagging, see Records) and "New question assigned" (Ask Nyaaya has no app screen yet).
 - Tests: `test_calendar_alerts` (3) — reads only.
+
+### Flagging: check a record, send it back, fix and resubmit (3 Nov 2026, night)
+- **New status `Flagged`** on the four checked records (LLP Session, Client Counselling, New Client Onboarding, Pre Litigation Support) and Case Status Update. Options are now Pending / Flagged / Validated.
+- **New DocType `Record Flag`** (`FLG-#####`): one row per field sent back — record, fieldname, label, the manager's note, flagged by/on, resolved/on. Scoped like Record Comment (whoever can see the record; `_parent_scoped` now serves both), never deleted.
+- **`validation.py`**: `decide(slug, name, decision, flags, feedback)` — State Manager/Coordinator (or IT/System Manager) only; Validated closes any open flags; Flagged needs at least one field, writes the flags, and posts the feedback as a Record Comment so it sits in the thread. Saves with `ignore_mandatory` so imported records missing old fields can still be checked. `resubmit(slug, name, values)` — the record's own fellow, only while Flagged, only the flagged fields; back to Pending, flags closed.
+- **`stamp_validation`**: the one change a fellow may make is their own record Flagged → Pending (`_is_resubmit`); everything else is still validators only.
+- `records.record` returns open flags with what's needed to edit each (type, Select options, Link target, current value), `can_fix`, `can_validate`, `fellow_name`, `submitted_on`; rows carry `fieldname`. `records.records(status="flagged")`.
+- `pwa.alerts` adds `flagged` (fellows; counted in the badge). `_pending_validations` rows add title, fellow name, creation and `waiting_since`.
+- **App, manager**: Home shows "Waiting for validation" (first three, "See all") when the server sends a queue; `/validate` is the queue; `/validate/<kind>/<name>` (Figma 829:1194) — tick fields (each with an optional note), feedback, Validate or "Send back · N flagged". A record page shows "Check this record" to a validator.
+- **App, fellow**: a Flagged record's page says how many fields need fixing and shows each flagged field as an input in red with the note under it, then "Fix and resubmit" (file fields take a new upload). "Flagged" badge everywhere, a Flagged filter on My records, and "Record flagged" in Alerts.
+- The full manager home (Figma 829:1100: stats, hearings this week, inactive fellows) is not built; only its validation queue is.
+- Tests: `test_flagging` (6) — in-memory and refusals only, nothing saved. `test_calendar_alerts` updated for `flagged`.

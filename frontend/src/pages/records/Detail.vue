@@ -19,6 +19,23 @@
         </p>
       </header>
 
+      <div v-if="rec.can_fix" class="callout fixing" role="status">
+        <strong>{{ t(rec.flags.length === 1 ? '1 field needs fixing' : '{0} fields need fixing', rec.flags.length) }}</strong>
+        <p>{{ t('Fix the fields marked in red, then resubmit.') }}</p>
+      </div>
+      <div v-else-if="rec.flags.length" class="callout">
+        {{ t('Sent back to {0} to fix {1}.', rec.fellow_name || t('the fellow'), rec.flags.map((f) => f.label).join(', ')) }}
+      </div>
+
+      <section v-if="rec.can_fix" class="fixes">
+        <FixField v-for="f in rec.flags" :id="'fix-' + f.fieldname" :key="f.fieldname" v-model="fixes[f.fieldname]"
+          :flag="f" @update:file="files[f.fieldname] = $event" />
+      </section>
+
+      <RouterLink v-if="rec.can_validate" :to="`/validate/${rec.slug}/${encodeURIComponent(rec.name)}`" class="button primary">
+        {{ t('Check this record') }}
+      </RouterLink>
+
       <div v-if="rec.needs_action" class="callout act">
         <p>{{ t('Your state manager approved this request. Add what you did about it.') }}</p>
         <RouterLink :to="{ path: '/add/prelitigation-action', query: { request: rec.name } }" class="button primary">
@@ -26,11 +43,11 @@
         </RouterLink>
       </div>
 
-      <section v-for="s in rec.sections" :key="s.title">
+      <section v-for="s in sections" :key="s.title">
         <h2 v-if="s.title" class="section-title">{{ s.title }}</h2>
         <dl class="card">
-          <div v-for="row in s.rows" :key="row.label">
-            <dt>{{ row.label }}</dt>
+          <div v-for="row in s.rows" :key="row.label" :class="{ flagged: flaggedNames.has(row.fieldname) }">
+            <dt>{{ row.label }}<span v-if="flaggedNames.has(row.fieldname)"> · {{ t('Flagged') }}</span></dt>
             <dd>{{ show(row) }}</dd>
           </div>
         </dl>
@@ -71,6 +88,12 @@
       </section>
     </template>
   </main>
+  <footer v-if="rec?.can_fix" class="actions">
+    <p v-if="fixError" class="error" role="alert">{{ fixError }}</p>
+    <button type="button" class="primary" :disabled="fixing" @click="sendFixes">
+      {{ fixing ? t('Sending…') : t('Fix and resubmit') }}
+    </button>
+  </footer>
 </template>
 
 <script setup>
@@ -78,7 +101,8 @@ import { ref, computed, h, onMounted, nextTick } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import BackButton from '../../components/BackButton.vue'
 import Icon from '../../components/Icon.vue'
-import { getRecord, getComments, addComment } from '../../api'
+import FixField from '../../components/form/FixField.vue'
+import { getRecord, getComments, addComment, resubmit, uploadFile } from '../../api'
 import { KIND_LABEL, badge } from '../../lib/records'
 import { size } from '../../lib/image'
 import { t, fmt, day } from '../../i18n'
@@ -93,6 +117,51 @@ const draft = ref('')
 const sending = ref(false)
 const sendError = ref('')
 const heading = ref(null)
+const fixes = ref({})
+const files = ref({})
+const fixing = ref(false)
+const fixError = ref('')
+
+// While the fellow is fixing, the flagged fields are inputs above, not repeated below.
+const flaggedNames = computed(() => new Set((rec.value?.flags || []).map((f) => f.fieldname)))
+const sections = computed(() =>
+  (rec.value?.sections || [])
+    .map((s) => ({ ...s, rows: rec.value.can_fix ? s.rows.filter((r) => !flaggedNames.value.has(r.fieldname)) : s.rows }))
+    .filter((s) => s.rows.length),
+)
+
+async function sendFixes() {
+  fixError.value = ''
+  // A required field may not be emptied; a file field keeps its old file unless a new one is chosen.
+  const isFile = (f) => f.type === 'Attach' || f.type === 'Attach Image'
+  const missing = rec.value.flags.find((f) => f.editable && f.required &&
+    (isFile(f) ? !files.value[f.fieldname] && !f.value : !String(fixes.value[f.fieldname] ?? '').trim()))
+  if (missing) {
+    fixError.value = t('Fill in {0}.', missing.label)
+    return
+  }
+  fixing.value = true
+  try {
+    const values = {}
+    for (const f of rec.value.flags) {
+      if (!f.editable) continue
+      if (files.value[f.fieldname]) {
+        const up = await uploadFile(files.value[f.fieldname], files.value[f.fieldname].name, rec.value.doctype, rec.value.name, f.fieldname)
+        values[f.fieldname] = up.file_url
+      } else if (String(fixes.value[f.fieldname] ?? '') !== String(f.value ?? '')) {
+        values[f.fieldname] = fixes.value[f.fieldname]
+      }
+    }
+    await resubmit(rec.value.slug, rec.value.name, values)
+    files.value = {}
+    await load()
+    window.scrollTo(0, 0)
+  } catch (e) {
+    fixError.value = e.message
+  } finally {
+    fixing.value = false
+  }
+}
 
 const status = computed(() => rec.value && badge(rec.value))
 const long = { day: 'numeric', month: 'short', year: 'numeric' }
@@ -135,6 +204,7 @@ async function load() {
   error.value = ''
   try {
     rec.value = await getRecord(route.params.slug, route.params.name)
+    fixes.value = Object.fromEntries((rec.value.flags || []).map((f) => [f.fieldname, f.value ?? '']))
     await nextTick()
     heading.value?.focus()
     loadComments()
@@ -177,6 +247,12 @@ onMounted(load)
 
 <style scoped>
 .detail { gap: 1.75rem; padding-bottom: 2.5rem; }
+.fixing { background: #faece9; color: var(--foreground); display: flex; flex-direction: column; gap: 0.25rem; }
+.fixing strong { color: var(--danger); }
+.fixes { gap: 1.5rem; }
+.card .flagged dt, .card .flagged dd { color: var(--danger); }
+.actions { position: sticky; bottom: 0; z-index: 1; display: flex; flex-direction: column; gap: 0.5rem; max-width: 28rem; margin: 0 auto; padding: 1rem 2.375rem calc(1.5rem + env(safe-area-inset-bottom)); border-top: 1px solid var(--border); background: var(--background); }
+.actions .primary { min-height: 3.75rem; }
 .title { display: flex; flex-direction: column; gap: 0.5rem; }
 .title h1:focus { outline: none; }
 .meta { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; color: var(--muted-foreground); font-size: 0.875rem; }

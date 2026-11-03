@@ -74,6 +74,16 @@ const items = computed(() => {
       onOpen: () => dismissApproval(a.name),
     })
   }
+  for (const f of attention.flagged) {
+    out.push({
+      key: 'f' + f.doctype + f.name, fresh: true, at: f.flagged_on, icon: 'flag', tone: 'bad',
+      title: t('Record flagged'),
+      body: f.flagged_by_name
+        ? t(f.fields === 1 ? '{0} flagged 1 field in “{2}”.' : '{0} flagged {1} fields in “{2}”.', f.flagged_by_name, f.fields, f.title)
+        : t('“{0}” needs fixing.', f.title),
+      to: recordLink(f.doctype, f.name),
+    })
+  }
   for (const c of attention.comments) {
     out.push({
       key: 'c' + c.name, fresh: true, at: c.posted_at, icon: 'comment', tone: 'info',

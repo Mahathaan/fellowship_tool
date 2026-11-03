@@ -27,6 +27,8 @@ const routes = [
     ],
   },
   { path: '/records/:slug/:name', component: () => import('./pages/records/Detail.vue'), meta: { auth: true } },
+  { path: '/validate', component: () => import('./pages/validate/Queue.vue'), meta: { auth: true } },
+  { path: '/validate/:slug/:name', component: () => import('./pages/validate/Check.vue'), meta: { auth: true } },
   { path: '/add', component: () => import('./pages/AddNew.vue'), meta: { auth: true } },
   { path: '/add/awareness', component: () => import('./pages/awareness/Form.vue'), meta: { auth: true } },
   { path: '/add/counselling', component: () => import('./pages/counselling/Form.vue'), meta: { auth: true } },

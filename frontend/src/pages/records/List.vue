@@ -22,7 +22,7 @@
         @click="show = s.value">{{ t(s.label) }}</button>
     </div>
 
-    <section v-if="show !== 'waiting' && myDrafts.length">
+    <section v-if="(show === 'all' || show === 'drafts') && myDrafts.length">
       <h2 class="section-title">{{ t('Drafts · {0}', myDrafts.length) }}</h2>
       <ul class="rows">
         <li v-for="r in myDrafts" :key="r.id">
@@ -32,7 +32,7 @@
       </ul>
     </section>
 
-    <section v-if="show !== 'drafts' && myWaiting.length">
+    <section v-if="(show === 'all' || show === 'waiting') && myWaiting.length">
       <h2 class="section-title">{{ t('Waiting to sync · {0}', myWaiting.length) }}</h2>
       <ul class="rows">
         <li v-for="r in myWaiting" :key="r.id">
@@ -42,7 +42,7 @@
       </ul>
     </section>
 
-    <template v-if="show === 'all'">
+    <template v-if="show === 'all' || show === 'flagged'">
       <p v-if="error" class="error" role="alert">
         {{ error }}
         <button class="link" type="button" @click="load()">{{ t('Try again') }}</button>
@@ -60,7 +60,7 @@
 
       <p v-if="loading" class="empty" aria-busy="true">{{ t('Loading…') }}</p>
       <p v-else-if="!error && !rows.length && !myDrafts.length && !myWaiting.length" class="empty">
-        {{ search ? t('Nothing matches “{0}”.', search) : t('No records yet. Use Add new record on the home screen.') }}
+        {{ search ? t('Nothing matches “{0}”.', search) : show === 'flagged' ? t('Nothing to fix. Records your state manager sends back will appear here.') : t('No records yet. Use Add new record on the home screen.') }}
       </p>
       <button v-if="rows.length < total && !loading" type="button" class="primary outline more" @click="load(true)">
         {{ t('Show more') }}
@@ -90,6 +90,7 @@ const KINDS = [
 const SHOW = [
   { value: 'all', label: 'Any status' },
   { value: 'drafts', label: 'Drafts' },
+  { value: 'flagged', label: 'Flagged' },
   { value: 'waiting', label: 'Waiting to sync' },
 ]
 const PAGE = 30
@@ -121,8 +122,14 @@ async function load(more = false) {
   const mine = ++ticket
   loading.value = true
   error.value = ''
-  const args = { kind: kind.value || null, search: search.value.trim() || null, start: more ? rows.value.length : 0, limit: PAGE }
-  const plain = !args.kind && !args.search && !args.start
+  const args = {
+    kind: kind.value || null,
+    search: search.value.trim() || null,
+    status: show.value === 'flagged' ? 'flagged' : null,
+    start: more ? rows.value.length : 0,
+    limit: PAGE,
+  }
+  const plain = !args.kind && !args.search && !args.status && !args.start
   try {
     const res = await listRecords(args)
     if (mine !== ticket) return
@@ -158,6 +165,10 @@ watch(search, () => {
   timer = setTimeout(() => load(), 350)
 })
 watch(kind, () => load())
+// Only the flagged view asks the server something different.
+watch(show, (now, before) => {
+  if (now === 'flagged' || before === 'flagged') load()
+})
 
 onMounted(() => {
   load()

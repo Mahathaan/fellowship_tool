@@ -408,13 +408,21 @@ def _pending_validations(limit=20):
 		for r in frappe.get_list(
 			doctype,
 			filters=filters,
-			fields=["name", "fellow", "state", f"`{DATE_FIELD[doctype]}` as date"],
+			fields=[
+				"name", "fellow", "state", f"`{DATE_FIELD[doctype]}` as date",
+				f"`{TITLE_FIELD[doctype]}` as title", "creation", "modified",
+			],
 			# Oldest first: the queue is a backlog, and the record that has waited
 			# longest is the one somebody is still waiting on.
 			order_by=f"`{DATE_FIELD[doctype]}` asc",
 			limit=limit,
 		):
 			r["doctype"] = doctype
+			r["fellow_name"] = frappe.utils.get_fullname(r.fellow) if r.fellow else ""
+			# Waiting since it was filed, or since it was last resubmitted.
+			r["waiting_since"] = str(r.modified)
+			r["creation"] = str(r.creation)
+			r["modified"] = str(r.modified)
 			rows.append(r)
 	rows.sort(key=lambda r: str(r.get("date") or ""))
 	return rows[:limit]
@@ -898,7 +906,10 @@ def alerts():
 	hearings = _hearing_events(today, add_days(today, 1))
 	approvals = _approval_decisions() if role == FELLOW_ROLE else []
 	validated = _recently_validated() if role == FELLOW_ROLE else []
+	flagged = _flagged_records() if role == FELLOW_ROLE else []
 	return {
+		# Sent back for fixing: the fellow's job, so it counts in the badge.
+		"flagged": flagged,
 		"comments": comments,
 		"validations": validations,
 		"hearings": hearings,
@@ -908,8 +919,39 @@ def alerts():
 		# What the tab badge shows. Hearings are not counted: a hearing tomorrow is
 		# not something you clear, and a badge that never goes to zero stops meaning
 		# anything.
-		"count": len(comments) + len(validations) + len(approvals),
+		"count": len(comments) + len(validations) + len(approvals) + len(flagged),
 	}
+
+
+def _flagged_records(limit=20):
+	"""The fellow's records sent back with fields to fix, newest first."""
+	rows = []
+	for doctype in LAYER_DOCTYPES:
+		for r in frappe.get_list(
+			doctype,
+			filters=[["validation_status", "=", "Flagged"]],
+			fields=["name", f"`{TITLE_FIELD[doctype]}` as title", "modified"],
+			order_by="modified desc",
+			limit=limit,
+		):
+			flags = frappe.get_all(
+				"Record Flag",
+				filters={"parent_doctype": doctype, "parent_name": r.name, "resolved": 0},
+				fields=["flagged_by", "flagged_on"],
+				order_by="flagged_on desc",
+			)
+			rows.append(
+				{
+					"doctype": doctype,
+					"name": r.name,
+					"title": r.title or r.name,
+					"fields": len(flags),
+					"flagged_by_name": frappe.utils.get_fullname(flags[0].flagged_by) if flags and flags[0].flagged_by else "",
+					"flagged_on": str(flags[0].flagged_on if flags else r.modified),
+				}
+			)
+	rows.sort(key=lambda r: r["flagged_on"], reverse=True)
+	return rows[:limit]
 
 
 VALIDATED_WINDOW_DAYS = 14

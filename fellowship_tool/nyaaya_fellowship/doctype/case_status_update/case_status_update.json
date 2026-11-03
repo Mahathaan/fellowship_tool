@@ -139,7 +139,7 @@
    "fieldname": "validation_status",
    "fieldtype": "Select",
    "label": "Validation Status",
-   "options": "Pending\nValidated"
+   "options": "Pending\nFlagged\nValidated"
   },
   {
    "description": "Stamped by the app when the record is marked Validated.",
@@ -180,7 +180,7 @@
  ],
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-09-03 12:00:00.000000",
+ "modified": "2026-11-03 22:00:00.000000",
  "modified_by": "Administrator",
  "module": "Nyaaya Fellowship",
  "name": "Case Status Update",

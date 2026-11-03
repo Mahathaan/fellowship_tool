@@ -63,8 +63,10 @@ AWARENESS_LIKE = "%awareness session%"
 
 
 @frappe.whitelist()
-def records(kind=None, search=None, start=0, limit=30):
-	"""One page of the caller's records, newest first, and how many there are."""
+def records(kind=None, search=None, start=0, limit=30, status=None):
+	"""One page of the caller's records, newest first, and how many there are.
+
+	`status="flagged"` keeps only records sent back for fixing."""
 	start, limit = int(start or 0), min(int(limit or 30), 100)
 	doctypes = [KIND_DOCTYPE[kind]] if kind in KIND_DOCTYPE else list(SLUG)
 	search = (search or "").strip()
@@ -73,6 +75,10 @@ def records(kind=None, search=None, start=0, limit=30):
 	for doctype in doctypes:
 		filters, or_filters = _filters(doctype, kind), _search(doctype, search)
 		meta = frappe.get_meta(doctype)
+		if status == "flagged":
+			if not meta.has_field("validation_status"):
+				continue
+			filters = filters + [["validation_status", "=", "Flagged"]]
 		total += frappe.get_list(
 			doctype, filters=filters, or_filters=or_filters, fields=["count(name) as n"]
 		)[0].n
@@ -174,12 +180,14 @@ def record(slug, name):
 			continue
 		label = _(df.label or df.fieldname)
 		if df.fieldtype in FILE_TYPES:
-			documents.append(_document(label, value))
+			documents.append({**_document(label, value), "fieldname": df.fieldname})
 			continue
 		if df.fieldname.endswith("_url") and isinstance(value, str) and value.startswith("http"):
 			documents.append({"label": label, "url": value, "name": value, "link": True})
 			continue
-		current["rows"].append({"label": label, "value": _value(df, value), "type": df.fieldtype})
+		current["rows"].append(
+			{"fieldname": df.fieldname, "label": label, "value": _value(df, value), "type": df.fieldtype}
+		)
 	if current["rows"]:
 		sections.append(current)
 
@@ -198,6 +206,7 @@ def record(slug, name):
 	kind = SLUG[doctype]
 	if doctype == "LLP Session":
 		kind = "awareness" if is_awareness(doc.kind_of_engagement) else "activity"
+	checks = _checks(doc, meta)
 	return {
 		"doctype": doctype,
 		"slug": slug,
@@ -215,6 +224,44 @@ def record(slug, name):
 		and not doc.action_taken,
 		"sections": sections,
 		"documents": documents,
+		"fellow_name": frappe.utils.get_fullname(doc.fellow) if doc.get("fellow") else None,
+		"submitted_on": str(doc.creation),
+		**checks,
+	}
+
+
+def _checks(doc, meta):
+	"""Open flags, with what the fellow needs to fix each one, and who may act."""
+	from fellowship_tool.nyaaya_fellowship.validation import CHECKED, EDITABLE, can_validate, open_flags
+
+	if doc.doctype not in CHECKED:
+		return {"flags": [], "can_fix": False, "can_validate": False}
+	flags = []
+	for f in open_flags(doc.doctype, doc.name):
+		df = meta.get_field(f.fieldname)
+		if not df:
+			continue
+		flags.append(
+			{
+				"fieldname": f.fieldname,
+				"label": _(df.label or f.field_label or f.fieldname),
+				"note": f.note or "",
+				"flagged_by_name": frappe.utils.get_fullname(f.flagged_by) if f.flagged_by else "",
+				"flagged_on": str(f.flagged_on or ""),
+				"type": df.fieldtype,
+				"editable": df.fieldtype in EDITABLE,
+				"options": [o for o in (df.options or "").split("\n") if o] if df.fieldtype == "Select" else None,
+				"link": df.options if df.fieldtype == "Link" else None,
+				"value": doc.get(f.fieldname),
+				"required": bool(df.reqd),
+			}
+		)
+	flagged = doc.get("validation_status") == "Flagged"
+	return {
+		"flags": flags,
+		"can_fix": flagged and doc.get("fellow") == frappe.session.user,
+		"can_validate": doc.get("validation_status") in ("Pending", "Flagged") and can_validate()
+		and doc.get("fellow") != frappe.session.user,
 	}
 
 

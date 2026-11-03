@@ -217,6 +217,19 @@ COMMENTABLE = (
 
 
 def record_comment_query_conditions(user=None, doctype=None):
+	return _parent_scoped("Record Comment", user)
+
+
+def record_flag_query_conditions(user=None, doctype=None):
+	"""A field flag is visible to whoever can see the record, like a comment."""
+	return _parent_scoped("Record Flag", user)
+
+
+def record_flag_has_permission(doc, ptype=None, user=None):
+	return record_comment_has_permission(doc, ptype, user)
+
+
+def _parent_scoped(table, user=None):
 	"""A comment is visible to whoever can see the record it is on.
 
 	Built from the same conditions the parent DocTypes use, so a fellow reading
@@ -238,8 +251,8 @@ def record_comment_query_conditions(user=None, doctype=None):
 			continue
 		where = f" where {condition}" if condition else ""
 		clauses.append(
-			f"(`tabRecord Comment`.`parent_doctype` = {frappe.db.escape(parent)}"
-			f" and `tabRecord Comment`.`parent_name` in (select `name` from `tab{parent}`{where}))"
+			f"(`tab{table}`.`parent_doctype` = {frappe.db.escape(parent)}"
+			f" and `tab{table}`.`parent_name` in (select `name` from `tab{parent}`{where}))"
 		)
 	return f"({' or '.join(clauses)})" if clauses else DENY_ALL
 
@@ -269,6 +282,19 @@ def record_comment_has_permission(doc, ptype=None, user=None):
 VALIDATOR_ROLES = (MANAGER_ROLE, COORDINATOR_ROLE)
 
 VALIDATED = "Validated"
+FLAGGED = "Flagged"
+PENDING = "Pending"
+
+
+def _is_resubmit(doc, user):
+	"""The one change a fellow may make: their own flagged record, fixed, back to Pending."""
+	before = doc.get_doc_before_save()
+	return bool(
+		before
+		and before.validation_status == FLAGGED
+		and doc.validation_status == PENDING
+		and doc.get("fellow") == user
+	)
 
 
 def stamp_validation(doc, method=None):
@@ -281,7 +307,7 @@ def stamp_validation(doc, method=None):
 		return
 
 	user = frappe.session.user
-	if not (is_unrestricted(user) or set(VALIDATOR_ROLES) & set(frappe.get_roles(user))):
+	if not (_is_resubmit(doc, user) or is_unrestricted(user) or set(VALIDATOR_ROLES) & set(frappe.get_roles(user))):
 		frappe.throw(
 			_("Only a State Manager or a Coordinator can validate a record."), frappe.PermissionError
 		)

@@ -39,6 +39,7 @@ export function outboxKind(entry) {
 // "Pending" is how the server spells "waiting for the state manager".
 const VALIDATION = {
   Pending: { label: 'Submitted', tone: 'neutral' },
+  Flagged: { label: 'Flagged', tone: 'bad' },
   Validated: { label: 'Validated', tone: 'good' },
 }
 // A pre-litigation request waits for a manager's approval before its validation
@@ -50,6 +51,7 @@ const APPROVAL = {
 }
 
 export function badge(r) {
+  if (r.validation_status === 'Flagged') return VALIDATION.Flagged
   if (r.doctype === 'Pre Litigation Support' && r.validation_status !== 'Validated') {
     if (r.needs_action) return { label: 'Add action taken', tone: 'info' }
     if (APPROVAL[r.approval_status]) return APPROVAL[r.approval_status]
@@ -106,4 +108,16 @@ export function groupByWhen(rows, fmt, day) {
     else groups.push({ title, rows: [r] })
   }
   return groups
+}
+
+// "Awareness session · Asha Kumari · 5 days" for a record in the check queue.
+export function waitingLine(r, t, labels) {
+  const slug = r.doctype === 'LLP Session' ? 'awareness' : DOCTYPE_SLUG[r.doctype]
+  const since = r.waiting_since || r.creation
+  const days = since ? Math.max(0, Math.floor((Date.now() - new Date(String(since).replace(' ', 'T'))) / 864e5)) : null
+  return [
+    t(labels[slug] || r.doctype),
+    r.fellow_name,
+    days === null ? '' : days === 0 ? t('today') : t(days === 1 ? '1 day' : '{0} days', days),
+  ].filter(Boolean).join(' · ')
 }

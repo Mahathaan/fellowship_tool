@@ -149,6 +149,7 @@ permission_query_conditions = {
 	"Ask Nyaaya Question": f"{_PERMISSIONS}.fellow_owned_query_conditions",
 	"Client": f"{_PERMISSIONS}.fellow_owned_query_conditions",
 	"Record Comment": f"{_PERMISSIONS}.record_comment_query_conditions",
+	"Record Flag": f"{_PERMISSIONS}.record_flag_query_conditions",
 }
 
 # Guards a single document opened directly by name.
@@ -163,6 +164,7 @@ has_permission = {
 	"Ask Nyaaya Question": f"{_PERMISSIONS}.fellow_owned_has_permission",
 	"Client": f"{_PERMISSIONS}.fellow_owned_has_permission",
 	"Record Comment": f"{_PERMISSIONS}.record_comment_has_permission",
+	"Record Flag": f"{_PERMISSIONS}.record_flag_has_permission",
 }
 
 # Hearing dates become calendar Events (and Google Calendar entries once OAuth

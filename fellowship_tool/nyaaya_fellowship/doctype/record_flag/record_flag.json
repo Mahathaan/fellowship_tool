@@ -1,0 +1,149 @@
+{
+ "actions": [],
+ "autoname": "FLG-.#####.",
+ "naming_rule": "Expression (Old Style)",
+ "creation": "2026-11-03 22:00:00.000000",
+ "modified": "2026-11-03 22:00:00.000000",
+ "modified_by": "Administrator",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "module": "Nyaaya Fellowship",
+ "name": "Record Flag",
+ "owner": "Administrator",
+ "description": "A field a State Manager or Coordinator sent back for fixing, with their note. Made by the app when a record is sent back; closed when the fellow resubmits.",
+ "field_order": [
+  "parent_doctype",
+  "parent_name",
+  "fieldname",
+  "field_label",
+  "column_break_1",
+  "flagged_by",
+  "flagged_on",
+  "resolved",
+  "resolved_on",
+  "note_section",
+  "note"
+ ],
+ "fields": [
+  {
+   "fieldname": "parent_doctype",
+   "fieldtype": "Link",
+   "options": "DocType",
+   "label": "Record type",
+   "reqd": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "parent_name",
+   "fieldtype": "Data",
+   "label": "Record",
+   "reqd": 1,
+   "in_list_view": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "fieldname",
+   "fieldtype": "Data",
+   "label": "Field",
+   "reqd": 1
+  },
+  {
+   "fieldname": "field_label",
+   "fieldtype": "Data",
+   "label": "Field label",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "flagged_by",
+   "fieldtype": "Link",
+   "options": "User",
+   "label": "Flagged by"
+  },
+  {
+   "fieldname": "flagged_on",
+   "fieldtype": "Datetime",
+   "label": "Flagged on"
+  },
+  {
+   "default": "0",
+   "fieldname": "resolved",
+   "fieldtype": "Check",
+   "label": "Resolved",
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "resolved_on",
+   "fieldtype": "Datetime",
+   "label": "Resolved on"
+  },
+  {
+   "fieldname": "note_section",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "note",
+   "fieldtype": "Small Text",
+   "label": "Note to the fellow"
+  }
+ ],
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Central Team IT",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "read": 1,
+   "report": 1,
+   "role": "State Manager"
+  },
+  {
+   "read": 1,
+   "report": 1,
+   "role": "Coordinator"
+  },
+  {
+   "read": 1,
+   "report": 1,
+   "role": "Samvidhaan Fellow"
+  },
+  {
+   "read": 1,
+   "report": 1,
+   "role": "Central Team"
+  },
+  {
+   "read": 1,
+   "report": 1,
+   "role": "Project Manager"
+  }
+ ],
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 0,
+ "index_web_pages_for_search": 0
+}

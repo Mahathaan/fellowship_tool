@@ -97,3 +97,6 @@ export const getComments = (parent_doctype, parent_name) => call(`${PWA}.get_com
 export const addComment = (parent_doctype, parent_name, comment_text, parent_comment) =>
   call(`${PWA}.add_comment`, { parent_doctype, parent_name, comment_text, parent_comment })
 export const calendar = (from_date, to_date) => call(`${PWA}.calendar`, { from_date, to_date })
+const VALIDATION = 'fellowship_tool.nyaaya_fellowship.validation'
+export const decide = (slug, name, decision, flags, feedback) => call(`${VALIDATION}.decide`, { slug, name, decision, flags, feedback })
+export const resubmit = (slug, name, values) => call(`${VALIDATION}.resubmit`, { slug, name, values })
