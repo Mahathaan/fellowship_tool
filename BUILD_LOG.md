@@ -818,3 +818,10 @@ Build: `cd frontend && npm ci && npm run build`. The build output is committed s
   `test_hearings`) but not yet run here. Needs `bench migrate`.
 - Open with Nyaaya: the case type list; whether "Moved to litigation" should move the client
   to the court layer.
+
+### Additional activity form (3 Nov 2026, evening)
+- `/fellowship/add/activity`: one page from Figma 815:847 — type of activity, date, venue, partner, what happened, photos or minutes — then straight to Submit (new `direct` and `intro` props on Wizard; no review page, as in the design).
+- Saved as an **LLP Session** with status Conducted; the type is the Engagement Kind (any kind not named "… Awareness Session", so new kinds Nyaaya adds in the desk appear here). "What happened?" goes to `topic`; files to `photos` (first fills the field, the rest stay attached).
+- `participants_profile` is no longer `reqd` on LLP Session; `LLPSession._check_participants` requires it only for awareness kinds (`is_awareness`). Kept in Python, not `mandatory_depends_on`, so desk and API agree.
+- Home labels these "Additional activity" (`_recent_records` now returns `kind_of_engagement` for sessions). The dashboard's "Awareness sessions" count still includes them — open question.
+- Tests: `test_additional_activity` (4) — builds sessions in memory only, never saves, safe on a site with real data.

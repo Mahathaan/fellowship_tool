@@ -100,7 +100,7 @@
         <li v-for="r in data.recent.slice(0, Math.max(0, 4 - drafts.length))" :key="r.doctype + r.name" class="record">
           <span class="text">
             <strong>{{ r.title || r.name }}</strong>
-            <span class="muted small">{{ t(DOCTYPES[r.doctype] || r.doctype) }}{{ r.date ? ` · ${fmt(day(r.date), { day: 'numeric', month: 'short' })}` : '' }}</span>
+            <span class="muted small">{{ t(kindOf(r)) }}{{ r.date ? ` · ${fmt(day(r.date), { day: 'numeric', month: 'short' })}` : '' }}</span>
           </span>
           <span v-if="badge(r)" class="status" :class="badge(r).tone">{{ t(badge(r).label) }}</span>
         </li>
@@ -129,6 +129,11 @@ const DOCTYPES = {
   'Video Documentation': 'Video',
   'Ask Nyaaya Question': 'Ask Nyaaya question',
 }
+// A session that is not an awareness session was logged as an additional activity.
+const kindOf = (r) =>
+  r.doctype === 'LLP Session' && r.kind_of_engagement && !/awareness session/i.test(r.kind_of_engagement)
+    ? 'Additional activity'
+    : DOCTYPES[r.doctype] || r.doctype
 // "Pending" is how the server spells "waiting for the state manager".
 const STATUS = {
   Pending: { label: 'Submitted', tone: 'neutral' },
@@ -155,6 +160,7 @@ const DRAFT_KINDS = {
   prelitigation: 'Pre-litigation support',
   'prelitigation-action': 'Pre-litigation · action taken',
   onboarding: 'New client onboarding',
+  activity: 'Additional activity',
 }
 
 const user = session.user

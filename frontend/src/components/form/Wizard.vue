@@ -15,7 +15,7 @@
           <p class="step-of">{{ t('Step {0} of {1}', index + 1, steps.length) }}</p>
           <div class="progress" aria-hidden="true"><span :style="{ width: `${((index + 1) / steps.length) * 100}%` }"></span></div>
         </template>
-        <p v-else class="intro">{{ t('Your state manager will check this record.') }}</p>
+        <p v-else class="intro">{{ !reviewing && intro ? intro : t('Your state manager will check this record.') }}</p>
       </header>
 
       <component :is="review" v-if="reviewing" :d="d" :steps="steps" :ctx="ctx" @edit="go" />
@@ -48,6 +48,8 @@ const props = defineProps({
   toEntry: Function, // (draft) => { doctype, doc, files, done }
   review: Object,
   ctx: Object, // anything the steps need besides the draft
+  intro: String, // shown under the title on a one-step form
+  direct: Boolean, // submit from the last step, with no review page
 })
 
 const route = useRoute()
@@ -65,7 +67,8 @@ const steps = computed(() => props.stepsFor(d))
 const reviewing = computed(() => route.query.step === 'review')
 const index = computed(() => Math.max(0, steps.value.findIndex((s) => s.step === route.query.step)))
 const current = computed(() => steps.value[index.value])
-const nextLabel = computed(() => (reviewing.value ? 'Submit' : index.value === steps.value.length - 1 ? 'Review' : 'Next'))
+const last = computed(() => index.value === steps.value.length - 1)
+const nextLabel = computed(() => (reviewing.value || (props.direct && last.value) ? 'Submit' : last.value ? 'Review' : 'Next'))
 
 const snapshot = () => ({ id, kind: props.kind, updated: Date.now(), d: JSON.parse(JSON.stringify(d)) })
 
@@ -110,6 +113,7 @@ async function next() {
     return
   }
   const following = steps.value[index.value + 1]
+  if (!following && props.direct) return submit()
   go(following ? following.step : 'review')
 }
 

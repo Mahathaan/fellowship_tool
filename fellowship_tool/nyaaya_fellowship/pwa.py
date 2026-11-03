@@ -324,6 +324,10 @@ def _recent_records(limit=8):
 			fields.append("validation_status")
 		if doctype == "Pre Litigation Support":
 			fields.append("approval_status")
+		# Panel discussions and stakeholder meetings are sessions too; the app labels
+		# them "Additional activity" by their kind.
+		if doctype == "LLP Session":
+			fields.append("kind_of_engagement")
 		for r in frappe.get_list(
 			doctype,
 			fields=fields,

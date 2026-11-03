@@ -1,0 +1,1 @@
+import{_ as a}from"./Icon-DEGUCqon.js";import{o,c as s,g as n,i as c,t as r,u as m,e as i}from"./index-Dua7a4xi.js";const b={__name:"BackButton",emits:["back"],setup(k){return(e,t)=>(o(),s("button",{class:"back",type:"button",onClick:t[0]||(t[0]=p=>e.$emit("back"))},[n(a,{name:"back"}),c(" "+r(m(i)("Back")),1)]))}};export{b as _};

@@ -15,14 +15,30 @@ TARGET_LAYER = {
 }
 
 
+def is_awareness(kind):
+	"""An awareness session, as opposed to an additional activity. Matches the app."""
+	return "awareness session" in (kind or "").lower()
+
+
 class LLPSession(Document):
 	def validate(self):
+		self._check_participants()
 		self._check_status_evidence()
 		# The fellow's form has no state field, but every permission query filters on
 		# one. Take it from the fellow. Left blank it stays mandatory and fails loudly,
 		# which is the right outcome: a session nobody's manager can see is worse.
 		if not self.state:
 			self.state = frappe.db.get_value("User", self.fellow, "assigned_state")
+
+	def _check_participants(self):
+		"""Who took part is asked of awareness sessions only.
+
+		Panel discussions, stakeholder meetings and other events are logged on the
+		app's "Additional activity" form, which has no such question. The rule lives
+		here rather than as mandatory_depends_on so the desk and the API agree.
+		"""
+		if is_awareness(self.kind_of_engagement) and not self.participants_profile:
+			frappe.throw(_("Choose who took part in the session."), frappe.MandatoryError)
 
 	def _check_status_evidence(self):
 		"""A session cannot claim to have happened without the proof of it.
