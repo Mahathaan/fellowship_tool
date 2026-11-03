@@ -28,6 +28,7 @@ const paths = {
   chevron: ['M9 18L15 12L9 6'],
   down: ['M6 9L12 15L18 9'],
   upload: ['M12 16V4M17 9L12 4L7 9M4 20H20'],
+  search: ['M11 19C15.4183 19 19 15.4183 19 11C19 6.58172 15.4183 3 11 3C6.58172 3 3 6.58172 3 11C3 15.4183 6.58172 19 11 19Z', 'M21 21L16.65 16.65'],
   file: [
     'M14 3H7C6.46957 3 5.96086 3.21071 5.58579 3.58579C5.21071 3.96086 5 4.46957 5 5V19C5 19.5304 5.21071 20.0391 5.58579 20.4142C5.96086 20.7893 6.46957 21 7 21H17C17.5304 21 18.0391 20.7893 18.4142 20.4142C18.7893 20.0391 19 19.5304 19 19V8L14 3Z',
     'M14 3V8H19',
@@ -35,5 +36,5 @@ const paths = {
 }
 
 // Nav icons are drawn at 1.8 in the design, action icons at 2 and 2.2.
-const width = computed(() => ({ plus: 2.2, back: 2, chevron: 2, down: 2 })[props.name] || 1.8)
+const width = computed(() => ({ plus: 2.2, back: 2, chevron: 2, down: 2, search: 2 })[props.name] || 1.8)
 </script>

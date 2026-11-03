@@ -12,6 +12,7 @@
   "column_break_onboarding",
   "case_referred_by",
   "district_block_location",
+  "block_location",
   "contact_section",
   "mode_of_interaction",
   "mode_other",
@@ -113,6 +114,11 @@
    "label": "District",
    "options": "District",
    "reqd": 1
+  },
+  {
+   "fieldname": "block_location",
+   "fieldtype": "Data",
+   "label": "Block / Location"
   },
   {
    "fieldname": "contact_section",
@@ -439,7 +445,7 @@
    "read_only": 1
   },
   {
-   "description": "Criminal, matrimonial, consumer, service \u2014 as the forum classifies it.",
+   "description": "Criminal, matrimonial, consumer, service — as the forum classifies it.",
    "fieldname": "case_type",
    "fieldtype": "Data",
    "label": "Case Type"
@@ -455,7 +461,7 @@
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-09-03 12:00:00.000000",
+ "modified": "2026-11-03 18:00:00.000000",
  "modified_by": "Administrator",
  "module": "Nyaaya Fellowship",
  "name": "New Client Onboarding",

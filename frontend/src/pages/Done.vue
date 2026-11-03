@@ -34,6 +34,7 @@ const TITLES = {
   counselling: 'Counselling submitted',
   prelitigation: 'Request sent for approval',
   'prelitigation-action': 'Action taken saved',
+  onboarding: 'Client onboarded',
 }
 
 const route = useRoute()

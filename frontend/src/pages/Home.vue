@@ -154,6 +154,7 @@ const DRAFT_KINDS = {
   counselling: 'Client counselling',
   prelitigation: 'Pre-litigation support',
   'prelitigation-action': 'Pre-litigation · action taken',
+  onboarding: 'New client onboarding',
 }
 
 const user = session.user
@@ -195,7 +196,7 @@ async function loadDrafts() {
   drafts.value = all
     .filter(Boolean)
     .sort((a, b) => b.updated - a.updated)
-    .map((x) => ({ id: x.id, kind: x.kind, request: x.d.request, date: x.d.date || x.d.date_of_counselling || x.d.date_of_request, title: x.d.venue || x.d.topic || x.d.client_name || t('Untitled') }))
+    .map((x) => ({ id: x.id, kind: x.kind, request: x.d.request, date: x.d.date || x.d.date_of_counselling || x.d.date_of_request || x.d.date_of_allotment, title: x.d.venue || x.d.topic || x.d.client_name || t('Untitled') }))
   // An action already written and sent from this phone, still in the outbox.
   const waiting = await Promise.all((await store.keys('outbox:')).map((k) => store.get(k)))
   startedAction.value = waiting.filter((e) => e?.update && e.doctype === 'Pre Litigation Support').map((e) => e.name)
