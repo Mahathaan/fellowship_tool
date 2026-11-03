@@ -94,6 +94,7 @@ def form_options():
 		"kind_of_engagement": _options("Engagement Kind", state),
 		"participants_profile": _options("Participant Profile", state),
 		"case_type": _options("Case Type", state),
+		"video_topic": _options("Video Topic", state),
 	}
 
 

@@ -6,3 +6,4 @@
 # Patches added in this section will be executed after doctypes are migrated
 fellowship_tool.nyaaya_fellowship.patches.seed_form_options
 fellowship_tool.nyaaya_fellowship.patches.seed_case_types
+fellowship_tool.nyaaya_fellowship.patches.seed_video_topics

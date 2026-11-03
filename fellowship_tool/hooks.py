@@ -100,6 +100,7 @@ after_install = [
 	# After the State masters: some participant profiles are limited to a state.
 	"fellowship_tool.nyaaya_fellowship.patches.seed_form_options.execute",
 	"fellowship_tool.nyaaya_fellowship.patches.seed_case_types.execute",
+	"fellowship_tool.nyaaya_fellowship.patches.seed_video_topics.execute",
 ]
 
 # Uninstallation

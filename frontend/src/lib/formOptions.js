@@ -1,4 +1,4 @@
-// Choice lists Nyaaya edits in the desk (Engagement Kind, Participant Profile, Case Type).
+// Choice lists Nyaaya edits in the desk (Engagement Kind, Participant Profile, Case Type, Video Topic).
 // Kept on the phone so the form still works with no signal.
 import { reactive } from 'vue'
 import { call } from '../api'
@@ -13,7 +13,7 @@ function cached() {
   }
 }
 
-export const formOptions = reactive({ kind_of_engagement: [], participants_profile: [], case_type: [], ...cached() })
+export const formOptions = reactive({ kind_of_engagement: [], participants_profile: [], case_type: [], video_topic: [], ...cached() })
 
 export async function loadFormOptions() {
   try {

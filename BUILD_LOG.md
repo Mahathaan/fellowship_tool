@@ -825,3 +825,10 @@ Build: `cd frontend && npm ci && npm run build`. The build output is committed s
 - `participants_profile` is no longer `reqd` on LLP Session; `LLPSession._check_participants` requires it only for awareness kinds (`is_awareness`). Kept in Python, not `mandatory_depends_on`, so desk and API agree.
 - Home labels these "Additional activity" (`_recent_records` now returns `kind_of_engagement` for sessions). The dashboard's "Awareness sessions" count still includes them — open question.
 - Tests: `test_additional_activity` (4) — builds sessions in memory only, never saves, safe on a site with real data.
+
+### Upload a video (3 Nov 2026, night)
+- `/fellowship/add/video`: one page from Figma 815:917 — title, topic, target date, video, caption suggestion — straight to Submit.
+- **Deviation from the design, decided with Hari:** the video is a **Drive link**, not a file picked in the app. The fellow uploads to Nyaaya's shared Drive and pastes the link; the app checks it is an http(s) link and adds `https://` when a phone copies it without one. Reason unchanged from Sept: ~500 GB a year does not belong on the Frappe Cloud site, and Nyaaya has not settled storage. Moving to in-app upload later is the `Files` component plus `raw_video` (Attach), and raising `max_file_size`.
+- Saved as Video Documentation with status **Raw Uploaded** (the link is there at insert, so the evidence guard passes); `deadline` = "My target date", `caption_suggestions`.
+- **Video Topic**: new managed list (same shape as Case Type), 13 starting topics in `patches/seed_video_topics.py` for Nyaaya to edit; served by `form_options().video_topic`. `Video Documentation.topic` stays Small Text, so the existing video record cannot break a migrate.
+- Tests: `test_video_upload` (3) — reads and in-memory validation only, nothing saved.

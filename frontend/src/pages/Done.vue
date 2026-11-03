@@ -9,6 +9,8 @@
       <p class="intro">
         {{ planned
           ? t('It is on your calendar. Fill in the outcome after the session.')
+          : kind === 'video'
+            ? t("Nyaaya's team will review it and send it to the editor.")
           : kind === 'prelitigation'
             ? t("Your state manager will approve it. You'll see the decision on your home screen, then add what you did.")
             : t("Your state manager will check it. You'll get an alert if anything needs fixing.") }}
@@ -36,6 +38,7 @@ const TITLES = {
   'prelitigation-action': 'Action taken saved',
   onboarding: 'Client onboarded',
   activity: 'Activity logged',
+  video: 'Video submitted',
 }
 
 const route = useRoute()
