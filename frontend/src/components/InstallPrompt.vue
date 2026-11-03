@@ -1,15 +1,16 @@
 <script setup>
-import { canInstall, iosHint, install, dismissInstall } from '../lib/pwa'
+import { canInstall, hint, install, dismissInstall } from '../lib/pwa'
 import { t } from '../i18n'
 </script>
 
 <template>
-  <aside v-if="canInstall || iosHint" class="install" role="region" :aria-label="t('Install the app')">
+  <aside v-if="canInstall || hint" class="install" role="region" :aria-label="t('Install the app')">
     <img src="/icon-192.png" alt="" width="40" height="40" />
     <div class="text">
       <strong>{{ t('Install the app') }}</strong>
       <span v-if="canInstall">{{ t('Add it to your home screen. It opens faster and works offline.') }}</span>
-      <span v-else>{{ t('Tap Share, then "Add to Home Screen".') }}</span>
+      <span v-else-if="hint === 'ios'">{{ t('Tap Share, then "Add to Home Screen".') }}</span>
+      <span v-else>{{ t('Open the browser menu, then tap "Install" or "Add to Home screen".') }}</span>
     </div>
     <button v-if="canInstall" class="primary" type="button" @click="install">{{ t('Install') }}</button>
     <button class="link" type="button" @click="dismissInstall">{{ t('Not now') }}</button>

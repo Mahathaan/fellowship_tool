@@ -3,7 +3,7 @@
 import { ref } from 'vue'
 
 export const canInstall = ref(false) // browser offered a native install prompt
-export const iosHint = ref(false) // iPhone/iPad Safari: no prompt, show how-to
+export const hint = ref('') // browsers with no install event (iPhone, Firefox...): how-to text
 
 let deferred = null
 const KEY = 'install-prompt-dismissed'
@@ -22,7 +22,7 @@ export function dismissed() {
 
 export function dismissInstall() {
   canInstall.value = false
-  iosHint.value = false
+  hint.value = ''
   try {
     localStorage.setItem(KEY, String(Date.now()))
   } catch {}
@@ -47,10 +47,16 @@ export function setupPwa() {
     deferred = null
     canInstall.value = false
   })
+  // Only Chromium browsers send the install event. Anywhere else on a phone, after a
+  // moment, say how to install from the browser's own menu.
   const ua = navigator.userAgent
   const ios = /iPad|iPhone|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)
-  const safari = /Safari/.test(ua) && !/CriOS|FxiOS|EdgiOS/.test(ua)
-  if (ios && safari && !dismissed()) iosHint.value = true
+  const android = /Android/.test(ua)
+  if (!ios && !android) return
+  setTimeout(() => {
+    if (canInstall.value || dismissed()) return
+    hint.value = ios ? 'ios' : 'android'
+  }, 3000)
 }
 
 export function registerServiceWorker() {
