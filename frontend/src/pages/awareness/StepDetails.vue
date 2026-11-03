@@ -4,14 +4,14 @@
   </Field>
 
   <Field :label="t('Fellow')" id="fellow" :hint="t('Filled automatically')">
-    <input id="fellow" class="box" :value="fellowName" readonly />
+    <input id="fellow" class="box" :value="ctx.fellowName" readonly />
   </Field>
 
   <Field :label="t('Partner organisation')" id="partner">
     <div class="with-icon">
       <select id="partner" v-model="d.partner_organisation" class="box">
-        <option value="">{{ partners.length ? t('None') : t('No partners in your state yet') }}</option>
-        <option v-for="p in partners" :key="p" :value="p">{{ p }}</option>
+        <option value="">{{ ctx.partners.value.length ? t('None') : t('No partners in your state yet') }}</option>
+        <option v-for="p in ctx.partners.value" :key="p" :value="p">{{ p }}</option>
       </select>
       <Icon name="down" />
     </div>
@@ -49,6 +49,6 @@ import Icon from '../../components/Icon.vue'
 import { HELD } from './options'
 import { t } from '../../i18n'
 
-defineProps({ d: Object, errors: Object, partners: Array, fellowName: String })
+defineProps({ d: Object, errors: Object, ctx: Object })
 const today = new Date().toLocaleDateString('en-CA')
 </script>

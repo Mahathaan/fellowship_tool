@@ -108,7 +108,7 @@ const STATUS = {
   Validated: { label: 'Validated', tone: 'good' },
 }
 
-const DRAFT_KINDS = { awareness: 'Awareness session' }
+const DRAFT_KINDS = { awareness: 'Awareness session', counselling: 'Client counselling' }
 
 const user = session.user
 const drafts = ref([])
@@ -141,7 +141,7 @@ async function loadDrafts() {
   drafts.value = all
     .filter(Boolean)
     .sort((a, b) => b.updated - a.updated)
-    .map((x) => ({ id: x.id, kind: x.kind, date: x.d.date, title: x.d.venue || x.d.topic || t('Untitled session') }))
+    .map((x) => ({ id: x.id, kind: x.kind, date: x.d.date || x.d.date_of_counselling, title: x.d.venue || x.d.topic || x.d.client_name || t('Untitled') }))
 }
 
 async function flush() {

@@ -44,5 +44,5 @@ import Icon from '../../components/Icon.vue'
 import { YES_NO, FOLLOW_UP } from './options'
 import { t } from '../../i18n'
 
-defineProps({ d: Object, errors: Object })
+defineProps({ d: Object, errors: Object, ctx: Object })
 </script>

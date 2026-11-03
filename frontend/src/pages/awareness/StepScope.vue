@@ -28,5 +28,5 @@ import Choices from '../../components/form/Choices.vue'
 import { formOptions } from '../../lib/formOptions'
 import { t } from '../../i18n'
 
-defineProps({ d: Object, errors: Object })
+defineProps({ d: Object, errors: Object, ctx: Object })
 </script>

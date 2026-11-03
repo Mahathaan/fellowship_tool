@@ -32,6 +32,7 @@
   "case_section",
   "nature_of_support",
   "subject_matter",
+  "advice_given",
   "adr_scope",
   "column_break_case",
   "immediate_outcome",
@@ -211,6 +212,12 @@
    "label": "Subject Matter of the Case"
   },
   {
+   "fieldname": "advice_given",
+   "fieldtype": "Text",
+   "label": "Advice given",
+   "description": "What the fellow told the client to do, and why."
+  },
+  {
    "fieldname": "adr_scope",
    "fieldtype": "Select",
    "label": "Scope for Alternative Dispute Resolution",
@@ -348,7 +355,7 @@
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-09-03 12:00:00.000000",
+ "modified": "2026-11-03 13:00:00.000000",
  "modified_by": "Administrator",
  "module": "Nyaaya Fellowship",
  "name": "Client Counselling",

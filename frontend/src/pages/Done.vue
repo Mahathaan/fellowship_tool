@@ -5,7 +5,7 @@
         <path d="M48 92C72.3 92 92 72.3 92 48C92 23.7 72.3 4 48 4C23.7 4 4 23.7 4 48C4 72.3 23.7 92 48 92Z" stroke="currentColor" stroke-width="4" />
         <path d="M30 50L42 62L66 36" stroke="currentColor" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round" />
       </svg>
-      <h1 ref="heading" tabindex="-1">{{ planned ? t('Session planned') : t('Session submitted') }}</h1>
+      <h1 ref="heading" tabindex="-1">{{ title }}</h1>
       <p class="intro">
         {{ planned
           ? t('It is on your calendar. Fill in the outcome after the session.')
@@ -14,7 +14,9 @@
       <p v-if="queued" class="small">{{ t("No signal right now. It's saved on this phone and will send when you're back online.") }}</p>
     </div>
     <div class="bottom">
-      <RouterLink v-if="!planned" to="/add/client" class="button primary">{{ t('Add a participant as a client') }}</RouterLink>
+      <RouterLink v-if="kind === 'awareness' && !planned" to="/clients/new" class="button primary">
+        {{ t('Add a participant as a client') }}
+      </RouterLink>
       <RouterLink to="/" class="button primary outline">{{ t('Go to home') }}</RouterLink>
     </div>
   </main>
@@ -23,11 +25,18 @@
 <script setup>
 import { ref, onMounted } from 'vue'
 import { useRoute } from 'vue-router'
-import { t } from '../../i18n'
+import { t } from '../i18n'
+
+const TITLES = {
+  awareness: 'Session submitted',
+  counselling: 'Counselling submitted',
+}
 
 const route = useRoute()
+const kind = route.params.kind
 const queued = !!route.query.queued
 const planned = !!route.query.planned
+const title = planned ? t('Session planned') : t(TITLES[kind] || 'Submitted')
 const heading = ref(null)
 onMounted(() => heading.value?.focus())
 </script>

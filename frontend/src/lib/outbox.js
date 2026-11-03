@@ -14,10 +14,11 @@ export async function queue(entry) {
   await count()
   try {
     if (!navigator.onLine) return 'queued'
+    await flush(entry.id) // anything this record depends on goes first
     await sendOnce(entry)
     return 'sent'
   } catch (e) {
-    if (isOffline(e)) return 'queued'
+    if (isOffline(e) || e instanceof Waiting) return 'queued'
     if (!entry.name) await store.del(`outbox:${entry.id}`)
     throw e
   } finally {
@@ -26,17 +27,24 @@ export async function queue(entry) {
 }
 
 // Everything still waiting. One refused record does not hold up the rest.
-export async function flush() {
+export async function flush(except) {
   if (outbox.sending || !navigator.onLine) return
   outbox.sending = true
   try {
-    for (const key of await store.keys('outbox:')) {
-      const entry = await store.get(key)
-      try {
-        await sendOnce(entry)
-      } catch (e) {
-        if (isOffline(e)) break
-        await store.set(key, { ...entry, error: e.message })
+    // Keep going while something got through: a sent client can unblock its counselling.
+    for (let progress = true; progress; ) {
+      progress = false
+      for (const key of await store.keys('outbox:')) {
+        const entry = await store.get(key)
+        if (!entry || entry.id === except) continue
+        try {
+          await sendOnce(entry)
+          progress = true
+        } catch (e) {
+          if (isOffline(e)) return
+          if (e instanceof Waiting) continue
+          await store.set(key, { ...entry, error: e.message })
+        }
       }
     }
   } finally {
@@ -52,10 +60,25 @@ function sendOnce(entry) {
   return inFlight.get(entry.id)
 }
 
+// A record made offline is referred to as "local:<id>" until the server names it,
+// e.g. a counselling for a client added in the same trip with no signal.
+class Waiting extends Error {}
+
+async function resolve(doc) {
+  const out = { ...doc }
+  for (const [field, value] of Object.entries(doc)) {
+    if (typeof value !== 'string' || !value.startsWith('local:')) continue
+    out[field] = await store.get(`name:${value.slice(6)}`)
+    if (!out[field]) throw new Waiting(field)
+  }
+  return out
+}
+
 async function send(entry) {
   // Insert once: a retry after a lost reply must not make a second record.
   if (!entry.name) {
-    entry.name = (await insertDoc({ doctype: entry.doctype, ...entry.doc })).name
+    entry.name = (await insertDoc({ doctype: entry.doctype, ...(await resolve(entry.doc)) })).name
+    await store.set(`name:${entry.id}`, entry.name)
     await store.set(`outbox:${entry.id}`, entry)
   }
   const firstUrl = {}

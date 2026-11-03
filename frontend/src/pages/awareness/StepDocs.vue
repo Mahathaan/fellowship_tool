@@ -17,7 +17,7 @@ import Field from '../../components/form/Field.vue'
 import Files from '../../components/form/Files.vue'
 import { t } from '../../i18n'
 
-defineProps({ d: Object })
+defineProps({ d: Object, errors: Object, ctx: Object })
 </script>
 
 <style scoped>
