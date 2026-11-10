@@ -107,3 +107,5 @@ export const getCase = (name) => call(`${CLIENTS}.case`, { name })
 const VIDEOS = 'fellowship_tool.nyaaya_fellowship.videos'
 export const myVideos = () => call(`${VIDEOS}.my_videos`)
 export const submitVideoLink = (name, url) => call(`${VIDEOS}.submit_link`, { name, url })
+const OFFICE = 'fellowship_tool.nyaaya_fellowship.office'
+export const office = (method, args) => call(`${OFFICE}.${method}`, args)

@@ -1,7 +1,7 @@
 <!-- A State Manager or Coordinator checks a fellow's record: tick what is wrong,
      say why, then validate it or send it back. -->
 <template>
-  <div class="page">
+  <div class="check-page">
     <main class="screen check">
       <BackButton @back="back" />
 
@@ -145,7 +145,9 @@ onMounted(load)
 </script>
 
 <style scoped>
-.page { min-height: 100dvh; display: flex; flex-direction: column; }
+.check-page { min-height: 100dvh; display: flex; flex-direction: column; }
+/* Inside the desktop frame: no phone-height page, buttons under the content. */
+
 .check { flex: 1; gap: 1.5rem; padding-bottom: 2.5rem; }
 .title { display: flex; flex-direction: column; gap: 0.5rem; }
 .title h1:focus { outline: none; }
@@ -171,4 +173,10 @@ onMounted(load)
 .actions .danger.outline { color: var(--danger); border-color: var(--danger); }
 .actions .primary:not(.danger):not(.outline) { flex: 1.6; }
 .empty { color: var(--muted-foreground); }
+</style>
+
+<style>
+/* Inside the desktop frame: no phone-height page, buttons under the content. */
+.office .check-page { min-height: 0; max-width: 48rem; }
+.office .check-page .actions { position: static; margin: 0; max-width: none; padding: 1.5rem 0 0; }
 </style>

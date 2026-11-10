@@ -26,6 +26,28 @@ const routes = [
       { path: 'profile', component: () => import('./pages/Profile.vue') },
     ],
   },
+  {
+    // Desktop screens for managers and the central team.
+    path: '/office',
+    component: () => import('./layouts/Office.vue'),
+    meta: { auth: true, office: true },
+    children: [
+      { path: '', component: () => import('./pages/office/Home.vue') },
+      { path: 'validation', component: () => import('./pages/office/Queue.vue') },
+      { path: 'validate/:slug/:name', component: () => import('./pages/validate/Check.vue') },
+      { path: 'records', component: () => import('./pages/records/List.vue') },
+      { path: 'records/:slug/:name', component: () => import('./pages/records/Detail.vue') },
+      { path: 'clients/:name', component: () => import('./pages/clients/Profile.vue') },
+      { path: 'cases/:name', component: () => import('./pages/clients/Case.vue') },
+      { path: 'fellows', component: () => import('./pages/office/Fellows.vue') },
+      { path: 'calendar', component: () => import('./pages/calendar/Calendar.vue') },
+      { path: 'issues', component: () => import('./pages/office/Issues.vue') },
+      { path: 'reports', component: () => import('./pages/office/Reports.vue') },
+      { path: 'ask', component: () => import('./pages/office/Ask.vue') },
+      { path: 'videos', component: () => import('./pages/office/Videos.vue') },
+      { path: 'account', component: () => import('./pages/Profile.vue') },
+    ],
+  },
   { path: '/records/:slug/:name', component: () => import('./pages/records/Detail.vue'), meta: { auth: true } },
   { path: '/validate', component: () => import('./pages/validate/Queue.vue'), meta: { auth: true } },
   { path: '/validate/:slug/:name', component: () => import('./pages/validate/Check.vue'), meta: { auth: true } },
@@ -65,9 +87,23 @@ export const router = createRouter({
   scrollBehavior: (to, from, saved) => saved || { top: 0 },
 })
 
+// Managers and the central team on a wide screen work in /office; the phone
+// screens they share with fellows open inside it.
+const OFFICE_ROLES = ['State Manager', 'Coordinator', 'Central Team', 'Central Team IT', 'Project Manager']
+const wide = () => typeof window !== 'undefined' && window.matchMedia('(min-width: 1024px)').matches
+const MIRRORED = [/^\/records(\/|$)/, /^\/validate\/./, /^\/calendar$/, /^\/clients\/(?!new)[^/]+$/, /^\/cases\//, /^\/profile$/]
+
 router.beforeEach(async (to) => {
   const user = await loadUser()
   if (to.meta.auth && !user) return '/login'
   if (to.meta.guest && user) return '/'
   if (to.path === '/login/code' && !session.mobile) return '/login'
+  // The central team has no phone home of its own, so it always works here.
+  const national = ['Central Team', 'Central Team IT', 'Project Manager'].includes(user?.role)
+  if (user && OFFICE_ROLES.includes(user.role) && (wide() || national) && !to.path.startsWith('/office')) {
+    if (to.path === '/') return '/office'
+    if (to.path === '/validate') return { path: '/office/validation', query: to.query }
+    if (to.path === '/profile') return { path: '/office/account', query: to.query }
+    if (MIRRORED.some((re) => re.test(to.path))) return { path: '/office' + to.path, query: to.query }
+  }
 })

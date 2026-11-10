@@ -72,6 +72,7 @@
 
 <script setup>
 import { ref, computed, watch, onMounted } from 'vue'
+import { useRoute } from 'vue-router'
 import Icon from '../../components/Icon.vue'
 import RecordRow from '../../components/RecordRow.vue'
 import StateBlock from '../../components/StateBlock.vue'
@@ -96,11 +97,12 @@ const SHOW = [
   { value: 'flagged', label: 'Flagged' },
   { value: 'waiting', label: 'Waiting to sync' },
 ]
+const route = useRoute()
 const PAGE = 30
 const CACHE = 'records:last'
 
 const search = ref('')
-const kind = ref('')
+const kind = ref(KINDS.some((k) => k.value === route.query.kind) ? route.query.kind : '')
 const show = ref('all')
 const rows = ref([])
 const total = ref(null)
