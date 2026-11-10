@@ -197,6 +197,15 @@ doc_events.update({
 	},
 })
 
+# A client moves to the deepest stage their work has reached (and a pre-litigation
+# request that ends "Moved to Litigation" takes them to court).
+for _doctype in ("Client Counselling", "Pre Litigation Support", "New Client Onboarding"):
+	_events = doc_events.setdefault(_doctype, {})
+	_existing = _events.get("on_update")
+	_existing = [_existing] if isinstance(_existing, str) else list(_existing or [])
+	_events["on_update"] = _existing + ["fellowship_tool.nyaaya_fellowship.clients.advance_layer"]
+del _doctype, _events, _existing  # not hooks themselves
+
 # The Vue app lives at /fellowship; client-side routes fall through to it.
 website_route_rules = [
 	{"from_route": "/fellowship/<path:app_path>", "to_route": "fellowship"},

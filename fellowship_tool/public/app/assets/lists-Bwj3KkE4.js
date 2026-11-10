@@ -1,1 +1,0 @@
-import{p as o,X as i}from"./index-C3m0IRfC.js";function l(t,r,e,n,s=a=>a){const a=o(p(t));return i(r,e,n).then(c=>{a.value=c.map(s),localStorage.setItem(t,JSON.stringify(a.value))}).catch(()=>{}),a}function p(t){try{return JSON.parse(localStorage.getItem(t)||"[]")}catch{return[]}}const m=()=>l("partners","Partner Organisation",["name"],null,t=>t.name);export{l as c,m as p};

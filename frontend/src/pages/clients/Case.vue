@@ -1,0 +1,111 @@
+<!-- One case in court: the next hearing first, then the case's numbers, what has
+     happened so far, and the client it belongs to. -->
+<template>
+  <main class="screen case">
+    <BackButton @back="back" />
+    <StateBlock v-if="error" kind="error" :message="error" @retry="load" />
+    <StateBlock v-else-if="!k" kind="loading" />
+
+    <template v-if="k">
+      <header class="title">
+        <p class="section-title">{{ t('Case in court') }}</p>
+        <h1 ref="heading" tabindex="-1">{{ k.title }}</h1>
+        <p class="sub">{{ [k.case_type, k.court].filter(Boolean).join(' · ') }}</p>
+      </header>
+
+      <div class="next">
+        <p class="label">{{ t('Next hearing') }}</p>
+        <p class="when">{{ k.next_hearing ? fmt(day(k.next_hearing), { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' }) : t('Not known yet') }}</p>
+        <p v-if="k.stage" class="muted">{{ t('Stage: {0}', k.stage) }}</p>
+      </div>
+      <p class="note">{{ t('Hearing dates are checked with eCourts every day.') }}</p>
+
+      <dl class="card">
+        <div v-if="k.cnr_number"><dt>{{ t('CNR number') }}</dt><dd>{{ k.cnr_number }}</dd></div>
+        <div v-if="k.case_number"><dt>{{ t('Case number') }}</dt><dd>{{ k.case_number }}</dd></div>
+        <div v-if="k.date_of_filing"><dt>{{ t('Filed on') }}</dt><dd>{{ long(k.date_of_filing) }}</dd></div>
+      </dl>
+
+      <section>
+        <h2 class="section-title">{{ t('Hearing history') }}</h2>
+        <ul v-if="k.history.length" class="rows">
+          <li v-for="(h, i) in k.history" :key="i">
+            <strong>{{ long(h.date) }}</strong>
+            <p>{{ [h.text, h.next_date && t('Next date {0}.', long(h.next_date))].filter(Boolean).join(' ') }}</p>
+          </li>
+        </ul>
+        <p v-else class="empty">{{ t('No case updates yet.') }}</p>
+      </section>
+
+      <section>
+        <div class="section-head">
+          <h2 class="section-title">{{ t('Client and documents') }}</h2>
+          <RouterLink v-if="k.client" :to="`/clients/${encodeURIComponent(k.client)}`" class="more">{{ t('Open') }}</RouterLink>
+        </div>
+        <dl class="card">
+          <div><dt>{{ t('Client') }}</dt><dd>{{ [k.client_name, ...k.client_about].filter(Boolean).join(' · ') }}</dd></div>
+          <div v-if="k.documents.length || k.documents_collected">
+            <dt>{{ t('Documents') }}</dt>
+            <dd>
+              <template v-for="(d, i) in k.documents" :key="d.url"><a :href="d.url" target="_blank" rel="noopener">{{ d.label }}</a><template v-if="i < k.documents.length - 1">, </template></template>
+              <span v-if="k.documents_collected" class="collected">{{ k.documents_collected }}</span>
+            </dd>
+          </div>
+        </dl>
+        <RouterLink :to="`/records/onboarding/${encodeURIComponent(k.name)}`" class="link-row">{{ t('See the full onboarding record') }}</RouterLink>
+      </section>
+    </template>
+  </main>
+</template>
+
+<script setup>
+import { ref, onMounted, nextTick } from 'vue'
+import { useRoute, useRouter } from 'vue-router'
+import BackButton from '../../components/BackButton.vue'
+import StateBlock from '../../components/StateBlock.vue'
+import { getCase } from '../../api'
+import { t, fmt, day } from '../../i18n'
+
+const route = useRoute()
+const router = useRouter()
+const k = ref(null)
+const error = ref('')
+const heading = ref(null)
+const long = (d) => fmt(day(d), { day: 'numeric', month: 'short', year: 'numeric' })
+
+async function load() {
+  error.value = ''
+  try {
+    k.value = await getCase(route.params.name)
+    await nextTick()
+    heading.value?.focus()
+  } catch (e) {
+    error.value = e.message
+  }
+}
+const back = () => (window.history.state?.back ? router.back() : router.replace('/clients'))
+onMounted(load)
+</script>
+
+<style scoped>
+.case { gap: 1.5rem; padding-bottom: 2.5rem; }
+.title { display: flex; flex-direction: column; gap: 0.375rem; }
+.title h1:focus { outline: none; }
+.sub, .muted, .note { color: var(--muted-foreground); }
+.note { font-size: 0.875rem; margin-top: -0.75rem; }
+.next { padding: 1rem 1.125rem; border-radius: 5px; background: #e7f1f2; display: flex; flex-direction: column; gap: 0.375rem; }
+.next .label { color: var(--primary); font-family: var(--font-label); font-weight: 500; }
+.next .when { font-family: var(--font-serif); font-size: 1.375rem; font-weight: 700; }
+.card { margin: 0; padding: 1rem; border: 1px solid var(--border); border-radius: 5px; display: flex; flex-direction: column; gap: 0.875rem; }
+.card dt { color: var(--muted-foreground); font-size: 0.875rem; }
+.card dd { margin: 2px 0 0; font-weight: 600; }
+.card a { color: var(--primary); }
+.collected { display: block; font-weight: 400; margin-top: 2px; white-space: pre-line; }
+section { display: flex; flex-direction: column; gap: 0.5rem; }
+.section-head { display: flex; align-items: center; justify-content: space-between; }
+.more, .link-row { color: var(--primary); font-weight: 600; text-underline-offset: 3px; }
+.rows { list-style: none; margin: 0; padding: 0; }
+.rows li { padding: 0.75rem 0; display: flex; flex-direction: column; gap: 2px; }
+.rows li + li { border-top: 1px solid var(--border); }
+.empty { color: var(--muted-foreground); }
+</style>

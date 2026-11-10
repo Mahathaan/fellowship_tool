@@ -22,6 +22,7 @@
       <Icon name="plus" />
       {{ t('Add new record') }}
     </RouterLink>
+    <RouterLink to="/clients" class="clients-link">{{ t('My clients') }}<Icon name="chevron" :size="20" /></RouterLink>
 
     <p v-if="outbox.pending" class="waiting" role="status">
       {{ t(outbox.pending === 1 ? '1 record is waiting to send.' : '{0} records are waiting to send.', outbox.pending) }}
@@ -257,6 +258,8 @@ onMounted(() => {
 <style scoped>
 .home { gap: 2rem; padding-bottom: 2rem; min-height: 0; }
 
+.clients-link { display: flex; align-items: center; justify-content: space-between; min-height: 3.25rem; padding: 0 1rem; margin-top: -1rem; border: 1px solid var(--border); border-radius: 0.625rem; color: var(--foreground); font-weight: 600; text-decoration: none; }
+.clients-link svg { color: var(--primary); }
 .add {
   display: flex;
   align-items: center;

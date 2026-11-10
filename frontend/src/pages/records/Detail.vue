@@ -36,6 +36,15 @@
         {{ t('Check this record') }}
       </RouterLink>
 
+      <div v-if="rec.outcome === 'Moved to Litigation' && rec.client" class="callout act">
+        <p>{{ t('This request moved to litigation. Take the case to court to keep its hearings and documents together.') }}</p>
+        <RouterLink :to="{ path: '/add/onboarding', query: { client: rec.client } }" class="button primary">{{ t('Take the case to court') }}</RouterLink>
+      </div>
+      <div v-if="rec.client || rec.doctype === 'New Client Onboarding'" class="jumps">
+        <RouterLink v-if="rec.doctype === 'New Client Onboarding'" :to="`/cases/${encodeURIComponent(rec.name)}`">{{ t('Open case') }}</RouterLink>
+        <RouterLink v-if="rec.client" :to="`/clients/${encodeURIComponent(rec.client)}`">{{ t('Open client') }}</RouterLink>
+      </div>
+
       <div v-if="rec.needs_action" class="callout act">
         <p>{{ t('Your state manager approved this request. Add what you did about it.') }}</p>
         <RouterLink :to="{ path: '/add/prelitigation-action', query: { request: rec.name } }" class="button primary">
@@ -250,6 +259,8 @@ onMounted(load)
 .fixing { background: #faece9; color: var(--foreground); display: flex; flex-direction: column; gap: 0.25rem; }
 .fixing strong { color: var(--danger); }
 .fixes { gap: 1.5rem; }
+.jumps { display: flex; gap: 1.25rem; margin-top: -0.5rem; }
+.jumps a { color: var(--primary); font-weight: 600; text-underline-offset: 3px; padding: 0.25rem 0; }
 .card .flagged dt, .card .flagged dd { color: var(--danger); }
 .actions { position: sticky; bottom: 0; z-index: 1; display: flex; flex-direction: column; gap: 0.5rem; max-width: 28rem; margin: 0 auto; padding: 1rem 2.375rem calc(1.5rem + env(safe-area-inset-bottom)); border-top: 1px solid var(--border); background: var(--background); }
 .actions .primary { min-height: 3.75rem; }

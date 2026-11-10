@@ -27,7 +27,7 @@ defineProps({ to: [String, Object], title: String, sub: String, note: String, st
 <style scoped>
 .record { display: flex; align-items: center; gap: 0.75rem; padding: 0.875rem 0; color: inherit; text-decoration: none; }
 .text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; line-height: 1.4; }
-strong { font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+strong { font-weight: 600; overflow-wrap: anywhere; }
 .sub { color: var(--muted-foreground); font-size: 0.875rem; }
 .note-line { color: var(--danger); font-size: 0.875rem; }
 .status {

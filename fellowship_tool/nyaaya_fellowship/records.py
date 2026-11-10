@@ -225,6 +225,9 @@ def record(slug, name):
 		"sections": sections,
 		"documents": documents,
 		"fellow_name": frappe.utils.get_fullname(doc.fellow) if doc.get("fellow") else None,
+		# Where the record leads: the client's page, and court after "Moved to Litigation".
+		"client": doc.get("client") or None,
+		"outcome": doc.get("outcome") or None,
 		"submitted_on": str(doc.creation),
 		**checks,
 	}

@@ -24,6 +24,8 @@
       <p v-if="failure" class="field-error" role="alert">{{ failure }}</p>
     </main>
 
+    <LeaveSheet v-if="leaving" :filled="filled" @save="saveAndExit" @stay="leaving = false" @discard="discard" />
+
     <footer class="actions">
       <button type="button" class="primary outline" @click="back">{{ t('Back') }}</button>
       <button type="button" class="primary" :disabled="busy" @click="next">{{ busy ? t('Sending…') : t(nextLabel) }}</button>
@@ -35,6 +37,7 @@
 import { reactive, ref, computed, watch, nextTick, onMounted } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import BackButton from '../BackButton.vue'
+import LeaveSheet from '../LeaveSheet.vue'
 import * as store from '../../lib/store'
 import { queue } from '../../lib/outbox'
 import { t } from '../../i18n'
@@ -117,10 +120,22 @@ async function next() {
   go(following ? following.step : 'review')
 }
 
+// Backing out of a started form asks first; "Save and exit" never does.
+const leaving = ref(false)
+const filled = computed(() => {
+  const blank = props.blank()
+  return Object.keys(blank).filter((k) => JSON.stringify(d[k]) !== JSON.stringify(blank[k])).length
+})
 function back() {
   if (reviewing.value) return go(steps.value.at(-1).step)
   if (index.value > 0) return go(steps.value[index.value - 1].step)
-  saveAndExit()
+  if (filled.value) leaving.value = true
+  else saveAndExit()
+}
+async function discard() {
+  clearTimeout(timer)
+  await store.del(key)
+  router.replace('/')
 }
 
 async function saveAndExit() {

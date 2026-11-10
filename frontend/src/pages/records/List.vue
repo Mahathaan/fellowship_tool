@@ -7,6 +7,8 @@
       <p v-if="total !== null" class="intro">{{ t(total === 1 ? '1 record' : '{0} records', total) }}</p>
     </header>
 
+    <OfflineBanner :waiting="waiting.length" />
+
     <div class="search">
       <Icon name="search" />
       <input v-model="search" type="search" class="box" :placeholder="t('Search by client, venue or topic')"
@@ -43,10 +45,7 @@
     </section>
 
     <template v-if="show === 'all' || show === 'flagged'">
-      <p v-if="error" class="error" role="alert">
-        {{ error }}
-        <button class="link" type="button" @click="load()">{{ t('Try again') }}</button>
-      </p>
+      <StateBlock v-if="error && !rows.length" kind="error" :title="t('Couldn’t load your records')" :message="error" @retry="load()" />
       <p v-if="stale" class="note">{{ t('No signal. Showing the records loaded last time.') }}</p>
 
       <section v-for="g in groups" :key="g.title">
@@ -58,10 +57,12 @@
         </ul>
       </section>
 
-      <p v-if="loading" class="empty" aria-busy="true">{{ t('Loading…') }}</p>
-      <p v-else-if="!error && !rows.length && !myDrafts.length && !myWaiting.length" class="empty">
-        {{ search ? t('Nothing matches “{0}”.', search) : show === 'flagged' ? t('Nothing to fix. Records your state manager sends back will appear here.') : t('No records yet. Use Add new record on the home screen.') }}
-      </p>
+      <StateBlock v-if="loading && !rows.length" kind="loading" :message="t('Loading your records…')" />
+      <StateBlock v-else-if="!error && !loading && !rows.length && !myDrafts.length && !myWaiting.length" kind="empty"
+        :title="search ? t('Nothing matches “{0}”', search) : show === 'flagged' ? t('Nothing to fix') : t('No records yet')"
+        :message="search ? t('Check the spelling, or try a client’s name or a venue.') : show === 'flagged' ? t('Records your state manager sends back will appear here.') : t('When you plan a session or add a client, it will show here.')">
+        <RouterLink v-if="!search && show !== 'flagged'" to="/add" class="button primary">+ {{ t('Add new record') }}</RouterLink>
+      </StateBlock>
       <button v-if="rows.length < total && !loading" type="button" class="primary outline more" @click="load(true)">
         {{ t('Show more') }}
       </button>
@@ -73,6 +74,8 @@
 import { ref, computed, watch, onMounted } from 'vue'
 import Icon from '../../components/Icon.vue'
 import RecordRow from '../../components/RecordRow.vue'
+import StateBlock from '../../components/StateBlock.vue'
+import OfflineBanner from '../../components/OfflineBanner.vue'
 import { listRecords, isOffline } from '../../api'
 import * as store from '../../lib/store'
 import { KIND_LABEL, badge, draftSummary, outboxSummary, groupByWhen } from '../../lib/records'
@@ -200,4 +203,5 @@ section { display: flex; flex-direction: column; gap: 0.25rem; }
 .rows li + li { border-top: 1px solid var(--border); }
 .empty { color: var(--muted-foreground); padding: 0.5rem 0; }
 .more { min-height: 3.25rem; }
+.button { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 3.5rem; margin-top: 0.75rem; border-radius: 0.625rem; background: var(--primary); color: var(--primary-foreground); font-weight: 700; text-decoration: none; }
 </style>

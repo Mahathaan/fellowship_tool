@@ -39,6 +39,10 @@ const routes = [
   { path: '/add/prelitigation-action', component: () => import('./pages/prelitigation/ActionForm.vue'), meta: { auth: true } },
   { path: '/add/:kind/done', component: () => import('./pages/Done.vue'), meta: { auth: true } },
   { path: '/clients/new', component: () => import('./pages/clients/NewClient.vue'), meta: { auth: true } },
+  { path: '/clients', component: () => import('./pages/clients/List.vue'), meta: { auth: true } },
+  { path: '/clients/:name', component: () => import('./pages/clients/Profile.vue'), meta: { auth: true } },
+  { path: '/videos', component: () => import('./pages/videos/List.vue'), meta: { auth: true } },
+  { path: '/cases/:name', component: () => import('./pages/clients/Case.vue'), meta: { auth: true } },
   { path: '/add/client', redirect: '/clients/new' },
   {
     path: '/add/:kind',
@@ -46,6 +50,9 @@ const routes = [
     props: (route) => ({ title: FORMS[route.params.kind] || 'Add new' }),
     meta: { auth: true, back: true },
   },
+  // Reached from My account; not built yet.
+  { path: '/training', ...soon('Training material'), meta: { auth: true, back: true } },
+  { path: '/ask', ...soon('Ask Nyaaya'), meta: { auth: true, back: true } },
   { path: '/welcome', component: () => import('./pages/Welcome.vue'), meta: { auth: true } },
   { path: '/login', component: () => import('./pages/Login.vue'), meta: { guest: true } },
   { path: '/login/code', component: () => import('./pages/Code.vue'), meta: { guest: true } },

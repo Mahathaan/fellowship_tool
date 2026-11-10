@@ -121,3 +121,12 @@ export function waitingLine(r, t, labels) {
     days === null ? '' : days === 0 ? t('today') : t(days === 1 ? '1 day' : '{0} days', days),
   ].filter(Boolean).join(' · ')
 }
+
+// A client's stage, as the badge on their row shows it.
+export const LAYER_LABEL = {
+  Awareness: 'Awareness',
+  Counselling: 'Counselling',
+  'Pre-Litigation': 'Pre-litigation',
+  Litigation: 'In court',
+  Closed: 'Closed',
+}

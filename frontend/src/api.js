@@ -100,3 +100,10 @@ export const calendar = (from_date, to_date) => call(`${PWA}.calendar`, { from_d
 const VALIDATION = 'fellowship_tool.nyaaya_fellowship.validation'
 export const decide = (slug, name, decision, flags, feedback) => call(`${VALIDATION}.decide`, { slug, name, decision, flags, feedback })
 export const resubmit = (slug, name, values) => call(`${VALIDATION}.resubmit`, { slug, name, values })
+const CLIENTS = 'fellowship_tool.nyaaya_fellowship.clients'
+export const listClients = (args) => call(`${CLIENTS}.clients`, args)
+export const getClient = (name) => call(`${CLIENTS}.client`, { name })
+export const getCase = (name) => call(`${CLIENTS}.case`, { name })
+const VIDEOS = 'fellowship_tool.nyaaya_fellowship.videos'
+export const myVideos = () => call(`${VIDEOS}.my_videos`)
+export const submitVideoLink = (name, url) => call(`${VIDEOS}.submit_link`, { name, url })
