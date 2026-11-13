@@ -1,0 +1,197 @@
+{
+ "actions": [],
+ "autoname": "TRN-.#####.",
+ "naming_rule": "Expression (Old Style)",
+ "creation": "2026-11-13 17:00:00.000000",
+ "modified": "2026-11-13 17:00:00.000000",
+ "modified_by": "Administrator",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "module": "Nyaaya Fellowship",
+ "name": "Training Material",
+ "owner": "Administrator",
+ "title_field": "title",
+ "show_title_field_in_link": 1,
+ "sort_field": "display_order",
+ "sort_order": "ASC",
+ "description": "Guides, templates and videos fellows see under Training material in the app. Upload a document as a file; put a video or anything large on Drive or YouTube and paste the link. Untick Enabled to hide an item.",
+ "field_order": [
+  "title",
+  "section",
+  "kind",
+  "column_break_1",
+  "enabled",
+  "display_order",
+  "language",
+  "content_section",
+  "file",
+  "url",
+  "duration_minutes",
+  "description",
+  "section_states",
+  "states"
+ ],
+ "fields": [
+  {
+   "fieldname": "title",
+   "fieldtype": "Data",
+   "label": "Title",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "section",
+   "fieldtype": "Data",
+   "label": "Section",
+   "reqd": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "description": "Items with the same section are listed together, e.g. Getting started, Running sessions, Videos."
+  },
+  {
+   "fieldname": "kind",
+   "fieldtype": "Select",
+   "label": "Kind",
+   "options": "Document\nVideo\nLink",
+   "default": "Document",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "1",
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "label": "Enabled",
+   "in_list_view": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "display_order",
+   "fieldtype": "Int",
+   "label": "Display order",
+   "description": "Lower numbers come first; sections appear in the order of their first item."
+  },
+  {
+   "fieldname": "language",
+   "fieldtype": "Data",
+   "label": "Language",
+   "description": "e.g. Hindi and English"
+  },
+  {
+   "fieldname": "content_section",
+   "fieldtype": "Section Break",
+   "label": "The material"
+  },
+  {
+   "fieldname": "file",
+   "fieldtype": "Attach",
+   "label": "File",
+   "description": "For documents. Large files and videos belong on Drive or YouTube: use the link instead."
+  },
+  {
+   "fieldname": "url",
+   "fieldtype": "Data",
+   "label": "Link",
+   "options": "URL",
+   "description": "A Drive, YouTube or website link. Used when there is no file."
+  },
+  {
+   "fieldname": "duration_minutes",
+   "fieldtype": "Int",
+   "label": "Length (minutes)",
+   "depends_on": "eval:doc.kind == 'Video'"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Small Text",
+   "label": "Short description"
+  },
+  {
+   "fieldname": "section_states",
+   "fieldtype": "Section Break",
+   "label": "Where it is offered"
+  },
+  {
+   "fieldname": "states",
+   "fieldtype": "Table MultiSelect",
+   "label": "Only in these states",
+   "options": "Option State",
+   "description": "Leave empty to show it to every fellow."
+  }
+ ],
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Central Team IT",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Project Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Central Team",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "State Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "Samvidhaan Fellow"
+  },
+  {
+   "read": 1,
+   "role": "Coordinator"
+  },
+  {
+   "read": 1,
+   "role": "Video Editor"
+  }
+ ],
+ "states": [],
+ "track_changes": 1,
+ "index_web_pages_for_search": 0
+}

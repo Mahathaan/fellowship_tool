@@ -984,7 +984,10 @@ def alerts():
 	approvals = _approval_decisions() if role == FELLOW_ROLE else []
 	validated = _recently_validated() if role == FELLOW_ROLE else []
 	flagged = _flagged_records() if role == FELLOW_ROLE else []
+	questions = _questions_waiting() if role == FELLOW_ROLE else []
 	return {
+		# Ask Nyaaya questions waiting on the fellow: new, or sent back with changes.
+		"questions": questions,
 		# Sent back for fixing: the fellow's job, so it counts in the badge.
 		"flagged": flagged,
 		"comments": comments,
@@ -996,8 +999,24 @@ def alerts():
 		# What the tab badge shows. Hearings are not counted: a hearing tomorrow is
 		# not something you clear, and a badge that never goes to zero stops meaning
 		# anything.
-		"count": len(comments) + len(validations) + len(approvals) + len(flagged),
+		"count": len(comments) + len(validations) + len(approvals) + len(flagged) + len(questions),
 	}
+
+
+def _questions_waiting(limit=20):
+	rows = frappe.get_list(
+		"Ask Nyaaya Question",
+		filters=[["fellow", "=", frappe.session.user], ["status", "in", ("Assigned", "Needs Revision")]],
+		fields=["name", "question", "status", "due_date", "assigned_by", "reviewer", "modified"],
+		order_by="modified desc",
+		limit=limit,
+	)
+	for r in rows:
+		who = r.reviewer if r.status == "Needs Revision" else r.assigned_by
+		r["by_name"] = frappe.utils.get_fullname(who) if who else ""
+		r["due_date"] = str(r.due_date or "")
+		r["modified"] = str(r.modified)
+	return rows
 
 
 def _flagged_records(limit=20):

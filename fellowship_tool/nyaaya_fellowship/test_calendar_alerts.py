@@ -23,10 +23,10 @@ class TestCalendarAlerts(FrappeTestCase):
 
 	def test_alerts_shape(self):
 		out = alerts()
-		for key in ("comments", "validations", "hearings", "approvals", "validated", "flagged", "count"):
+		for key in ("comments", "validations", "hearings", "approvals", "validated", "flagged", "questions", "count"):
 			self.assertIn(key, out)
 		# News is never counted in the badge.
 		self.assertEqual(
 			out["count"],
-			len(out["comments"]) + len(out["validations"]) + len(out["approvals"]) + len(out["flagged"]),
+			len(out["comments"]) + len(out["validations"]) + len(out["approvals"]) + len(out["flagged"]) + len(out["questions"]),
 		)

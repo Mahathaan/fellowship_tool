@@ -84,6 +84,16 @@ const items = computed(() => {
       to: recordLink(f.doctype, f.name),
     })
   }
+  for (const q of attention.questions) {
+    const changes = q.status === 'Needs Revision'
+    out.push({
+      key: 'q' + q.name, fresh: true, at: q.modified, icon: changes ? 'comment' : 'alert', tone: changes ? 'bad' : 'info',
+      title: changes ? t('Changes requested on your answer') : t('New question assigned'),
+      body: [q.by_name && (changes ? t('{0} reviewed your answer.', q.by_name) : t('{0} assigned you an Ask Nyaaya question.', q.by_name)),
+        q.due_date && t('Due {0}.', fmt(day(q.due_date), { day: 'numeric', month: 'short' }))].filter(Boolean).join(' ') || `“${quote(q.question, 70)}”`,
+      to: `/ask/${encodeURIComponent(q.name)}`,
+    })
+  }
   for (const c of attention.comments) {
     out.push({
       key: 'c' + c.name, fresh: true, at: c.posted_at, icon: 'comment', tone: 'info',

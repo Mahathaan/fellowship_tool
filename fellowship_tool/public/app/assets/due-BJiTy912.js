@@ -1,0 +1,1 @@
+function r(t,n){if(!t)return null;const a=new Date(new Date().toLocaleDateString("en-CA")),e=Math.round((new Date(t)-a)/864e5);return e<0?{label:n("Overdue"),tone:"bad"}:e===0?{label:n("Due today"),tone:"draft"}:e<=3?{label:n(e===1?"Due tomorrow":"Due in {0} days",e),tone:"draft"}:{label:n("Assigned"),tone:"info"}}export{r as d};

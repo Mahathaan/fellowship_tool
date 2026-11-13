@@ -888,3 +888,9 @@ Build: `cd frontend && npm ci && npm run build`. The build output is committed s
 - Server: `office.py` (`home`, `fellows`, `queue`, `issues`, `report`, `questions`, `review_question`, `video_pipeline`), all scoped through get_list or the reader's own fellows.
 - Fixed on the way: a scoped `:global(.office) …` rule compiled to a bare `.office` selector, which would have collapsed the frame when the check screen loaded; now an unscoped block.
 - Tests: `test_office` (5) — reads only.
+
+### Training material and Ask Nyaaya for fellows (13 Nov 2026)
+- **Training material** (`/fellowship/training`, Figma 825:1043): grouped by section, each item with its format, size or length and language, opening in a new tab; cached on the phone for no signal. New DocType **Training Material** (`TRN-#####`): title, section, kind (Document / Video / Link), file *or* link (videos and anything large go on Drive or YouTube as a link, so the site never stores them), language, length, description, display order, enabled, optional states. Nyaaya fills it in the desk (State Manager, Central Team, Project Manager, IT can write). Server: `training.materials`.
+- **Ask Nyaaya, fellow side** (`/fellowship/ask`, Figma 819:1236; `/ask/<name>`, 825:1010): To answer / In review / Sent, each question with its topic (first tag), source and a due badge (due in n days, due today, overdue, changes requested). The question page quotes what was asked, shows the reviewer's comment when changes were asked, and has **Save** (Draft Answer) and **Send for review** (Under Review); follow-up questions are listed. Approving or asking for changes stays on the desktop Ask Nyaaya screen. Server: `ask.py` (`my_questions`, `question`, `save_answer` — only the assigned fellow, only while it is theirs to answer).
+- **Alerts**: "New question assigned" and "Changes requested on your answer" (`alerts().questions`, counted in the badge).
+- Tests: `test_training_ask` (5) — reads and refusals only.

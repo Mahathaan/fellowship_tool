@@ -72,9 +72,9 @@ const routes = [
     props: (route) => ({ title: FORMS[route.params.kind] || 'Add new' }),
     meta: { auth: true, back: true },
   },
-  // Reached from My account; not built yet.
-  { path: '/training', ...soon('Training material'), meta: { auth: true, back: true } },
-  { path: '/ask', ...soon('Ask Nyaaya'), meta: { auth: true, back: true } },
+  { path: '/training', component: () => import('./pages/Training.vue'), meta: { auth: true } },
+  { path: '/ask', component: () => import('./pages/ask/Inbox.vue'), meta: { auth: true } },
+  { path: '/ask/:name', component: () => import('./pages/ask/Question.vue'), meta: { auth: true } },
   { path: '/welcome', component: () => import('./pages/Welcome.vue'), meta: { auth: true } },
   { path: '/login', component: () => import('./pages/Login.vue'), meta: { guest: true } },
   { path: '/login/code', component: () => import('./pages/Code.vue'), meta: { guest: true } },
