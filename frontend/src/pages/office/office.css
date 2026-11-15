@@ -11,7 +11,7 @@
 .cards li { padding: 1.125rem 1.25rem; border: 1px solid var(--primary); border-radius: 5px; display: flex; flex-direction: column; gap: 2px; }
 .cards li.lead { background: #e7f1f2; }
 .cards b { font-family: var(--font-serif); font-size: 1.75rem; line-height: 1.2; }
-.cards span { color: var(--muted-foreground); }
+.cards span { color: var(--muted-foreground); overflow-wrap: anywhere; }
 .cards a { margin-top: 0.25rem; color: var(--primary); font-size: 0.875rem; font-weight: 600; text-decoration: none; }
 .split { display: grid; grid-template-columns: 3fr 2fr; gap: 2rem; align-items: start; }
 .block { display: flex; flex-direction: column; gap: 0.75rem; min-width: 0; }

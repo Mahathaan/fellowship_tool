@@ -11,8 +11,37 @@ from frappe import _
 from fellowship_tool.nyaaya_fellowship.pwa import _app_role
 from fellowship_tool.nyaaya_fellowship.setup import FELLOW_ROLE
 
-# The languages the fellowship works in. Codes are Frappe's language codes.
-LANGUAGES = (("en", "English"), ("hi", "हिन्दी"))
+# The languages the fellowship works in, each named in its own script so a
+# fellow can find theirs whatever the app is showing. Codes are Frappe's
+# language codes; the strings live in fellowship_tool/translations/<code>.csv.
+# Urdu is left out until the layout can run right to left.
+LANGUAGES = (
+	("en", "English"),
+	("hi", "हिन्दी"),
+	("bn", "বাংলা"),
+	("mr", "मराठी"),
+	("te", "తెలుగు"),
+	("ta", "தமிழ்"),
+	("gu", "ગુજરાતી"),
+	("kn", "ಕನ್ನಡ"),
+	("ml", "മലയാളം"),
+	("or", "ଓଡ଼ିଆ"),
+	("pa", "ਪੰਜਾਬੀ"),
+	("as", "অসমীয়া"),
+)
+
+
+def ensure_languages():
+	"""Make sure every language above exists as a Language record and is
+	enabled, so it can be set on a User and the desk offers it too. Runs on
+	install and after every migrate; it only adds what is missing."""
+	for code, label in LANGUAGES:
+		if not frappe.db.exists("Language", code):
+			frappe.get_doc(
+				{"doctype": "Language", "language_code": code, "language_name": label, "enabled": 1}
+			).insert(ignore_permissions=True)
+		elif frappe.get_meta("Language").has_field("enabled") and not frappe.db.get_value("Language", code, "enabled"):
+			frappe.db.set_value("Language", code, "enabled", 1)
 
 
 @frappe.whitelist()

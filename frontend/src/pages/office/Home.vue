@@ -66,7 +66,7 @@
               <thead><tr><th>{{ t('Fellow') }}</th><th>{{ t('District') }}</th><th>{{ t('Sessions') }}</th><th>{{ t('Counselling') }}</th><th>{{ t('Pre-lit.') }}</th><th>{{ t('Cases') }}</th><th>{{ t('Videos') }}</th><th>{{ t('Last active') }}</th></tr></thead>
               <tbody>
                 <tr v-for="f in d.fellow_rows" :key="f.user">
-                  <td class="strong">{{ f.full_name }}</td><td>{{ f.district }}</td><td>{{ f.sessions }}</td><td>{{ f.counselling }}</td>
+                  <td class="strong">{{ f.full_name }}</td><td>{{ tv(f.district) }}</td><td>{{ f.sessions }}</td><td>{{ f.counselling }}</td>
                   <td>{{ f.prelitigation }}</td><td>{{ f.cases }}</td><td>{{ t('{0} of {1}', f.videos, 4) }}</td>
                   <td><span v-if="f.inactive" class="tag bad">{{ ago(f) }}</span><template v-else>{{ ago(f) }}</template></td>
                 </tr>
@@ -86,7 +86,7 @@
               <thead><tr><th>{{ t('State') }}</th><th>{{ t('Fellows') }}</th><th>{{ t('Sessions') }}</th><th>{{ t('Counselling') }}</th><th>{{ t('Pre-lit.') }}</th><th>{{ t('Cases') }}</th><th>{{ t('Validation') }}</th><th>{{ t('State manager') }}</th></tr></thead>
               <tbody>
                 <tr v-for="s in d.by_state" :key="s.state">
-                  <td class="strong">{{ s.state }}</td><td>{{ s.fellows }}</td><td>{{ s.sessions }}</td><td>{{ s.counselling }}</td><td>{{ s.prelitigation }}</td><td>{{ s.cases }}</td>
+                  <td class="strong">{{ tv(s.state) }}</td><td>{{ s.fellows }}</td><td>{{ s.sessions }}</td><td>{{ s.counselling }}</td><td>{{ s.prelitigation }}</td><td>{{ s.cases }}</td>
                   <td><span v-if="s.waiting" class="tag warn">{{ t('{0} waiting', s.waiting) }}</span><template v-else>{{ t('All validated') }}</template></td>
                   <td>{{ s.managers.length > 1 ? t('{0} managers', s.managers.length) : s.managers[0] || '—' }}</td>
                 </tr>
@@ -112,7 +112,7 @@
             <div class="block-head"><h2 class="section-title">{{ t('Videos this month') }}</h2><RouterLink to="/office/videos">{{ t('Pipeline') }}</RouterLink></div>
             <table class="table">
               <thead><tr><th>{{ t('Stage') }}</th><th>{{ t('Videos') }}</th></tr></thead>
-              <tbody><tr v-for="v in d.videos" :key="v.status"><td class="strong">{{ v.label }}</td><td>{{ v.count }}</td></tr></tbody>
+              <tbody><tr v-for="v in d.videos" :key="v.status"><td class="strong">{{ t(v.label) }}</td><td>{{ v.count }}</td></tr></tbody>
             </table>
           </section>
         </div>
@@ -128,7 +128,7 @@ import { office } from '../../api'
 import { DOCTYPE_SLUG } from '../../lib/records'
 import { downloadCsv } from '../../lib/csv'
 import { session } from '../../session'
-import { t, fmt, day } from '../../i18n'
+import { t, fmt, day, tv } from '../../i18n'
 
 const user = session.user
 const firstName = (user.full_name || '').split(' ')[0]
@@ -139,7 +139,7 @@ const hour = new Date().getHours()
 const greeting = hour < 12 ? 'Good morning, {0}' : hour < 17 ? 'Good afternoon, {0}' : 'Good evening, {0}'
 const month = fmt(new Date(), { month: 'long', year: 'numeric' })
 const intro = computed(() =>
-  [d.value?.national ? t('All states') : user.state, d.value ? t(d.value.fellows === 1 ? '1 fellow' : '{0} fellows', d.value.fellows) : '', month]
+  [d.value?.national ? t('All states') : tv(user.state), d.value ? t(d.value.fellows === 1 ? '1 fellow' : '{0} fellows', d.value.fellows) : '', month]
     .filter(Boolean).join(' · '),
 )
 

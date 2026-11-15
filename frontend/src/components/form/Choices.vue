@@ -5,12 +5,13 @@
       <input type="radio" :name="name" :value="o.value" :checked="modelValue === o.value"
         @change="$emit('update:modelValue', o.value)" />
       <span v-if="!pair" class="dot" aria-hidden="true"></span>
-      {{ o.label }}
+      {{ t(o.label) }}
     </label>
   </div>
 </template>
 
 <script setup>
+import { t } from '../../i18n'
 defineProps({ modelValue: [String, Number], options: Array, name: String, pair: Boolean })
 defineEmits(['update:modelValue'])
 </script>

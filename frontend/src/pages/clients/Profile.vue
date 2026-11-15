@@ -10,13 +10,13 @@
       <header class="title">
         <p class="section-title">{{ t('Client') }}</p>
         <h1 ref="heading" tabindex="-1">{{ c.client_name }}</h1>
-        <p v-if="about" class="sub">{{ about }}</p>
+        <p v-if="about" class="sub">{{ tv(about) }}</p>
       </header>
 
       <dl class="card">
         <div v-if="c.contact_number"><dt>{{ t('Contact number') }}</dt><dd><a :href="`tel:${c.contact_number}`">{{ c.contact_number }}</a></dd></div>
         <div v-if="c.location"><dt>{{ t('Location') }}</dt><dd>{{ c.location }}</dd></div>
-        <div v-if="c.how_they_came"><dt>{{ t('How they came') }}</dt><dd>{{ c.how_they_came }}</dd></div>
+        <div v-if="c.how_they_came"><dt>{{ t('How they came') }}</dt><dd>{{ tv(c.how_they_came) }}</dd></div>
         <div><dt>{{ t('Stage') }}</dt><dd>{{ t(LAYER_LABEL[c.layer] || c.layer) }}</dd></div>
       </dl>
 
@@ -27,8 +27,8 @@
             <span class="dot" aria-hidden="true"></span>
             <RouterLink :to="stepLink(s)" class="step">
               <strong>{{ t(KIND_LABEL[s.kind] || s.kind) }}</strong>
-              <span class="muted">{{ [s.date && short(s.date), s.about].filter(Boolean).join(' · ') }}</span>
-              <span class="state">{{ s.status }}</span>
+              <span class="muted">{{ [s.date && short(s.date), tv(s.about)].filter(Boolean).join(' · ') }}</span>
+              <span class="state">{{ tv(s.status) }}</span>
             </RouterLink>
           </li>
           <li v-if="c.next" class="next">
@@ -73,7 +73,7 @@ import RecordRow from '../../components/RecordRow.vue'
 import StateBlock from '../../components/StateBlock.vue'
 import { getClient } from '../../api'
 import { KIND_LABEL, LAYER_LABEL, recordLink } from '../../lib/records'
-import { t, fmt, day } from '../../i18n'
+import { t, fmt, day, tv } from '../../i18n'
 
 const route = useRoute()
 const router = useRouter()

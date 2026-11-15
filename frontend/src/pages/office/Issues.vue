@@ -12,7 +12,7 @@
       <label class="sr" for="district">{{ t('District') }}</label>
       <select id="district" v-model="district">
         <option value="">{{ t('District: All') }}</option>
-        <option v-for="x in districts" :key="x" :value="x">{{ x }}</option>
+        <option v-for="x in districts" :key="x" :value="x">{{ tv(x) }}</option>
       </select>
       <label class="sr" for="month">{{ t('Month') }}</label>
       <input id="month" v-model="month" type="month" class="month" />
@@ -25,7 +25,7 @@
         <tbody>
           <tr v-for="r in shown" :key="r.name" class="clickable" @click="$router.push(`/office/records/session/${encodeURIComponent(r.name)}`)">
             <td><strong>{{ r.issue }}</strong><span class="muted"> · {{ r.venue }}</span></td>
-            <td>{{ r.district || r.state }}</td>
+            <td>{{ tv(r.district || r.state) }}</td>
             <td>{{ r.fellow_name }}</td>
             <td>{{ r.date ? fmt(day(r.date), { day: 'numeric', month: 'short' }) : '' }}</td>
           </tr>
@@ -42,7 +42,7 @@ import { ref, computed, watch, onMounted } from 'vue'
 import StateBlock from '../../components/StateBlock.vue'
 import { office } from '../../api'
 import { downloadCsv } from '../../lib/csv'
-import { t, fmt, day } from '../../i18n'
+import { t, fmt, day, tv } from '../../i18n'
 
 const rows = ref(null)
 const search = ref('')

@@ -2,7 +2,7 @@
   <main class="screen home">
     <header>
       <h1>{{ t('Namaste, {0}', firstName) }}</h1>
-      <p class="intro">{{ [user.role, user.state].filter(Boolean).join(' · ') }}</p>
+      <p class="intro">{{ [tv(user.role), tv(user.state)].filter(Boolean).join(' · ') }}</p>
     </header>
 
     <ul v-if="attention.approvals.length" class="notices">
@@ -141,7 +141,7 @@ import * as store from '../lib/store'
 import { outbox, flush as sendWaiting } from '../lib/outbox'
 import { session } from '../session'
 import { waitingLine, KIND_LABEL } from '../lib/records'
-import { t, fmt, day } from '../i18n'
+import { t, fmt, day, tv } from '../i18n'
 
 // Where a recent record opens in the Records tab.
 const SLUG = {
@@ -322,7 +322,7 @@ section { display: flex; flex-direction: column; gap: 0.25rem; }
   border-radius: 5px;
 }
 .counts b { font-family: var(--font-serif); font-size: 1.5rem; line-height: 1.3; }
-.counts span { color: var(--muted-foreground); font-size: 0.875rem; line-height: 1.4; }
+.counts span { color: var(--muted-foreground); font-size: 0.875rem; line-height: 1.4; overflow-wrap: anywhere; }
 
 .status {
   flex-shrink: 0;

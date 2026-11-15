@@ -12,7 +12,7 @@
     <template v-if="me">
       <div v-for="f in fields" :key="f.label" class="field">
         <span class="label">{{ t(f.label) }}</span>
-        <p class="box readonly">{{ f.value || '—' }}</p>
+        <p class="box readonly">{{ tv(f.value) || '—' }}</p>
         <p class="hint">{{ me.is_fellow ? t('Ask your state manager to change this') : t('Ask Nyaaya’s IT team to change this') }}</p>
       </div>
 
@@ -53,7 +53,7 @@ import Icon from '../components/Icon.vue'
 import SelectBox from '../components/form/SelectBox.vue'
 import { logout, call, isOffline } from '../api'
 import * as store from '../lib/store'
-import { t } from '../i18n'
+import { t, tv } from '../i18n'
 
 const ACCOUNT = 'fellowship_tool.nyaaya_fellowship.account'
 const GCAL = 'fellowship_tool.nyaaya_fellowship.gcal'

@@ -3,7 +3,7 @@
     <div class="head">
       <div>
         <h1>{{ t('Fellows') }}</h1>
-        <p class="sub">{{ rows ? t(rows.length === 1 ? '1 fellow' : '{0} fellows', rows.length) + (user.state ? ` · ${user.state}` : '') : '' }}</p>
+        <p class="sub">{{ rows ? t(rows.length === 1 ? '1 fellow' : '{0} fellows', rows.length) + (user.state ? ` · ${tv(user.state)}` : '') : '' }}</p>
       </div>
       <div class="actions"><button type="button" class="btn outline" :disabled="!rows" @click="exportCsv">{{ t('Export') }}</button></div>
     </div>
@@ -11,7 +11,7 @@
       <label class="sr" for="district">{{ t('District') }}</label>
       <select id="district" v-model="district">
         <option value="">{{ t('District: All') }}</option>
-        <option v-for="x in districts" :key="x" :value="x">{{ x }}</option>
+        <option v-for="x in districts" :key="x" :value="x">{{ tv(x) }}</option>
       </select>
       <label class="sr" for="attention">{{ t('Needs attention') }}</label>
       <select id="attention" v-model="attentionOnly">
@@ -26,8 +26,8 @@
         <thead><tr><th>{{ t('Fellow') }}</th><th>{{ t('District') }}</th><th>{{ t('Partner organisations') }}</th><th>{{ t('This month') }}</th><th>{{ t('Needs attention') }}</th><th>{{ t('Last active') }}</th></tr></thead>
         <tbody>
           <tr v-for="f in shown" :key="f.user">
-            <td class="strong">{{ f.full_name }}<span v-if="user.role !== 'State Manager' && f.state" class="muted"> · {{ f.state }}</span></td>
-            <td>{{ f.district || '—' }}</td>
+            <td class="strong">{{ f.full_name }}<span v-if="user.role !== 'State Manager' && f.state" class="muted"> · {{ tv(f.state) }}</span></td>
+            <td>{{ tv(f.district) || '—' }}</td>
             <td>{{ f.partners.join(', ') || '—' }}</td>
             <td>{{ t(f.records === 1 ? '1 record' : '{0} records', f.records) }}</td>
             <td>
@@ -51,7 +51,7 @@ import StateBlock from '../../components/StateBlock.vue'
 import { office } from '../../api'
 import { downloadCsv } from '../../lib/csv'
 import { session } from '../../session'
-import { t, fmt } from '../../i18n'
+import { t, fmt, tv } from '../../i18n'
 
 const user = session.user
 const rows = ref(null)

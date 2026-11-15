@@ -26,7 +26,7 @@
       <Field :label="t('State')" id="state">
         <div class="with-icon">
           <select id="state" v-model="c.state" class="box" @change="c.district = ''">
-            <option v-for="s in states" :key="s" :value="s">{{ s }}</option>
+            <option v-for="s in states" :key="s" :value="s">{{ tv(s) }}</option>
           </select>
           <Icon name="down" />
         </div>
@@ -35,7 +35,7 @@
         <div class="with-icon">
           <select id="district" v-model="c.district" class="box">
             <option value="">{{ t('Choose one') }}</option>
-            <option v-for="x in districts" :key="x.name" :value="x.name">{{ x.district_name }}</option>
+            <option v-for="x in districts" :key="x.name" :value="x.name">{{ tv(x.district_name) }}</option>
           </select>
           <Icon name="down" />
         </div>
@@ -74,7 +74,7 @@ import { cachedList } from '../../lib/lists'
 import * as store from '../../lib/store'
 import { queue } from '../../lib/outbox'
 import { session } from '../../session'
-import { t, fmt, day } from '../../i18n'
+import { t, fmt, day, tv } from '../../i18n'
 
 const GENDER = [
   { value: 'Female', label: 'Woman' },

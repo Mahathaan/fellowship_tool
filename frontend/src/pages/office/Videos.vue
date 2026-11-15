@@ -10,7 +10,7 @@
       <label class="sr" for="state">{{ t('State') }}</label>
       <select v-if="states.length > 1" id="state" v-model="state">
         <option value="">{{ t('State: All') }}</option>
-        <option v-for="s in states" :key="s" :value="s">{{ s }}</option>
+        <option v-for="s in states" :key="s" :value="s">{{ tv(s) }}</option>
       </select>
       <label class="dates">{{ t('Target month') }} <input v-model="month" type="month" /></label>
       <button v-if="month" type="button" class="chip" @click="month = ''">{{ t('All months') }}</button>
@@ -19,7 +19,7 @@
     <StateBlock v-else-if="!columns" kind="loading" />
     <div v-else class="board">
       <section v-for="c in columns" :key="c.status" class="col">
-        <h2>{{ c.label }} <span>{{ c.cards.length }}</span></h2>
+        <h2>{{ t(c.label) }} <span>{{ c.cards.length }}</span></h2>
         <RouterLink v-for="v in c.cards" :key="v.name" :to="`/office/records/video/${encodeURIComponent(v.name)}`" class="card">
           <strong>{{ v.title }}</strong>
           <span>{{ [v.fellow_name, v.date && fmt(day(v.date), { day: 'numeric', month: 'short' })].filter(Boolean).join(' · ') }}</span>
@@ -35,7 +35,7 @@
 import { ref, watch, onMounted } from 'vue'
 import StateBlock from '../../components/StateBlock.vue'
 import { office } from '../../api'
-import { t, fmt, day } from '../../i18n'
+import { t, fmt, day, tv } from '../../i18n'
 
 const columns = ref(null)
 const states = ref([])

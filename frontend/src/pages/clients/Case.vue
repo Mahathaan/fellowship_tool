@@ -10,7 +10,7 @@
       <header class="title">
         <p class="section-title">{{ t('Case in court') }}</p>
         <h1 ref="heading" tabindex="-1">{{ k.title }}</h1>
-        <p class="sub">{{ [k.case_type, k.court].filter(Boolean).join(' · ') }}</p>
+        <p class="sub">{{ [tv(k.case_type), k.court].filter(Boolean).join(' · ') }}</p>
       </header>
 
       <div class="next">
@@ -43,11 +43,11 @@
           <RouterLink v-if="k.client" :to="`/clients/${encodeURIComponent(k.client)}`" class="more">{{ t('Open') }}</RouterLink>
         </div>
         <dl class="card">
-          <div><dt>{{ t('Client') }}</dt><dd>{{ [k.client_name, ...k.client_about].filter(Boolean).join(' · ') }}</dd></div>
+          <div><dt>{{ t('Client') }}</dt><dd>{{ [k.client_name, ...k.client_about.map(tv)].filter(Boolean).join(' · ') }}</dd></div>
           <div v-if="k.documents.length || k.documents_collected">
             <dt>{{ t('Documents') }}</dt>
             <dd>
-              <template v-for="(d, i) in k.documents" :key="d.url"><a :href="d.url" target="_blank" rel="noopener">{{ d.label }}</a><template v-if="i < k.documents.length - 1">, </template></template>
+              <template v-for="(d, i) in k.documents" :key="d.url"><a :href="d.url" target="_blank" rel="noopener">{{ t(d.label) }}</a><template v-if="i < k.documents.length - 1">, </template></template>
               <span v-if="k.documents_collected" class="collected">{{ k.documents_collected }}</span>
             </dd>
           </div>
@@ -64,7 +64,7 @@ import { useRoute, useRouter } from 'vue-router'
 import BackButton from '../../components/BackButton.vue'
 import StateBlock from '../../components/StateBlock.vue'
 import { getCase } from '../../api'
-import { t, fmt, day } from '../../i18n'
+import { t, fmt, day, tv } from '../../i18n'
 
 const route = useRoute()
 const router = useRouter()

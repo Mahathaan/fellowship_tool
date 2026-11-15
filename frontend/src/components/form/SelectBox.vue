@@ -4,7 +4,7 @@
     <select :id="id" class="box" :value="modelValue" :aria-invalid="invalid" :disabled="disabled"
       @change="$emit('update:modelValue', $event.target.value)">
       <option v-if="!noBlank" value="">{{ placeholder || t('Choose one') }}</option>
-      <option v-for="o in options" :key="o.value" :value="o.value">{{ o.label }}</option>
+      <option v-for="o in options" :key="o.value" :value="o.value">{{ t(o.label) }}</option>
     </select>
     <Icon name="down" />
   </div>

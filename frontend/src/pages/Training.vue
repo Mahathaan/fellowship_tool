@@ -11,7 +11,7 @@
     <StateBlock v-else-if="!sections.length" kind="empty" icon="file" :title="t('Nothing here yet')"
       :message="t('Nyaaya will add guides and videos here.')" />
     <section v-for="s in sections" :key="s.title">
-      <h2 class="section-title">{{ s.title }}</h2>
+      <h2 class="section-title">{{ tv(s.title) }}</h2>
       <ul class="items">
         <li v-for="m in s.items" :key="m.name">
           <Icon :name="m.kind === 'Video' ? 'video' : 'file'" class="muted" />
@@ -37,14 +37,14 @@ import StateBlock from '../components/StateBlock.vue'
 import { trainingMaterials, isOffline } from '../api'
 import * as store from '../lib/store'
 import { size } from '../lib/image'
-import { t } from '../i18n'
+import { t, tv } from '../i18n'
 
 const router = useRouter()
 const sections = ref(null)
 const error = ref('')
 const stale = ref(false)
 const meta = (m) =>
-  [m.format, m.size && size(m.size), m.minutes && t(m.minutes === 1 ? '1 min' : '{0} min', m.minutes), m.language].filter(Boolean).join(' · ')
+  [m.format, m.size && size(m.size), m.minutes && t(m.minutes === 1 ? '1 min' : '{0} min', m.minutes), tv(m.language)].filter(Boolean).join(' · ')
 
 async function load() {
   error.value = ''

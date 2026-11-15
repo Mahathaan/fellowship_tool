@@ -1,0 +1,1 @@
+import{n as o,a1 as i}from"./index-CeNQgccc.js";function l(t,r,e,n,s=a=>a){const a=o(u(t));return i(r,e,n).then(c=>{a.value=c.map(s),localStorage.setItem(t,JSON.stringify(a.value))}).catch(()=>{}),a}function u(t){try{return JSON.parse(localStorage.getItem(t)||"[]")}catch{return[]}}const p=()=>l("partners","Partner Organisation",["name"],null,t=>t.name);export{l as c,p};

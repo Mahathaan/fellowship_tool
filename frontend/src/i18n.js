@@ -9,6 +9,16 @@ export function t(text, ...args) {
   return (messages[text] || text).replace(/\{(\d+)\}/g, (m, i) => args[i] ?? m)
 }
 
+// A value saved from a list of options ("Female", "Pending", "Women, Students")
+// is shown in the reader's language; free text has no entry and stays as typed.
+export function tv(value) {
+  if (value == null || value === '') return value
+  const s = String(value)
+  if (messages[s]) return messages[s]
+  for (const sep of [', ', ' · ']) if (s.includes(sep)) return s.split(sep).map(tv).join(sep)
+  return s
+}
+
 export function setLanguage(lang, dict) {
   Object.assign(messages, dict || {})
   if (lang) {

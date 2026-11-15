@@ -14,7 +14,7 @@
       <label class="sr" for="state">{{ t('State') }}</label>
       <select v-if="states.length > 1" id="state" v-model="state">
         <option value="">{{ t('State: All') }}</option>
-        <option v-for="s in states" :key="s" :value="s">{{ s }}</option>
+        <option v-for="s in states" :key="s" :value="s">{{ tv(s) }}</option>
       </select>
       <label class="dates">{{ t('From') }} <input v-model="from" type="date" /></label>
       <label class="dates">{{ t('To') }} <input v-model="to" type="date" /></label>
@@ -28,7 +28,7 @@
           <thead><tr><th>{{ t('Measure') }}</th><th>{{ t('Done') }}</th><th>{{ t('Target') }}</th><th>{{ t('Progress') }}</th></tr></thead>
           <tbody>
             <tr v-for="m in r.measures" :key="m.key">
-              <td class="strong">{{ m.label }}</td>
+              <td class="strong">{{ t(m.label) }}</td>
               <td>{{ m.target ? t('{0} of {1}', n(m.done), n(m.target)) : n(m.done) }}</td>
               <td>{{ m.target ? n(m.target) : '—' }}</td>
               <td>
@@ -52,7 +52,7 @@ import { ref, watch, onMounted } from 'vue'
 import StateBlock from '../../components/StateBlock.vue'
 import { office } from '../../api'
 import { downloadCsv } from '../../lib/csv'
-import { t, fmt, day } from '../../i18n'
+import { t, fmt, day, tv } from '../../i18n'
 
 // The fellowship year runs April to March.
 const now = new Date()
@@ -68,7 +68,7 @@ const pct = (m) => Math.round((m.done / m.target) * 100)
 const long = (d) => fmt(day(d), { day: 'numeric', month: 'short', year: 'numeric' })
 function exportCsv() {
   downloadCsv(`report-${from.value}-to-${to.value}.csv`, ['Measure', 'Done', 'Target', 'Progress %'],
-    r.value.measures.map((m) => [m.label, m.done, m.target ?? '', m.target ? pct(m) : '']))
+    r.value.measures.map((m) => [t(m.label), m.done, m.target ?? '', m.target ? pct(m) : '']))
 }
 const print = () => window.print()
 async function load() {

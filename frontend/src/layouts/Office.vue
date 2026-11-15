@@ -14,7 +14,7 @@
       </ul>
       <RouterLink to="/office/account" class="me">
         <strong>{{ firstName }}</strong>
-        <span>{{ [t(ROLE[user.role] || user.role), user.state].filter(Boolean).join(' · ') }}</span>
+        <span>{{ [t(ROLE[user.role] || user.role), tv(user.state)].filter(Boolean).join(' · ') }}</span>
       </RouterLink>
     </nav>
     <main class="page">
@@ -29,7 +29,7 @@ import { useRoute } from 'vue-router'
 import logo from '../assets/nyaaya-logo.svg'
 import { session } from '../session'
 import { attention, loadAlerts } from '../lib/alerts'
-import { t } from '../i18n'
+import { t, tv } from '../i18n'
 
 const route = useRoute()
 const user = session.user

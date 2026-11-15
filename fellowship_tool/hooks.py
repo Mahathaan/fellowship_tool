@@ -93,6 +93,7 @@ after_migrate = [
 	"fellowship_tool.nyaaya_fellowship.setup.seed_location_masters",
 	"fellowship_tool.nyaaya_fellowship.setup.backfill_clients",
 	"fellowship_tool.nyaaya_fellowship.setup.migrate_partner_organisations",
+	"fellowship_tool.nyaaya_fellowship.account.ensure_languages",
 ]
 after_install = [
 	"fellowship_tool.nyaaya_fellowship.setup.setup_roles_and_fields",
@@ -101,6 +102,7 @@ after_install = [
 	"fellowship_tool.nyaaya_fellowship.patches.seed_form_options.execute",
 	"fellowship_tool.nyaaya_fellowship.patches.seed_case_types.execute",
 	"fellowship_tool.nyaaya_fellowship.patches.seed_video_topics.execute",
+	"fellowship_tool.nyaaya_fellowship.account.ensure_languages",
 ]
 
 # Uninstallation

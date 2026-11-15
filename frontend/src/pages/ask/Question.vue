@@ -8,7 +8,7 @@
       <StateBlock v-else-if="!q" kind="loading" />
       <template v-if="q">
         <header class="title">
-          <p class="section-title">{{ ['Ask Nyaaya', q.topic].filter(Boolean).join(' · ') }}</p>
+          <p class="section-title">{{ [t('Ask Nyaaya'), tv(q.topic)].filter(Boolean).join(' · ') }}</p>
           <h1 ref="heading" tabindex="-1">{{ headingText }}</h1>
           <p class="meta">
             <span v-if="badge" class="status" :class="badge.tone">{{ badge.label }}</span>
@@ -18,7 +18,7 @@
 
         <blockquote class="asked">
           <p>“{{ q.question }}”</p>
-          <footer v-if="q.source || q.answer_language">{{ [q.source && t('From {0}', q.source), q.answer_language].filter(Boolean).join(' · ') }}</footer>
+          <footer v-if="q.source || q.answer_language">{{ [q.source && t('From {0}', q.source), tv(q.answer_language)].filter(Boolean).join(' · ') }}</footer>
         </blockquote>
 
         <p v-if="q.status === 'Needs Revision' && q.review_comment" class="callout changes">
@@ -61,7 +61,7 @@ import StateBlock from '../../components/StateBlock.vue'
 import { getQuestion, saveAnswer } from '../../api'
 import { dueBadge } from '../../lib/due'
 import { loadAlerts } from '../../lib/alerts'
-import { t, fmt, day } from '../../i18n'
+import { t, fmt, day, tv } from '../../i18n'
 
 const route = useRoute()
 const router = useRouter()

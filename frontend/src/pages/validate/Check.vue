@@ -26,12 +26,12 @@
               <label class="pick">
                 <input type="checkbox" :checked="picked[row.fieldname] !== undefined" @change="toggle(row.fieldname)" />
                 <span class="text">
-                  <span class="lab">{{ row.label }}<template v-if="picked[row.fieldname] !== undefined"> · {{ t('Flagged') }}</template></span>
+                  <span class="lab">{{ t(row.label) }}<template v-if="picked[row.fieldname] !== undefined"> · {{ t('Flagged') }}</template></span>
                   <strong>{{ show(row) }}</strong>
                 </span>
               </label>
               <input v-if="picked[row.fieldname] !== undefined" v-model="picked[row.fieldname]" class="box why"
-                :aria-label="t('What needs fixing in {0}?', row.label)" :placeholder="t('What needs fixing? (optional)')" />
+                :aria-label="t('What needs fixing in {0}?', t(row.label))" :placeholder="t('What needs fixing? (optional)')" />
             </li>
           </ul>
 
@@ -67,7 +67,7 @@ import { useRoute, useRouter } from 'vue-router'
 import BackButton from '../../components/BackButton.vue'
 import { getRecord, decide } from '../../api'
 import { KIND_LABEL } from '../../lib/records'
-import { t, fmt, day } from '../../i18n'
+import { t, fmt, day, tv } from '../../i18n'
 
 const route = useRoute()
 const router = useRouter()
@@ -102,7 +102,7 @@ const count = computed(() => Object.keys(picked).length)
 function show(row) {
   if (row.type === 'Date') return fmt(day(row.value), long)
   if (row.type === 'Datetime') return fmt(stamp(row.value), { ...long, hour: 'numeric', minute: '2-digit' })
-  return row.value
+  return tv(row.value)
 }
 function toggle(fieldname) {
   if (picked[fieldname] !== undefined) delete picked[fieldname]

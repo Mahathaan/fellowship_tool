@@ -53,10 +53,10 @@
       </div>
 
       <section v-for="s in sections" :key="s.title">
-        <h2 v-if="s.title" class="section-title">{{ s.title }}</h2>
+        <h2 v-if="s.title" class="section-title">{{ t(s.title) }}</h2>
         <dl class="card">
           <div v-for="row in s.rows" :key="row.label" :class="{ flagged: flaggedNames.has(row.fieldname) }">
-            <dt>{{ row.label }}<span v-if="flaggedNames.has(row.fieldname)"> · {{ t('Flagged') }}</span></dt>
+            <dt>{{ t(row.label) }}<span v-if="flaggedNames.has(row.fieldname)"> · {{ t('Flagged') }}</span></dt>
             <dd>{{ show(row) }}</dd>
           </div>
         </dl>
@@ -114,7 +114,7 @@ import FixField from '../../components/form/FixField.vue'
 import { getRecord, getComments, addComment, resubmit, uploadFile } from '../../api'
 import { KIND_LABEL, badge } from '../../lib/records'
 import { size } from '../../lib/image'
-import { t, fmt, day } from '../../i18n'
+import { t, fmt, day, tv } from '../../i18n'
 
 const route = useRoute()
 const router = useRouter()
@@ -184,7 +184,7 @@ const checked = computed(() => {
 function show(row) {
   if (row.type === 'Date') return fmt(day(row.value), long)
   if (row.type === 'Datetime') return fmt(new Date(String(row.value).replace(' ', 'T')), { ...long, hour: 'numeric', minute: '2-digit' })
-  return row.value
+  return tv(row.value)
 }
 const host = (url) => {
   try {

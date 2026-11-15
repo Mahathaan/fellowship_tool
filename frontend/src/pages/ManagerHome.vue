@@ -75,7 +75,7 @@ import RecordRow from '../components/RecordRow.vue'
 import { dashboard } from '../api'
 import { DOCTYPE_SLUG, KIND_LABEL, recordLink, waitingLine } from '../lib/records'
 import { session } from '../session'
-import { t, fmt, day } from '../i18n'
+import { t, fmt, day, tv } from '../i18n'
 
 const user = session.user
 const firstName = (user.full_name || '').split(' ')[0]
@@ -88,7 +88,7 @@ const hearings = computed(() => data.value?.hearings_week || [])
 const team = computed(() => data.value?.team || {})
 const ROLE = { 'State Manager': 'State manager', Coordinator: 'Coordinator', 'Central Team IT': 'Central team IT' }
 const intro = computed(() =>
-  [t(ROLE[user.role] || user.role), user.state, team.value.fellows ? t(team.value.fellows === 1 ? '1 fellow' : '{0} fellows', team.value.fellows) : '']
+  [t(ROLE[user.role] || user.role), tv(user.state), team.value.fellows ? t(team.value.fellows === 1 ? '1 fellow' : '{0} fellows', team.value.fellows) : '']
     .filter(Boolean).join(' · '),
 )
 
@@ -111,7 +111,7 @@ onMounted(load)
 .counts li.lead { padding: 0; background: #e7f1f2; }
 .counts li.lead a { padding: 0.875rem 1rem; color: inherit; text-decoration: none; height: 100%; }
 .counts b { font-family: var(--font-serif); font-size: 1.5rem; line-height: 1.3; }
-.counts span { color: var(--muted-foreground); font-size: 0.875rem; line-height: 1.4; }
+.counts span { color: var(--muted-foreground); font-size: 0.875rem; line-height: 1.4; overflow-wrap: anywhere; }
 section { display: flex; flex-direction: column; gap: 0.25rem; }
 .section-head { display: flex; align-items: center; justify-content: space-between; }
 .more { color: var(--primary); font-weight: 600; text-underline-offset: 3px; padding: 0.5rem 0; }

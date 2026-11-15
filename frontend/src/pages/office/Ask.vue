@@ -21,7 +21,7 @@
         </tbody>
       </table>
       <aside v-if="picked" class="panel" aria-live="polite">
-        <p class="meta">{{ [picked.tags, picked.source, picked.answer_language].filter(Boolean).join(' · ') }}</p>
+        <p class="meta">{{ [tv(picked.tags), picked.source, tv(picked.answer_language)].filter(Boolean).join(' · ') }}</p>
         <p class="question">“{{ picked.question }}”</p>
         <template v-if="picked.answer">
           <h2 class="section-title">{{ t('Answer from {0}', picked.fellow_name) }}</h2>
@@ -50,7 +50,7 @@ import { ref, onMounted } from 'vue'
 import StateBlock from '../../components/StateBlock.vue'
 import { office } from '../../api'
 import { downloadCsv } from '../../lib/csv'
-import { t, fmt, day } from '../../i18n'
+import { t, fmt, day, tv } from '../../i18n'
 
 const rows = ref(null)
 const picked = ref(null)
