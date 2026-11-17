@@ -9,3 +9,4 @@ __pycache__
 # Reporting-form exports hold real client data. Never commit them.
 *.csv
 .claude/settings.local.json
+!fellowship_tool/translations/*.csv

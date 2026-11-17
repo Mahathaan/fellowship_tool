@@ -1,0 +1,1236 @@
+Back,পিছনে
+Install the app,অ্যাপ ইনস্টল করুন
+Add it to your home screen. It opens faster and works offline.,এটি আপনার হোম স্ক্রিনে যোগ করুন। এটি দ্রুত খোলে এবং ইন্টারনেট ছাড়াও চলে।
+"Tap Share, then ""Add to Home Screen"".","শেয়ার-এ ট্যাপ করুন, তারপর ""হোম স্ক্রিনে যোগ করুন""।"
+"Open the browser menu, then tap ""Install"" or ""Add to Home screen"".","ব্রাউজারের মেনু খুলুন, তারপর ""ইনস্টল"" বা ""হোম স্ক্রিনে যোগ করুন""-এ ট্যাপ করুন।"
+Install,ইনস্টল করুন
+Not now,এখন নয়
+Leave without saving?,সেভ না করে বেরিয়ে যাবেন?
+"You’ve filled 1 field. Save a draft to finish later, or discard it.","আপনি 1টি ঘর পূরণ করেছেন। পরে শেষ করতে খসড়া সেভ করুন, অথবা বাদ দিন।"
+"You’ve filled {0} fields. Save a draft to finish later, or discard it.","আপনি {0}টি ঘর পূরণ করেছেন। পরে শেষ করতে খসড়া সেভ করুন, অথবা বাদ দিন।"
+Save draft and leave,খসড়া সেভ করে বেরিয়ে যান
+Keep editing,পূরণ চালিয়ে যান
+Discard,বাদ দিন
+You’re offline,আপনি অফলাইনে আছেন
+1 record is saved on this phone. It will send when you’re back online.,1টি রেকর্ড এই ফোনে সেভ আছে। ইন্টারনেট এলে পাঠানো হবে।
+{0} records are saved on this phone. They’ll send when you’re back online.,{0}টি রেকর্ড এই ফোনে সেভ আছে। ইন্টারনেট এলে পাঠানো হবে।
+You can keep working. What you save will send when you’re back online.,আপনি কাজ চালিয়ে যেতে পারেন। যা সেভ করবেন তা ইন্টারনেট এলে পাঠানো হবে।
+Loading…,লোড হচ্ছে…
+Couldn’t load this,এটি লোড করা গেল না
+Nothing here yet,এখানে এখনও কিছু নেই
+Try again,আবার চেষ্টা করুন
+Check your signal and try again. Nothing you saved is lost.,আপনার নেটওয়ার্ক দেখে আবার চেষ্টা করুন। আপনার সেভ করা কিছুই হারায়নি।
+Edit,সম্পাদনা
+None,কিছুই না
+Waiting to send,পাঠানোর অপেক্ষায়
+Change,বদলান
+Search by name or phone,নাম বা ফোন দিয়ে খুঁজুন
+No client by that name.,এই নামে কোনো ক্লায়েন্ট নেই।
+Add a new client,নতুন ক্লায়েন্ট যোগ করুন
+Required,আবশ্যক
+Remove,সরান
+{0} is larger than {1} MB. Choose a smaller file.,{0} এর আকার {1} MB এর বেশি। ছোট ফাইল বেছে নিন।
+Flagged,চিহ্নিত
+Choose,বেছে নিন
+Now: {0},এখন: {0}
+Type it exactly as it appears in the list of {0}.,{0} তালিকায় যেমন আছে ঠিক তেমন লিখুন।
+This cannot be changed on the phone. Reply in the comments below.,এটি ফোনে বদলানো যায় না। নিচের মন্তব্যে উত্তর দিন।
+Check this field.,এই ঘরটি দেখুন।
+Choose one,একটি বেছে নিন
+Save and exit,সেভ করে বেরিয়ে যান
+Check before you submit,জমা দেওয়ার আগে দেখে নিন
+Step {0} of {1},ধাপ {0} / {1}
+Your state manager will check this record.,আপনার রাজ্য ম্যানেজার এই রেকর্ডটি যাচাই করবেন।
+Sending…,পাঠানো হচ্ছে…
+Main,প্রধান
+{0} new,{0}টি নতুন
+Overdue,সময় পেরিয়ে গেছে
+Due today,আজই শেষ দিন
+Due tomorrow,কাল শেষ দিন
+Due in {0} days,{0} দিনের মধ্যে শেষ দিন
+Assigned,দায়িত্ব দেওয়া হয়েছে
+today,আজ
+1 day,1 দিন
+{0} days,{0} দিন
+Add new,নতুন যোগ করুন
+What would you like to record?,আপনি কী নথিভুক্ত করতে চান?
+Verification code,যাচাইকরণ কোড
+Enter the code,কোড দিন
+Didn't get it? You can ask for a new code in {0}s.,পাননি? {0} সেকেন্ড পরে নতুন কোড চাইতে পারবেন।
+Didn't get it?,পাননি?
+Send a new code,নতুন কোড পাঠান
+A new code is on its way.,নতুন কোড আসছে।
+Checking…,যাচাই হচ্ছে…
+Confirm,নিশ্চিত করুন
+It is on your calendar. Fill in the outcome after the session.,এটি আপনার ক্যালেন্ডারে আছে। সেশনের পরে ফলাফল পূরণ করুন।
+Nyaaya's team will review it and send it to the editor.,ন্যায়া টিম এটি দেখে এডিটরের কাছে পাঠাবে।
+"Your state manager will approve it. You'll see the decision on your home screen, then add what you did.","আপনার রাজ্য ম্যানেজার এটি অনুমোদন করবেন। সিদ্ধান্ত আপনার হোম স্ক্রিনে দেখা যাবে, তারপর আপনি কী করেছেন যোগ করুন।"
+Your state manager will check it. You'll get an alert if anything needs fixing.,আপনার রাজ্য ম্যানেজার এটি যাচাই করবেন। কিছু ঠিক করার থাকলে আপনি অ্যালার্ট পাবেন।
+No signal right now. It's saved on this phone and will send when you're back online.,এখন নেটওয়ার্ক নেই। এটি এই ফোনে সেভ আছে এবং ইন্টারনেট এলে পাঠানো হবে।
+Add a participant as a client,একজন অংশগ্রহণকারীকে ক্লায়েন্ট হিসেবে যোগ করুন
+Go to home,হোমে যান
+Session planned,সেশনের পরিকল্পনা হয়েছে
+Submitted,জমা হয়েছে
+"Namaste, {0}","নমস্কার, {0}"
+Request approved,অনুরোধ অনুমোদিত হয়েছে
+Request not approved,অনুরোধ অনুমোদিত হয়নি
+Pre-litigation support for {0},{0} এর জন্য মামলা-পূর্ব সহায়তা
+by {0},{0} দ্বারা
+Add action taken,নেওয়া পদক্ষেপ যোগ করুন
+OK,ঠিক আছে
+Add new record,নতুন রেকর্ড যোগ করুন
+My clients,আমার ক্লায়েন্ট
+1 record is waiting to send.,1টি রেকর্ড পাঠানোর অপেক্ষায় আছে।
+{0} records are waiting to send.,{0}টি রেকর্ড পাঠানোর অপেক্ষায় আছে।
+Send now,এখনই পাঠান
+Waiting for validation,যাচাইয়ের অপেক্ষায়
+See all {0},সব {0}টি দেখুন
+Review,দেখুন
+Nothing is waiting for you.,আপনার জন্য কিছুই অপেক্ষায় নেই।
+Waiting for you,আপনার অপেক্ষায়
+Approved · add what you did,অনুমোদিত · আপনি কী করেছেন যোগ করুন
+Upcoming · next 7 days,আসন্ন · পরের 7 দিন
+Calendar,ক্যালেন্ডার
+Nothing planned for the next 7 days.,পরের 7 দিনে কিছুই পরিকল্পিত নেই।
+This month · {0},এই মাস · {0}
+Recent records,সাম্প্রতিক রেকর্ড
+See all,সব দেখুন
+Draft,খসড়া
+No records yet. Use Add new record to make your first one.,"এখনও কোনো রেকর্ড নেই। প্রথম রেকর্ড তৈরি করতে ""নতুন রেকর্ড যোগ করুন"" ব্যবহার করুন।"
+Untitled,শিরোনামহীন
+Login,লগইন
+Enter your phone number to get a one-time code.,এককালীন কোড পেতে আপনার ফোন নম্বর দিন।
+Phone number,ফোন নম্বর
+Having trouble? Contact your coordinator.,সমস্যা হচ্ছে? আপনার সমন্বয়কের সাথে যোগাযোগ করুন।
+Sending code…,কোড পাঠানো হচ্ছে…
+Continue,এগিয়ে যান
+Enter a valid 10-digit mobile number.,সঠিক 10 সংখ্যার মোবাইল নম্বর দিন।
+Waiting for you to validate,আপনার যাচাইয়ের অপেক্ষায়
+Awareness sessions this month,এই মাসের সচেতনতা সেশন
+Counselling this month,এই মাসের কাউন্সেলিং
+Cases in court,আদালতে মামলা
+Hearings this week,এই সপ্তাহের শুনানি
+No hearings in the next 7 days.,পরের 7 দিনে কোনো শুনানি নেই।
+Needs attention,মনোযোগ দরকার
+No records yet,এখনও কোনো রেকর্ড নেই
+No records for {0} days,{0} দিন ধরে কোনো রেকর্ড নেই
+Call {0},{0} কে ফোন করুন
+1 fellow,1 জন ফেলো
+{0} fellows,{0} জন ফেলো
+My account,আমার অ্যাকাউন্ট
+Ask your state manager to change this,এটি বদলাতে আপনার রাজ্য ম্যানেজারকে বলুন
+Ask Nyaaya’s IT team to change this,এটি বদলাতে ন্যায়া আইটি টিমকে বলুন
+Language,ভাষা
+Training material,প্রশিক্ষণ সামগ্রী
+My videos,আমার ভিডিও
+Ask Nyaaya,ন্যায়াকে জিজ্ঞাসা করুন
+Google Calendar connected,Google ক্যালেন্ডার যুক্ত আছে
+Hearings and sessions of your fellows appear in {0}.,আপনার ফেলোদের শুনানি ও সেশন {0} এ দেখা যায়।
+your calendar,আপনার ক্যালেন্ডার
+Disconnect,সংযোগ বিচ্ছিন্ন করুন
+Connect Google Calendar,Google ক্যালেন্ডার যুক্ত করুন
+Logging out…,লগ আউট হচ্ছে…
+Log out,লগ আউট
+Google Calendar is connected.,Google ক্যালেন্ডার যুক্ত হয়েছে।
+Google Calendar could not be connected. Try again.,Google ক্যালেন্ডার যুক্ত করা গেল না। আবার চেষ্টা করুন।
+This part of the app is being built. It will appear here in an update.,অ্যাপের এই অংশটি তৈরি হচ্ছে। এটি একটি আপডেটে এখানে আসবে।
+"Guides, documents and videos from Nyaaya","ন্যায়ার গাইড, নথি ও ভিডিও"
+Nyaaya will add guides and videos here.,ন্যায়া এখানে গাইড ও ভিডিও যোগ করবে।
+Watch,দেখুন
+Open,খুলুন
+No signal. Showing the list loaded last time; opening an item needs a connection.,নেটওয়ার্ক নেই। শেষবার লোড হওয়া তালিকা দেখানো হচ্ছে; কিছু খুলতে ইন্টারনেট লাগবে।
+1 min,1 মিনিট
+{0} min,{0} মিনিট
+Success!,সফল!
+"You're signed in, {0}.","আপনি লগইন করেছেন, {0}।"
+You're signed in.,আপনি লগইন করেছেন।
+Additional activity,অতিরিক্ত কার্যক্রম
+For events that are not an awareness session.,যেসব অনুষ্ঠান সচেতনতা সেশন নয় সেগুলির জন্য।
+Log an activity,কার্যক্রম নথিভুক্ত করুন
+Type of activity,কার্যক্রমের ধরন
+What kind of activity was it?,এটি কী ধরনের কার্যক্রম ছিল?
+Date,তারিখ
+Venue,স্থান
+Partner organisation,অংশীদার সংস্থা
+No partners in your state yet,আপনার রাজ্যে এখনও কোনো অংশীদার নেই
+What happened?,কী হয়েছিল?
+Photos or minutes,ছবি বা কার্যবিবরণী
+Add files,ফাইল যোগ করুন
+Optional,ঐচ্ছিক
+Alerts,অ্যালার্ট
+New,নতুন
+Nothing needs your attention right now.,এখন আপনার মনোযোগ দরকার এমন কিছু নেই।
+Today,আজ
+Yesterday,গতকাল
+Add what you did.,আপনি কী করেছেন যোগ করুন।
+Record flagged,রেকর্ড চিহ্নিত হয়েছে
+{0} flagged 1 field in “{2}”.,{0} “{2}” এ 1টি ঘর চিহ্নিত করেছেন।
+{0} flagged {1} fields in “{2}”.,{0} “{2}” এ {1}টি ঘর চিহ্নিত করেছেন।
+“{0}” needs fixing.,“{0}” ঠিক করতে হবে।
+Changes requested on your answer,আপনার উত্তরে পরিবর্তন চাওয়া হয়েছে
+New question assigned,নতুন প্রশ্ন দেওয়া হয়েছে
+{0} reviewed your answer.,{0} আপনার উত্তর দেখেছেন।
+{0} assigned you an Ask Nyaaya question.,{0} আপনাকে একটি ন্যায়াকে জিজ্ঞাসা করুন প্রশ্ন দিয়েছেন।
+Due {0}.,শেষ তারিখ {0}।
+New comment,নতুন মন্তব্য
+Hearing today,আজ শুনানি
+Hearing tomorrow,কাল শুনানি
+Record validated,রেকর্ড যাচাই হয়েছে
+“{0}” ({1}) was validated by {2}.,“{0}” ({1}) যাচাই করেছেন {2}।
+“{0}” ({1}) was validated.,“{0}” ({1}) যাচাই হয়েছে।
+Questions assigned to you,আপনাকে দেওয়া প্রশ্ন
+Status,অবস্থা
+Nothing to answer,উত্তর দেওয়ার কিছু নেই
+Nothing in review,পর্যালোচনায় কিছু নেই
+Nothing sent yet,এখনও কিছু পাঠানো হয়নি
+New questions from Nyaaya will appear here.,ন্যায়ার নতুন প্রশ্ন এখানে দেখা যাবে।
+Changes requested,পরিবর্তন চাওয়া হয়েছে
+In review,পর্যালোচনায়
+Approved,অনুমোদিত
+Sent,পাঠানো হয়েছে
+Draft Answer,উত্তরের খসড়া
+Changes requested by {0},{0} পরিবর্তন চেয়েছেন
+From {0},{0} থেকে
+Assigned by {0},{0} দিয়েছেন
+{0} asked for changes,{0} পরিবর্তন চেয়েছেন
+The reviewer,পর্যালোচক
+Your answer,আপনার উত্তর
+No answer yet.,এখনও উত্তর নেই।
+Write in simple words. Nyaaya’s team will check it for accuracy before it goes to the person.,সহজ ভাষায় লিখুন। ব্যক্তির কাছে যাওয়ার আগে ন্যায়া টিম এর সঠিকতা যাচাই করবে।
+Follow-up questions,পরবর্তী প্রশ্ন
+Asked {0},{0} এ জিজ্ঞাসা করা হয়েছে
+Answered,উত্তর দেওয়া হয়েছে
+Not answered yet,এখনও উত্তর দেওয়া হয়নি
+Save,সেভ করুন
+Send for review,পর্যালোচনার জন্য পাঠান
+With Nyaaya’s team for review. You can edit it again if they ask for changes.,পর্যালোচনার জন্য ন্যায়া টিমের কাছে আছে। তাঁরা পরিবর্তন চাইলে আবার সম্পাদনা করতে পারবেন।
+This answer has been approved.,এই উত্তরটি অনুমোদিত হয়েছে।
+Write the answer before sending it for review.,পর্যালোচনার জন্য পাঠানোর আগে উত্তর লিখুন।
+Saved. Send it for review when it’s ready.,সেভ হয়েছে। তৈরি হলে পর্যালোচনার জন্য পাঠান।
+Awareness session,সচেতনতা সেশন
+Session,সেশন
+Held,অনুষ্ঠিত
+Planned,পরিকল্পিত
+Point of contact,যোগাযোগের ব্যক্তি
+Date and venue,তারিখ ও স্থান
+Topic,বিষয়
+Kind of engagement,অংশগ্রহণের ধরন
+Participants' profile,অংশগ্রহণকারীদের পরিচয়
+Attendees,উপস্থিত
+Follow-up,ফলো-আপ
+Yes: {0},হ্যাঁ: {0}
+Systemic issues,ব্যবস্থাগত সমস্যা
+Photos,ছবি
+Attendance sheet,উপস্থিতির তালিকা
+Feedback videos,মতামতের ভিডিও
+Has this session happened yet?,এই সেশনটি কি হয়ে গেছে?
+Fellow,ফেলো
+Filled automatically,নিজে থেকে পূরণ হয়েছে
+Point of contact (name and number),যোগাযোগের ব্যক্তি (নাম ও নম্বর)
+Date of the session,সেশনের তারিখ
+Topic of the session,সেশনের বিষয়
+Planned sessions appear on your calendar. You can fill in the outcome after the session.,পরিকল্পিত সেশন আপনার ক্যালেন্ডারে দেখা যায়। সেশনের পরে ফলাফল পূরণ করতে পারবেন।
+Add photos,ছবি যোগ করুন
+"JPG or PNG, up to 10 MB each","JPG বা PNG, প্রতিটি 10 MB পর্যন্ত"
+Add videos,ভিডিও যোগ করুন
+Up to 5 minutes each,প্রতিটি 5 মিনিট পর্যন্ত
+Add a photo of the sheet,তালিকার ছবি যোগ করুন
+Take a clear photo of the signed sheet,স্বাক্ষর করা তালিকার পরিষ্কার ছবি তুলুন
+Did someone at this session need more help? Add them as a client after you submit.,এই সেশনে কারও কি আরও সাহায্য দরকার ছিল? জমা দেওয়ার পরে তাঁদের ক্লায়েন্ট হিসেবে যোগ করুন।
+Number of attendees,উপস্থিত লোকের সংখ্যা
+"What did participants learn, ask or show interest in?","অংশগ্রহণকারীরা কী শিখেছেন, কী জিজ্ঞাসা করেছেন বা কীসে আগ্রহ দেখিয়েছেন?"
+Follow-up required,ফলো-আপ দরকার
+Next step,পরবর্তী পদক্ষেপ
+Describe the next step,পরবর্তী পদক্ষেপ লিখুন
+Challenges and learnings,চ্যালেঞ্জ ও শিক্ষা
+Identified systemic issues,চিহ্নিত ব্যবস্থাগত সমস্যা
+"For example: ""Participants reported denial of ration due to Aadhaar mismatch.""","উদাহরণ: ""অংশগ্রহণকারীরা জানিয়েছেন আধার না মেলায় রেশন দেওয়া হয়নি।"""
+"These choices load the first time you open the form with signal. Connect once, then they work offline.","নেটওয়ার্ক থাকা অবস্থায় প্রথমবার ফর্ম খুললে এই বিকল্পগুলি লোড হয়। একবার যুক্ত হলে, পরে ইন্টারনেট ছাড়াও চলবে।"
+Describe the engagement,অংশগ্রহণের বিবরণ দিন
+Describe who took part,কারা অংশ নিয়েছেন লিখুন
+View,দৃশ্য
+month,মাস
+Month,মাস
+Agenda,কার্যসূচি
+"Dots mark days with something on. Amber is a hearing, grey a deadline. Today is circled.","বিন্দু দেখায় কোন দিনে কিছু আছে। হলুদ মানে শুনানি, ধূসর মানে শেষ তারিখ। আজকের দিনটি বৃত্তে ঘেরা।"
+No signal. Showing what was loaded last time.,নেটওয়ার্ক নেই। শেষবার যা লোড হয়েছিল তা দেখানো হচ্ছে।
+Nothing on this day.,এই দিনে কিছু নেই।
+Nothing in the next 60 days.,পরের 60 দিনে কিছু নেই।
+Plan a session,সেশনের পরিকল্পনা করুন
+1 item,1টি বিষয়
+{0} items,{0}টি বিষয়
+Case in court,আদালতে মামলা
+Next hearing,পরবর্তী শুনানি
+Not known yet,এখনও জানা নেই
+Stage: {0},পর্যায়: {0}
+Hearing dates are checked with eCourts every day.,শুনানির তারিখ প্রতিদিন eCourts থেকে যাচাই করা হয়।
+CNR number,CNR নম্বর
+Case number,মামলা নম্বর
+Filed on,দায়েরের তারিখ
+Hearing history,শুনানির ইতিহাস
+Next date {0}.,পরবর্তী তারিখ {0}।
+No case updates yet.,মামলায় এখনও কোনো আপডেট নেই।
+Client and documents,ক্লায়েন্ট ও নথি
+Client,ক্লায়েন্ট
+Documents,নথি
+See the full onboarding record,সম্পূর্ণ অনবোর্ডিং রেকর্ড দেখুন
+1 client,1 জন ক্লায়েন্ট
+{0} clients,{0} জন ক্লায়েন্ট
+Search by name or phone number,নাম বা ফোন নম্বর দিয়ে খুঁজুন
+Search clients,ক্লায়েন্ট খুঁজুন
+Add new client,নতুন ক্লায়েন্ট যোগ করুন
+No signal. Showing the clients loaded last time.,নেটওয়ার্ক নেই। শেষবার লোড হওয়া ক্লায়েন্টদের দেখানো হচ্ছে।
+No client matches “{0}”,“{0}” এর সাথে কোনো ক্লায়েন্ট মেলেনি
+No clients yet,এখনও কোনো ক্লায়েন্ট নেই
+"Check the spelling, or search by phone number.","বানান দেখুন, অথবা ফোন নম্বর দিয়ে খুঁজুন।"
+"Clients you add, or flag at an awareness session, appear here.","আপনি যাঁদের যোগ করেন, বা সচেতনতা সেশনে চিহ্নিত করেন, সেই ক্লায়েন্টরা এখানে দেখা যাবেন।"
+Show more,আরও দেখান
+Next hearing {0},পরবর্তী শুনানি {0}
+since {0},{0} থেকে
+Only people who need more help after a session or referral.,কেবল সেশন বা রেফারেলের পরে যাঁদের আরও সাহায্য দরকার।
+Name,নাম
+Age,বয়স
+Gender,লিঙ্গ
+Contact number,যোগাযোগ নম্বর
+Occupation,পেশা
+State,রাজ্য
+District,জেলা
+How did they come to you?,তাঁরা কীভাবে আপনার কাছে এলেন?
+Which session,কোন সেশন
+Saving…,সেভ হচ্ছে…
+Save client,ক্লায়েন্ট সেভ করুন
+Location,অবস্থান
+How they came,কীভাবে এলেন
+Stage,পর্যায়
+Journey,যাত্রাপথ
+Next,পরবর্তী
+Hearing {0},শুনানি {0}
+Follow-up due {0},ফলো-আপ {0}
+Nothing filed for this client yet.,এই ক্লায়েন্টের জন্য এখনও কিছু নথিভুক্ত হয়নি।
+Add for this client,এই ক্লায়েন্টের জন্য যোগ করুন
+Counselling,কাউন্সেলিং
+Pre-litigation,মামলা-পূর্ব
+Take the case to court,মামলা আদালতে নিয়ে যান
+Client counselling,ক্লায়েন্ট কাউন্সেলিং
+Counselling details,কাউন্সেলিংয়ের বিবরণ
+What you discussed,আপনি যা আলোচনা করেছেন
+Venue / location,স্থান / অবস্থান
+Mode of interaction,কথোপকথনের পদ্ধতি
+Problem,সমস্যা
+Advice given,দেওয়া পরামর্শ
+What is the problem?,সমস্যাটি কী?
+What happens next?,এরপর কী হবে?
+Follow-up date,ফলো-আপের তারিখ
+Date of counselling,কাউন্সেলিংয়ের তারিখ
+Where did it happen?,এটি কোথায় হয়েছিল?
+How did you meet?,আপনাদের কীভাবে দেখা হল?
+"Questions from the helpline, website and sessions","হেল্পলাইন, ওয়েবসাইট ও সেশন থেকে আসা প্রশ্ন"
+Export to Sheets,Sheets এ এক্সপোর্ট করুন
+Question,প্রশ্ন
+Assigned to,কাকে দেওয়া হয়েছে
+Not assigned,কাউকে দেওয়া হয়নি
+Answer from {0},{0} এর উত্তর
+{0} has not answered yet.,{0} এখনও উত্তর দেননি।
+The fellow,ফেলো
+Last comment: {0},শেষ মন্তব্য: {0}
+Comment for the fellow (optional),ফেলোর জন্য মন্তব্য (ঐচ্ছিক)
+Ask for changes,পরিবর্তন চান
+Approve,অনুমোদন করুন
+"After approval, the answer is ready to send back to the person who asked.","অনুমোদনের পরে, যিনি জিজ্ঞাসা করেছেন তাঁকে উত্তর পাঠানোর জন্য তৈরি।"
+No questions yet,এখনও কোনো প্রশ্ন নেই
+Questions are added and assigned to fellows in the desk.,প্রশ্নগুলি ডেস্কে যোগ করে ফেলোদের দেওয়া হয়।
+Overdue 1 day,1 দিন দেরি
+Overdue {0} days,{0} দিন দেরি
+Say what the fellow should change.,ফেলোকে কী বদলাতে হবে বলুন।
+Fellows,ফেলো
+Export,এক্সপোর্ট করুন
+District: All,জেলা: সব
+Everyone,সবাই
+Needs attention only,কেবল যাঁদের মনোযোগ দরকার
+Partner organisations,অংশীদার সংস্থা
+This month,এই মাস
+Last active,শেষবার সক্রিয়
+1 record,1টি রেকর্ড
+{0} records,{0}টি রেকর্ড
+{0} flagged,{0}টি চিহ্নিত
+Inactive {0} days,{0} দিন ধরে নিষ্ক্রিয়
+No fellows match.,কোনো ফেলো মেলেনি।
+"“This month” counts sessions, counselling and pre-litigation. A fellow is inactive after 10 days with no new record.","“এই মাস”-এ সেশন, কাউন্সেলিং ও মামলা-পূর্ব সহায়তা গোনা হয়। 10 দিন নতুন রেকর্ড না থাকলে ফেলোকে নিষ্ক্রিয় ধরা হয়।"
+Never,কখনও নয়
+{0} days ago,{0} দিন আগে
+Reports,রিপোর্ট
+Awareness sessions,সচেতনতা সেশন
+View list,তালিকা দেখুন
+Ask Nyaaya unanswered,ন্যায়াকে জিজ্ঞাসা করুন · উত্তর বাকি
+"Sessions, counselling and pre-litigation count this month; cases in court count all open cases.","সেশন, কাউন্সেলিং ও মামলা-পূর্ব সহায়তা এই মাসের গোনা হয়; আদালতের মামলায় সব চলতি মামলা গোনা হয়।"
+Open queue,সারি খুলুন
+Record,রেকর্ড
+Waiting,অপেক্ষা
+Case,মামলা
+Fellows this month,এই মাসের ফেলো
+All fellows,সব ফেলো
+Sessions,সেশন
+Pre-lit.,মামলা-পূর্ব
+Cases,মামলা
+Videos,ভিডিও
+{0} of {1},{1} এর মধ্যে {0}
+No fellows are assigned to you yet.,আপনাকে এখনও কোনো ফেলো দেওয়া হয়নি।
+By state · this month,রাজ্য অনুযায়ী · এই মাস
+Validation,যাচাই
+State manager,রাজ্য ম্যানেজার
+{0} waiting,{0}টি অপেক্ষায়
+All validated,সব যাচাই হয়েছে
+{0} managers,{0} জন ম্যানেজার
+Manage,পরিচালনা করুন
+No open questions.,কোনো খোলা প্রশ্ন নেই।
+Videos this month,এই মাসের ভিডিও
+Pipeline,অগ্রগতি
+All states,সব রাজ্য
+Changes asked,পরিবর্তন চাওয়া হয়েছে
+Due {0},শেষ তারিখ {0}
+Problems fellows have seen in the community,সমাজে ফেলোরা যে সমস্যা দেখেছেন
+1 issue,1টি সমস্যা
+{0} issues,{0}টি সমস্যা
+Export to CSV,CSV এ এক্সপোর্ট করুন
+Search the issues,সমস্যা খুঁজুন
+Issue,সমস্যা
+Raised by,কে তুলেছেন
+No issues match,কোনো সমস্যা মেলেনি
+Try another month or clear the search.,অন্য মাস বেছে নিন বা খোঁজা মুছে দিন।
+"Each issue opens the awareness session it was raised in. Issues are free text, so search stands in for categories until Nyaaya defines them.","প্রতিটি সমস্যা সেই সচেতনতা সেশনটি খোলে যেখানে এটি তোলা হয়েছিল। সমস্যাগুলি নিজের ভাষায় লেখা, তাই ন্যায়া বিভাগ ঠিক না করা পর্যন্ত খোঁজা ব্যবহার করুন।"
+1 record · oldest first,1টি রেকর্ড · পুরনোটি আগে
+{0} records · oldest first,{0}টি রেকর্ড · পুরনোগুলি আগে
+“{0}” validated.,“{0}” যাচাই হয়েছে।
+“{0}” sent back to the fellow.,“{0}” ফেলোর কাছে ফেরত পাঠানো হয়েছে।
+Kind of record,রেকর্ডের ধরন
+Type,ধরন
+Nothing is waiting for you,আপনার জন্য কিছুই অপেক্ষায় নেই
+Records your fellows submit appear here.,আপনার ফেলোরা যে রেকর্ড জমা দেন তা এখানে দেখা যায়।
+Records you send back move to the fellow until they fix and resubmit them.,"আপনি যে রেকর্ড ফেরত পাঠান, ফেলো ঠিক করে আবার জমা না দেওয়া পর্যন্ত তা তাঁর কাছে থাকে।"
+"What fellows have done, against targets where Nyaaya has set them","ফেলোরা যা করেছেন, যেখানে ন্যায়া লক্ষ্য ঠিক করেছে সেখানে লক্ষ্যের তুলনায়"
+Download PDF,PDF ডাউনলোড করুন
+State: All,রাজ্য: সব
+From,থেকে
+To,পর্যন্ত
+{0} to {1},{0} থেকে {1}
+Measure,পরিমাপ
+Done,সম্পন্ন
+Target,লক্ষ্য
+Progress,অগ্রগতি
+{0} percent,{0} শতাংশ
+No target set,লক্ষ্য ঠিক করা হয়নি
+Targets come from the site settings (fellowship_targets).,লক্ষ্য সাইট সেটিংস (fellowship_targets) থেকে আসে।
+No targets are set yet. Nyaaya’s targets go in the site settings as fellowship_targets; funders will follow once Nyaaya confirms the list.,এখনও কোনো লক্ষ্য ঠিক হয়নি। ন্যায়ার লক্ষ্য সাইট সেটিংসে fellowship_targets হিসেবে দেওয়া হয়; ন্যায়া তালিকা নিশ্চিত করলে অর্থদাতাদেরও যোগ করা হবে।
+Video pipeline,ভিডিওর অগ্রগতি
+Fellows’ videos from first upload to publishing,"ফেলোদের ভিডিও, প্রথম আপলোড থেকে প্রকাশ পর্যন্ত"
+Target month,লক্ষ্য মাস
+All months,সব মাস
+"Fellows and editors hand in videos as Drive links, so the app never stores large files. Feedback is given on the video’s record.","ফেলো ও এডিটররা ভিডিও Drive লিংক হিসেবে দেন, তাই অ্যাপ বড় ফাইল রাখে না। মতামত ভিডিওর রেকর্ডে দেওয়া হয়।"
+New client onboarding,নতুন ক্লায়েন্ট অনবোর্ডিং
+Case allotment,মামলা বরাদ্দ
+Court details,আদালতের বিবরণ
+Date of allotment,বরাদ্দের তারিখ
+Case referred by,মামলা কে পাঠিয়েছেন
+Case type,মামলার ধরন
+Court / jurisdiction,আদালত / এক্তিয়ার
+Parties,পক্ষগণ
+Stage of the case,মামলার পর্যায়
+Documents collected,সংগৃহীত নথি
+Consent form,সম্মতিপত্র
+Vakalatnama,ওকালতনামা
+Date of allotment of case,মামলা বরাদ্দের তারিখ
+Block / location,ব্লক / অবস্থান
+How did the client reach you?,ক্লায়েন্ট আপনার কাছে কীভাবে পৌঁছলেন?
+Enter the CNR number and we'll fetch the case from eCourts.,"CNR নম্বর দিন, আমরা eCourts থেকে মামলাটি নিয়ে আসব।"
+What kind of case?,কী ধরনের মামলা?
+"16 characters, printed on the case papers","16টি অক্ষর, মামলার কাগজে ছাপা থাকে"
+Fetching…,আনা হচ্ছে…
+Fetch case details,মামলার বিবরণ আনুন
+Found on eCourts. Check the details below; you can change any of them.,eCourts এ পাওয়া গেছে। নিচের বিবরণ দেখে নিন; যেকোনোটি বদলাতে পারেন।
+For example: Sunita Kumari vs Ramesh Paswan,উদাহরণ: সুনীতা কুমারী বনাম রমেশ পাসওয়ান
+Next hearing date,পরবর্তী শুনানির তারিখ
+No details came back. Enter them manually.,কোনো বিবরণ পাওয়া যায়নি। নিজে লিখুন।
+"No signal right now. Enter the details manually, or fetch them later.","এখন নেটওয়ার্ক নেই। বিবরণ নিজে লিখুন, অথবা পরে আনুন।"
+Add documents,নথি যোগ করুন
+Photos or PDFs of the client's papers,ক্লায়েন্টের কাগজের ছবি বা PDF
+Add consent form,সম্মতিপত্র যোগ করুন
+Signed by the client,ক্লায়েন্টের স্বাক্ষর করা
+Add vakalatnama,ওকালতনামা যোগ করুন
+Signed and stamped,স্বাক্ষর ও সিলমোহর করা
+Hearings from this case will appear on your calendar.,এই মামলার শুনানি আপনার ক্যালেন্ডারে দেখা যাবে।
+Pre-litigation support,মামলা-পূর্ব সহায়তা
+Action taken,নেওয়া পদক্ষেপ
+The request,অনুরোধ
+Support requested,চাওয়া সহায়তা
+Date assistance was sought,সহায়তা চাওয়ার তারিখ
+What you did,আপনি যা করেছেন
+Yes,হ্যাঁ
+No,না
+Approved request,অনুমোদিত অনুরোধ
+What did you do?,আপনি কী করেছেন?
+Supporting documents,সহায়ক নথি
+For example: copy of the FIR or legal notice,উদাহরণ: FIR বা আইনি নোটিশের কপি
+"For example: help file an FIR, draft a legal notice, mediation.","উদাহরণ: FIR দায়েরে সাহায্য, আইনি নোটিশ তৈরি, মধ্যস্থতা।"
+1 field needs fixing,1টি ঘর ঠিক করতে হবে
+{0} fields need fixing,{0}টি ঘর ঠিক করতে হবে
+"Fix the fields marked in red, then resubmit.",লাল চিহ্নিত ঘরগুলি ঠিক করে আবার জমা দিন।
+Sent back to {0} to fix {1}.,{1} ঠিক করতে {0} এর কাছে ফেরত পাঠানো হয়েছে।
+the fellow,ফেলো
+Check this record,এই রেকর্ডটি যাচাই করুন
+This request moved to litigation. Take the case to court to keep its hearings and documents together.,এই অনুরোধটি মামলায় পরিণত হয়েছে। শুনানি ও নথি একসাথে রাখতে মামলা আদালতে নিয়ে যান।
+Open case,মামলা খুলুন
+Open client,ক্লায়েন্ট খুলুন
+Your state manager approved this request. Add what you did about it.,আপনার রাজ্য ম্যানেজার এই অনুরোধ অনুমোদন করেছেন। এ বিষয়ে আপনি কী করেছেন যোগ করুন।
+Documentation,নথিভুক্তি
+Comments,মন্তব্য
+No comments yet. Your state manager’s questions about this record will appear here.,এখনও কোনো মন্তব্য নেই। এই রেকর্ড নিয়ে আপনার রাজ্য ম্যানেজারের প্রশ্ন এখানে দেখা যাবে।
+Write a reply,উত্তর লিখুন
+Write a comment,মন্তব্য লিখুন
+Send,পাঠান
+Fix and resubmit,ঠিক করে আবার জমা দিন
+Fill in {0}.,{0} পূরণ করুন।
+Checked by {0} · {1},{0} যাচাই করেছেন · {1}
+My records,আমার রেকর্ড
+"Search by client, venue or topic","ক্লায়েন্ট, স্থান বা বিষয় দিয়ে খুঁজুন"
+Search records,রেকর্ড খুঁজুন
+Drafts · {0},খসড়া · {0}
+Waiting to sync · {0},সিঙ্কের অপেক্ষায় · {0}
+Couldn’t load your records,আপনার রেকর্ড লোড করা গেল না
+No signal. Showing the records loaded last time.,নেটওয়ার্ক নেই। শেষবার লোড হওয়া রেকর্ড দেখানো হচ্ছে।
+Loading your records…,আপনার রেকর্ড লোড হচ্ছে…
+Nothing matches “{0}”,“{0}” এর সাথে কিছুই মেলেনি
+Nothing to fix,ঠিক করার কিছু নেই
+"Check the spelling, or try a client’s name or a venue.","বানান দেখুন, অথবা কোনো ক্লায়েন্টের নাম বা স্থান দিয়ে চেষ্টা করুন।"
+Records your state manager sends back will appear here.,আপনার রাজ্য ম্যানেজার যে রেকর্ড ফেরত পাঠাবেন তা এখানে দেখা যাবে।
+"When you plan a session or add a client, it will show here.",আপনি সেশনের পরিকল্পনা করলে বা ক্লায়েন্ট যোগ করলে তা এখানে দেখা যাবে।
+This record is not waiting for a check.,এই রেকর্ডটি যাচাইয়ের অপেক্ষায় নেই।
+Tick any field that needs fixing.,যে ঘর ঠিক করতে হবে তাতে টিক দিন।
+What needs fixing in {0}?,{0} এ কী ঠিক করতে হবে?
+What needs fixing? (optional),কী ঠিক করতে হবে? (ঐচ্ছিক)
+Your feedback,আপনার মতামত
+Tell the fellow what to fix.,ফেলোকে বলুন কী ঠিক করতে হবে।
+"Posted in the record’s comments, where the fellow can reply.","রেকর্ডের মন্তব্যে দেওয়া হয়, যেখানে ফেলো উত্তর দিতে পারেন।"
+Validate,যাচাই করুন
+Send back · {0} flagged,ফেরত পাঠান · {0}টি চিহ্নিত
+Send back,ফেরত পাঠান
+Submitted {0},{0} এ জমা দেওয়া হয়েছে
+waiting 1 day,1 দিন ধরে অপেক্ষায়
+waiting {0} days,{0} দিন ধরে অপেক্ষায়
+Say what needs fixing: add a note on a field or write feedback.,কী ঠিক করতে হবে বলুন: কোনো ঘরে নোট যোগ করুন বা মতামত লিখুন।
+Nothing is waiting for you. Well done.,আপনার জন্য কিছুই অপেক্ষায় নেই। খুব ভালো।
+Video,ভিডিও
+Upload a video,ভিডিও আপলোড করুন
+Title,শিরোনাম
+Choose a topic,বিষয় বেছে নিন
+My target date,আমার লক্ষ্য তারিখ
+Link to the video,ভিডিওর লিংক
+Up to 5 minutes. Record in landscape if you can.,5 মিনিট পর্যন্ত। পারলে ফোন আড়াআড়ি ধরে রেকর্ড করুন।
+Caption suggestion,ক্যাপশনের পরামর্শ
+"Upload the video to Nyaaya's shared Drive folder first, then paste its link here. Check that Nyaaya's team can open it.","প্রথমে ভিডিওটি ন্যায়ার শেয়ার করা Drive ফোল্ডারে আপলোড করুন, তারপর তার লিংক এখানে পেস্ট করুন। ন্যায়া টিম এটি খুলতে পারছে কিনা দেখে নিন।"
+This month: {0} of {1} videos uploaded,এই মাস: {1} এর মধ্যে {0}টি ভিডিও আপলোড হয়েছে
+Couldn’t load your videos,আপনার ভিডিও লোড করা গেল না
+Link to the new version,নতুন সংস্করণের লিংক
+Cancel,বাতিল করুন
+Add the video link,ভিডিওর লিংক যোগ করুন
+No videos yet,এখনও কোনো ভিডিও নেই
+"Videos you upload, and their feedback, appear here.",আপনি যে ভিডিও আপলোড করেন এবং সেগুলির মতামত এখানে দেখা যায়।
+Latest feedback,সাম্প্রতিক মতামত
+Nyaaya,ন্যায়া
+Upload a new version,নতুন সংস্করণ আপলোড করুন
+Published {0},{0} এ প্রকাশিত
+Not uploaded yet,এখনও আপলোড হয়নি
+Updated {0},{0} এ আপডেট হয়েছে
+Target {0},লক্ষ্য {0}
+Paste the link to your video.,আপনার ভিডিওর লিংক পেস্ট করুন।
+No connection. Check your signal and try again.,সংযোগ নেই। আপনার নেটওয়ার্ক দেখে আবার চেষ্টা করুন।
+Too many tries. Wait a minute and try again.,অনেকবার চেষ্টা হয়েছে। এক মিনিট অপেক্ষা করে আবার চেষ্টা করুন।
+Something went wrong. Try again.,কিছু একটা ভুল হয়েছে। আবার চেষ্টা করুন।
+The file could not be uploaded. Try again.,ফাইলটি আপলোড করা গেল না। আবার চেষ্টা করুন।
+Submit,জমা দিন
+State Manager,রাজ্য ম্যানেজার
+Coordinator,সমন্বয়ক
+Central Team,কেন্দ্রীয় টিম
+Central team,কেন্দ্রীয় টিম
+Central Team IT,কেন্দ্রীয় টিম আইটি
+Central team IT,কেন্দ্রীয় টিম আইটি
+Project Manager,প্রজেক্ট ম্যানেজার
+Programme manager,প্রোগ্রাম ম্যানেজার
+Home,হোম
+Records,রেকর্ড
+Profile,প্রোফাইল
+Partner Organisation,অংশীদার সংস্থা
+LLP Session,LLP সেশন
+Client Counselling,ক্লায়েন্ট কাউন্সেলিং
+Pre Litigation Support,মামলা-পূর্ব সহায়তা
+New Client Onboarding,নতুন ক্লায়েন্ট অনবোর্ডিং
+Video Documentation,ভিডিও নথিভুক্তি
+Pre-litigation · action taken,মামলা-পূর্ব · নেওয়া পদক্ষেপ
+Validated,যাচাই হয়েছে
+Waiting for approval,অনুমোদনের অপেক্ষায়
+Not approved,অনুমোদিত নয়
+No date,তারিখ নেই
+Coming up,আসন্ন
+This week,এই সপ্তাহ
+Earlier this month,এই মাসের শুরুতে
+Awareness,সচেতনতা
+Pre-Litigation,মামলা-পূর্ব
+In court,আদালতে
+Closed,বন্ধ
+Work with people,মানুষের সাথে কাজ
+"Plan a legal literacy session, or report one you held","আইনি সাক্ষরতা সেশনের পরিকল্পনা করুন, অথবা যে সেশন করেছেন তা নথিভুক্ত করুন"
+One-to-one legal advice for a client,ক্লায়েন্টকে মুখোমুখি আইনি পরামর্শ
+"Help before court: an FIR, a legal notice or mediation","আদালতের আগে সাহায্য: FIR, আইনি নোটিশ বা মধ্যস্থতা"
+Take up a client's case in court,ক্লায়েন্টের মামলা আদালতে নিন
+Other work,অন্যান্য কাজ
+"Panel discussion, stakeholder meeting or other event","প্যানেল আলোচনা, অংশীজন বৈঠক বা অন্য অনুষ্ঠান"
+Share a short legal explainer or feedback video,ছোট আইনি ব্যাখ্যার ভিডিও বা মতামতের ভিডিও শেয়ার করুন
+We sent a {0}-digit code on WhatsApp to,আমরা WhatsApp এ {0} সংখ্যার কোড পাঠিয়েছি
+We sent a {0}-digit code by SMS to,আমরা SMS এ {0} সংখ্যার কোড পাঠিয়েছি
+We sent a {0}-digit code to,আমরা {0} সংখ্যার কোড পাঠিয়েছি
+Session submitted,সেশন জমা হয়েছে
+Counselling submitted,কাউন্সেলিং জমা হয়েছে
+Request sent for approval,অনুরোধ অনুমোদনের জন্য পাঠানো হয়েছে
+Action taken saved,নেওয়া পদক্ষেপ সেভ হয়েছে
+Client onboarded,ক্লায়েন্ট অনবোর্ড হয়েছেন
+Activity logged,কার্যক্রম নথিভুক্ত হয়েছে
+Video submitted,ভিডিও জমা হয়েছে
+Hearing,শুনানি
+Ask Nyaaya Question,ন্যায়াকে জিজ্ঞাসা করুন প্রশ্ন
+Ask Nyaaya question,ন্যায়াকে জিজ্ঞাসা করুন প্রশ্ন
+Role,ভূমিকা
+State and district,রাজ্য ও জেলা
+Bar Council ID,বার কাউন্সিল আইডি
+Panel Discussion Participation,প্যানেল আলোচনায় অংশগ্রহণ
+Panel discussion,প্যানেল আলোচনা
+Stakeholder Meeting/Consultation/Roundtable discussion,অংশীজন বৈঠক/পরামর্শ/গোলটেবিল আলোচনা
+"Stakeholder meeting, consultation or roundtable","অংশীজন বৈঠক, পরামর্শ বা গোলটেবিল আলোচনা"
+Other,অন্যান্য
+Choose the type of activity.,কার্যক্রমের ধরন বেছে নিন।
+Describe the activity.,কার্যক্রমের বিবরণ দিন।
+Choose the date of the activity.,কার্যক্রমের তারিখ বেছে নিন।
+Enter where it happened.,এটি কোথায় হয়েছিল লিখুন।
+Describe what happened.,কী হয়েছিল লিখুন।
+Conducted,অনুষ্ঠিত
+Needs Revision,সংশোধন দরকার
+Earlier,আগের
+To answer,উত্তর দিতে হবে
+Under Review,পর্যালোচনায়
+Sent to Asker,প্রশ্নকর্তাকে পাঠানো হয়েছে
+Session details,সেশনের বিবরণ
+Scope of engagement,অংশগ্রহণের পরিধি
+Outcome and feedback,ফলাফল ও মতামত
+Connect to Legal Aid,আইনি সহায়তার সাথে যুক্ত করুন
+Connect to legal aid,আইনি সহায়তার সাথে যুক্ত করুন
+Schedule follow-up session,ফলো-আপ সেশন ঠিক করুন
+Schedule a follow-up session,একটি ফলো-আপ সেশন ঠিক করুন
+Refer to authority,কর্তৃপক্ষের কাছে পাঠান
+Refer to an authority,কোনো কর্তৃপক্ষের কাছে পাঠান
+"Not yet, I'm planning it","এখনও না, পরিকল্পনা করছি"
+"Yes, I held it","হ্যাঁ, সেশনটি করেছি"
+Choose whether the session has happened.,সেশনটি হয়েছে কিনা বেছে নিন।
+Choose the date of the session.,সেশনের তারিখ বেছে নিন।
+Enter where the session is held.,সেশন কোথায় হচ্ছে লিখুন।
+Enter the topic of the session.,সেশনের বিষয় লিখুন।
+Choose the kind of engagement.,অংশগ্রহণের ধরন বেছে নিন।
+Describe the kind of engagement.,অংশগ্রহণের ধরনের বিবরণ দিন।
+Choose who took part.,কারা অংশ নিয়েছেন বেছে নিন।
+Describe who took part.,কারা অংশ নিয়েছেন লিখুন।
+"Enter how many people attended, as a number.","কতজন উপস্থিত ছিলেন, সংখ্যায় লিখুন।"
+Choose the next step.,পরবর্তী পদক্ষেপ বেছে নিন।
+Describe the next step.,পরবর্তী পদক্ষেপ লিখুন।
+Follow-up due,ফলো-আপ বাকি
+Video due,ভিডিও বাকি
+Question due,প্রশ্ন বাকি
+Female,মহিলা
+Woman,মহিলা
+Male,পুরুষ
+Man,পুরুষ
+Prefer not to say,বলতে চাই না
+Awareness Session,সচেতনতা সেশন
+At an awareness session,সচেতনতা সেশনে
+Partner Referral,অংশীদারের রেফারেল
+Referred by a partner organisation,অংশীদার সংস্থা পাঠিয়েছে
+Walk-in,নিজে এসেছেন
+Walked in,নিজে এসেছেন
+By phone,ফোনে
+Online,অনলাইন
+Enter the client’s name.,ক্লায়েন্টের নাম লিখুন।
+"Enter the age as a number, or leave it empty.","বয়স সংখ্যায় লিখুন, অথবা খালি রাখুন।"
+Choose how they came to you.,তাঁরা কীভাবে আপনার কাছে এলেন বেছে নিন।
+CNLU Legal Aid Clinic,CNLU আইনি সহায়তা ক্লিনিক
+Didi Adhikaar Kendra,দিদি অধিকার কেন্দ্র
+Legal Help Desk,আইনি সহায়তা ডেস্ক
+Mukta Counselling Centre,মুক্তা কাউন্সেলিং কেন্দ্র
+Court,আদালত
+Chamber/Office,চেম্বার/অফিস
+Field visit,মাঠ পরিদর্শন
+In-Person,সরাসরি
+In person,সরাসরি
+No further help needed,আর সাহায্যের দরকার নেই
+Follow-up counselling,ফলো-আপ কাউন্সেলিং
+"Choose the client, or add a new one.","ক্লায়েন্ট বেছে নিন, অথবা নতুন যোগ করুন।"
+Choose the date of the counselling.,কাউন্সেলিংয়ের তারিখ বেছে নিন।
+Describe where it happened.,এটি কোথায় হয়েছিল লিখুন।
+Describe how you met.,আপনাদের কীভাবে দেখা হল লিখুন।
+Describe the problem.,সমস্যাটি লিখুন।
+Describe the advice you gave.,আপনি যে পরামর্শ দিয়েছেন তা লিখুন।
+Choose what happens next.,এরপর কী হবে বেছে নিন।
+Due,শেষ তারিখ
+Source,উৎস
+Tags,ট্যাগ
+Answer,উত্তর
+Records this month,এই মাসের রেকর্ড
+Days since last record,শেষ রেকর্ডের পর থেকে দিন
+Activity,কার্যক্রম
+Onboarding,অনবোর্ডিং
+"Good morning, {0}","সুপ্রভাত, {0}"
+"Good afternoon, {0}","নমস্কার, {0}"
+"Good evening, {0}","শুভ সন্ধ্যা, {0}"
+All types,সব ধরন
+Activities,কার্যক্রম
+Progress %,অগ্রগতি %
+Mobile/Telephone,মোবাইল/টেলিফোন
+Referral,রেফারেল
+Didi Adhikar Kendra,দিদি অধিকার কেন্দ্র
+Choose the date the case was allotted.,মামলা বরাদ্দের তারিখ বেছে নিন।
+Choose the district.,জেলা বেছে নিন।
+Choose how the client reached you.,ক্লায়েন্ট আপনার কাছে কীভাবে পৌঁছলেন বেছে নিন।
+Describe how the client reached you.,ক্লায়েন্ট আপনার কাছে কীভাবে পৌঁছলেন লিখুন।
+Describe the case type.,মামলার ধরন লিখুন।
+Ongoing,চলছে
+In progress,অগ্রগতিতে
+In Progress,অগ্রগতিতে
+Resolved,সমাধান হয়েছে
+Completed,সম্পন্ন
+Moved to litigation,মামলায় পরিণত হয়েছে
+Moved to Litigation,মামলায় পরিণত হয়েছে
+Describe the help the client asked for.,ক্লায়েন্ট কী সাহায্য চেয়েছেন লিখুন।
+Choose the date the client asked for help.,ক্লায়েন্ট যে তারিখে সাহায্য চেয়েছেন তা বেছে নিন।
+Describe what you did.,আপনি কী করেছেন লিখুন।
+Choose where this stands.,এটি কোন অবস্থায় আছে বেছে নিন।
+All,সব
+Any status,যেকোনো অবস্থা
+Drafts,খসড়া
+Waiting to sync,সিঙ্কের অপেক্ষায়
+Give the video a title.,ভিডিওটির একটি শিরোনাম দিন।
+Choose your target date.,আপনার লক্ষ্য তারিখ বেছে নিন।
+"Paste the full link, starting with https://",https:// দিয়ে শুরু হওয়া পুরো লিংক পেস্ট করুন
+Raw Uploaded,কাঁচা ভিডিও আপলোড হয়েছে
+Published,প্রকাশিত
+New client,নতুন ক্লায়েন্ট
+Video Editor,ভিডিও এডিটর
+System Manager,সিস্টেম ম্যানেজার
+Pending,বাকি
+Rejected,প্রত্যাখ্যাত
+Cancelled,বাতিল
+Feedback Given,মতামত দেওয়া হয়েছে
+Revised,সংশোধিত
+Litigation,মামলা
+Document,নথি
+Link,লিংক
+English,English
+Hindi,हिन्दी
+Bengali,বাংলা
+Marathi,मराठी
+Telugu,తెలుగు
+Tamil,தமிழ்
+Gujarati,ગુજરાતી
+Kannada,ಕನ್ನಡ
+Malayalam,മലയാളം
+Odia,ଓଡ଼ିଆ
+Punjabi,ਪੰਜਾਬੀ
+Assamese,অসমীয়া
+Urdu,اردو
+Andhra Pradesh,অন্ধ্রপ্রদেশ
+Arunachal Pradesh,অরুণাচল প্রদেশ
+Assam,অসম
+Bihar,বিহার
+Chhattisgarh,ছত্তিশগড়
+Goa,গোয়া
+Gujarat,গুজরাট
+Haryana,হরিয়ানা
+Himachal Pradesh,হিমাচল প্রদেশ
+Jharkhand,ঝাড়খণ্ড
+Karnataka,কর্ণাটক
+Kerala,কেরল
+Madhya Pradesh,মধ্যপ্রদেশ
+Maharashtra,মহারাষ্ট্র
+Manipur,মণিপুর
+Meghalaya,মেঘালয়
+Mizoram,মিজোরাম
+Nagaland,নাগাল্যান্ড
+Odisha,ওড়িশা
+Punjab,পাঞ্জাব
+Rajasthan,রাজস্থান
+Sikkim,সিকিম
+Tamil Nadu,তামিলনাড়ু
+Telangana,তেলেঙ্গানা
+Tripura,ত্রিপুরা
+Uttar Pradesh,উত্তরপ্রদেশ
+Uttarakhand,উত্তরাখণ্ড
+West Bengal,পশ্চিমবঙ্গ
+Andaman and Nicobar Islands,আন্দামান ও নিকোবর দ্বীপপুঞ্জ
+Chandigarh,চণ্ডীগড়
+Dadra and Nagar Haveli and Daman and Diu,দাদরা ও নগর হাভেলি এবং দমন ও দিউ
+Delhi,দিল্লি
+Jammu and Kashmir,জম্মু ও কাশ্মীর
+Ladakh,লাদাখ
+Lakshadweep,লাক্ষাদ্বীপ
+Puducherry,পুদুচেরি
+Inactive,নিষ্ক্রিয়
+Not sent,পাঠানো হয়নি
+Samvidhaan Fellow,সংবিধান ফেলো
+Where It Came From,এটি কোথা থেকে এসেছে
+Website comment,ওয়েবসাইট মন্তব্য
+Ask Nyaaya form,ন্যায়াকে জিজ্ঞাসা করুন ফর্ম
+WhatsApp helpline,WhatsApp হেল্পলাইন
+Social media,সোশ্যাল মিডিয়া
+LLP session,LLP সেশন
+Source Link or Reference,উৎস লিংক বা সূত্র
+Received On,প্রাপ্তির তারিখ
+Asked By,কে জিজ্ঞাসা করেছেন
+Contact of the Person Asking,প্রশ্নকর্তার যোগাযোগ
+Where the reviewed answer has to be sent back.,পর্যালোচিত উত্তর কোথায় ফেরত পাঠাতে হবে।
+Assignment,দায়িত্ব বণ্টন
+Assigned Fellow,দায়িত্বপ্রাপ্ত ফেলো
+Assigned By,কে দায়িত্ব দিয়েছেন
+Answer By,উত্তরের শেষ তারিখ
+"Comma separated, e.g. domestic violence, maintenance.","কমা দিয়ে আলাদা করুন, যেমন গার্হস্থ্য হিংসা, খোরপোশ।"
+Answered On,উত্তরের তারিখ
+Reviewed By,কে পর্যালোচনা করেছেন
+Review Comment,পর্যালোচনার মন্তব্য
+Reviewed On,পর্যালোচনার তারিখ
+Answer Sent On,উত্তর পাঠানোর তারিখ
+Thread,সূত্র
+Follow-up To,কীসের ফলো-আপ
+"Set when this question follows from an earlier one, so the thread stays together.","এই প্রশ্ন আগের কোনো প্রশ্ন থেকে এলে পূরণ হয়, যাতে সূত্রটি একসাথে থাকে।"
+Language of the Answer,উত্তরের ভাষা
+Record Comment,রেকর্ড মন্তব্য
+Record type,রেকর্ডের ধরন
+In reply to,কীসের উত্তরে
+Set on a reply. Replies are one level deep.,উত্তরে পূরণ হয়। উত্তর এক স্তর পর্যন্ত।
+Author,লেখক
+Posted at,পোস্টের সময়
+Read by the fellow,ফেলো পড়েছেন
+Read by the coordinator,সমন্বয়ক পড়েছেন
+Comment,মন্তব্য
+Case Status Update,মামলার অবস্থার আপডেট
+Case Title,মামলার শিরোনাম
+Name of the Client,ক্লায়েন্টের নাম
+Forum,ফোরাম
+"High Court, or the district court hearing the matter.","হাইকোর্ট, বা যে জেলা আদালত মামলাটি শুনছে।"
+Case Number,মামলা নম্বর
+Client Onboarding,ক্লায়েন্ট অনবোর্ডিং
+"The onboarding record this update belongs to, where the case number matched one.","যেখানে মামলা নম্বর মিলেছে, সেই অনবোর্ডিং রেকর্ড যার সাথে এই আপডেট যুক্ত।"
+Update,আপডেট
+Update / Comment,আপডেট / মন্তব্য
+Client Informed of the Update,ক্লায়েন্টকে আপডেট জানানো হয়েছে
+Next Date,পরবর্তী তারিখ
+Relevant Documentation,সংশ্লিষ্ট নথি
+Validation Status,যাচাইয়ের অবস্থা
+Validated by,কে যাচাই করেছেন
+Stamped by the app when the record is marked Validated.,রেকর্ড যাচাই হলে অ্যাপ এটি পূরণ করে।
+Validated on,যাচাইয়ের তারিখ
+Reported On,রিপোর্টের তারিখ
+Source Reference,উৎস সূত্র
+Identity of the imported reporting-form row. Blank for records created in the app.,আমদানি করা রিপোর্টিং ফর্ম সারির পরিচয়। অ্যাপে তৈরি রেকর্ডের জন্য খালি।
+Participant Profile,অংশগ্রহণকারী প্রোফাইল
+Option,বিকল্প
+Stored on each session and used in reports. Rename it from the menu to update every session.,প্রতিটি সেশনে সেভ হয় এবং রিপোর্টে ব্যবহৃত হয়। সব সেশনে বদলাতে মেনু থেকে নাম বদলান।
+Label in the app,অ্যাপে লেবেল
+What fellows read. Leave empty to show the option itself.,ফেলোরা এটাই পড়েন। বিকল্পটিই দেখাতে খালি রাখুন।
+Enabled,সক্রিয়
+Display order,দেখানোর ক্রম
+Lower numbers come first.,ছোট সংখ্যা আগে আসে।
+Where it is offered,কোথায় পাওয়া যায়
+Only in these states,কেবল এই রাজ্যগুলিতে
+If any.,যদি থাকে।
+Where and How,কোথায় ও কীভাবে
+Venue or location,স্থান
+"Venue, if other","স্থান, অন্য হলে"
+Phone,ফোন
+"Mode, if other","পদ্ধতি, অন্য হলে"
+Undisclosed where the client asked not to be named.,"ক্লায়েন্ট নাম না বলতে চাইলে ""প্রকাশিত নয়""।"
+Phone Number,ফোন নম্বর
+Address,ঠিকানা
+Transgender,রূপান্তরকামী
+Client's Description,ক্লায়েন্টের বিবরণ
+"Community, age group, or other description the fellow recorded.","সম্প্রদায়, বয়সের দল, বা ফেলোর লেখা অন্য বিবরণ।"
+Disability,প্রতিবন্ধকতা
+Not Disclosed/NA,প্রকাশিত নয়/প্রযোজ্য নয়
+Type of Disability,প্রতিবন্ধকতার ধরন
+Occupation / Source of Livelihood,পেশা / জীবিকার উৎস
+Able to Read and Write Unassisted,সাহায্য ছাড়া পড়তে-লিখতে পারেন
+Maybe,হয়তো
+Nature of Support,সহায়তার প্রকৃতি
+Subject Matter of the Case,মামলার বিষয়
+"What the fellow told the client to do, and why.","ফেলো ক্লায়েন্টকে কী করতে বলেছেন, এবং কেন।"
+Scope for Alternative Dispute Resolution,বিকল্প বিরোধ নিষ্পত্তির সুযোগ
+Immediate Outcome,তাৎক্ষণিক ফলাফল
+Follow-up Required,ফলো-আপ দরকার
+Next Steps,পরবর্তী পদক্ষেপ
+Follow up on,ফলো-আপের তারিখ
+Shows on the fellow's calendar and on their home under Upcoming.,"ফেলোর ক্যালেন্ডারে এবং হোমে ""আসন্ন""-তে দেখা যায়।"
+Description,বিবরণ
+Brief Description of the Case or Impact,মামলা বা প্রভাবের সংক্ষিপ্ত বিবরণ
+Brief Description (English),সংক্ষিপ্ত বিবরণ (ইংরেজি)
+Feedback from the Client,ক্লায়েন্টের মতামত
+Supporting Documents,সহায়ক নথি
+Link to the documents filed with the reporting form.,রিপোর্টিং ফর্মের সাথে জমা দেওয়া নথির লিংক।
+When the fellow submitted the reporting form.,ফেলো কখন রিপোর্টিং ফর্ম জমা দিয়েছেন।
+Record Keeping,রেকর্ড রাখা
+Not on the fellow's form. Kept because reporting and state scoping read these.,ফেলোর ফর্মে নেই। রিপোর্ট ও রাজ্যভিত্তিক পরিধি এগুলি পড়ে বলে রাখা হয়েছে।
+Filled from the fellow's assigned state when left blank.,খালি রাখলে ফেলোর রাজ্য থেকে পূরণ হয়।
+State Manager marks this record Validated after review.,পর্যালোচনার পরে রাজ্য ম্যানেজার এই রেকর্ডকে যাচাইকৃত চিহ্নিত করেন।
+Scheduled for,নির্ধারিত তারিখ
+When the session is planned for. `Session date` is when it actually happened.,"সেশন কবে হওয়ার কথা। ""সেশনের তারিখ"" হল যেদিন আসলে হয়েছে।"
+Name and number.,নাম ও নম্বর।
+Date of session,সেশনের তারিখ
+The date the session was actually held.,যেদিন সেশন আসলে হয়েছে।
+"Filled in after the session, with the rest of the post-event details.","সেশনের পরে, অনুষ্ঠানের বাকি বিবরণের সাথে পূরণ হয়।"
+Topic of awareness session or discussion,সচেতনতা সেশন বা আলোচনার বিষয়
+Expected attendees,প্রত্যাশিত অংশগ্রহণকারী
+The fellow's estimate at planning time.,পরিকল্পনার সময় ফেলোর অনুমান।
+Scope of Engagement,অংশগ্রহণের পরিধি
+"Kind of engagement, if other","অংশগ্রহণের ধরন, অন্য হলে"
+Profile of participants,অংশগ্রহণকারীদের প্রোফাইল
+"Profile of participants, if other","অংশগ্রহণকারীদের প্রোফাইল, অন্য হলে"
+Immediate Outcome and Feedback,তাৎক্ষণিক ফলাফল ও মতামত
+Participant learnings,অংশগ্রহণকারীদের শিক্ষা
+"What participants learned, asked or expressed.","অংশগ্রহণকারীরা কী শিখেছেন, জিজ্ঞাসা বা প্রকাশ করেছেন।"
+Is follow-up required?,ফলো-আপ দরকার কি?
+Follow-up steps,ফলো-আপের পদক্ষেপ
+Systemic issues identified,চিহ্নিত ব্যবস্থাগত সমস্যা
+Other Next Steps,অন্যান্য পরবর্তী পদক্ষেপ
+Reported,জানানো হয়েছে
+After the Session,সেশনের পরে
+Legal Questions Received,প্রাপ্ত আইনি প্রশ্ন
+People Seeking Legal Support,আইনি সহায়তা চান এমন মানুষ
+Kind of Support Sought,চাওয়া সহায়তার ধরন
+Demography of Participants,অংশগ্রহণকারীদের জনতাত্ত্বিক তথ্য
+"Beyond the participant profile above — age groups, castes, occupations present.","উপরের প্রোফাইলের বাইরে — বয়সের দল, জাতি, উপস্থিত পেশা।"
+Consent Form,সম্মতিপত্র
+Signed by participants before photographs were taken.,ছবি তোলার আগে অংশগ্রহণকারীদের স্বাক্ষর।
+Feedback Videos Link,মতামতের ভিডিওর লিংক
+Folder in the shared Drive holding the feedback videos.,শেয়ার করা Drive-এ মতামতের ভিডিওর ফোল্ডার।
+Photos Link,ছবির লিংক
+Folder in the shared Drive holding the session photographs.,শেয়ার করা Drive-এ সেশনের ছবির ফোল্ডার।
+Calendar Event,ক্যালেন্ডার ইভেন্ট
+Participants seeking further support,আরও সহায়তা চান এমন অংশগ্রহণকারী
+Flagged participants,চিহ্নিত অংশগ্রহণকারী
+Each person flagged here becomes a Client record and moves to the layer chosen.,এখানে চিহ্নিত প্রত্যেকে ক্লায়েন্ট রেকর্ড হন এবং বেছে নেওয়া স্তরে যান।
+"Partner organisation, e.g. CNLU, Jeevika.","অংশীদার সংস্থা, যেমন CNLU, জীবিকা।"
+Block / Location,ব্লক / অবস্থান
+How the Client Reached Us,ক্লায়েন্ট আমাদের কাছে কীভাবে পৌঁছলেন
+Age / Date of Birth,বয়স / জন্মতারিখ
+Alternative Contact / Reference Person,বিকল্প যোগাযোগ / রেফারেন্স ব্যক্তি
+Case Support Required,মামলায় দরকারি সহায়তা
+Applicable Law,প্রযোজ্য আইন
+Any Other Engaged Counsel,যুক্ত অন্য কোনো আইনজীবী
+Immediate Next Steps,তাৎক্ষণিক পরবর্তী পদক্ষেপ
+Tentative Timeline for Next Steps,পরবর্তী পদক্ষেপের আনুমানিক সময়সীমা
+Coordination Needed with Partner Organisation,অংশীদার সংস্থার সাথে সমন্বয় দরকার
+Court Case Details (eCourts),আদালতের মামলার বিবরণ (eCourts)
+CNR Number,CNR নম্বর
+16-character CNR from the case papers. Fetch fills the fields below; all stay editable for manual entry.,"মামলার কাগজের 16 অক্ষরের CNR। ""আনুন"" নিচের ঘরগুলি পূরণ করে; সবই হাতে বদলানো যায়।"
+Court Name,আদালতের নাম
+Date of Filing,দায়েরের তারিখ
+Stage of Case,মামলার পর্যায়
+Next Hearing Date,পরবর্তী শুনানির তারিখ
+Petitioner,আবেদনকারী
+Respondent,বিবাদী
+Vakalatnama Executed,ওকালতনামা সম্পাদিত
+Not Applicable,প্রযোজ্য নয়
+Consent Form Signed,সম্মতিপত্রে স্বাক্ষর হয়েছে
+List of Documents Collected,সংগৃহীত নথির তালিকা
+Relevant Case Documents,মামলার সংশ্লিষ্ট নথি
+Case Type,মামলার ধরন
+"Criminal, matrimonial, consumer, service — as the forum classifies it.","ফৌজদারি, বৈবাহিক, ভোক্তা, চাকরি — ফোরাম যেমন শ্রেণিবদ্ধ করে।"
+"Case Type, if other","মামলার ধরন, অন্য হলে"
+District Court,জেলা আদালত
+High Court,হাইকোর্ট
+Family Court,পারিবারিক আদালত
+Tribunal,ট্রাইব্যুনাল
+District Consumer Commission,জেলা ভোক্তা কমিশন
+State Consumer Commission,রাজ্য ভোক্তা কমিশন
+Which system the case sits in. eCourts covers the courts; consumer commissions have to be entered by hand.,মামলাটি কোন ব্যবস্থায় আছে। eCourts আদালতগুলি কভার করে; ভোক্তা কমিশনের মামলা হাতে লিখতে হয়।
+Request,অনুরোধ
+Date of Request,অনুরোধের তারিখ
+Client Name,ক্লায়েন্টের নাম
+Partner Organisation (If Any),অংশীদার সংস্থা (যদি থাকে)
+Support,সহায়তা
+Support Requested,চাওয়া সহায়তা
+Approval Status,অনুমোদনের অবস্থা
+State Manager approves the support request before action is taken.,পদক্ষেপের আগে রাজ্য ম্যানেজার সহায়তার অনুরোধ অনুমোদন করেন।
+Approval Decided By,অনুমোদনের সিদ্ধান্ত কে নিয়েছেন
+Approval Decided On,অনুমোদনের সিদ্ধান্তের তারিখ
+Fellow Has Seen The Decision,ফেলো সিদ্ধান্ত দেখেছেন
+Cleared when a decision is made; set once the fellow has seen it in the app.,সিদ্ধান্ত হলে মুছে যায়; ফেলো অ্যাপে দেখলে পূরণ হয়।
+Action Taken,নেওয়া পদক্ষেপ
+Outcome,ফলাফল
+Contact Number,যোগাযোগ নম্বর
+Task Status,কাজের অবস্থা
+Dropped,বাদ দেওয়া হয়েছে
+Follow-up Notes,ফলো-আপ নোট
+Option State,বিকল্প রাজ্য
+LLP Flagged Participant,LLP চিহ্নিত অংশগ্রহণকারী
+Moves to,কোথায় যাবেন
+Legal Aid,আইনি সহায়তা
+User Google Calendar Connection,ব্যবহারকারীর Google ক্যালেন্ডার সংযোগ
+User,ব্যবহারকারী
+Google calendar,Google ক্যালেন্ডার
+"The Google calendar events are written to. ""primary"" is the account's own calendar, and its id is the account's email address.","যে Google ক্যালেন্ডারে ইভেন্ট লেখা হয়। ""primary"" হল অ্যাকাউন্টের নিজস্ব ক্যালেন্ডার, এবং এর ID অ্যাকাউন্টের ইমেল ঠিকানা।"
+Connected at,সংযুক্তির সময়
+Stored on each case and used in reports. Rename it from the menu to update every case.,প্রতিটি মামলায় সেভ হয় এবং রিপোর্টে ব্যবহৃত হয়। সব মামলায় বদলাতে মেনু থেকে নাম বদলান।
+Video Topic,ভিডিওর বিষয়
+Stored on each video and used in reports.,প্রতিটি ভিডিওতে সেভ হয় এবং রিপোর্টে ব্যবহৃত হয়।
+Video Feedback,ভিডিও মতামত
+Feedback,মতামত
+Reviewer,পর্যালোচক
+Given On,দেওয়ার তারিখ
+Addressed,সমাধান করা হয়েছে
+Training Material,প্রশিক্ষণ সামগ্রী
+Section,বিভাগ
+"Items with the same section are listed together, e.g. Getting started, Running sessions, Videos.","একই বিভাগের জিনিস একসাথে দেখায়, যেমন শুরু, সেশন চালানো, ভিডিও।"
+Kind,ধরন
+Lower numbers come first; sections appear in the order of their first item.,ছোট সংখ্যা আগে; বিভাগগুলি তাদের প্রথম জিনিসের ক্রমে আসে।
+e.g. Hindi and English,যেমন হিন্দি ও ইংরেজি
+The material,সামগ্রী
+File,ফাইল
+For documents. Large files and videos belong on Drive or YouTube: use the link instead.,নথির জন্য। বড় ফাইল ও ভিডিও Drive বা YouTube-এ রাখুন: লিংক ব্যবহার করুন।
+"A Drive, YouTube or website link. Used when there is no file.","Drive, YouTube বা ওয়েবসাইটের লিংক। ফাইল না থাকলে ব্যবহৃত হয়।"
+Length (minutes),দৈর্ঘ্য (মিনিট)
+Short description,সংক্ষিপ্ত বিবরণ
+Leave empty to show it to every fellow.,সব ফেলোকে দেখাতে খালি রাখুন।
+Title of the Video,ভিডিওর শিরোনাম
+Topic Covered,আলোচিত বিষয়
+Deadline,শেষ তারিখ
+The date the fellow sets for themselves to upload this video.,এই ভিডিও আপলোডের জন্য ফেলো নিজে যে তারিখ ঠিক করেন।
+Final Uploaded,চূড়ান্ত সংস্করণ আপলোড হয়েছে
+Files,ফাইল
+Raw Video Link,কাঁচা ভিডিওর লিংক
+Link to the raw video in the shared Drive folder.,শেয়ার করা Drive ফোল্ডারে কাঁচা ভিডিওর লিংক।
+Raw Video (small files only),কাঁচা ভিডিও (শুধু ছোট ফাইল)
+Caption Suggestions,ক্যাপশনের পরামর্শ
+Edited Video Link,এডিট করা ভিডিওর লিংক
+Edited Video (small files only),এডিট করা ভিডিও (শুধু ছোট ফাইল)
+Published Link,প্রকাশিত লিংক
+Published On,প্রকাশের তারিখ
+Record Flag,রেকর্ড চিহ্ন
+Field,ঘর
+Field label,ঘরের লেবেল
+Flagged by,কে চিহ্নিত করেছেন
+Flagged on,চিহ্নিত করার তারিখ
+Resolved on,সমাধানের তারিখ
+Note to the fellow,ফেলোর জন্য নোট
+Engagement Kind,অংশগ্রহণের ধরন
+Person,ব্যক্তি
+"Country code and number, no spaces.","দেশের কোড ও নম্বর, ফাঁকা ছাড়া।"
+Religion,ধর্ম
+Social category,সামাজিক শ্রেণি
+General,সাধারণ
+Not disclosed,প্রকাশিত নয়
+Literacy level,সাক্ষরতার স্তর
+Illiterate,নিরক্ষর
+Primary,প্রাথমিক
+Secondary,মাধ্যমিক
+Higher secondary,উচ্চ মাধ্যমিক
+Graduate,স্নাতক
+Postgraduate,স্নাতকোত্তর
+Person with disability,প্রতিবন্ধী ব্যক্তি
+Disability notes,প্রতিবন্ধকতার নোট
+Where they are,তাঁরা কোথায় আছেন
+Location notes,অবস্থানের নোট
+"Village, block or landmark.","গ্রাম, ব্লক বা চিহ্নিত স্থান।"
+How they reached us,তাঁরা আমাদের কাছে কীভাবে পৌঁছলেন
+First fellow,প্রথম ফেলো
+The fellow who first met this person.,যে ফেলো প্রথম এই ব্যক্তির সাথে দেখা করেছেন।
+Current layer,বর্তমান স্তর
+Created from awareness session,সচেতনতা সেশন থেকে তৈরি
+Set when a fellow flags a participant of an awareness session for follow-up.,ফেলো সচেতনতা সেশনের কোনো অংশগ্রহণকারীকে ফলো-আপের জন্য চিহ্নিত করলে পূরণ হয়।
+Status notes,অবস্থার নোট
+OTP Request,OTP অনুরোধ
+Expires at,মেয়াদ শেষের সময়
+Verified,যাচাই হয়েছে
+Attempts,প্রচেষ্টা
+Mobile Number,মোবাইল নম্বর
+Organisation name,সংস্থার নাম
+School,স্কুল
+College,কলেজ
+Government,সরকার
+Legal Aid Clinic,আইনি সহায়তা ক্লিনিক
+Contact,যোগাযোগ
+Who do we speak to?,আমরা কার সাথে কথা বলব?
+"Country code, no + and no spaces. For example 919845012345.","দেশের কোড, + ও ফাঁকা ছাড়া। যেমন 919845012345।"
+Contact Email,যোগাযোগের ইমেল
+Focus area,মূল কাজের ক্ষেত্র
+Sessions by Engagement,অংশগ্রহণ অনুযায়ী সেশন
+Sessions by State,রাজ্য অনুযায়ী সেশন
+All Sessions,সব সেশন
+Partner Organisations,অংশীদার সংস্থা
+Case Updates,মামলার আপডেট
+People Reached,পৌঁছানো মানুষ
+Awareness Sessions,সচেতনতা সেশন
+Sessions This Month,এই মাসের সেশন
+"These screens are for State Managers, Coordinators and the central team.","এই স্ক্রিনগুলি রাজ্য ম্যানেজার, সমন্বয়ক ও কেন্দ্রীয় টিমের জন্য।"
+Only the programme team can review answers.,শুধু প্রোগ্রাম টিম উত্তর পর্যালোচনা করতে পারে।
+Approve the answer or ask for changes.,উত্তর অনুমোদন করুন বা পরিবর্তন চান।
+This answer is not waiting for review.,এই উত্তর পর্যালোচনার অপেক্ষায় নেই।
+Only the fellow this question is assigned to can answer it.,শুধু যে ফেলোকে প্রশ্নটি দেওয়া হয়েছে তিনিই উত্তর দিতে পারেন।
+This answer is already with the reviewer.,এই উত্তর ইতিমধ্যে পর্যালোচকের কাছে আছে।
+Bar Council ID is required for a Samvidhaan Fellow.,সংবিধান ফেলোর জন্য বার কাউন্সিল আইডি আবশ্যক।
+A partner point of contact must be linked to a Partner Organisation.,অংশীদার যোগাযোগ ব্যক্তিকে একটি অংশীদার সংস্থার সাথে যুক্ত করতে হবে।
+Mobile number is required — it is the OTP login identity.,মোবাইল নম্বর আবশ্যক — এটাই OTP লগইনের পরিচয়।
+{0} is not a role this tool assigns.,{0} এমন ভূমিকা নয় যা এই টুল দেয়।
+Only a Project Manager can onboard users.,শুধু প্রজেক্ট ম্যানেজার ব্যবহারকারী যোগ করতে পারেন।
+Unknown kind of record.,অজানা রেকর্ডের ধরন।
+Name not recorded,নাম লেখা নেই
+Unknown report: {0},অজানা রিপোর্ট: {0}
+eCourts lookup is not configured. Enter the case details manually.,eCourts খোঁজা সেট করা নেই। মামলার বিবরণ হাতে লিখুন।
+Could not reach eCourts. Enter the case details manually.,eCourts-এ পৌঁছানো গেল না। মামলার বিবরণ হাতে লিখুন।
+"No case found for CNR {0}. Check the number, or enter the case manually.","CNR {0}-এর কোনো মামলা পাওয়া যায়নি। নম্বর দেখুন, বা মামলা হাতে লিখুন।"
+eCourts returned an error ({0}). Enter the case details manually.,eCourts ত্রুটি দিয়েছে ({0})। মামলার বিবরণ হাতে লিখুন।
+eCourts replied in an unexpected format. Enter the case details manually.,eCourts অপ্রত্যাশিত রূপে উত্তর দিয়েছে। মামলার বিবরণ হাতে লিখুন।
+Only the fellow who made the request can mark it as seen.,শুধু অনুরোধকারী ফেলোই এটিকে দেখা হয়েছে চিহ্নিত করতে পারেন।
+Attended,উপস্থিত ছিলেন
+"Awareness session, {0}","সচেতনতা সেশন, {0}"
+Case filed.,মামলা দায়ের হয়েছে।
+{0} records cannot be deleted. Mark them corrected instead.,{0} রেকর্ড মোছা যায় না। তার বদলে সংশোধিত চিহ্নিত করুন।
+Only a State Manager or a Coordinator can validate a record.,শুধু রাজ্য ম্যানেজার বা সমন্বয়ক রেকর্ড যাচাই করতে পারেন।
+Hearing: {0} — {1},শুনানি: {0} — {1}
+"Case {0}, stage: {1}. Fellow: {2}.","মামলা {0}, পর্যায়: {1}। ফেলো: {2}।"
+LLP: {0} — {1},LLP: {0} — {1}
+Fellow: {0}. Partner: {1}. Status: {2}.,ফেলো: {0}। অংশীদার: {1}। অবস্থা: {2}।
+Google is not configured yet. Ask your administrator to fill in Google Settings.,Google এখনও সেট করা নেই। আপনার অ্যাডমিনিস্ট্রেটরকে Google Settings পূরণ করতে বলুন।
+Only coordinators and managers connect a Google calendar.,শুধু সমন্বয়ক ও ম্যানেজাররা Google ক্যালেন্ডার যুক্ত করেন।
+Only the fellow who owns this video can add its link.,শুধু এই ভিডিওর মালিক ফেলোই লিংক যোগ করতে পারেন।
+This video is not waiting for a link.,এই ভিডিও লিংকের অপেক্ষায় নেই।
+That language is not available.,এই ভাষা উপলব্ধ নয়।
+This kind of record is not checked here.,এই ধরনের রেকর্ড এখানে যাচাই হয় না।
+Only a State Manager or a Coordinator can check a record.,শুধু রাজ্য ম্যানেজার বা সমন্বয়ক রেকর্ড যাচাই করতে পারেন।
+"Untick the flagged fields to validate, or send the record back.","যাচাই করতে চিহ্নিত ঘরগুলির টিক সরান, অথবা রেকর্ড ফেরত পাঠান।"
+Tick at least one field that needs fixing.,ঠিক করতে হবে এমন অন্তত একটি ঘরে টিক দিন।
+{0} is not a field on this record.,{0} এই রেকর্ডের ঘর নয়।
+Choose to validate the record or send it back.,"রেকর্ড যাচাই করবেন না ফেরত পাঠাবেন, বেছে নিন।"
+The fellow has not added the action taken yet.,ফেলো এখনও নেওয়া পদক্ষেপ যোগ করেননি।
+Only the fellow who filed this record can fix it.,শুধু যে ফেলো এই রেকর্ড জমা দিয়েছেন তিনিই ঠিক করতে পারেন।
+This record is not waiting for fixes.,এই রেকর্ড সংশোধনের অপেক্ষায় নেই।
+Only the flagged fields can be changed.,শুধু চিহ্নিত ঘরগুলি বদলানো যায়।
+{0} cannot be changed here.,{0} এখানে বদলানো যায় না।
+Write the answer before marking it {0}.,{0} চিহ্নিত করার আগে উত্তর লিখুন।
+Answer ready for review,উত্তর পর্যালোচনার জন্য তৈরি
+Your answer was reviewed: {0},আপনার উত্তর পর্যালোচিত হয়েছে: {0}
+A comment cannot be edited once posted.,পোস্ট করার পরে মন্তব্য বদলানো যায় না।
+{0} {1} does not exist.,{0} {1} নেই।
+A reply must be on the same record as the comment it answers.,উত্তর অবশ্যই মূল মন্তব্যের একই রেকর্ডে থাকতে হবে।
+Replies go one level deep. Reply to the first comment instead.,উত্তর এক স্তর পর্যন্ত। প্রথম মন্তব্যের উত্তর দিন।
+Choose who took part in the session.,সেশনে কারা অংশ নিয়েছেন বেছে নিন।
+A planned session needs a date. Set when it is scheduled for.,পরিকল্পিত সেশনের তারিখ দরকার। নির্ধারিত তারিখ লিখুন।
+A session marked {0} needs a photo of it — upload one or paste the folder link.,{0} চিহ্নিত সেশনের ছবি দরকার — একটি আপলোড করুন বা ফোল্ডারের লিংক দিন।
+Wait for the request to be approved before adding the action taken.,নেওয়া পদক্ষেপ যোগ করার আগে অনুরোধ অনুমোদনের অপেক্ষা করুন।
+A rejected request cannot be validated.,প্রত্যাখ্যাত অনুরোধ যাচাই করা যায় না।
+Only a State Manager or a Coordinator can approve or reject a request.,শুধু রাজ্য ম্যানেজার বা সমন্বয়ক অনুরোধ অনুমোদন বা প্রত্যাখ্যান করতে পারেন।
+Upload a file or paste a link.,ফাইল আপলোড করুন বা লিংক পেস্ট করুন।
+Add the raw video link before marking it {0}.,{0} চিহ্নিত করার আগে কাঁচা ভিডিওর লিংক যোগ করুন।
+Add the edited video link before marking it {0}.,{0} চিহ্নিত করার আগে এডিট করা ভিডিওর লিংক যোগ করুন।
+Assigned State,নির্ধারিত রাজ্য
+Assigned Coordinator,নির্ধারিত সমন্বয়ক
+Preferred Channel,পছন্দের যোগাযোগ পদ্ধতি
+Labour rights,শ্রমিক অধিকার
+Women's rights,নারীর অধিকার
+Domestic violence,গার্হস্থ্য হিংসা
+Marriage and divorce,বিবাহ ও বিবাহবিচ্ছেদ
+Children's rights,শিশুর অধিকার
+Property and land,সম্পত্তি ও জমি
+Government schemes and entitlements,সরকারি প্রকল্প ও প্রাপ্য
+Consumer rights,ভোক্তা অধিকার
+Police and arrest,পুলিশ ও গ্রেপ্তার
+Caste discrimination,জাতিগত বৈষম্য
+Senior citizens,প্রবীণ নাগরিক
+Maintenance (Section 125 CrPC),খোরপোশ (ধারা 125 CrPC)
+Domestic violence (PWDVA),গার্হস্থ্য হিংসা (PWDVA)
+Divorce or separation,বিবাহবিচ্ছেদ বা পৃথক থাকা
+Child custody,সন্তানের হেফাজত
+Dowry harassment,পণের জন্য নির্যাতন
+Property or land dispute,সম্পত্তি বা জমির বিরোধ
+Unpaid wages,বকেয়া মজুরি
+Consumer complaint,ভোক্তা অভিযোগ
+Community Legal Awareness Session,সামাজিক আইনি সচেতনতা সেশন
+Community legal awareness session,সামাজিক আইনি সচেতনতা সেশন
+Community Champion Legal Awareness Session,কমিউনিটি চ্যাম্পিয়ন আইনি সচেতনতা সেশন
+"Community champion session (e.g. Jeevika cadres, partner staff)","কমিউনিটি চ্যাম্পিয়ন সেশন (যেমন জীবিকা কর্মী, অংশীদার কর্মী)"
+Students/Children,ছাত্রছাত্রী/শিশু
+Students or children,ছাত্রছাত্রী বা শিশু
+Women's group,মহিলা গোষ্ঠী
+Persons with disability,প্রতিবন্ধী ব্যক্তি
+Local Authorities,স্থানীয় কর্তৃপক্ষ
+Local authorities,স্থানীয় কর্তৃপক্ষ
+Senior Citizens,প্রবীণ নাগরিক
+SC/ST/OBC communities,SC/ST/OBC সম্প্রদায়
+Musahar community,মুসহর সম্প্রদায়
+"Community (Men, Women, Children- all together)","সম্প্রদায় (পুরুষ, মহিলা, শিশু - সবাই একসাথে)"
+"Community (men, women and children)","সম্প্রদায় (পুরুষ, মহিলা ও শিশু)"
+Partner Organisation POC,অংশীদার সংস্থার যোগাযোগ ব্যক্তি
+A State Manager sees only their state; this is where that state is stored.,রাজ্য ম্যানেজার শুধু নিজের রাজ্য দেখেন; সেই রাজ্য এখানে রাখা হয়।
+A Coordinator sees only the fellows assigned to them; the link lives here.,সমন্বয়ক শুধু তাঁকে দেওয়া ফেলোদের দেখেন; সেই সংযোগ এখানে থাকে।
+Coordinator responsible for this fellow. Scopes the coordinator's view.,এই ফেলোর দায়িত্বে থাকা সমন্বয়ক। সমন্বয়কের দেখার পরিধি এটি ঠিক করে।
+Enrolment number. Required for a Samvidhaan Fellow.,নথিভুক্তি নম্বর। সংবিধান ফেলোর জন্য আবশ্যক।
+Email,ইমেল
+How this user wants to be contacted.,এই ব্যবহারকারী কীভাবে যোগাযোগ চান।
+The organisation a partner point of contact speaks for.,অংশীদার যোগাযোগ ব্যক্তি যে সংস্থার হয়ে কথা বলেন।
+Cases taken to court,আদালতে নেওয়া মামলা
+Clients counselled,কাউন্সেলিং পাওয়া ক্লায়েন্ট
+Feedback given,মতামত দেওয়া হয়েছে
+People reached at sessions,সেশনে পৌঁছানো মানুষ
+Pre-litigation cases,মামলা-পূর্ব কেস
+Raw uploaded,কাঁচা ভিডিও আপলোড
+Videos published,প্রকাশিত ভিডিও
+With editor,এডিটরের কাছে
+Counsellings,কাউন্সেলিং
+Follow-up flagged,ফলো-আপের জন্য চিহ্নিত
+Hearing date,শুনানির তারিখ
+Systemic issue,ব্যবস্থাগত সমস্যা
+Case documents,মামলার নথি
+Videos to edit,এডিট করার ভিডিও
+Approved by the Nyaaya team. Send the edited cut back as a Drive link.,Nyaaya টিম অনুমোদন করেছে। এডিট করা ভিডিও Drive লিংক হিসেবে ফেরত পাঠান।
+Target date,লক্ষ্য তারিখ
+Sent back,ফেরত পাঠানো হয়েছে
+Edited video sent. The Nyaaya team will publish it.,এডিট করা ভিডিও পাঠানো হয়েছে। Nyaaya টিম এটি প্রকাশ করবে।
+From the fellow,ফেলোর কাছ থেকে
+Sent for editing,এডিটের জন্য পাঠানো
+Open the raw video,কাঁচা ভিডিও খুলুন
+No raw video link yet.,এখনও কাঁচা ভিডিওর লিংক নেই।
+Caption suggestions,ক্যাপশনের পরামর্শ
+Feedback and notes,মতামত ও নোট
+No feedback on this video.,এই ভিডিওতে কোনো মতামত নেই।
+Edited video,এডিট করা ভিডিও
+Published on {0}.,{0} তারিখে প্রকাশিত।
+Open the published video,প্রকাশিত ভিডিও খুলুন
+You sent this link. Sending a new one replaces it.,এই লিংক আপনি পাঠিয়েছেন। নতুন লিংক পাঠালে এটি বদলে যাবে।
+Edited video link,এডিট করা ভিডিওর লিংক
+A Google Drive link anyone at Nyaaya can open.,এমন Google Drive লিংক যা Nyaaya-র যে কেউ খুলতে পারে।
+Note for the team (optional),টিমের জন্য নোট (ঐচ্ছিক)
+Replace edited video,এডিট করা ভিডিও বদলান
+Send edited video,এডিট করা ভিডিও পাঠান
+This video is back with the fellow for changes. It returns here when the team sends it again.,পরিবর্তনের জন্য এই ভিডিও ফেলোর কাছে ফিরে গেছে। টিম আবার পাঠালে এখানে ফিরবে।
+Paste the link to the edited video.,এডিট করা ভিডিওর লিংক পেস্ট করুন।
+Send to editor,এডিটরকে পাঠান
+Send a video to the editor once it is ready to edit; it shows in their queue.,ভিডিও এডিটের জন্য তৈরি হলে এডিটরকে পাঠান; এটি তাঁর তালিকায় দেখা যাবে।
+To edit,এডিট করতে হবে
+Edited,এডিট হয়েছে
+Nothing to edit right now,এখন এডিট করার কিছু নেই
+Videos the Nyaaya team approves appear here.,"Nyaaya টিম যে ভিডিও অনুমোদন করবে, সেগুলো এখানে দেখা যাবে।"
+No edited videos waiting,কোনো এডিট করা ভিডিও অপেক্ষায় নেই
+Videos you send back wait here until the team publishes them.,আপনার পাঠানো ভিডিও টিম প্রকাশ না করা পর্যন্ত এখানে থাকবে।
+Nothing published yet,এখনও কিছু প্রকাশিত হয়নি
+Published videos appear here.,প্রকাশিত ভিডিও এখানে দেখা যাবে।
+With the fellow,ফেলোর কাছে
+Video editor,ভিডিও এডিটর
+Only the programme team and State Managers send videos to the editor.,শুধু প্রোগ্রাম টিম ও স্টেট ম্যানেজাররাই ভিডিও এডিটরকে পাঠান।
+Only a video in review can go to the editor.,শুধু পর্যালোচনায় থাকা ভিডিওই এডিটরের কাছে যেতে পারে।
+Add the raw video link before sending it to the editor.,এডিটরকে পাঠানোর আগে কাঁচা ভিডিওর লিংক যোগ করুন।
+This screen is for the video editor.,এই স্ক্রিনটি ভিডিও এডিটরের জন্য।
+Unknown list.,অজানা তালিকা।
+This video is not waiting for an edit.,এই ভিডিওটি এডিটের অপেক্ষায় নেই।
+Sent to Editor On,এডিটরকে পাঠানোর তারিখ
+Set when the team approves the video for editing. The editor's queue is every video with this set.,টিম ভিডিওটি এডিটের জন্য অনুমোদন করলে পূরণ হয়। এটি থাকা সব ভিডিও এডিটরের তালিকায় থাকে।
