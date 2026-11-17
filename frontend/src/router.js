@@ -45,6 +45,8 @@ const routes = [
       { path: 'reports', component: () => import('./pages/office/Reports.vue') },
       { path: 'ask', component: () => import('./pages/office/Ask.vue') },
       { path: 'videos', component: () => import('./pages/office/Videos.vue') },
+      { path: 'editor', component: () => import('./pages/office/EditorQueue.vue') },
+      { path: 'editor/:name', component: () => import('./pages/office/EditorVideo.vue') },
       { path: 'account', component: () => import('./pages/Profile.vue') },
     ],
   },
@@ -98,6 +100,12 @@ router.beforeEach(async (to) => {
   if (to.meta.auth && !user) return '/login'
   if (to.meta.guest && user) return '/'
   if (to.path === '/login/code' && !session.mobile) return '/login'
+  // The video editor has one job, on a computer: the videos sent for editing.
+  if (user?.role === 'Video Editor') {
+    if (to.path === '/profile') return '/office/account'
+    if (!/^\/office\/(editor|account)(\/|$)/.test(to.path)) return '/office/editor'
+    return
+  }
   // The central team has no phone home of its own, so it always works here.
   const national = ['Central Team', 'Central Team IT', 'Project Manager'].includes(user?.role)
   if (user && OFFICE_ROLES.includes(user.role) && (wide() || national) && !to.path.startsWith('/office')) {

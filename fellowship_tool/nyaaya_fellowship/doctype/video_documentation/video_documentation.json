@@ -26,6 +26,7 @@
   "column_break_review",
   "published_url",
   "published_on",
+  "sent_to_editor_on",
   "record_section",
   "state",
   "district",
@@ -135,6 +136,13 @@
    "label": "Published On"
   },
   {
+   "fieldname": "sent_to_editor_on",
+   "fieldtype": "Datetime",
+   "label": "Sent to Editor On",
+   "read_only": 1,
+   "description": "Set when the team approves the video for editing. The editor's queue is every video with this set."
+  },
+  {
    "fieldname": "record_section",
    "fieldtype": "Section Break",
    "label": "Record"
@@ -167,7 +175,7 @@
  "index_web_pages_for_search": 1,
  "istable": 0,
  "links": [],
- "modified": "2026-09-03 00:00:00.000000",
+ "modified": "2026-11-17 09:14:18.000000",
  "modified_by": "Administrator",
  "module": "Nyaaya Fellowship",
  "name": "Video Documentation",

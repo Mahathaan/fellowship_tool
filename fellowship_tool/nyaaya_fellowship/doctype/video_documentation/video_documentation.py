@@ -21,6 +21,8 @@ class VideoDocumentation(Document):
 			frappe.throw(_("Add the raw video link before marking it {0}.").format(_(self.status)))
 		if self.status in NEEDS_FINAL and not (self.final_video_url or self.final_video):
 			frappe.throw(_("Add the edited video link before marking it {0}.").format(_(self.status)))
+		if self.status == "Feedback Given":
+			self.sent_to_editor_on = None  # back to the fellow; the team sends it again later
 		if self.status == "Published" and not self.published_on:
 			self.published_on = frappe.utils.nowdate()
 

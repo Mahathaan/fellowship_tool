@@ -19,13 +19,20 @@ STAGE = {
 }
 
 
+def _stage(r):
+	# Sent to the editor while in review: the fellow's part is done.
+	if r.sent_to_editor_on and r.status in ("Raw Uploaded", "Revised"):
+		return STAGE["Final Uploaded"]
+	return STAGE.get(r.status, (r.status, "neutral"))
+
+
 @frappe.whitelist()
 def my_videos():
 	user = frappe.session.user
 	rows = frappe.get_list(
 		"Video Documentation",
 		filters={"fellow": user},
-		fields=["name", "video_title", "topic", "deadline", "status", "raw_video_url", "published_on", "modified"],
+		fields=["name", "video_title", "topic", "deadline", "status", "raw_video_url", "published_on", "modified", "sent_to_editor_on"],
 		order_by="modified desc",
 		limit=100,
 	)
@@ -61,8 +68,8 @@ def my_videos():
 				"name": r.name,
 				"title": r.video_title,
 				"status": r.status,
-				"stage": _(STAGE.get(r.status, (r.status, "neutral"))[0]),
-				"tone": STAGE.get(r.status, (r.status, "neutral"))[1],
+				"stage": _(_stage(r)[0]),
+				"tone": _stage(r)[1],
 				"deadline": str(r.deadline or ""),
 				"published_on": str(r.published_on or ""),
 				"updated": str(r.modified),

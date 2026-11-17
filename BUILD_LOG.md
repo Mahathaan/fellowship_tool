@@ -902,3 +902,11 @@ Build: `cd frontend && npm ci && npm run build`. The build output is committed s
 - **Server**: `account.LANGUAGES` lists the 12; `account.ensure_languages` (after install and every migrate) adds any missing Language record.
 - Tests: `test_translations` (4) — catalogues complete and aligned, placeholders kept, languages exist, Frappe serves our strings.
 - The translations are machine-quality first drafts; a fellow per language should skim the app before rollout, and fixes go in the desk's Translation list or the CSV.
+
+### Video editor screens and Send to editor (17 Nov 2026)
+- **Send to editor** on the Video pipeline: cards in Raw uploaded and Revised carry the button for the Project Manager, Central Team, IT and State Managers (`office.send_to_editor`). It stamps the new read-only field `sent_to_editor_on` on Video Documentation; the status does not change. Giving feedback (status Feedback Given) clears the stamp, so a video waiting on the fellow is never in the editor's queue, and the team sends it again after the fellow revises.
+- **Pipeline columns** are now Raw uploaded, Feedback given, Revised, **With editor** (in review and sent), **Edited** (Final Uploaded, waiting to be published), Published. The central home's videos-by-stage counts follow the same split. The fellow's own Videos list shows "With editor" once a video is sent.
+- **Video editor** (`/fellowship/office/editor`): a user whose app role is Video Editor always lands here, on any screen, with one sidebar item. Tabs **To edit** (oldest sent first, waiting days amber from 5), **Edited**, **Published**. A video's page shows the fellow, topic, target date, when it was sent, **Open the raw video**, caption suggestions and all feedback; the form takes the **edited video link** (Drive) and an optional note for the team, which is added to the video's feedback. Sending sets the edited link and status Final Uploaded; the editor can replace the link until the team publishes. Publishing stays with the team on the video's record.
+- Server: `editor.py` (`queue`, `video`, `submit`) for the Video Editor and IT; the editor already reads every video (`permissions.video_query_conditions`).
+- 43 new strings in all 11 catalogues (1,236 each).
+- Tests: `test_editor` (6) — reads, refusals and the stage logic.

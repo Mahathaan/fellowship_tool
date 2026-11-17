@@ -39,13 +39,31 @@ DATE_FIELD = {
 	"Pre Litigation Support": "date_of_request",
 	"New Client Onboarding": "date_of_allotment",
 }
+# "With editor" is not a status of its own: a video in review that the team has
+# sent to the editor (sent_to_editor_on is set) until the edited link comes back.
+# Feedback to the fellow clears it (video_documentation.py), so a video waiting
+# on the fellow is never in the editor's queue.
+IN_REVIEW = ("Raw Uploaded", "Revised")
 VIDEO_STAGES = (
 	("Raw Uploaded", "Raw uploaded"),
 	("Feedback Given", "Feedback given"),
 	("Revised", "Revised"),
-	("Final Uploaded", "With editor"),
+	("With editor", "With editor"),
+	("Final Uploaded", "Edited"),
 	("Published", "Published"),
 )
+
+
+def _stage_filters(stage):
+	if stage == "With editor":
+		return [["status", "in", IN_REVIEW], ["sent_to_editor_on", "is", "set"]]
+	if stage in IN_REVIEW:
+		return [["status", "=", stage], ["sent_to_editor_on", "is", "not set"]]
+	return [["status", "=", stage]]
+
+
+def _stage(row):
+	return "With editor" if row.status in IN_REVIEW and row.sent_to_editor_on else row.status
 
 
 def _role():
@@ -217,7 +235,7 @@ def _videos_by_stage(month_start):
 	month_end = str(get_last_day(month_start))
 	return [
 		{"status": status, "label": _(label), "count": _count(
-			"Video Documentation", [["status", "=", status], ["deadline", ">=", month_start], ["deadline", "<=", month_end]]
+			"Video Documentation", _stage_filters(status) + [["deadline", ">=", month_start], ["deadline", "<=", month_end]]
 		)}
 		for status, label in VIDEO_STAGES
 	]
@@ -380,7 +398,7 @@ def video_pipeline(state=None, month=None):
 	rows = frappe.get_list(
 		"Video Documentation",
 		filters=filters,
-		fields=["name", "video_title", "status", "fellow", "deadline", "modified", "published_on"],
+		fields=["name", "video_title", "status", "fellow", "deadline", "modified", "published_on", "sent_to_editor_on"],
 		order_by="modified desc",
 		limit=300,
 	)
@@ -394,7 +412,28 @@ def video_pipeline(state=None, month=None):
 				"date": str(r.published_on or getdate(r.modified)),
 			}
 			for r in rows
-			if r.status == status
+			if _stage(r) == status
 		]
 		columns.append({"status": status, "label": _(label), "cards": cards})
-	return {"columns": columns, "states": frappe.get_all("State", pluck="name", order_by="name asc")}
+	return {
+		"columns": columns,
+		"states": frappe.get_all("State", pluck="name", order_by="name asc"),
+		"can_send": _app_role(frappe.get_roles()) in REVIEWERS,
+	}
+
+
+@frappe.whitelist(methods=["POST"])
+def send_to_editor(name):
+	"""The team approves a video in review for editing; it joins the editor's queue."""
+	if _role() not in REVIEWERS:
+		frappe.throw(_("Only the programme team and State Managers send videos to the editor."), frappe.PermissionError)
+	doc = frappe.get_doc("Video Documentation", name)
+	doc.check_permission("read")
+	if doc.status not in IN_REVIEW:
+		frappe.throw(_("Only a video in review can go to the editor."))
+	if not (doc.raw_video_url or doc.raw_video):
+		frappe.throw(_("Add the raw video link before sending it to the editor."))
+	# Central Team reads videos but does not edit them in the desk, so this one
+	# field is written directly once the checks above have passed.
+	frappe.db.set_value("Video Documentation", name, "sent_to_editor_on", now_datetime())
+	return {"ok": True}

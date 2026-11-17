@@ -109,6 +109,7 @@ export const myVideos = () => call(`${VIDEOS}.my_videos`)
 export const submitVideoLink = (name, url) => call(`${VIDEOS}.submit_link`, { name, url })
 const OFFICE = 'fellowship_tool.nyaaya_fellowship.office'
 export const office = (method, args) => call(`${OFFICE}.${method}`, args)
+export const editor = (method, args) => call(`fellowship_tool.nyaaya_fellowship.editor.${method}`, args)
 export const trainingMaterials = () => call('fellowship_tool.nyaaya_fellowship.training.materials')
 const ASK = 'fellowship_tool.nyaaya_fellowship.ask'
 export const myQuestions = () => call(`${ASK}.my_questions`)

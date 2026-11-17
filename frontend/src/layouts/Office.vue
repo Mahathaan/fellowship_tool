@@ -34,10 +34,11 @@ import { t, tv } from '../i18n'
 const route = useRoute()
 const user = session.user
 const firstName = (user.full_name || '').split(' ')[0]
-const ROLE = { 'State Manager': 'State manager', Coordinator: 'Coordinator', 'Central Team': 'Central team', 'Central Team IT': 'Central team IT', 'Project Manager': 'Programme manager' }
+const ROLE = { 'State Manager': 'State manager', Coordinator: 'Coordinator', 'Central Team': 'Central team', 'Central Team IT': 'Central team IT', 'Project Manager': 'Programme manager', 'Video Editor': 'Video editor' }
+const editorOnly = user.role === 'Video Editor'
 const national = ['Central Team', 'Central Team IT', 'Project Manager'].includes(user.role)
 
-const items = computed(() => [
+const items = computed(() => editorOnly ? [{ to: '/office/editor', label: 'Videos to edit' }] : [
   { to: '/office', label: 'Home', exact: true },
   ...(national && user.role !== 'Central Team IT' ? [] : [{ to: '/office/validation', label: 'Validation', badge: attention.validations || null, also: '/office/validate' }]),
   { to: '/office/records', label: 'Records' },
@@ -51,7 +52,7 @@ const items = computed(() => [
 const isOn = (item) =>
   item.exact ? route.path === item.to : route.path.startsWith(item.to) || (item.also && route.path.startsWith(item.also))
 
-onMounted(() => loadAlerts().catch(() => {}))
+onMounted(() => editorOnly || loadAlerts().catch(() => {}))
 </script>
 
 <style scoped>
