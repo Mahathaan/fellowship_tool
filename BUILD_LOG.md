@@ -928,3 +928,12 @@ Build: `cd frontend && npm ci && npm run build`. The build output is committed s
 - 81 new strings in all 11 catalogues (1,326 each).
 - Tests: `test_partners` (6), `test_resources` (5), reads, refusals and the partner decisions. Not yet run on a bench.
 - Not built: cleaning up the duplicate and misspelt partner names already in the data (needs the live list), and tracking clients by case number.
+
+### Add fellows from a spreadsheet (2 Dec 2026)
+- **Add fellows** (`/fellowship/office/fellows/add`, button on the Fellows page for Project Managers, IT and State Managers): download a template (Excel with dropdowns for role, state, district and language, or CSV), upload it, see every row checked, then add the clean ones. Designed in Figma first (frames "Add fellows" 0 to 3 and three state frames).
+- **Server** (`fellow_import.py`): `template`, `check`, `recheck`, `add`. The upload is read from memory and never stored. `check` creates nothing; `add` checks the rows again, then creates each account inside a savepoint so one bad row cannot leave a half-made user. Project Managers and IT may add fellows, coordinators and state managers to any state; a State Manager may add fellows to their own state only, enforced here and not by hiding the button.
+- Row checks: name, mobile (10 digits, not already an account, not repeated in the file), email (valid, unique; no email gives the usual `roster.invalid` address, and two people with the same name must have emails), Bar Council ID for fellows, state and district (a near miss such as "Mumbay" offers "Use Mumbai"), language, coordinator. At most 500 rows.
+- The check screen's progress is a plain "Checking…" bar, not a row count, because the server answers once. Cancel drops the answer; nothing had been created.
+- 70 new strings in all 11 catalogues (1,396 each).
+- Tests: `test_fellow_import` (16). The row checks were run against a stub of Frappe; the full set has not been run on a bench.
+- Not done: nothing here deletes or changes existing users; a mobile number already on an account is reported, never overwritten.

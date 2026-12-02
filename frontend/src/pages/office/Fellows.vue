@@ -5,7 +5,10 @@
         <h1>{{ t('Fellows') }}</h1>
         <p class="sub">{{ rows ? t(rows.length === 1 ? '1 fellow' : '{0} fellows', rows.length) + (user.state ? ` · ${tv(user.state)}` : '') : '' }}</p>
       </div>
-      <div class="actions"><button type="button" class="btn outline" :disabled="!rows" @click="exportCsv">{{ t('Export') }}</button></div>
+      <div class="actions">
+        <button type="button" class="btn outline" :disabled="!rows" @click="exportCsv">{{ t('Export') }}</button>
+        <router-link v-if="canAdd" to="/office/fellows/add" class="btn solid">{{ t('Add fellows') }}</router-link>
+      </div>
     </div>
     <div class="filters">
       <label class="sr" for="district">{{ t('District') }}</label>
@@ -54,6 +57,7 @@ import { session } from '../../session'
 import { t, fmt, tv } from '../../i18n'
 
 const user = session.user
+const canAdd = ['Project Manager', 'Central Team IT', 'State Manager'].includes(user.role)
 const rows = ref(null)
 const districts = ref([])
 const district = ref('')

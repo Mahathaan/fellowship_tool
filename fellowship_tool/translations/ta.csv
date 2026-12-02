@@ -1324,3 +1324,73 @@ Only the programme team and State Managers can add a question.,திட்ட�
 A State Manager gives questions to fellows of their own state.,மாநில மேலாளர் தம் மாநில ஃபெலோக்களுக்கே கேள்விகளைக் கொடுப்பார்.
 Choose where the question came from.,கேள்வி எங்கிருந்து வந்தது என்பதைத் தேர்ந்தெடுக்கவும்.
 The due date cannot be in the past.,பதிலளிக்க வேண்டிய தேதி கடந்த தேதியாக இருக்கக்கூடாது.
+1 row,1 வரிசை
+1. Download the template,1. டெம்ப்ளேட்டை பதிவிறக்கவும்
+2. Upload the filled file,2. நிரப்பிய கோப்பை பதிவேற்றவும்
+Add fellows,ஃபெலோக்களைச் சேர்க்கவும்
+Add {0} fellows,{0} ஃபெலோக்களைச் சேர்க்கவும்
+Added,சேர்க்கப்பட்டது
+All {0},அனைத்தும் {0}
+An account with this email already exists,இந்த மின்னஞ்சலில் ஏற்கெனவே கணக்கு உள்ளது
+An account with this name already exists. Add an email to tell them apart,இந்தப் பெயரில் ஏற்கெனவே கணக்கு உள்ளது. அவர்களைப் பிரித்தறிய மின்னஞ்சலைச் சேர்க்கவும்
+Bar Council ID is missing,பார் கவுன்சில் ஐடி இல்லை
+Check,சரிபார்ப்பு
+Check before adding,சேர்க்கும் முன் சரிபாருங்கள்
+Checking your file,உங்கள் கோப்பு சரிபார்க்கப்படுகிறது
+Choose a file,கோப்பைத் தேர்ந்தெடுக்கவும்
+Choose a file to upload.,பதிவேற்ற ஒரு கோப்பைத் தேர்ந்தெடுக்கவும்.
+"Columns: Full name, Mobile number, Email, Bar Council ID, Role, State, District, Language, Coordinator email. Email, Language and Coordinator email can be left empty.","நெடுவரிசைகள்: முழுப் பெயர், மொபைல் எண், மின்னஞ்சல், பார் கவுன்சில் ஐடி, பங்கு, மாநிலம், மாவட்டம், மொழி, ஒருங்கிணைப்பாளர் மின்னஞ்சல். மின்னஞ்சல், மொழி, ஒருங்கிணைப்பாளர் மின்னஞ்சலை வெறுமையாக விடலாம்."
+Coordinator email is not a Coordinator account,ஒருங்கிணைப்பாளர் மின்னஞ்சல் எந்த ஒருங்கிணைப்பாளர் கணக்கினுடையதும் அல்ல
+District not found,மாவட்டம் கிடைக்கவில்லை
+Download as CSV,CSV ஆகப் பதிவிறக்கவும்
+Download template (Excel),டெம்ப்ளேட்டை பதிவிறக்கவும் (Excel)
+Download the list of added fellows,சேர்க்கப்பட்ட ஃபெலோக்களின் பட்டியலைப் பதிவிறக்கவும்
+"Download the template, fill in one row for each fellow, then upload it. Every row is checked and shown to you before anything is added.","டெம்ப்ளேட்டை பதிவிறக்கி, ஒவ்வொரு ஃபெலோவுக்கும் ஒரு வரிசையை நிரப்பி, பிறகு பதிவேற்றவும். எதையும் சேர்க்கும் முன் ஒவ்வொரு வரிசையும் சரிபார்க்கப்பட்டு உங்களுக்குக் காட்டப்படும்."
+Download the {0} rows to fix,சரிசெய்ய வேண்டிய {0} வரிசைகளைப் பதிவிறக்கவும்
+Download the {0} rows with reasons,காரணங்களுடன் {0} வரிசைகளைப் பதிவிறக்கவும்
+Drop the file here,கோப்பை இங்கே விடவும்
+Email appears twice in this file,இந்த மின்னஞ்சல் இந்தக் கோப்பில் இரண்டு முறை உள்ளது
+Email is not valid,மின்னஞ்சல் சரியில்லை
+"Every row needs a fix, so nothing will be added.","ஒவ்வொரு வரிசையும் சரிசெய்யப்பட வேண்டும், எனவே எதுவும் சேர்க்கப்படாது."
+"Excel or CSV, up to {0} rows","Excel அல்லது CSV, அதிகபட்சம் {0} வரிசைகள்"
+"Fix the rows marked in red in your file and upload it again, or add the ready rows now.","உங்கள் கோப்பில் சிவப்பால் குறிக்கப்பட்ட வரிசைகளைச் சரிசெய்து மீண்டும் பதிவேற்றவும், அல்லது தயாரான வரிசைகளை இப்போது சேர்க்கவும்."
+"Fix these in your file, using the dropdowns in the template, then upload it again.","இவற்றை உங்கள் கோப்பில் சரிசெய்யவும், டெம்ப்ளேட்டின் கீழிறங்கு பட்டியல்களைப் பயன்படுத்தவும், பிறகு மீண்டும் பதிவேற்றவும்."
+Full name,முழுப் பெயர்
+Full name is missing,முழுப் பெயர் இல்லை
+Go to Fellows,ஃபெலோக்கள் பக்கத்திற்குச் செல்லவும்
+Language not found,மொழி கிடைக்கவில்லை
+Mobile,மொபைல்
+Mobile needs 10 digits,மொபைல் எண்ணில் 10 இலக்கங்கள் வேண்டும்
+Mobile number already has an account,இந்த மொபைல் எண்ணுக்கு ஏற்கெனவே கணக்கு உள்ளது
+Mobile number appears twice in this file,இந்த மொபைல் எண் இந்தக் கோப்பில் இரண்டு முறை உள்ளது
+Most common problem,மிகவும் பொதுவான சிக்கல்
+Need a fix {0},சரிசெய்ய வேண்டியவை {0}
+No rows can be added yet,இன்னும் எந்த வரிசையையும் சேர்க்க முடியாது
+Nothing has been added yet.,இன்னும் எதுவும் சேர்க்கப்படவில்லை.
+One row for each fellow. The first row has the column names and the second row is an example you can delete.,"ஒவ்வொரு ஃபெலோவுக்கும் ஒரு வரிசை. முதல் வரிசையில் நெடுவரிசைப் பெயர்கள் உள்ளன, இரண்டாவது வரிசை நீங்கள் நீக்கக்கூடிய எடுத்துக்காட்டு."
+Only a Project Manager or a State Manager can add fellows.,திட்ட மேலாளர் அல்லது மாநில மேலாளர் மட்டுமே ஃபெலோக்களைச் சேர்க்கலாம்.
+Ready,தயார்
+Ready {0},தயார் {0}
+Role must be one of: {0},பங்கு இவற்றில் ஒன்றாக இருக்க வேண்டும்: {0}
+"Role, State, District and Language are dropdowns in the template, so you pick instead of typing. Type the mobile number as 10 digits, with no +91 and no spaces. One mobile number can belong to only one account.","பங்கு, மாநிலம், மாவட்டம், மொழி ஆகியவை டெம்ப்ளேட்டில் கீழிறங்கு பட்டியல்கள், எனவே தட்டச்சு செய்யாமல் தேர்ந்தெடுக்கவும். மொபைல் எண்ணை +91 மற்றும் இடைவெளி இல்லாமல் 10 இலக்கங்களாக எழுதவும். ஒரு மொபைல் எண் ஒரே ஒரு கணக்கிற்கு மட்டுமே உரியது."
+Row,வரிசை
+"Row numbers are the rows in your file. Nothing is added until you press Add, and the rows that need a fix are skipped.","வரிசை எண்கள் உங்கள் கோப்பிலுள்ள வரிசைகள். சேர் அழுத்தும் வரை எதுவும் சேர்க்கப்படாது, சரிசெய்ய வேண்டிய வரிசைகள் தவிர்க்கப்படும்."
+Row {0} {1},வரிசை {0} {1}
+Send at most {0} rows.,அதிகபட்சம் {0} வரிசைகளை அனுப்பவும்.
+State must be one of: {0},மாநிலம் இவற்றில் ஒன்றாக இருக்க வேண்டும்: {0}
+Steps,படிகள்
+Template and upload,டெம்ப்ளேட் மற்றும் பதிவேற்றம்
+That is not an Excel or CSV file. Upload the Excel template or a CSV file.,இது Excel அல்லது CSV கோப்பு அல்ல. Excel டெம்ப்ளேட் அல்லது CSV கோப்பைப் பதிவேற்றவும்.
+The file has {0} rows. Upload at most {1} at a time.,கோப்பில் {0} வரிசைகள் உள்ளன. ஒரே நேரத்தில் அதிகபட்சம் {1} பதிவேற்றவும்.
+The file is empty.,கோப்பு காலியாக உள்ளது.
+"The list has names, mobile numbers and districts only. It does not include login codes or Bar Council IDs.","பட்டியலில் பெயர்கள், மொபைல் எண்கள், மாவட்டங்கள் மட்டுமே உள்ளன. உள்நுழைவுக் குறியீடுகள் அல்லது பார் கவுன்சில் ஐடிகள் இல்லை."
+These columns are missing: {0}. Download the template again and copy your rows into it.,இந்த நெடுவரிசைகள் இல்லை: {0}. டெம்ப்ளேட்டை மீண்டும் பதிவிறக்கி உங்கள் வரிசைகளை அதில் நகலெடுக்கவும்.
+They can sign in with their mobile number and the code sent on WhatsApp. They appear in Fellows now.,அவர்கள் தங்கள் மொபைல் எண்ணாலும் WhatsApp-இல் வந்த குறியீட்டாலும் உள்நுழையலாம். அவர்கள் இப்போது ஃபெலோக்கள் பட்டியலில் தெரிவார்கள்.
+This can take a few seconds.,இதற்குச் சில விநாடிகள் ஆகலாம்.
+This file can’t be read,இந்தக் கோப்பைப் படிக்க முடியவில்லை
+Upload a corrected file,திருத்திய கோப்பைப் பதிவேற்றவும்
+Use {0},{0} ஐப் பயன்படுத்தவும்
+{0} added,{0} சேர்க்கப்பட்டது
+{0} fellows added,{0} ஃபெலோக்கள் சேர்க்கப்பட்டனர்
+{0} rows,{0} வரிசைகள்
+{0} rows were not added,{0} வரிசைகள் சேர்க்கப்படவில்லை

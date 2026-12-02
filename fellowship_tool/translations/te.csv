@@ -1324,3 +1324,73 @@ Only the programme team and State Managers can add a question.,"ప్రోగ�
 A State Manager gives questions to fellows of their own state.,రాష్ట్ర మేనేజర్ తన రాష్ట్ర ఫెలోలకే ప్రశ్నలు ఇస్తారు.
 Choose where the question came from.,ప్రశ్న ఎక్కడి నుండి వచ్చిందో ఎంచుకోండి.
 The due date cannot be in the past.,సమాధాన తేదీ గతంలో ఉండకూడదు.
+1 row,1 వరుస
+1. Download the template,1. టెంప్లేట్‌ను డౌన్‌లోడ్ చేయండి
+2. Upload the filled file,2. నింపిన ఫైల్‌ను అప్‌లోడ్ చేయండి
+Add fellows,ఫెలోలను జోడించండి
+Add {0} fellows,{0} ఫెలోలను జోడించండి
+Added,జోడించారు
+All {0},అన్నీ {0}
+An account with this email already exists,ఈ ఇమెయిల్‌తో ఖాతా ఇప్పటికే ఉంది
+An account with this name already exists. Add an email to tell them apart,ఈ పేరుతో ఖాతా ఇప్పటికే ఉంది. వారిని వేరుగా గుర్తించడానికి ఇమెయిల్ జోడించండి
+Bar Council ID is missing,బార్ కౌన్సిల్ ఐడి లేదు
+Check,తనిఖీ
+Check before adding,జోడించే ముందు తనిఖీ చేయండి
+Checking your file,మీ ఫైల్‌ను తనిఖీ చేస్తున్నాం
+Choose a file,ఫైల్‌ను ఎంచుకోండి
+Choose a file to upload.,అప్‌లోడ్ చేయడానికి ఫైల్‌ను ఎంచుకోండి.
+"Columns: Full name, Mobile number, Email, Bar Council ID, Role, State, District, Language, Coordinator email. Email, Language and Coordinator email can be left empty.","నిలువు వరుసలు: పూర్తి పేరు, మొబైల్ నంబర్, ఇమెయిల్, బార్ కౌన్సిల్ ఐడి, పాత్ర, రాష్ట్రం, జిల్లా, భాష, సమన్వయకర్త ఇమెయిల్. ఇమెయిల్, భాష, సమన్వయకర్త ఇమెయిల్‌ను ఖాళీగా వదిలేయవచ్చు."
+Coordinator email is not a Coordinator account,సమన్వయకర్త ఇమెయిల్ ఏ సమన్వయకర్త ఖాతాదీ కాదు
+District not found,జిల్లా దొరకలేదు
+Download as CSV,CSVగా డౌన్‌లోడ్ చేయండి
+Download template (Excel),టెంప్లేట్‌ను డౌన్‌లోడ్ చేయండి (Excel)
+Download the list of added fellows,జోడించిన ఫెలోల జాబితాను డౌన్‌లోడ్ చేయండి
+"Download the template, fill in one row for each fellow, then upload it. Every row is checked and shown to you before anything is added.","టెంప్లేట్‌ను డౌన్‌లోడ్ చేసి, ప్రతి ఫెలోకు ఒక వరుస నింపి, తర్వాత అప్‌లోడ్ చేయండి. ఏదైనా జోడించే ముందు ప్రతి వరుసను తనిఖీ చేసి మీకు చూపిస్తాం."
+Download the {0} rows to fix,సరిచేయాల్సిన {0} వరుసలను డౌన్‌లోడ్ చేయండి
+Download the {0} rows with reasons,కారణాలతో {0} వరుసలను డౌన్‌లోడ్ చేయండి
+Drop the file here,ఫైల్‌ను ఇక్కడ వదలండి
+Email appears twice in this file,ఈ ఇమెయిల్ ఈ ఫైల్‌లో రెండుసార్లు ఉంది
+Email is not valid,ఇమెయిల్ సరైనది కాదు
+"Every row needs a fix, so nothing will be added.","ప్రతి వరుసనూ సరిచేయాలి, కాబట్టి ఏదీ జోడించబడదు."
+"Excel or CSV, up to {0} rows","Excel లేదా CSV, గరిష్ఠంగా {0} వరుసలు"
+"Fix the rows marked in red in your file and upload it again, or add the ready rows now.","మీ ఫైల్‌లో ఎరుపు గుర్తు ఉన్న వరుసలను సరిచేసి మళ్లీ అప్‌లోడ్ చేయండి, లేదా సిద్ధంగా ఉన్న వరుసలను ఇప్పుడే జోడించండి."
+"Fix these in your file, using the dropdowns in the template, then upload it again.","వీటిని మీ ఫైల్‌లో సరిచేయండి, టెంప్లేట్‌లోని డ్రాప్‌డౌన్‌లను వాడండి, తర్వాత మళ్లీ అప్‌లోడ్ చేయండి."
+Full name,పూర్తి పేరు
+Full name is missing,పూర్తి పేరు లేదు
+Go to Fellows,ఫెలోల పేజీకి వెళ్లండి
+Language not found,భాష దొరకలేదు
+Mobile,మొబైల్
+Mobile needs 10 digits,మొబైల్‌కు 10 అంకెలు కావాలి
+Mobile number already has an account,ఈ మొబైల్ నంబర్‌కు ఖాతా ఇప్పటికే ఉంది
+Mobile number appears twice in this file,ఈ మొబైల్ నంబర్ ఈ ఫైల్‌లో రెండుసార్లు ఉంది
+Most common problem,అత్యంత సాధారణ సమస్య
+Need a fix {0},సరిచేయాలి {0}
+No rows can be added yet,ఇంకా ఏ వరుసనూ జోడించలేం
+Nothing has been added yet.,ఇంకా ఏదీ జోడించలేదు.
+One row for each fellow. The first row has the column names and the second row is an example you can delete.,"ప్రతి ఫెలోకు ఒక వరుస. మొదటి వరుసలో నిలువు వరుసల పేర్లు ఉంటాయి, రెండో వరుస మీరు తొలగించగల ఉదాహరణ."
+Only a Project Manager or a State Manager can add fellows.,ప్రాజెక్ట్ మేనేజర్ లేదా స్టేట్ మేనేజర్ మాత్రమే ఫెలోలను జోడించగలరు.
+Ready,సిద్ధం
+Ready {0},సిద్ధం {0}
+Role must be one of: {0},పాత్ర వీటిలో ఒకటి అయి ఉండాలి: {0}
+"Role, State, District and Language are dropdowns in the template, so you pick instead of typing. Type the mobile number as 10 digits, with no +91 and no spaces. One mobile number can belong to only one account.","పాత్ర, రాష్ట్రం, జిల్లా, భాష టెంప్లేట్‌లో డ్రాప్‌డౌన్‌లు, కాబట్టి టైప్ చేయకుండా ఎంచుకోండి. మొబైల్ నంబర్‌ను +91 లేకుండా, ఖాళీలు లేకుండా 10 అంకెలుగా రాయండి. ఒక మొబైల్ నంబర్ ఒకే ఖాతాకు చెందగలదు."
+Row,వరుస
+"Row numbers are the rows in your file. Nothing is added until you press Add, and the rows that need a fix are skipped.","వరుస సంఖ్యలు మీ ఫైల్‌లోని వరుసలు. జోడించు నొక్కే వరకు ఏదీ జోడించబడదు, సరిచేయాల్సిన వరుసలు వదిలేయబడతాయి."
+Row {0} {1},వరుస {0} {1}
+Send at most {0} rows.,గరిష్ఠంగా {0} వరుసలను పంపండి.
+State must be one of: {0},రాష్ట్రం వీటిలో ఒకటి అయి ఉండాలి: {0}
+Steps,దశలు
+Template and upload,టెంప్లేట్ మరియు అప్‌లోడ్
+That is not an Excel or CSV file. Upload the Excel template or a CSV file.,ఇది Excel లేదా CSV ఫైల్ కాదు. Excel టెంప్లేట్ లేదా CSV ఫైల్‌ను అప్‌లోడ్ చేయండి.
+The file has {0} rows. Upload at most {1} at a time.,ఫైల్‌లో {0} వరుసలు ఉన్నాయి. ఒకేసారి గరిష్ఠంగా {1} అప్‌లోడ్ చేయండి.
+The file is empty.,ఫైల్ ఖాళీగా ఉంది.
+"The list has names, mobile numbers and districts only. It does not include login codes or Bar Council IDs.","జాబితాలో పేర్లు, మొబైల్ నంబర్లు, జిల్లాలు మాత్రమే ఉన్నాయి. లాగిన్ కోడ్‌లు లేదా బార్ కౌన్సిల్ ఐడిలు ఉండవు."
+These columns are missing: {0}. Download the template again and copy your rows into it.,ఈ నిలువు వరుసలు లేవు: {0}. టెంప్లేట్‌ను మళ్లీ డౌన్‌లోడ్ చేసి మీ వరుసలను అందులోకి కాపీ చేయండి.
+They can sign in with their mobile number and the code sent on WhatsApp. They appear in Fellows now.,"వారు తమ మొబైల్ నంబర్‌తో, WhatsAppలో వచ్చిన కోడ్‌తో సైన్ ఇన్ చేయవచ్చు. వారు ఇప్పుడు ఫెలోలలో కనిపిస్తారు."
+This can take a few seconds.,దీనికి కొన్ని సెకన్లు పట్టవచ్చు.
+This file can’t be read,ఈ ఫైల్‌ను చదవలేము
+Upload a corrected file,సరిచేసిన ఫైల్‌ను అప్‌లోడ్ చేయండి
+Use {0},{0} వాడండి
+{0} added,{0} జోడించారు
+{0} fellows added,{0} ఫెలోలను జోడించారు
+{0} rows,{0} వరుసలు
+{0} rows were not added,{0} వరుసలు జోడించలేదు

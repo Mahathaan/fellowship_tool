@@ -1324,3 +1324,73 @@ Only the programme team and State Managers can add a question.,ಕಾರ್ಯ�
 A State Manager gives questions to fellows of their own state.,ರಾಜ್ಯ ವ್ಯವಸ್ಥಾಪಕರು ತಮ್ಮ ರಾಜ್ಯದ ಫೆಲೋಗಳಿಗೆ ಮಾತ್ರ ಪ್ರಶ್ನೆಗಳನ್ನು ಕೊಡುತ್ತಾರೆ.
 Choose where the question came from.,ಪ್ರಶ್ನೆ ಎಲ್ಲಿಂದ ಬಂತು ಎಂದು ಆರಿಸಿ.
 The due date cannot be in the past.,ಉತ್ತರಿಸುವ ದಿನಾಂಕ ಹಿಂದಿನ ದಿನಾಂಕ ಆಗಿರಬಾರದು.
+1 row,1 ಸಾಲು
+1. Download the template,1. ಟೆಂಪ್ಲೇಟ್ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ
+2. Upload the filled file,2. ಭರ್ತಿ ಮಾಡಿದ ಫೈಲ್ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ
+Add fellows,ಫೆಲೋಗಳನ್ನು ಸೇರಿಸಿ
+Add {0} fellows,{0} ಫೆಲೋಗಳನ್ನು ಸೇರಿಸಿ
+Added,ಸೇರಿಸಲಾಗಿದೆ
+All {0},ಎಲ್ಲಾ {0}
+An account with this email already exists,ಈ ಇಮೇಲ್‌ನ ಖಾತೆ ಈಗಾಗಲೇ ಇದೆ
+An account with this name already exists. Add an email to tell them apart,ಈ ಹೆಸರಿನ ಖಾತೆ ಈಗಾಗಲೇ ಇದೆ. ಅವರನ್ನು ಬೇರೆ ಗುರುತಿಸಲು ಇಮೇಲ್ ಸೇರಿಸಿ
+Bar Council ID is missing,ಬಾರ್ ಕೌನ್ಸಿಲ್ ಐಡಿ ಇಲ್ಲ
+Check,ಪರಿಶೀಲನೆ
+Check before adding,ಸೇರಿಸುವ ಮೊದಲು ಪರಿಶೀಲಿಸಿ
+Checking your file,ನಿಮ್ಮ ಫೈಲ್ ಪರಿಶೀಲಿಸಲಾಗುತ್ತಿದೆ
+Choose a file,ಫೈಲ್ ಆರಿಸಿ
+Choose a file to upload.,ಅಪ್‌ಲೋಡ್ ಮಾಡಲು ಫೈಲ್ ಆರಿಸಿ.
+"Columns: Full name, Mobile number, Email, Bar Council ID, Role, State, District, Language, Coordinator email. Email, Language and Coordinator email can be left empty.","ಕಾಲಮ್‌ಗಳು: ಪೂರ್ಣ ಹೆಸರು, ಮೊಬೈಲ್ ಸಂಖ್ಯೆ, ಇಮೇಲ್, ಬಾರ್ ಕೌನ್ಸಿಲ್ ಐಡಿ, ಪಾತ್ರ, ರಾಜ್ಯ, ಜಿಲ್ಲೆ, ಭಾಷೆ, ಸಂಯೋಜಕರ ಇಮೇಲ್. ಇಮೇಲ್, ಭಾಷೆ ಮತ್ತು ಸಂಯೋಜಕರ ಇಮೇಲ್ ಖಾಲಿ ಬಿಡಬಹುದು."
+Coordinator email is not a Coordinator account,ಸಂಯೋಜಕರ ಇಮೇಲ್ ಯಾವುದೇ ಸಂಯೋಜಕರ ಖಾತೆಯದ್ದಲ್ಲ
+District not found,ಜಿಲ್ಲೆ ಸಿಗಲಿಲ್ಲ
+Download as CSV,CSV ಆಗಿ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ
+Download template (Excel),ಟೆಂಪ್ಲೇಟ್ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ (Excel)
+Download the list of added fellows,ಸೇರಿಸಿದ ಫೆಲೋಗಳ ಪಟ್ಟಿ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ
+"Download the template, fill in one row for each fellow, then upload it. Every row is checked and shown to you before anything is added.","ಟೆಂಪ್ಲೇಟ್ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ, ಪ್ರತಿ ಫೆಲೋಗೆ ಒಂದು ಸಾಲು ಭರ್ತಿ ಮಾಡಿ, ನಂತರ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ. ಏನನ್ನಾದರೂ ಸೇರಿಸುವ ಮೊದಲು ಪ್ರತಿ ಸಾಲನ್ನೂ ಪರಿಶೀಲಿಸಿ ನಿಮಗೆ ತೋರಿಸಲಾಗುತ್ತದೆ."
+Download the {0} rows to fix,ಸರಿಪಡಿಸಬೇಕಾದ {0} ಸಾಲುಗಳನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ
+Download the {0} rows with reasons,ಕಾರಣಗಳೊಂದಿಗೆ {0} ಸಾಲುಗಳನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ
+Drop the file here,ಫೈಲ್ ಅನ್ನು ಇಲ್ಲಿ ಬಿಡಿ
+Email appears twice in this file,ಈ ಇಮೇಲ್ ಈ ಫೈಲ್‌ನಲ್ಲಿ ಎರಡು ಬಾರಿ ಇದೆ
+Email is not valid,ಇಮೇಲ್ ಸರಿಯಾಗಿಲ್ಲ
+"Every row needs a fix, so nothing will be added.","ಪ್ರತಿ ಸಾಲಿಗೂ ತಿದ್ದುಪಡಿ ಬೇಕು, ಆದ್ದರಿಂದ ಏನನ್ನೂ ಸೇರಿಸುವುದಿಲ್ಲ."
+"Excel or CSV, up to {0} rows","Excel ಅಥವಾ CSV, ಗರಿಷ್ಠ {0} ಸಾಲುಗಳು"
+"Fix the rows marked in red in your file and upload it again, or add the ready rows now.","ನಿಮ್ಮ ಫೈಲ್‌ನಲ್ಲಿ ಕೆಂಪು ಗುರುತಿನ ಸಾಲುಗಳನ್ನು ಸರಿಪಡಿಸಿ ಮತ್ತೆ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ, ಅಥವಾ ಈಗ ಸಿದ್ಧ ಸಾಲುಗಳನ್ನು ಸೇರಿಸಿ."
+"Fix these in your file, using the dropdowns in the template, then upload it again.","ಇವುಗಳನ್ನು ನಿಮ್ಮ ಫೈಲ್‌ನಲ್ಲಿ ಸರಿಪಡಿಸಿ, ಟೆಂಪ್ಲೇಟ್‌ನ ಡ್ರಾಪ್‌ಡೌನ್ ಬಳಸಿ, ನಂತರ ಮತ್ತೆ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ."
+Full name,ಪೂರ್ಣ ಹೆಸರು
+Full name is missing,ಪೂರ್ಣ ಹೆಸರು ಇಲ್ಲ
+Go to Fellows,ಫೆಲೋಗಳ ಪುಟಕ್ಕೆ ಹೋಗಿ
+Language not found,ಭಾಷೆ ಸಿಗಲಿಲ್ಲ
+Mobile,ಮೊಬೈಲ್
+Mobile needs 10 digits,ಮೊಬೈಲ್‌ಗೆ 10 ಅಂಕಿಗಳು ಬೇಕು
+Mobile number already has an account,ಈ ಮೊಬೈಲ್ ಸಂಖ್ಯೆಯ ಖಾತೆ ಈಗಾಗಲೇ ಇದೆ
+Mobile number appears twice in this file,ಈ ಮೊಬೈಲ್ ಸಂಖ್ಯೆ ಈ ಫೈಲ್‌ನಲ್ಲಿ ಎರಡು ಬಾರಿ ಇದೆ
+Most common problem,ಅತ್ಯಂತ ಸಾಮಾನ್ಯ ಸಮಸ್ಯೆ
+Need a fix {0},ತಿದ್ದುಪಡಿ ಬೇಕು {0}
+No rows can be added yet,ಇನ್ನೂ ಯಾವುದೇ ಸಾಲು ಸೇರಿಸಲಾಗುವುದಿಲ್ಲ
+Nothing has been added yet.,ಇನ್ನೂ ಏನನ್ನೂ ಸೇರಿಸಿಲ್ಲ.
+One row for each fellow. The first row has the column names and the second row is an example you can delete.,ಪ್ರತಿ ಫೆಲೋಗೆ ಒಂದು ಸಾಲು. ಮೊದಲ ಸಾಲಿನಲ್ಲಿ ಕಾಲಮ್ ಹೆಸರುಗಳಿವೆ ಮತ್ತು ಎರಡನೇ ಸಾಲು ನೀವು ಅಳಿಸಬಹುದಾದ ಉದಾಹರಣೆ.
+Only a Project Manager or a State Manager can add fellows.,ಪ್ರಾಜೆಕ್ಟ್ ಮ್ಯಾನೇಜರ್ ಅಥವಾ ರಾಜ್ಯ ವ್ಯವಸ್ಥಾಪಕರು ಮಾತ್ರ ಫೆಲೋಗಳನ್ನು ಸೇರಿಸಬಹುದು.
+Ready,ಸಿದ್ಧ
+Ready {0},ಸಿದ್ಧ {0}
+Role must be one of: {0},ಪಾತ್ರ ಇವುಗಳಲ್ಲಿ ಒಂದಾಗಿರಬೇಕು: {0}
+"Role, State, District and Language are dropdowns in the template, so you pick instead of typing. Type the mobile number as 10 digits, with no +91 and no spaces. One mobile number can belong to only one account.","ಪಾತ್ರ, ರಾಜ್ಯ, ಜಿಲ್ಲೆ ಮತ್ತು ಭಾಷೆ ಟೆಂಪ್ಲೇಟ್‌ನಲ್ಲಿ ಡ್ರಾಪ್‌ಡೌನ್‌ಗಳಾಗಿವೆ, ಆದ್ದರಿಂದ ಟೈಪ್ ಮಾಡುವ ಬದಲು ಆರಿಸಿ. ಮೊಬೈಲ್ ಸಂಖ್ಯೆಯನ್ನು 10 ಅಂಕಿಗಳಲ್ಲಿ, +91 ಮತ್ತು ಖಾಲಿ ಜಾಗ ಇಲ್ಲದೆ ಬರೆಯಿರಿ. ಒಂದು ಮೊಬೈಲ್ ಸಂಖ್ಯೆ ಒಂದೇ ಖಾತೆಗೆ ಸೇರಬಹುದು."
+Row,ಸಾಲು
+"Row numbers are the rows in your file. Nothing is added until you press Add, and the rows that need a fix are skipped.","ಸಾಲು ಸಂಖ್ಯೆಗಳು ನಿಮ್ಮ ಫೈಲ್‌ನ ಸಾಲುಗಳು. ಸೇರಿಸಿ ಒತ್ತುವವರೆಗೆ ಏನನ್ನೂ ಸೇರಿಸುವುದಿಲ್ಲ, ಮತ್ತು ತಿದ್ದುಪಡಿ ಬೇಕಾದ ಸಾಲುಗಳನ್ನು ಬಿಡಲಾಗುತ್ತದೆ."
+Row {0} {1},ಸಾಲು {0} {1}
+Send at most {0} rows.,ಗರಿಷ್ಠ {0} ಸಾಲುಗಳನ್ನು ಕಳುಹಿಸಿ.
+State must be one of: {0},ರಾಜ್ಯ ಇವುಗಳಲ್ಲಿ ಒಂದಾಗಿರಬೇಕು: {0}
+Steps,ಹಂತಗಳು
+Template and upload,ಟೆಂಪ್ಲೇಟ್ ಮತ್ತು ಅಪ್‌ಲೋಡ್
+That is not an Excel or CSV file. Upload the Excel template or a CSV file.,ಇದು Excel ಅಥವಾ CSV ಫೈಲ್ ಅಲ್ಲ. Excel ಟೆಂಪ್ಲೇಟ್ ಅಥವಾ CSV ಫೈಲ್ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ.
+The file has {0} rows. Upload at most {1} at a time.,ಫೈಲ್‌ನಲ್ಲಿ {0} ಸಾಲುಗಳಿವೆ. ಒಮ್ಮೆಗೆ ಗರಿಷ್ಠ {1} ಅಪ್‌ಲೋಡ್ ಮಾಡಿ.
+The file is empty.,ಫೈಲ್ ಖಾಲಿಯಾಗಿದೆ.
+"The list has names, mobile numbers and districts only. It does not include login codes or Bar Council IDs.","ಪಟ್ಟಿಯಲ್ಲಿ ಹೆಸರುಗಳು, ಮೊಬೈಲ್ ಸಂಖ್ಯೆಗಳು ಮತ್ತು ಜಿಲ್ಲೆಗಳು ಮಾತ್ರ ಇವೆ. ಲಾಗಿನ್ ಕೋಡ್‌ಗಳು ಅಥವಾ ಬಾರ್ ಕೌನ್ಸಿಲ್ ಐಡಿಗಳು ಇಲ್ಲ."
+These columns are missing: {0}. Download the template again and copy your rows into it.,ಈ ಕಾಲಮ್‌ಗಳು ಇಲ್ಲ: {0}. ಟೆಂಪ್ಲೇಟ್ ಅನ್ನು ಮತ್ತೆ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ ಮತ್ತು ನಿಮ್ಮ ಸಾಲುಗಳನ್ನು ಅದಕ್ಕೆ ನಕಲಿಸಿ.
+They can sign in with their mobile number and the code sent on WhatsApp. They appear in Fellows now.,ಅವರು ತಮ್ಮ ಮೊಬೈಲ್ ಸಂಖ್ಯೆ ಮತ್ತು WhatsApp ನಲ್ಲಿ ಬಂದ ಕೋಡ್‌ನಿಂದ ಸೈನ್ ಇನ್ ಮಾಡಬಹುದು. ಅವರು ಈಗ ಫೆಲೋಗಳಲ್ಲಿ ಕಾಣುತ್ತಾರೆ.
+This can take a few seconds.,ಇದಕ್ಕೆ ಕೆಲವು ಸೆಕೆಂಡುಗಳು ಬೇಕಾಗಬಹುದು.
+This file can’t be read,ಈ ಫೈಲ್ ಓದಲು ಸಾಧ್ಯವಿಲ್ಲ
+Upload a corrected file,ಸರಿಪಡಿಸಿದ ಫೈಲ್ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ
+Use {0},{0} ಆರಿಸಿ
+{0} added,{0} ಸೇರಿಸಲಾಗಿದೆ
+{0} fellows added,{0} ಫೆಲೋಗಳನ್ನು ಸೇರಿಸಲಾಗಿದೆ
+{0} rows,{0} ಸಾಲುಗಳು
+{0} rows were not added,{0} ಸಾಲುಗಳನ್ನು ಸೇರಿಸಿಲ್ಲ

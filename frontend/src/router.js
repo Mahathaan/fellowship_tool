@@ -40,6 +40,7 @@ const routes = [
       { path: 'clients/:name', component: () => import('./pages/clients/Profile.vue') },
       { path: 'cases/:name', component: () => import('./pages/clients/Case.vue') },
       { path: 'fellows', component: () => import('./pages/office/Fellows.vue') },
+      { path: 'fellows/add', component: () => import('./pages/office/AddFellows.vue') },
       { path: 'partners', component: () => import('./pages/office/Partners.vue') },
       { path: 'calendar', component: () => import('./pages/calendar/Calendar.vue') },
       { path: 'issues', component: () => import('./pages/office/Issues.vue') },

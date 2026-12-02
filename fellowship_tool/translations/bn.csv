@@ -1324,3 +1324,73 @@ Only the programme team and State Managers can add a question.,শুধু প�
 A State Manager gives questions to fellows of their own state.,রাজ্য ম্যানেজার নিজের রাজ্যের ফেলোদেরই প্রশ্ন দেন।
 Choose where the question came from.,প্রশ্নটি কোথা থেকে এসেছে তা বেছে নিন।
 The due date cannot be in the past.,উত্তর দেওয়ার তারিখ অতীতের হতে পারবে না।
+1 row,১টি সারি
+1. Download the template,১. টেমপ্লেট ডাউনলোড করুন
+2. Upload the filled file,২. পূরণ করা ফাইল আপলোড করুন
+Add fellows,ফেলো যোগ করুন
+Add {0} fellows,{0} জন ফেলো যোগ করুন
+Added,যোগ হয়েছে
+All {0},সব {0}
+An account with this email already exists,এই ইমেলে আগে থেকেই অ্যাকাউন্ট আছে
+An account with this name already exists. Add an email to tell them apart,এই নামে আগে থেকেই অ্যাকাউন্ট আছে। তাঁদের আলাদা করতে ইমেল যোগ করুন
+Bar Council ID is missing,বার কাউন্সিল আইডি নেই
+Check,যাচাই
+Check before adding,যোগ করার আগে যাচাই করুন
+Checking your file,আপনার ফাইল যাচাই করা হচ্ছে
+Choose a file,ফাইল বেছে নিন
+Choose a file to upload.,আপলোড করতে একটি ফাইল বেছে নিন।
+"Columns: Full name, Mobile number, Email, Bar Council ID, Role, State, District, Language, Coordinator email. Email, Language and Coordinator email can be left empty.","কলাম: পুরো নাম, মোবাইল নম্বর, ইমেল, বার কাউন্সিল আইডি, ভূমিকা, রাজ্য, জেলা, ভাষা, সমন্বয়কের ইমেল। ইমেল, ভাষা ও সমন্বয়কের ইমেল ফাঁকা রাখা যায়।"
+Coordinator email is not a Coordinator account,সমন্বয়কের ইমেল কোনো সমন্বয়ক অ্যাকাউন্টের নয়
+District not found,জেলা পাওয়া যায়নি
+Download as CSV,CSV হিসেবে ডাউনলোড করুন
+Download template (Excel),টেমপ্লেট ডাউনলোড করুন (Excel)
+Download the list of added fellows,যোগ করা ফেলোদের তালিকা ডাউনলোড করুন
+"Download the template, fill in one row for each fellow, then upload it. Every row is checked and shown to you before anything is added.","টেমপ্লেট ডাউনলোড করুন, প্রতিটি ফেলোর জন্য একটি সারি পূরণ করুন, তারপর আপলোড করুন। কিছু যোগ করার আগে প্রতিটি সারি যাচাই করে আপনাকে দেখানো হয়।"
+Download the {0} rows to fix,ঠিক করার {0}টি সারি ডাউনলোড করুন
+Download the {0} rows with reasons,কারণসহ {0}টি সারি ডাউনলোড করুন
+Drop the file here,ফাইলটি এখানে ছাড়ুন
+Email appears twice in this file,এই ইমেল এই ফাইলে দুবার আছে
+Email is not valid,ইমেল সঠিক নয়
+"Every row needs a fix, so nothing will be added.","প্রতিটি সারিই ঠিক করতে হবে, তাই কিছুই যোগ হবে না।"
+"Excel or CSV, up to {0} rows","Excel বা CSV, সর্বাধিক {0}টি সারি"
+"Fix the rows marked in red in your file and upload it again, or add the ready rows now.","আপনার ফাইলে লাল চিহ্নিত সারিগুলো ঠিক করে আবার আপলোড করুন, অথবা এখনই তৈরি সারিগুলো যোগ করুন।"
+"Fix these in your file, using the dropdowns in the template, then upload it again.","এগুলো আপনার ফাইলে ঠিক করুন, টেমপ্লেটের ড্রপডাউন ব্যবহার করুন, তারপর আবার আপলোড করুন।"
+Full name,পুরো নাম
+Full name is missing,পুরো নাম নেই
+Go to Fellows,ফেলো পাতায় যান
+Language not found,ভাষা পাওয়া যায়নি
+Mobile,মোবাইল
+Mobile needs 10 digits,মোবাইলে ১০টি সংখ্যা লাগবে
+Mobile number already has an account,এই মোবাইল নম্বরে আগে থেকেই অ্যাকাউন্ট আছে
+Mobile number appears twice in this file,এই মোবাইল নম্বর এই ফাইলে দুবার আছে
+Most common problem,সবচেয়ে সাধারণ সমস্যা
+Need a fix {0},ঠিক করতে হবে {0}
+No rows can be added yet,এখনো কোনো সারি যোগ করা যাবে না
+Nothing has been added yet.,এখনো কিছুই যোগ করা হয়নি।
+One row for each fellow. The first row has the column names and the second row is an example you can delete.,"প্রতিটি ফেলোর জন্য একটি সারি। প্রথম সারিতে কলামের নাম আছে আর দ্বিতীয় সারিটি একটি উদাহরণ, যা আপনি মুছে দিতে পারেন।"
+Only a Project Manager or a State Manager can add fellows.,শুধু প্রজেক্ট ম্যানেজার বা স্টেট ম্যানেজার ফেলো যোগ করতে পারেন।
+Ready,তৈরি
+Ready {0},তৈরি {0}
+Role must be one of: {0},ভূমিকা এগুলোর একটি হতে হবে: {0}
+"Role, State, District and Language are dropdowns in the template, so you pick instead of typing. Type the mobile number as 10 digits, with no +91 and no spaces. One mobile number can belong to only one account.","ভূমিকা, রাজ্য, জেলা ও ভাষা টেমপ্লেটে ড্রপডাউন, তাই টাইপ না করে বেছে নিন। মোবাইল নম্বর +91 ও ফাঁকা জায়গা ছাড়া ১০ সংখ্যায় লিখুন। একটি মোবাইল নম্বর শুধু একটি অ্যাকাউন্টের হতে পারে।"
+Row,সারি
+"Row numbers are the rows in your file. Nothing is added until you press Add, and the rows that need a fix are skipped.","সারি নম্বর মানে আপনার ফাইলের সারি। যোগ করুন চাপার আগে কিছুই যোগ হয় না, আর যে সারিগুলো ঠিক করতে হবে সেগুলো বাদ যায়।"
+Row {0} {1},সারি {0} {1}
+Send at most {0} rows.,সর্বাধিক {0}টি সারি পাঠান।
+State must be one of: {0},রাজ্য এগুলোর একটি হতে হবে: {0}
+Steps,ধাপ
+Template and upload,টেমপ্লেট ও আপলোড
+That is not an Excel or CSV file. Upload the Excel template or a CSV file.,এটি Excel বা CSV ফাইল নয়। Excel টেমপ্লেট বা CSV ফাইল আপলোড করুন।
+The file has {0} rows. Upload at most {1} at a time.,ফাইলে {0}টি সারি আছে। একবারে সর্বাধিক {1}টি আপলোড করুন।
+The file is empty.,ফাইলটি খালি।
+"The list has names, mobile numbers and districts only. It does not include login codes or Bar Council IDs.","তালিকায় শুধু নাম, মোবাইল নম্বর ও জেলা আছে। লগইন কোড বা বার কাউন্সিল আইডি নেই।"
+These columns are missing: {0}. Download the template again and copy your rows into it.,এই কলামগুলো নেই: {0}। টেমপ্লেট আবার ডাউনলোড করে আপনার সারিগুলো তাতে কপি করুন।
+They can sign in with their mobile number and the code sent on WhatsApp. They appear in Fellows now.,তাঁরা মোবাইল নম্বর ও WhatsApp-এ আসা কোড দিয়ে সাইন ইন করতে পারবেন। তাঁরা এখন ফেলো তালিকায় দেখা যাবেন।
+This can take a few seconds.,এতে কয়েক সেকেন্ড লাগতে পারে।
+This file can’t be read,এই ফাইল পড়া যাচ্ছে না
+Upload a corrected file,ঠিক করা ফাইল আপলোড করুন
+Use {0},{0} ব্যবহার করুন
+{0} added,{0} যোগ হয়েছে
+{0} fellows added,{0} জন ফেলো যোগ হয়েছেন
+{0} rows,{0}টি সারি
+{0} rows were not added,{0}টি সারি যোগ করা হয়নি

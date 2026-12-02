@@ -1324,3 +1324,73 @@ Only the programme team and State Managers can add a question.,কেৱল ক�
 A State Manager gives questions to fellows of their own state.,ৰাজ্যিক মেনেজাৰে নিজৰ ৰাজ্যৰ ফেলোসকলকহে প্ৰশ্ন দিয়ে।
 Choose where the question came from.,প্ৰশ্নটো ক'ৰ পৰা আহিল সেয়া বাছনি কৰক।
 The due date cannot be in the past.,উত্তৰ দিয়াৰ তাৰিখ অতীতৰ হ'ব নোৱাৰে।
+1 row,১টা শাৰী
+1. Download the template,১. টেম্পলেট ডাউনলোড কৰক
+2. Upload the filled file,২. পূৰ কৰা ফাইল আপলোড কৰক
+Add fellows,ফেল' যোগ কৰক
+Add {0} fellows,{0} জন ফেল' যোগ কৰক
+Added,যোগ কৰা হ'ল
+All {0},সকলো {0}
+An account with this email already exists,এই ইমেইলত আগতেই একাউণ্ট আছে
+An account with this name already exists. Add an email to tell them apart,এই নামত আগতেই একাউণ্ট আছে। তেওঁলোকক পৃথকে চিনাক্ত কৰিবলৈ ইমেইল যোগ কৰক
+Bar Council ID is missing,বাৰ কাউন্সিল আইডি নাই
+Check,পৰীক্ষা
+Check before adding,যোগ কৰাৰ আগতে পৰীক্ষা কৰক
+Checking your file,আপোনাৰ ফাইল পৰীক্ষা কৰি আছে
+Choose a file,ফাইল বাছনি কৰক
+Choose a file to upload.,আপলোড কৰিবলৈ এটা ফাইল বাছনি কৰক।
+"Columns: Full name, Mobile number, Email, Bar Council ID, Role, State, District, Language, Coordinator email. Email, Language and Coordinator email can be left empty.","স্তম্ভ: সম্পূৰ্ণ নাম, মোবাইল নম্বৰ, ইমেইল, বাৰ কাউন্সিল আইডি, ভূমিকা, ৰাজ্য, জিলা, ভাষা, সমন্বয়কৰ ইমেইল। ইমেইল, ভাষা আৰু সমন্বয়কৰ ইমেইল খালী ৰাখিব পাৰি।"
+Coordinator email is not a Coordinator account,সমন্বয়কৰ ইমেইল কোনো সমন্বয়ক একাউণ্টৰ নহয়
+District not found,জিলা পোৱা নগ'ল
+Download as CSV,CSV হিচাপে ডাউনলোড কৰক
+Download template (Excel),টেম্পলেট ডাউনলোড কৰক (Excel)
+Download the list of added fellows,যোগ কৰা ফেল'সকলৰ তালিকা ডাউনলোড কৰক
+"Download the template, fill in one row for each fellow, then upload it. Every row is checked and shown to you before anything is added.","টেম্পলেট ডাউনলোড কৰক, প্ৰতিজন ফেল'ৰ বাবে এটা শাৰী পূৰ কৰক, তাৰ পিছত আপলোড কৰক। একো যোগ কৰাৰ আগতে প্ৰতিটো শাৰী পৰীক্ষা কৰি আপোনাক দেখুওৱা হয়।"
+Download the {0} rows to fix,শুধৰাব লগীয়া {0}টা শাৰী ডাউনলোড কৰক
+Download the {0} rows with reasons,কাৰণসহ {0}টা শাৰী ডাউনলোড কৰক
+Drop the file here,ফাইলটো ইয়াত এৰি দিয়ক
+Email appears twice in this file,এই ইমেইল এই ফাইলত দুবাৰ আছে
+Email is not valid,ইমেইল শুদ্ধ নহয়
+"Every row needs a fix, so nothing will be added.","প্ৰতিটো শাৰী শুধৰাব লাগিব, গতিকে একো যোগ নহ'ব।"
+"Excel or CSV, up to {0} rows","Excel বা CSV, সৰ্বোচ্চ {0}টা শাৰী"
+"Fix the rows marked in red in your file and upload it again, or add the ready rows now.","আপোনাৰ ফাইলত ৰঙা চিহ্নিত শাৰীবোৰ শুধৰাই পুনৰ আপলোড কৰক, বা এতিয়াই সাজু শাৰীবোৰ যোগ কৰক।"
+"Fix these in your file, using the dropdowns in the template, then upload it again.","এইবোৰ আপোনাৰ ফাইলত শুধৰাওক, টেম্পলেটৰ ড্ৰপডাউন ব্যৱহাৰ কৰক, তাৰ পিছত পুনৰ আপলোড কৰক।"
+Full name,সম্পূৰ্ণ নাম
+Full name is missing,সম্পূৰ্ণ নাম নাই
+Go to Fellows,ফেল'সকলৰ পৃষ্ঠালৈ যাওক
+Language not found,ভাষা পোৱা নগ'ল
+Mobile,মোবাইল
+Mobile needs 10 digits,মোবাইলত ১০টা অংক লাগিব
+Mobile number already has an account,এই মোবাইল নম্বৰত আগতেই একাউণ্ট আছে
+Mobile number appears twice in this file,এই মোবাইল নম্বৰ এই ফাইলত দুবাৰ আছে
+Most common problem,আটাইতকৈ সাধাৰণ সমস্যা
+Need a fix {0},শুধৰাব লাগিব {0}
+No rows can be added yet,এতিয়ালৈকে কোনো শাৰী যোগ কৰিব নোৱাৰি
+Nothing has been added yet.,এতিয়ালৈকে একো যোগ কৰা হোৱা নাই।
+One row for each fellow. The first row has the column names and the second row is an example you can delete.,"প্ৰতিজন ফেল'ৰ বাবে এটা শাৰী। প্ৰথম শাৰীত স্তম্ভৰ নাম আছে আৰু দ্বিতীয় শাৰী এটা উদাহৰণ, যিটো আপুনি আঁতৰাব পাৰে।"
+Only a Project Manager or a State Manager can add fellows.,কেৱল প্ৰজেক্ট মেনেজাৰ বা ষ্টেট মেনেজাৰে ফেল' যোগ কৰিব পাৰে।
+Ready,সাজু
+Ready {0},সাজু {0}
+Role must be one of: {0},ভূমিকা ইয়াৰে এটা হ'ব লাগিব: {0}
+"Role, State, District and Language are dropdowns in the template, so you pick instead of typing. Type the mobile number as 10 digits, with no +91 and no spaces. One mobile number can belong to only one account.","ভূমিকা, ৰাজ্য, জিলা আৰু ভাষা টেম্পলেটত ড্ৰপডাউন, গতিকে টাইপ কৰাৰ সলনি বাছনি কৰক। মোবাইল নম্বৰ +91 আৰু ফাকা ঠাই অবিহনে ১০টা অংকত লিখক। এটা মোবাইল নম্বৰ কেৱল এটা একাউণ্টৰ হ'ব পাৰে।"
+Row,শাৰী
+"Row numbers are the rows in your file. Nothing is added until you press Add, and the rows that need a fix are skipped.","শাৰী নম্বৰ মানে আপোনাৰ ফাইলৰ শাৰী। যোগ কৰক টিপালৈকে একো যোগ নহয়, আৰু শুধৰাব লগীয়া শাৰীবোৰ এৰি দিয়া হয়।"
+Row {0} {1},শাৰী {0} {1}
+Send at most {0} rows.,সৰ্বোচ্চ {0}টা শাৰী পঠিয়াওক।
+State must be one of: {0},ৰাজ্য ইয়াৰে এটা হ'ব লাগিব: {0}
+Steps,পদক্ষেপ
+Template and upload,টেম্পলেট আৰু আপলোড
+That is not an Excel or CSV file. Upload the Excel template or a CSV file.,এইটো Excel বা CSV ফাইল নহয়। Excel টেম্পলেট বা CSV ফাইল আপলোড কৰক।
+The file has {0} rows. Upload at most {1} at a time.,ফাইলত {0}টা শাৰী আছে। এবাৰত সৰ্বোচ্চ {1}টা আপলোড কৰক।
+The file is empty.,ফাইলটো খালী।
+"The list has names, mobile numbers and districts only. It does not include login codes or Bar Council IDs.","তালিকাত কেৱল নাম, মোবাইল নম্বৰ আৰু জিলা আছে। লগইন কোড বা বাৰ কাউন্সিল আইডি নাই।"
+These columns are missing: {0}. Download the template again and copy your rows into it.,এই স্তম্ভবোৰ নাই: {0}। টেম্পলেট পুনৰ ডাউনলোড কৰি আপোনাৰ শাৰীবোৰ তাত কপি কৰক।
+They can sign in with their mobile number and the code sent on WhatsApp. They appear in Fellows now.,তেওঁলোকে নিজৰ মোবাইল নম্বৰ আৰু WhatsApp ত অহা ক'ডেৰে ছাইন ইন কৰিব পাৰে। তেওঁলোক এতিয়া ফেল'ত দেখা যাব।
+This can take a few seconds.,ইয়াত কিছু ছেকেণ্ড লাগিব পাৰে।
+This file can’t be read,এই ফাইল পঢ়িব নোৱাৰি
+Upload a corrected file,শুধৰোৱা ফাইল আপলোড কৰক
+Use {0},{0} ব্যৱহাৰ কৰক
+{0} added,{0} যোগ কৰা হ'ল
+{0} fellows added,{0} জন ফেল' যোগ কৰা হ'ল
+{0} rows,{0}টা শাৰী
+{0} rows were not added,{0}টা শাৰী যোগ কৰা হোৱা নাই

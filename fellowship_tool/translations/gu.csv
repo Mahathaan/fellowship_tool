@@ -1324,3 +1324,73 @@ Only the programme team and State Managers can add a question.,ફક્ત પ�
 A State Manager gives questions to fellows of their own state.,રાજ્ય મેનેજર પોતાના જ રાજ્યના ફેલોને પ્રશ્નો આપે છે.
 Choose where the question came from.,પ્રશ્ન ક્યાંથી આવ્યો તે પસંદ કરો.
 The due date cannot be in the past.,જવાબ આપવાની તારીખ ભૂતકાળની ન હોઈ શકે.
+1 row,1 પંક્તિ
+1. Download the template,1. ટેમ્પલેટ ડાઉનલોડ કરો
+2. Upload the filled file,2. ભરેલી ફાઇલ અપલોડ કરો
+Add fellows,ફેલો ઉમેરો
+Add {0} fellows,{0} ફેલો ઉમેરો
+Added,ઉમેર્યા
+All {0},બધા {0}
+An account with this email already exists,આ ઇમેઇલથી ખાતું પહેલેથી છે
+An account with this name already exists. Add an email to tell them apart,આ નામથી ખાતું પહેલેથી છે. તેમને અલગ ઓળખવા ઇમેઇલ ઉમેરો
+Bar Council ID is missing,બાર કાઉન્સિલ આઈડી નથી
+Check,તપાસ
+Check before adding,ઉમેરતાં પહેલાં તપાસો
+Checking your file,તમારી ફાઇલ તપાસાઈ રહી છે
+Choose a file,ફાઇલ પસંદ કરો
+Choose a file to upload.,અપલોડ કરવા માટે ફાઇલ પસંદ કરો.
+"Columns: Full name, Mobile number, Email, Bar Council ID, Role, State, District, Language, Coordinator email. Email, Language and Coordinator email can be left empty.","કૉલમ: પૂરું નામ, મોબાઇલ નંબર, ઇમેઇલ, બાર કાઉન્સિલ આઈડી, ભૂમિકા, રાજ્ય, જિલ્લો, ભાષા, સંયોજકનો ઇમેઇલ. ઇમેઇલ, ભાષા અને સંયોજકનો ઇમેઇલ ખાલી રાખી શકાય."
+Coordinator email is not a Coordinator account,સંયોજકનો ઇમેઇલ કોઈ સંયોજક ખાતાનો નથી
+District not found,જિલ્લો મળ્યો નથી
+Download as CSV,CSV તરીકે ડાઉનલોડ કરો
+Download template (Excel),ટેમ્પલેટ ડાઉનલોડ કરો (Excel)
+Download the list of added fellows,ઉમેરેલા ફેલોની યાદી ડાઉનલોડ કરો
+"Download the template, fill in one row for each fellow, then upload it. Every row is checked and shown to you before anything is added.","ટેમ્પલેટ ડાઉનલોડ કરો, દરેક ફેલો માટે એક પંક્તિ ભરો, પછી અપલોડ કરો. કંઈ પણ ઉમેરતાં પહેલાં દરેક પંક્તિ તપાસીને તમને બતાવવામાં આવે છે."
+Download the {0} rows to fix,સુધારવાની {0} પંક્તિઓ ડાઉનલોડ કરો
+Download the {0} rows with reasons,કારણો સાથે {0} પંક્તિઓ ડાઉનલોડ કરો
+Drop the file here,ફાઇલ અહીં મૂકો
+Email appears twice in this file,આ ઇમેઇલ આ ફાઇલમાં બે વાર છે
+Email is not valid,ઇમેઇલ સાચો નથી
+"Every row needs a fix, so nothing will be added.","દરેક પંક્તિમાં સુધારો જોઈએ, તેથી કંઈ ઉમેરાશે નહીં."
+"Excel or CSV, up to {0} rows","Excel અથવા CSV, વધુમાં વધુ {0} પંક્તિઓ"
+"Fix the rows marked in red in your file and upload it again, or add the ready rows now.","તમારી ફાઇલમાં લાલ નિશાનવાળી પંક્તિઓ સુધારીને ફરી અપલોડ કરો, અથવા હમણાં તૈયાર પંક્તિઓ ઉમેરો."
+"Fix these in your file, using the dropdowns in the template, then upload it again.","આને તમારી ફાઇલમાં સુધારો, ટેમ્પલેટના ડ્રોપડાઉન વાપરો, પછી ફરી અપલોડ કરો."
+Full name,પૂરું નામ
+Full name is missing,પૂરું નામ નથી
+Go to Fellows,ફેલો પર જાઓ
+Language not found,ભાષા મળી નથી
+Mobile,મોબાઇલ
+Mobile needs 10 digits,મોબાઇલમાં 10 અંક જોઈએ
+Mobile number already has an account,આ મોબાઇલ નંબરનું ખાતું પહેલેથી છે
+Mobile number appears twice in this file,આ મોબાઇલ નંબર આ ફાઇલમાં બે વાર છે
+Most common problem,સૌથી સામાન્ય સમસ્યા
+Need a fix {0},સુધારો જોઈએ {0}
+No rows can be added yet,હજી કોઈ પંક્તિ ઉમેરી શકાય તેમ નથી
+Nothing has been added yet.,હજી કંઈ ઉમેરાયું નથી.
+One row for each fellow. The first row has the column names and the second row is an example you can delete.,દરેક ફેલો માટે એક પંક્તિ. પહેલી પંક્તિમાં કૉલમનાં નામ છે અને બીજી પંક્તિ ઉદાહરણ છે જે તમે કાઢી શકો.
+Only a Project Manager or a State Manager can add fellows.,ફેલો ફક્ત પ્રોજેક્ટ મેનેજર અથવા સ્ટેટ મેનેજર ઉમેરી શકે.
+Ready,તૈયાર
+Ready {0},તૈયાર {0}
+Role must be one of: {0},ભૂમિકા આમાંથી એક હોવી જોઈએ: {0}
+"Role, State, District and Language are dropdowns in the template, so you pick instead of typing. Type the mobile number as 10 digits, with no +91 and no spaces. One mobile number can belong to only one account.","ભૂમિકા, રાજ્ય, જિલ્લો અને ભાષા ટેમ્પલેટમાં ડ્રોપડાઉન છે, તેથી ટાઇપ કરવાને બદલે પસંદ કરો. મોબાઇલ નંબર +91 અને ખાલી જગ્યા વિના 10 અંકમાં લખો. એક મોબાઇલ નંબર ફક્ત એક ખાતાનો હોઈ શકે."
+Row,પંક્તિ
+"Row numbers are the rows in your file. Nothing is added until you press Add, and the rows that need a fix are skipped.","પંક્તિ નંબર એટલે તમારી ફાઇલની પંક્તિઓ. ઉમેરો દબાવો ત્યાં સુધી કંઈ ઉમેરાતું નથી, અને સુધારો જોઈતી પંક્તિઓ છોડી દેવાય છે."
+Row {0} {1},પંક્તિ {0} {1}
+Send at most {0} rows.,વધુમાં વધુ {0} પંક્તિઓ મોકલો.
+State must be one of: {0},રાજ્ય આમાંથી એક હોવું જોઈએ: {0}
+Steps,પગલાં
+Template and upload,ટેમ્પલેટ અને અપલોડ
+That is not an Excel or CSV file. Upload the Excel template or a CSV file.,આ Excel અથવા CSV ફાઇલ નથી. Excel ટેમ્પલેટ અથવા CSV ફાઇલ અપલોડ કરો.
+The file has {0} rows. Upload at most {1} at a time.,ફાઇલમાં {0} પંક્તિઓ છે. એક વારમાં વધુમાં વધુ {1} અપલોડ કરો.
+The file is empty.,ફાઇલ ખાલી છે.
+"The list has names, mobile numbers and districts only. It does not include login codes or Bar Council IDs.","યાદીમાં ફક્ત નામ, મોબાઇલ નંબર અને જિલ્લા છે. તેમાં લૉગિન કોડ કે બાર કાઉન્સિલ આઈડી નથી."
+These columns are missing: {0}. Download the template again and copy your rows into it.,આ કૉલમ નથી: {0}. ટેમ્પલેટ ફરી ડાઉનલોડ કરો અને તમારી પંક્તિઓ તેમાં કૉપિ કરો.
+They can sign in with their mobile number and the code sent on WhatsApp. They appear in Fellows now.,તેઓ તેમના મોબાઇલ નંબર અને WhatsApp પર આવેલા કોડથી સાઇન ઇન કરી શકે છે. તેઓ હવે ફેલોમાં દેખાશે.
+This can take a few seconds.,આમાં થોડી સેકન્ડ લાગી શકે.
+This file can’t be read,આ ફાઇલ વાંચી શકાતી નથી
+Upload a corrected file,સુધારેલી ફાઇલ અપલોડ કરો
+Use {0},{0} વાપરો
+{0} added,{0} ઉમેર્યા
+{0} fellows added,{0} ફેલો ઉમેર્યા
+{0} rows,{0} પંક્તિઓ
+{0} rows were not added,{0} પંક્તિઓ ઉમેરાઈ નથી

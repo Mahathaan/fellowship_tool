@@ -1324,3 +1324,73 @@ Only the programme team and State Managers can add a question.,ਸਿਰਫ਼ �
 A State Manager gives questions to fellows of their own state.,ਰਾਜ ਮੈਨੇਜਰ ਆਪਣੇ ਹੀ ਰਾਜ ਦੇ ਫੈਲੋਆਂ ਨੂੰ ਸਵਾਲ ਦਿੰਦੇ ਹਨ।
 Choose where the question came from.,ਚੁਣੋ ਕਿ ਸਵਾਲ ਕਿੱਥੋਂ ਆਇਆ।
 The due date cannot be in the past.,ਜਵਾਬ ਦੇਣ ਦੀ ਤਾਰੀਖ਼ ਬੀਤੀ ਹੋਈ ਨਹੀਂ ਹੋ ਸਕਦੀ।
+1 row,1 ਕਤਾਰ
+1. Download the template,1. ਟੈਂਪਲੇਟ ਡਾਊਨਲੋਡ ਕਰੋ
+2. Upload the filled file,2. ਭਰੀ ਹੋਈ ਫ਼ਾਈਲ ਅੱਪਲੋਡ ਕਰੋ
+Add fellows,ਫ਼ੈਲੋ ਜੋੜੋ
+Add {0} fellows,{0} ਫ਼ੈਲੋ ਜੋੜੋ
+Added,ਜੋੜੇ ਗਏ
+All {0},ਸਾਰੇ {0}
+An account with this email already exists,ਇਸ ਈਮੇਲ ਨਾਲ ਖਾਤਾ ਪਹਿਲਾਂ ਹੀ ਮੌਜੂਦ ਹੈ
+An account with this name already exists. Add an email to tell them apart,ਇਸ ਨਾਂ ਨਾਲ ਖਾਤਾ ਪਹਿਲਾਂ ਹੀ ਮੌਜੂਦ ਹੈ। ਉਨ੍ਹਾਂ ਨੂੰ ਵੱਖ ਪਛਾਣਨ ਲਈ ਈਮੇਲ ਜੋੜੋ
+Bar Council ID is missing,ਬਾਰ ਕੌਂਸਲ ਆਈਡੀ ਨਹੀਂ ਹੈ
+Check,ਜਾਂਚ
+Check before adding,ਜੋੜਨ ਤੋਂ ਪਹਿਲਾਂ ਜਾਂਚੋ
+Checking your file,ਤੁਹਾਡੀ ਫ਼ਾਈਲ ਦੀ ਜਾਂਚ ਹੋ ਰਹੀ ਹੈ
+Choose a file,ਫ਼ਾਈਲ ਚੁਣੋ
+Choose a file to upload.,ਅੱਪਲੋਡ ਕਰਨ ਲਈ ਫ਼ਾਈਲ ਚੁਣੋ।
+"Columns: Full name, Mobile number, Email, Bar Council ID, Role, State, District, Language, Coordinator email. Email, Language and Coordinator email can be left empty.","ਕਾਲਮ: ਪੂਰਾ ਨਾਂ, ਮੋਬਾਈਲ ਨੰਬਰ, ਈਮੇਲ, ਬਾਰ ਕੌਂਸਲ ਆਈਡੀ, ਭੂਮਿਕਾ, ਰਾਜ, ਜ਼ਿਲ੍ਹਾ, ਭਾਸ਼ਾ, ਕੋਆਰਡੀਨੇਟਰ ਦੀ ਈਮੇਲ। ਈਮੇਲ, ਭਾਸ਼ਾ ਅਤੇ ਕੋਆਰਡੀਨੇਟਰ ਦੀ ਈਮੇਲ ਖਾਲੀ ਛੱਡੀ ਜਾ ਸਕਦੀ ਹੈ।"
+Coordinator email is not a Coordinator account,ਕੋਆਰਡੀਨੇਟਰ ਦੀ ਈਮੇਲ ਕਿਸੇ ਕੋਆਰਡੀਨੇਟਰ ਖਾਤੇ ਦੀ ਨਹੀਂ ਹੈ
+District not found,ਜ਼ਿਲ੍ਹਾ ਨਹੀਂ ਮਿਲਿਆ
+Download as CSV,CSV ਵਜੋਂ ਡਾਊਨਲੋਡ ਕਰੋ
+Download template (Excel),ਟੈਂਪਲੇਟ ਡਾਊਨਲੋਡ ਕਰੋ (Excel)
+Download the list of added fellows,ਜੋੜੇ ਗਏ ਫ਼ੈਲੋਆਂ ਦੀ ਸੂਚੀ ਡਾਊਨਲੋਡ ਕਰੋ
+"Download the template, fill in one row for each fellow, then upload it. Every row is checked and shown to you before anything is added.","ਟੈਂਪਲੇਟ ਡਾਊਨਲੋਡ ਕਰੋ, ਹਰ ਫ਼ੈਲੋ ਲਈ ਇੱਕ ਕਤਾਰ ਭਰੋ, ਫਿਰ ਅੱਪਲੋਡ ਕਰੋ। ਕੁਝ ਵੀ ਜੋੜਨ ਤੋਂ ਪਹਿਲਾਂ ਹਰ ਕਤਾਰ ਦੀ ਜਾਂਚ ਕਰਕੇ ਤੁਹਾਨੂੰ ਦਿਖਾਈ ਜਾਂਦੀ ਹੈ।"
+Download the {0} rows to fix,ਸੁਧਾਰਨ ਵਾਲੀਆਂ {0} ਕਤਾਰਾਂ ਡਾਊਨਲੋਡ ਕਰੋ
+Download the {0} rows with reasons,ਕਾਰਨਾਂ ਸਮੇਤ {0} ਕਤਾਰਾਂ ਡਾਊਨਲੋਡ ਕਰੋ
+Drop the file here,ਫ਼ਾਈਲ ਇੱਥੇ ਛੱਡੋ
+Email appears twice in this file,ਇਹ ਈਮੇਲ ਇਸ ਫ਼ਾਈਲ ਵਿੱਚ ਦੋ ਵਾਰ ਹੈ
+Email is not valid,ਈਮੇਲ ਸਹੀ ਨਹੀਂ ਹੈ
+"Every row needs a fix, so nothing will be added.","ਹਰ ਕਤਾਰ ਵਿੱਚ ਸੁਧਾਰ ਚਾਹੀਦਾ ਹੈ, ਇਸ ਲਈ ਕੁਝ ਵੀ ਨਹੀਂ ਜੋੜਿਆ ਜਾਵੇਗਾ।"
+"Excel or CSV, up to {0} rows","Excel ਜਾਂ CSV, ਵੱਧ ਤੋਂ ਵੱਧ {0} ਕਤਾਰਾਂ"
+"Fix the rows marked in red in your file and upload it again, or add the ready rows now.","ਆਪਣੀ ਫ਼ਾਈਲ ਵਿੱਚ ਲਾਲ ਨਿਸ਼ਾਨ ਵਾਲੀਆਂ ਕਤਾਰਾਂ ਸੁਧਾਰ ਕੇ ਦੁਬਾਰਾ ਅੱਪਲੋਡ ਕਰੋ, ਜਾਂ ਹੁਣੇ ਤਿਆਰ ਕਤਾਰਾਂ ਜੋੜੋ।"
+"Fix these in your file, using the dropdowns in the template, then upload it again.","ਇਹਨਾਂ ਨੂੰ ਆਪਣੀ ਫ਼ਾਈਲ ਵਿੱਚ ਸੁਧਾਰੋ, ਟੈਂਪਲੇਟ ਦੇ ਡਰਾਪਡਾਊਨ ਵਰਤੋ, ਫਿਰ ਦੁਬਾਰਾ ਅੱਪਲੋਡ ਕਰੋ।"
+Full name,ਪੂਰਾ ਨਾਂ
+Full name is missing,ਪੂਰਾ ਨਾਂ ਨਹੀਂ ਹੈ
+Go to Fellows,ਫ਼ੈਲੋ ਪੰਨੇ 'ਤੇ ਜਾਓ
+Language not found,ਭਾਸ਼ਾ ਨਹੀਂ ਮਿਲੀ
+Mobile,ਮੋਬਾਈਲ
+Mobile needs 10 digits,ਮੋਬਾਈਲ ਵਿੱਚ 10 ਅੰਕ ਹੋਣੇ ਚਾਹੀਦੇ ਹਨ
+Mobile number already has an account,ਇਸ ਮੋਬਾਈਲ ਨੰਬਰ ਦਾ ਖਾਤਾ ਪਹਿਲਾਂ ਹੀ ਹੈ
+Mobile number appears twice in this file,ਇਹ ਮੋਬਾਈਲ ਨੰਬਰ ਇਸ ਫ਼ਾਈਲ ਵਿੱਚ ਦੋ ਵਾਰ ਹੈ
+Most common problem,ਸਭ ਤੋਂ ਆਮ ਸਮੱਸਿਆ
+Need a fix {0},ਸੁਧਾਰ ਚਾਹੀਦਾ ਹੈ {0}
+No rows can be added yet,ਅਜੇ ਕੋਈ ਕਤਾਰ ਨਹੀਂ ਜੋੜੀ ਜਾ ਸਕਦੀ
+Nothing has been added yet.,ਅਜੇ ਕੁਝ ਵੀ ਨਹੀਂ ਜੋੜਿਆ ਗਿਆ।
+One row for each fellow. The first row has the column names and the second row is an example you can delete.,ਹਰ ਫ਼ੈਲੋ ਲਈ ਇੱਕ ਕਤਾਰ। ਪਹਿਲੀ ਕਤਾਰ ਵਿੱਚ ਕਾਲਮਾਂ ਦੇ ਨਾਂ ਹਨ ਅਤੇ ਦੂਜੀ ਕਤਾਰ ਇੱਕ ਮਿਸਾਲ ਹੈ ਜਿਸ ਨੂੰ ਤੁਸੀਂ ਹਟਾ ਸਕਦੇ ਹੋ।
+Only a Project Manager or a State Manager can add fellows.,ਸਿਰਫ਼ ਪ੍ਰੋਜੈਕਟ ਮੈਨੇਜਰ ਜਾਂ ਸਟੇਟ ਮੈਨੇਜਰ ਫ਼ੈਲੋ ਜੋੜ ਸਕਦੇ ਹਨ।
+Ready,ਤਿਆਰ
+Ready {0},ਤਿਆਰ {0}
+Role must be one of: {0},ਭੂਮਿਕਾ ਇਹਨਾਂ ਵਿੱਚੋਂ ਇੱਕ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ: {0}
+"Role, State, District and Language are dropdowns in the template, so you pick instead of typing. Type the mobile number as 10 digits, with no +91 and no spaces. One mobile number can belong to only one account.","ਭੂਮਿਕਾ, ਰਾਜ, ਜ਼ਿਲ੍ਹਾ ਅਤੇ ਭਾਸ਼ਾ ਟੈਂਪਲੇਟ ਵਿੱਚ ਡਰਾਪਡਾਊਨ ਹਨ, ਇਸ ਲਈ ਟਾਈਪ ਕਰਨ ਦੀ ਥਾਂ ਚੁਣੋ। ਮੋਬਾਈਲ ਨੰਬਰ +91 ਅਤੇ ਖਾਲੀ ਥਾਂ ਤੋਂ ਬਿਨਾਂ 10 ਅੰਕਾਂ ਵਿੱਚ ਲਿਖੋ। ਇੱਕ ਮੋਬਾਈਲ ਨੰਬਰ ਸਿਰਫ਼ ਇੱਕ ਖਾਤੇ ਦਾ ਹੋ ਸਕਦਾ ਹੈ।"
+Row,ਕਤਾਰ
+"Row numbers are the rows in your file. Nothing is added until you press Add, and the rows that need a fix are skipped.","ਕਤਾਰ ਨੰਬਰ ਤੁਹਾਡੀ ਫ਼ਾਈਲ ਦੀਆਂ ਕਤਾਰਾਂ ਹਨ। ਜੋੜੋ ਦਬਾਉਣ ਤੱਕ ਕੁਝ ਨਹੀਂ ਜੁੜਦਾ, ਅਤੇ ਸੁਧਾਰ ਵਾਲੀਆਂ ਕਤਾਰਾਂ ਛੱਡ ਦਿੱਤੀਆਂ ਜਾਂਦੀਆਂ ਹਨ।"
+Row {0} {1},ਕਤਾਰ {0} {1}
+Send at most {0} rows.,ਵੱਧ ਤੋਂ ਵੱਧ {0} ਕਤਾਰਾਂ ਭੇਜੋ।
+State must be one of: {0},ਰਾਜ ਇਹਨਾਂ ਵਿੱਚੋਂ ਇੱਕ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ: {0}
+Steps,ਪੜਾਅ
+Template and upload,ਟੈਂਪਲੇਟ ਅਤੇ ਅੱਪਲੋਡ
+That is not an Excel or CSV file. Upload the Excel template or a CSV file.,ਇਹ Excel ਜਾਂ CSV ਫ਼ਾਈਲ ਨਹੀਂ ਹੈ। Excel ਟੈਂਪਲੇਟ ਜਾਂ CSV ਫ਼ਾਈਲ ਅੱਪਲੋਡ ਕਰੋ।
+The file has {0} rows. Upload at most {1} at a time.,ਫ਼ਾਈਲ ਵਿੱਚ {0} ਕਤਾਰਾਂ ਹਨ। ਇੱਕ ਵਾਰ ਵਿੱਚ ਵੱਧ ਤੋਂ ਵੱਧ {1} ਅੱਪਲੋਡ ਕਰੋ।
+The file is empty.,ਫ਼ਾਈਲ ਖਾਲੀ ਹੈ।
+"The list has names, mobile numbers and districts only. It does not include login codes or Bar Council IDs.","ਸੂਚੀ ਵਿੱਚ ਸਿਰਫ਼ ਨਾਂ, ਮੋਬਾਈਲ ਨੰਬਰ ਅਤੇ ਜ਼ਿਲ੍ਹੇ ਹਨ। ਇਸ ਵਿੱਚ ਲੌਗਇਨ ਕੋਡ ਜਾਂ ਬਾਰ ਕੌਂਸਲ ਆਈਡੀ ਨਹੀਂ ਹਨ।"
+These columns are missing: {0}. Download the template again and copy your rows into it.,ਇਹ ਕਾਲਮ ਨਹੀਂ ਹਨ: {0}। ਟੈਂਪਲੇਟ ਦੁਬਾਰਾ ਡਾਊਨਲੋਡ ਕਰੋ ਅਤੇ ਆਪਣੀਆਂ ਕਤਾਰਾਂ ਉਸ ਵਿੱਚ ਕਾਪੀ ਕਰੋ।
+They can sign in with their mobile number and the code sent on WhatsApp. They appear in Fellows now.,ਉਹ ਆਪਣੇ ਮੋਬਾਈਲ ਨੰਬਰ ਅਤੇ WhatsApp 'ਤੇ ਆਏ ਕੋਡ ਨਾਲ ਸਾਈਨ ਇਨ ਕਰ ਸਕਦੇ ਹਨ। ਉਹ ਹੁਣ ਫ਼ੈਲੋ ਵਿੱਚ ਦਿਖਣਗੇ।
+This can take a few seconds.,ਇਸ ਵਿੱਚ ਕੁਝ ਸਕਿੰਟ ਲੱਗ ਸਕਦੇ ਹਨ।
+This file can’t be read,ਇਹ ਫ਼ਾਈਲ ਪੜ੍ਹੀ ਨਹੀਂ ਜਾ ਸਕਦੀ
+Upload a corrected file,ਸੁਧਾਰੀ ਹੋਈ ਫ਼ਾਈਲ ਅੱਪਲੋਡ ਕਰੋ
+Use {0},{0} ਵਰਤੋ
+{0} added,{0} ਜੋੜੇ ਗਏ
+{0} fellows added,{0} ਫ਼ੈਲੋ ਜੋੜੇ ਗਏ
+{0} rows,{0} ਕਤਾਰਾਂ
+{0} rows were not added,{0} ਕਤਾਰਾਂ ਨਹੀਂ ਜੋੜੀਆਂ ਗਈਆਂ
