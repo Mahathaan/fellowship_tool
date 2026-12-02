@@ -1234,3 +1234,93 @@ Unknown list.,తెలియని జాబితా.
 This video is not waiting for an edit.,ఈ వీడియో ఎడిట్ కోసం వేచి లేదు.
 Sent to Editor On,ఎడిటర్‌కు పంపిన తేదీ
 Set when the team approves the video for editing. The editor's queue is every video with this set.,బృందం వీడియోను ఎడిట్‌కు ఆమోదించినప్పుడు నింపబడుతుంది. ఇది ఉన్న అన్ని వీడియోలు ఎడిటర్ జాబితాలో ఉంటాయి.
+Nothing flagged,ఫ్లాగ్ చేసినవి ఏవీ లేవు
+Records you send back to a fellow stay here until they fix them.,మీరు ఫెలోకు తిరిగి పంపిన రికార్డులు సరిచేసే వరకు ఇక్కడ ఉంటాయి.
+No records here yet,ఇక్కడ ఇంకా రికార్డులు లేవు
+Records your fellows add will show here.,మీ ఫెలోలు జోడించే రికార్డులు ఇక్కడ కనిపిస్తాయి.
+{0} fixed a flagged record,ఫ్లాగ్ చేసిన రికార్డును {0} సరిచేశారు
+"{0} fixed the fields you flagged on a record: {1}, {2}.","మీరు ఫ్లాగ్ చేసిన ఫీల్డ్‌లను {0} సరిచేశారు: {1}, {2}."
+New record to check from {0},{0} నుండి తనిఖీకి కొత్త రికార్డు
+"{0} sent a record for checking: {1}, {2}.","{0} తనిఖీ కోసం రికార్డు పంపారు: {1}, {2}."
+Open it in the app,యాప్‌లో తెరవండి
+Not in the list? Add it,జాబితాలో లేదా? జోడించండి
+Name of the organisation,సంస్థ పేరు
+Your state manager checks a new name before it joins the list.,కొత్త పేరు జాబితాలో చేరే ముందు మీ రాష్ట్ర మేనేజర్ దాన్ని తనిఖీ చేస్తారు.
+Resources,వనరులు
+Upload a resource,వనరును అప్‌లోడ్ చేయండి
+Fellows in your state will see it under Resources.,మీ రాష్ట్ర ఫెలోలు దీన్ని వనరులలో చూస్తారు.
+What is it?,ఇది ఏమిటి?
+A Google Drive link anyone in your state can open.,మీ రాష్ట్రంలో ఎవరైనా తెరవగల Google Drive లింక్.
+For example: Hindi,ఉదాహరణ: హిందీ
+Share it,షేర్ చేయండి
+Choose what kind of resource it is.,ఇది ఏ రకమైన వనరో ఎంచుకోండి.
+Give the resource a title.,వనరుకు శీర్షిక ఇవ్వండి.
+Paste the link to the resource.,వనరు లింక్‌ను అతికించండి.
+"Guides, toolkits and videos for your work","మీ పని కోసం గైడ్‌లు, టూల్‌కిట్‌లు, వీడియోలు"
+From Nyaaya,Nyaaya నుండి
+Shared by fellows,ఫెలోలు షేర్ చేసినవి
+"Toolkits, articles and session material shared by fellows in your state appear here.","మీ రాష్ట్ర ఫెలోలు షేర్ చేసిన టూల్‌కిట్‌లు, వ్యాసాలు, సెషన్ సామగ్రి ఇక్కడ కనిపిస్తాయి."
+Shared by {0},{0} షేర్ చేశారు
+Who is running it,దీన్ని ఎవరు నిర్వహిస్తున్నారు
+Me,నేను
+A resource person,ఒక రిసోర్స్ పర్సన్
+Name of the resource person,రిసోర్స్ పర్సన్ పేరు
+Add a question,ప్రశ్నను జోడించండి
+How it came in,ఇది ఎలా వచ్చింది
+Give it to,దీన్ని ఎవరికి ఇవ్వాలి
+Choose a fellow,ఫెలోను ఎంచుకోండి
+Answer by,సమాధానం ఇవ్వాల్సిన తేదీ
+Assign,అప్పగించండి
+Use Add a question to give one to a fellow.,"ఫెలోకు ప్రశ్న ఇవ్వడానికి ""ప్రశ్నను జోడించండి"" నొక్కండి."
+Write the question.,ప్రశ్న రాయండి.
+Choose the fellow who will answer it.,దీనికి సమాధానం ఇచ్చే ఫెలోను ఎంచుకోండి.
+Audio,ఆడియో
+Open the raw audio,ముడి ఆడియోను తెరవండి
+No raw audio link yet.,ముడి ఆడియో లింక్ ఇంకా లేదు.
+Edited audio,ఎడిట్ చేసిన ఆడియో
+Fellows pick from this list when they record a session or a client.,సెషన్ లేదా క్లయింట్‌ను నమోదు చేసేటప్పుడు ఫెలోలు ఈ జాబితా నుండి ఎంచుకుంటారు.
+Name a fellow typed,ఫెలో టైప్ చేసిన పేరు
+Added by,జోడించినవారు
+What to do,ఏం చేయాలి
+Add to the list,జాబితాలో జోడించండి
+Merge into,దీనిలో విలీనం చేయండి
+Merge into…,దీనిలో విలీనం చేయండి…
+Merge,విలీనం చేయండి
+It is on records. Merge it instead.,ఇది రికార్డులలో ఉంది. బదులుగా విలీనం చేయండి.
+Nothing waiting,వేచి ఉన్నవి ఏవీ లేవు
+New names fellows type appear here.,ఫెలోలు టైప్ చేసే కొత్త పేర్లు ఇక్కడ కనిపిస్తాయి.
+On the list,జాబితాలో ఉన్నవి
+Organisation,సంస్థ
+"Add them in the Frappe desk, or fellows can type them in a form.","వీటిని Frappe డెస్క్‌లో జోడించండి, లేదా ఫెలోలు ఫారమ్‌లో టైప్ చేయవచ్చు."
+Audio only,ఆడియో మాత్రమే
+Feedback video from participants,పాల్గొన్నవారి అభిప్రాయ వీడియో
+Feedback video,అభిప్రాయ వీడియో
+Explainer video,వివరణ వీడియో
+What are you sharing?,మీరు ఏమి షేర్ చేస్తున్నారు?
+Link to the audio,ఆడియో లింక్
+Up to 5 minutes. Record somewhere quiet.,5 నిమిషాల వరకు. ప్రశాంతమైన చోట రికార్డ్ చేయండి.
+"Upload the audio to Nyaaya's shared Drive folder first, then paste its link here. Check that Nyaaya's team can open it.","ముందుగా ఆడియోను Nyaaya షేర్డ్ Drive ఫోల్డర్‌లో అప్‌లోడ్ చేసి, తర్వాత దాని లింక్‌ను ఇక్కడ అతికించండి. Nyaaya బృందం దాన్ని తెరవగలదో లేదో చూడండి."
+Give the audio a title.,ఆడియోకు శీర్షిక ఇవ్వండి.
+Paste the link to your audio.,మీ ఆడియో లింక్‌ను అతికించండి.
+Video or audio,వీడియో లేదా ఆడియో
+Nyaaya's team will review it. Explainers and audio go on to the editor.,"Nyaaya బృందం దీన్ని సమీక్షిస్తుంది. వివరణ వీడియోలు, ఆడియో తర్వాత ఎడిటర్‌కు వెళ్తాయి."
+Upload a video or audio,వీడియో లేదా ఆడియోను అప్‌లోడ్ చేయండి
+"Share an explainer, a feedback video or an audio recording","వివరణ వీడియో, అభిప్రాయ వీడియో లేదా ఆడియో రికార్డింగ్‌ను షేర్ చేయండి"
+Toolkit,టూల్‌కిట్
+Opinion piece,అభిప్రాయ వ్యాసం
+Session material,సెషన్ సామగ్రి
+NGO,NGO
+CBO,CBO
+Only State Managers can manage partner organisations.,రాష్ట్ర మేనేజర్లు మాత్రమే భాగస్వామి సంస్థలను నిర్వహించగలరు.
+Choose a different organisation to merge into.,విలీనం చేయడానికి వేరే సంస్థను ఎంచుకోండి.
+Both organisations must be in the same state.,రెండు సంస్థలు ఒకే రాష్ట్రంలో ఉండాలి.
+{0} is named on {1} records. Merge it into another organisation instead.,{0} పేరు {1} రికార్డులలో ఉంది. బదులుగా దాన్ని మరో సంస్థలో విలీనం చేయండి.
+{0} is in another state.,{0} మరో రాష్ట్రంలో ఉన్నారు.
+A feedback video from participants is kept as it is. It does not go to the editor.,పాల్గొన్నవారి అభిప్రాయ వీడియో ఉన్నది ఉన్నట్లే ఉంచబడుతుంది. అది ఎడిటర్‌కు వెళ్లదు.
+Only fellows and State Managers can share a resource.,"ఫెలోలు, రాష్ట్ర మేనేజర్లు మాత్రమే వనరును షేర్ చేయగలరు."
+Only resources shared from the app can be removed here.,యాప్ నుండి షేర్ చేసిన వనరులను మాత్రమే ఇక్కడ తీసివేయగలరు.
+Only the person who shared it can remove it.,దాన్ని షేర్ చేసినవారు మాత్రమే తీసివేయగలరు.
+Only the programme team and State Managers can add a question.,"ప్రోగ్రామ్ బృందం, రాష్ట్ర మేనేజర్లు మాత్రమే ప్రశ్నను జోడించగలరు."
+A State Manager gives questions to fellows of their own state.,రాష్ట్ర మేనేజర్ తన రాష్ట్ర ఫెలోలకే ప్రశ్నలు ఇస్తారు.
+Choose where the question came from.,ప్రశ్న ఎక్కడి నుండి వచ్చిందో ఎంచుకోండి.
+The due date cannot be in the past.,సమాధాన తేదీ గతంలో ఉండకూడదు.

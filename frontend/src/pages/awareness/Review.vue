@@ -5,7 +5,7 @@
 <script setup>
 import { computed } from 'vue'
 import Answers from '../../components/form/Answers.vue'
-import { FOLLOW_UP, labelOf } from './options'
+import { FOLLOW_UP, RESOURCE, labelOf } from './options'
 import { formOptions } from '../../lib/formOptions'
 import { t, fmt, day } from '../../i18n'
 
@@ -20,6 +20,7 @@ const all = computed(() => {
   return {
     details: [
       { label: t('Session'), value: d.held === 'yes' ? t('Held') : t('Planned') },
+      ...(props.ctx.manager ? [{ label: t('Who is running it'), value: d.runner === RESOURCE ? d.resource_person : d.runner ? props.ctx.runners.value.find((r) => r.value === d.runner)?.label : t('Me') }] : []),
       { label: t('Partner organisation'), value: d.partner_organisation },
       { label: t('Point of contact'), value: d.point_of_contact },
       { label: t('Date and venue'), value: [d.date && fmt(day(d.date), { day: 'numeric', month: 'short', year: 'numeric' }), d.venue].filter(Boolean).join(' · ') },

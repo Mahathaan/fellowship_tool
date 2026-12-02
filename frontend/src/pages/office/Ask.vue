@@ -5,8 +5,47 @@
         <h1>{{ t('Ask Nyaaya') }}</h1>
         <p class="sub">{{ t('Questions from the helpline, website and sessions') }}</p>
       </div>
-      <div class="actions"><button type="button" class="btn outline" :disabled="!rows?.length" @click="exportCsv">{{ t('Export to Sheets') }}</button></div>
+      <div class="actions">
+        <button v-if="canReview" type="button" class="btn solid" @click="adding = !adding">{{ t('Add a question') }}</button>
+        <button type="button" class="btn outline" :disabled="!rows?.length" @click="exportCsv">{{ t('Export to Sheets') }}</button>
+      </div>
     </div>
+    <form v-if="adding" class="panel add" novalidate @submit.prevent="addQuestion">
+      <h2 class="section-title">{{ t('Add a question') }}</h2>
+      <label for="nq">{{ t('Question') }}</label>
+      <textarea id="nq" v-model="nq.question" class="box" rows="3" :aria-invalid="!!nqError.question"></textarea>
+      <p v-if="nqError.question" class="error" role="alert">{{ nqError.question }}</p>
+      <div class="two">
+        <div>
+          <label for="nsrc">{{ t('How it came in') }}</label>
+          <select id="nsrc" v-model="nq.source" class="box">
+            <option value="">{{ t('Choose one') }}</option>
+            <option v-for="o in SOURCES" :key="o" :value="o">{{ t(o) }}</option>
+          </select>
+        </div>
+        <div>
+          <label for="ntag">{{ t('Topic') }}</label>
+          <input id="ntag" v-model="nq.tags" class="box" autocomplete="off" />
+        </div>
+        <div>
+          <label for="nfel">{{ t('Give it to') }}</label>
+          <select id="nfel" v-model="nq.fellow" class="box" :aria-invalid="!!nqError.fellow">
+            <option value="">{{ t('Choose a fellow') }}</option>
+            <option v-for="f in fellows" :key="f.user" :value="f.user">{{ f.full_name }}{{ f.state ? ` · ${tv(f.state)}` : '' }}</option>
+          </select>
+          <p v-if="nqError.fellow" class="error" role="alert">{{ nqError.fellow }}</p>
+        </div>
+        <div>
+          <label for="ndue">{{ t('Answer by') }}</label>
+          <input id="ndue" v-model="nq.due_date" type="date" class="box" :min="today" />
+        </div>
+      </div>
+      <p v-if="nqFailure" class="error" role="alert">{{ nqFailure }}</p>
+      <div class="row">
+        <button type="button" class="btn outline" @click="adding = false">{{ t('Cancel') }}</button>
+        <button type="submit" class="btn solid" :disabled="busy">{{ busy ? t('Sending…') : t('Assign') }}</button>
+      </div>
+    </form>
     <StateBlock v-if="error" kind="error" :message="error" @retry="load" />
     <StateBlock v-else-if="!rows" kind="loading" />
     <div v-else-if="rows.length" class="split ask">
@@ -41,17 +80,24 @@
         </template>
       </aside>
     </div>
-    <StateBlock v-else kind="empty" :title="t('No questions yet')" :message="t('Questions are added and assigned to fellows in the desk.')" />
+    <StateBlock v-else kind="empty" :title="t('No questions yet')" :message="t('Use Add a question to give one to a fellow.')" />
   </div>
 </template>
 
 <script setup>
-import { ref, onMounted } from 'vue'
+import { ref, reactive, onMounted } from 'vue'
 import StateBlock from '../../components/StateBlock.vue'
 import { office } from '../../api'
 import { downloadCsv } from '../../lib/csv'
 import { t, fmt, day, tv } from '../../i18n'
 
+const SOURCES = ['Website comment', 'Ask Nyaaya form', 'WhatsApp helpline', 'Social media', 'LLP session', 'Other']
+const today = new Date().toLocaleDateString('en-CA')
+const adding = ref(false)
+const fellows = ref([])
+const nq = reactive({ question: '', source: '', tags: '', fellow: '', due_date: '' })
+const nqError = reactive({})
+const nqFailure = ref('')
 const rows = ref(null)
 const picked = ref(null)
 const canReview = ref(false)
@@ -92,6 +138,24 @@ async function decide(decision) {
     busy.value = false
   }
 }
+async function addQuestion() {
+  nqFailure.value = ''
+  nqError.question = nq.question.trim() ? '' : t('Write the question.')
+  nqError.fellow = nq.fellow ? '' : t('Choose the fellow who will answer it.')
+  if (nqError.question || nqError.fellow) return
+  busy.value = true
+  try {
+    const { name } = await office('add_question', { ...nq })
+    Object.assign(nq, { question: '', source: '', tags: '', fellow: '', due_date: '' })
+    adding.value = false
+    await load()
+    picked.value = rows.value.find((q) => q.name === name) || picked.value
+  } catch (e) {
+    nqFailure.value = e.message
+  } finally {
+    busy.value = false
+  }
+}
 function exportCsv() {
   downloadCsv('ask-nyaaya.csv', ['Question', 'Assigned to', 'Status', 'Due', 'Source', 'Tags', 'Answer'],
     rows.value.map((q) => [q.question, q.fellow_name, q.status, q.due_date, q.source, q.tags, q.answer]))
@@ -103,6 +167,7 @@ async function load() {
     rows.value = res.questions
     canReview.value = res.can_review
     if (!picked.value && rows.value.length) picked.value = rows.value[0]
+    if (canReview.value && !fellows.value.length) fellows.value = (await office('fellows')).fellows
   } catch (e) {
     error.value = e.message
   }
@@ -113,6 +178,11 @@ onMounted(load)
 <style scoped src="./office.css"></style>
 <style scoped>
 .ask { grid-template-columns: 7fr 5fr; }
+.add { position: static; margin-bottom: 1.5rem; max-width: 50rem; }
+.add label { font-weight: 600; color: var(--primary); }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.two > div { display: flex; flex-direction: column; gap: 0.375rem; }
+@media (max-width: 700px) { .two { grid-template-columns: 1fr; } }
 .q { width: auto; padding: 0; border: 0; background: none; text-align: left; font-weight: 600; color: var(--foreground); }
 tr.picked td { background: #e7f1f2; }
 .panel { padding: 1.25rem; border: 1px solid var(--border); border-radius: 6px; display: flex; flex-direction: column; gap: 0.875rem; position: sticky; top: 1.5rem; }

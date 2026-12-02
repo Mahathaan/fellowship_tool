@@ -1234,3 +1234,93 @@ Unknown list.,അറിയാത്ത പട്ടിക.
 This video is not waiting for an edit.,ഈ വീഡിയോ എഡിറ്റിനായി കാത്തിരിക്കുന്നില്ല.
 Sent to Editor On,എഡിറ്റർക്ക് അയച്ച തീയതി
 Set when the team approves the video for editing. The editor's queue is every video with this set.,ടീം വീഡിയോ എഡിറ്റിന് അംഗീകരിക്കുമ്പോൾ നിറയ്ക്കുന്നു. ഇതുള്ള എല്ലാ വീഡിയോകളും എഡിറ്ററുടെ പട്ടികയിലുണ്ടാകും.
+Nothing flagged,ഫ്ലാഗ് ചെയ്തതൊന്നുമില്ല
+Records you send back to a fellow stay here until they fix them.,നിങ്ങൾ ഫെലോയ്ക്ക് തിരിച്ചയച്ച രേഖകൾ തിരുത്തുന്നതുവരെ ഇവിടെ ഉണ്ടാകും.
+No records here yet,ഇവിടെ ഇതുവരെ രേഖകളില്ല
+Records your fellows add will show here.,നിങ്ങളുടെ ഫെലോമാർ ചേർക്കുന്ന രേഖകൾ ഇവിടെ കാണും.
+{0} fixed a flagged record,ഫ്ലാഗ് ചെയ്ത രേഖ {0} തിരുത്തി
+"{0} fixed the fields you flagged on a record: {1}, {2}.","നിങ്ങൾ ഫ്ലാഗ് ചെയ്ത ഫീൽഡുകൾ {0} തിരുത്തി: {1}, {2}."
+New record to check from {0},{0}-ൽ നിന്ന് പരിശോധനയ്ക്ക് പുതിയ രേഖ
+"{0} sent a record for checking: {1}, {2}.","{0} പരിശോധനയ്ക്കായി രേഖ അയച്ചു: {1}, {2}."
+Open it in the app,ആപ്പിൽ തുറക്കുക
+Not in the list? Add it,പട്ടികയിൽ ഇല്ലേ? ചേർക്കുക
+Name of the organisation,സ്ഥാപനത്തിന്റെ പേര്
+Your state manager checks a new name before it joins the list.,പുതിയ പേര് പട്ടികയിൽ ചേരുന്നതിനു മുമ്പ് നിങ്ങളുടെ സംസ്ഥാന മാനേജർ അത് പരിശോധിക്കും.
+Resources,വിഭവങ്ങൾ
+Upload a resource,വിഭവം അപ്‌ലോഡ് ചെയ്യുക
+Fellows in your state will see it under Resources.,നിങ്ങളുടെ സംസ്ഥാനത്തെ ഫെല്ലോകൾ ഇത് വിഭവങ്ങളിൽ കാണും.
+What is it?,ഇത് എന്താണ്?
+A Google Drive link anyone in your state can open.,നിങ്ങളുടെ സംസ്ഥാനത്ത് ആർക്കും തുറക്കാവുന്ന Google Drive ലിങ്ക്.
+For example: Hindi,ഉദാഹരണം: ഹിന്ദി
+Share it,പങ്കിടുക
+Choose what kind of resource it is.,ഇത് ഏത് തരം വിഭവമാണെന്ന് തിരഞ്ഞെടുക്കുക.
+Give the resource a title.,വിഭവത്തിന് ഒരു തലക്കെട്ട് നൽകുക.
+Paste the link to the resource.,വിഭവത്തിന്റെ ലിങ്ക് ഒട്ടിക്കുക.
+"Guides, toolkits and videos for your work","നിങ്ങളുടെ പ്രവർത്തനത്തിനുള്ള ഗൈഡുകൾ, ടൂൾകിറ്റുകൾ, വീഡിയോകൾ"
+From Nyaaya,Nyaaya യിൽ നിന്ന്
+Shared by fellows,ഫെല്ലോകൾ പങ്കിട്ടത്
+"Toolkits, articles and session material shared by fellows in your state appear here.","നിങ്ങളുടെ സംസ്ഥാനത്തെ ഫെല്ലോകൾ പങ്കിട്ട ടൂൾകിറ്റുകൾ, ലേഖനങ്ങൾ, സെഷൻ സാമഗ്രികൾ ഇവിടെ കാണാം."
+Shared by {0},{0} പങ്കിട്ടു
+Who is running it,ഇത് ആരാണ് നടത്തുന്നത്
+Me,ഞാൻ
+A resource person,ഒരു റിസോഴ്സ് പേഴ്‌സൺ
+Name of the resource person,റിസോഴ്സ് പേഴ്‌സന്റെ പേര്
+Add a question,ചോദ്യം ചേർക്കുക
+How it came in,ഇത് എങ്ങനെ വന്നു
+Give it to,ഇത് ആർക്ക് നൽകണം
+Choose a fellow,ഫെല്ലോയെ തിരഞ്ഞെടുക്കുക
+Answer by,ഉത്തരം നൽകേണ്ട തീയതി
+Assign,ഏൽപ്പിക്കുക
+Use Add a question to give one to a fellow.,"ഒരു ഫെല്ലോയ്ക്ക് ചോദ്യം നൽകാൻ ""ചോദ്യം ചേർക്കുക"" അമർത്തുക."
+Write the question.,ചോദ്യം എഴുതുക.
+Choose the fellow who will answer it.,ഇതിന് ഉത്തരം നൽകുന്ന ഫെല്ലോയെ തിരഞ്ഞെടുക്കുക.
+Audio,ഓഡിയോ
+Open the raw audio,അസംസ്കൃത ഓഡിയോ തുറക്കുക
+No raw audio link yet.,അസംസ്കൃത ഓഡിയോയുടെ ലിങ്ക് ഇതുവരെ ഇല്ല.
+Edited audio,എഡിറ്റ് ചെയ്ത ഓഡിയോ
+Fellows pick from this list when they record a session or a client.,സെഷനോ ക്ലയന്റോ രേഖപ്പെടുത്തുമ്പോൾ ഫെല്ലോകൾ ഈ പട്ടികയിൽ നിന്ന് തിരഞ്ഞെടുക്കും.
+Name a fellow typed,ഫെല്ലോ ടൈപ്പ് ചെയ്ത പേര്
+Added by,ചേർത്തത്
+What to do,എന്ത് ചെയ്യണം
+Add to the list,പട്ടികയിൽ ചേർക്കുക
+Merge into,ഇതിൽ ലയിപ്പിക്കുക
+Merge into…,ഇതിൽ ലയിപ്പിക്കുക…
+Merge,ലയിപ്പിക്കുക
+It is on records. Merge it instead.,ഇത് രേഖകളിൽ ഉണ്ട്. പകരം ലയിപ്പിക്കുക.
+Nothing waiting,കാത്തിരിക്കുന്നത് ഒന്നുമില്ല
+New names fellows type appear here.,ഫെല്ലോകൾ ടൈപ്പ് ചെയ്യുന്ന പുതിയ പേരുകൾ ഇവിടെ കാണാം.
+On the list,പട്ടികയിലുള്ളവ
+Organisation,സ്ഥാപനം
+"Add them in the Frappe desk, or fellows can type them in a form.","ഇവയെ Frappe ഡെസ്കിൽ ചേർക്കുക, അല്ലെങ്കിൽ ഫെല്ലോകൾക്ക് ഫോമിൽ ടൈപ്പ് ചെയ്യാം."
+Audio only,ഓഡിയോ മാത്രം
+Feedback video from participants,പങ്കെടുത്തവരുടെ അഭിപ്രായ വീഡിയോ
+Feedback video,അഭിപ്രായ വീഡിയോ
+Explainer video,വിശദീകരണ വീഡിയോ
+What are you sharing?,നിങ്ങൾ എന്താണ് പങ്കിടുന്നത്?
+Link to the audio,ഓഡിയോയുടെ ലിങ്ക്
+Up to 5 minutes. Record somewhere quiet.,5 മിനിറ്റ് വരെ. ശാന്തമായ സ്ഥലത്ത് റെക്കോർഡ് ചെയ്യുക.
+"Upload the audio to Nyaaya's shared Drive folder first, then paste its link here. Check that Nyaaya's team can open it.","ആദ്യം ഓഡിയോ Nyaaya യുടെ പങ്കിട്ട Drive ഫോൾഡറിൽ അപ്‌ലോഡ് ചെയ്യുക, എന്നിട്ട് അതിന്റെ ലിങ്ക് ഇവിടെ ഒട്ടിക്കുക. Nyaaya ടീമിന് അത് തുറക്കാനാകുമോ എന്ന് പരിശോധിക്കുക."
+Give the audio a title.,ഓഡിയോയ്ക്ക് ഒരു തലക്കെട്ട് നൽകുക.
+Paste the link to your audio.,നിങ്ങളുടെ ഓഡിയോയുടെ ലിങ്ക് ഒട്ടിക്കുക.
+Video or audio,വീഡിയോ അല്ലെങ്കിൽ ഓഡിയോ
+Nyaaya's team will review it. Explainers and audio go on to the editor.,Nyaaya ടീം ഇത് അവലോകനം ചെയ്യും. വിശദീകരണ വീഡിയോകളും ഓഡിയോയും തുടർന്ന് എഡിറ്ററിലേക്ക് പോകും.
+Upload a video or audio,വീഡിയോ അല്ലെങ്കിൽ ഓഡിയോ അപ്‌ലോഡ് ചെയ്യുക
+"Share an explainer, a feedback video or an audio recording","ഒരു വിശദീകരണ വീഡിയോ, അഭിപ്രായ വീഡിയോ അല്ലെങ്കിൽ ഓഡിയോ റെക്കോർഡിങ് പങ്കിടുക"
+Toolkit,ടൂൾകിറ്റ്
+Opinion piece,അഭിപ്രായ ലേഖനം
+Session material,സെഷൻ സാമഗ്രികൾ
+NGO,NGO
+CBO,CBO
+Only State Managers can manage partner organisations.,സംസ്ഥാന മാനേജർമാർക്ക് മാത്രമേ പങ്കാളി സ്ഥാപനങ്ങൾ നിയന്ത്രിക്കാനാകൂ.
+Choose a different organisation to merge into.,ലയിപ്പിക്കാൻ മറ്റൊരു സ്ഥാപനം തിരഞ്ഞെടുക്കുക.
+Both organisations must be in the same state.,രണ്ട് സ്ഥാപനങ്ങളും ഒരേ സംസ്ഥാനത്തായിരിക്കണം.
+{0} is named on {1} records. Merge it into another organisation instead.,{0} എന്ന പേര് {1} രേഖകളിൽ ഉണ്ട്. പകരം അതിനെ മറ്റൊരു സ്ഥാപനത്തിൽ ലയിപ്പിക്കുക.
+{0} is in another state.,{0} മറ്റൊരു സംസ്ഥാനത്താണ്.
+A feedback video from participants is kept as it is. It does not go to the editor.,പങ്കെടുത്തവരുടെ അഭിപ്രായ വീഡിയോ ഉള്ളതുപോലെ സൂക്ഷിക്കും. അത് എഡിറ്ററിലേക്ക് പോകില്ല.
+Only fellows and State Managers can share a resource.,ഫെല്ലോകൾക്കും സംസ്ഥാന മാനേജർമാർക്കും മാത്രമേ വിഭവം പങ്കിടാനാകൂ.
+Only resources shared from the app can be removed here.,ആപ്പിൽ നിന്ന് പങ്കിട്ട വിഭവങ്ങൾ മാത്രമേ ഇവിടെ നീക്കം ചെയ്യാനാകൂ.
+Only the person who shared it can remove it.,പങ്കിട്ട വ്യക്തിക്ക് മാത്രമേ ഇത് നീക്കം ചെയ്യാനാകൂ.
+Only the programme team and State Managers can add a question.,പ്രോഗ്രാം ടീമിനും സംസ്ഥാന മാനേജർമാർക്കും മാത്രമേ ചോദ്യം ചേർക്കാനാകൂ.
+A State Manager gives questions to fellows of their own state.,സംസ്ഥാന മാനേജർ സ്വന്തം സംസ്ഥാനത്തെ ഫെല്ലോകൾക്ക് മാത്രമേ ചോദ്യങ്ങൾ നൽകൂ.
+Choose where the question came from.,ചോദ്യം എവിടെ നിന്ന് വന്നു എന്ന് തിരഞ്ഞെടുക്കുക.
+The due date cannot be in the past.,ഉത്തരം നൽകേണ്ട തീയതി കഴിഞ്ഞ തീയതിയാകരുത്.

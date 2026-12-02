@@ -1234,3 +1234,93 @@ Unknown list.,தெரியாத பட்டியல்.
 This video is not waiting for an edit.,இந்த வீடியோ திருத்தத்துக்காகக் காத்திருக்கவில்லை.
 Sent to Editor On,எடிட்டருக்கு அனுப்பிய நாள்
 Set when the team approves the video for editing. The editor's queue is every video with this set.,குழு வீடியோவைத் திருத்த ஒப்புதல் அளிக்கும்போது நிரப்பப்படும். இது உள்ள எல்லா வீடியோக்களும் எடிட்டரின் பட்டியலில் இருக்கும்.
+Nothing flagged,குறிக்கப்பட்டது எதுவும் இல்லை
+Records you send back to a fellow stay here until they fix them.,நீங்கள் ஃபெலோவுக்குத் திருப்பி அனுப்பும் பதிவுகள் சரிசெய்யப்படும் வரை இங்கே இருக்கும்.
+No records here yet,இங்கே இன்னும் பதிவுகள் இல்லை
+Records your fellows add will show here.,உங்கள் ஃபெலோக்கள் சேர்க்கும் பதிவுகள் இங்கே தெரியும்.
+{0} fixed a flagged record,குறிக்கப்பட்ட பதிவை {0} சரிசெய்தார்
+"{0} fixed the fields you flagged on a record: {1}, {2}.","நீங்கள் குறித்த புலங்களை {0} சரிசெய்தார்: {1}, {2}."
+New record to check from {0},{0} அனுப்பிய புதிய பதிவைச் சரிபார்க்கவும்
+"{0} sent a record for checking: {1}, {2}.","{0} சரிபார்ப்புக்குப் பதிவை அனுப்பினார்: {1}, {2}."
+Open it in the app,செயலியில் திற
+Not in the list? Add it,பட்டியலில் இல்லையா? சேர்க்கவும்
+Name of the organisation,அமைப்பின் பெயர்
+Your state manager checks a new name before it joins the list.,புதிய பெயர் பட்டியலில் சேரும் முன் உங்கள் மாநில மேலாளர் அதைச் சரிபார்ப்பார்.
+Resources,வளங்கள்
+Upload a resource,வளத்தைப் பதிவேற்றவும்
+Fellows in your state will see it under Resources.,உங்கள் மாநில ஃபெலோக்கள் இதை வளங்களில் காண்பார்கள்.
+What is it?,இது என்ன?
+A Google Drive link anyone in your state can open.,உங்கள் மாநிலத்தில் யார் வேண்டுமானாலும் திறக்கக்கூடிய Google Drive இணைப்பு.
+For example: Hindi,எடுத்துக்காட்டு: இந்தி
+Share it,பகிரவும்
+Choose what kind of resource it is.,இது எந்த வகை வளம் என்பதைத் தேர்ந்தெடுக்கவும்.
+Give the resource a title.,வளத்துக்குத் தலைப்பு கொடுக்கவும்.
+Paste the link to the resource.,வளத்தின் இணைப்பை ஒட்டவும்.
+"Guides, toolkits and videos for your work","உங்கள் பணிக்கான வழிகாட்டிகள், கருவித்தொகுப்புகள் மற்றும் வீடியோக்கள்"
+From Nyaaya,Nyaaya வழங்கியவை
+Shared by fellows,ஃபெலோக்கள் பகிர்ந்தவை
+"Toolkits, articles and session material shared by fellows in your state appear here.","உங்கள் மாநில ஃபெலோக்கள் பகிர்ந்த கருவித்தொகுப்புகள், கட்டுரைகள், அமர்வுப் பொருட்கள் இங்கே தெரியும்."
+Shared by {0},{0} பகிர்ந்தது
+Who is running it,இதை நடத்துவது யார்
+Me,நான்
+A resource person,ஒரு வள நபர்
+Name of the resource person,வள நபரின் பெயர்
+Add a question,கேள்வியைச் சேர்க்கவும்
+How it came in,இது எப்படி வந்தது
+Give it to,இதை யாருக்குக் கொடுக்க வேண்டும்
+Choose a fellow,ஃபெலோவைத் தேர்ந்தெடுக்கவும்
+Answer by,பதிலளிக்க வேண்டிய தேதி
+Assign,ஒப்படைக்கவும்
+Use Add a question to give one to a fellow.,"ஒரு ஃபெலோவுக்குக் கேள்வி கொடுக்க ""கேள்வியைச் சேர்க்கவும்"" என்பதை அழுத்தவும்."
+Write the question.,கேள்வியை எழுதவும்.
+Choose the fellow who will answer it.,இதற்குப் பதிலளிக்கும் ஃபெலோவைத் தேர்ந்தெடுக்கவும்.
+Audio,ஆடியோ
+Open the raw audio,மூல ஆடியோவைத் திறக்கவும்
+No raw audio link yet.,மூல ஆடியோவின் இணைப்பு இன்னும் இல்லை.
+Edited audio,எடிட் செய்த ஆடியோ
+Fellows pick from this list when they record a session or a client.,அமர்வு அல்லது வாடிக்கையாளரைப் பதிவு செய்யும்போது ஃபெலோக்கள் இந்தப் பட்டியலிலிருந்து தேர்ந்தெடுப்பார்கள்.
+Name a fellow typed,ஃபெலோ தட்டச்சு செய்த பெயர்
+Added by,சேர்த்தவர்
+What to do,என்ன செய்ய வேண்டும்
+Add to the list,பட்டியலில் சேர்க்கவும்
+Merge into,இதனுடன் இணைக்கவும்
+Merge into…,இதனுடன் இணைக்கவும்…
+Merge,இணைக்கவும்
+It is on records. Merge it instead.,இது பதிவுகளில் உள்ளது. அதற்குப் பதிலாக இணைக்கவும்.
+Nothing waiting,காத்திருப்பது எதுவுமில்லை
+New names fellows type appear here.,ஃபெலோக்கள் தட்டச்சு செய்யும் புதிய பெயர்கள் இங்கே தோன்றும்.
+On the list,பட்டியலில் உள்ளவை
+Organisation,அமைப்பு
+"Add them in the Frappe desk, or fellows can type them in a form.","இவற்றை Frappe டெஸ்க்கில் சேர்க்கவும், அல்லது ஃபெலோக்கள் படிவத்தில் தட்டச்சு செய்யலாம்."
+Audio only,ஆடியோ மட்டும்
+Feedback video from participants,பங்கேற்பாளர்களின் கருத்து வீடியோ
+Feedback video,கருத்து வீடியோ
+Explainer video,விளக்க வீடியோ
+What are you sharing?,நீங்கள் எதைப் பகிர்கிறீர்கள்?
+Link to the audio,ஆடியோவின் இணைப்பு
+Up to 5 minutes. Record somewhere quiet.,5 நிமிடங்கள் வரை. அமைதியான இடத்தில் பதிவு செய்யவும்.
+"Upload the audio to Nyaaya's shared Drive folder first, then paste its link here. Check that Nyaaya's team can open it.","முதலில் ஆடியோவை Nyaaya-வின் பகிரப்பட்ட Drive கோப்புறையில் பதிவேற்றவும், பிறகு அதன் இணைப்பை இங்கே ஒட்டவும். Nyaaya குழுவால் அதைத் திறக்க முடிகிறதா என்று பார்க்கவும்."
+Give the audio a title.,ஆடியோவுக்குத் தலைப்பு கொடுக்கவும்.
+Paste the link to your audio.,உங்கள் ஆடியோவின் இணைப்பை ஒட்டவும்.
+Video or audio,வீடியோ அல்லது ஆடியோ
+Nyaaya's team will review it. Explainers and audio go on to the editor.,Nyaaya குழு இதை மதிப்பாய்வு செய்யும். விளக்க வீடியோக்களும் ஆடியோவும் அடுத்து எடிட்டருக்குச் செல்லும்.
+Upload a video or audio,வீடியோ அல்லது ஆடியோவைப் பதிவேற்றவும்
+"Share an explainer, a feedback video or an audio recording","ஒரு விளக்க வீடியோ, கருத்து வீடியோ அல்லது ஆடியோ பதிவைப் பகிரவும்"
+Toolkit,கருவித்தொகுப்பு
+Opinion piece,கருத்துக் கட்டுரை
+Session material,அமர்வுப் பொருட்கள்
+NGO,NGO
+CBO,CBO
+Only State Managers can manage partner organisations.,மாநில மேலாளர்கள் மட்டுமே கூட்டாளர் அமைப்புகளை நிர்வகிக்க முடியும்.
+Choose a different organisation to merge into.,இணைக்க வேறொரு அமைப்பைத் தேர்ந்தெடுக்கவும்.
+Both organisations must be in the same state.,இரு அமைப்புகளும் ஒரே மாநிலத்தில் இருக்க வேண்டும்.
+{0} is named on {1} records. Merge it into another organisation instead.,{0} என்ற பெயர் {1} பதிவுகளில் உள்ளது. அதற்குப் பதிலாக வேறொரு அமைப்பில் இணைக்கவும்.
+{0} is in another state.,{0} வேறொரு மாநிலத்தில் உள்ளார்.
+A feedback video from participants is kept as it is. It does not go to the editor.,பங்கேற்பாளர்களின் கருத்து வீடியோ இருக்கும் வடிவிலேயே வைக்கப்படும். அது எடிட்டருக்குச் செல்லாது.
+Only fellows and State Managers can share a resource.,ஃபெலோக்களும் மாநில மேலாளர்களும் மட்டுமே வளத்தைப் பகிர முடியும்.
+Only resources shared from the app can be removed here.,செயலியிலிருந்து பகிரப்பட்ட வளங்களை மட்டுமே இங்கே அகற்ற முடியும்.
+Only the person who shared it can remove it.,பகிர்ந்தவர் மட்டுமே இதை அகற்ற முடியும்.
+Only the programme team and State Managers can add a question.,திட்டக் குழுவும் மாநில மேலாளர்களும் மட்டுமே கேள்வியைச் சேர்க்க முடியும்.
+A State Manager gives questions to fellows of their own state.,மாநில மேலாளர் தம் மாநில ஃபெலோக்களுக்கே கேள்விகளைக் கொடுப்பார்.
+Choose where the question came from.,கேள்வி எங்கிருந்து வந்தது என்பதைத் தேர்ந்தெடுக்கவும்.
+The due date cannot be in the past.,பதிலளிக்க வேண்டிய தேதி கடந்த தேதியாக இருக்கக்கூடாது.

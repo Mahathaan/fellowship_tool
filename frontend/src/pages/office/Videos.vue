@@ -24,9 +24,10 @@
         <div v-for="v in c.cards" :key="v.name" class="card">
           <RouterLink :to="`/office/records/video/${encodeURIComponent(v.name)}`">
             <strong>{{ v.title }}</strong>
+            <span v-if="v.kind !== 'Explainer video'" class="kind">{{ t(v.kind === 'Audio' ? 'Audio only' : 'Feedback video from participants') }}</span>
             <span>{{ [v.fellow_name, v.date && fmt(day(v.date), { day: 'numeric', month: 'short' })].filter(Boolean).join(' · ') }}</span>
           </RouterLink>
-          <button v-if="canSend && SENDABLE.includes(c.status)" type="button" class="send" :disabled="busy === v.name" @click="send(v)">
+          <button v-if="canSend && SENDABLE.includes(c.status) && v.kind !== 'Feedback video'" type="button" class="send" :disabled="busy === v.name" @click="send(v)">
             {{ busy === v.name ? t('Sending…') : t('Send to editor') }}
           </button>
         </div>

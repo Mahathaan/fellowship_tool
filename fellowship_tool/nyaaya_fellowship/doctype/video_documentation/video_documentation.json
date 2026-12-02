@@ -10,6 +10,7 @@
   "video_section",
   "fellow",
   "video_title",
+  "kind",
   "topic",
   "column_break_video",
   "deadline",
@@ -51,6 +52,16 @@
    "fieldtype": "Data",
    "label": "Title of the Video",
    "reqd": 1
+  },
+  {
+   "default": "Explainer video",
+   "description": "Explainer videos and audio go to the editor. Feedback videos from participants are kept as they are.",
+   "fieldname": "kind",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Kind",
+   "options": "Explainer video\nFeedback video\nAudio"
   },
   {
    "fieldname": "topic",

@@ -2,8 +2,14 @@
 // Drive: the fellow uploads it there and pastes the link (decided 3 Nov 2026,
 // until Nyaaya settles where 500 GB a year of video should live).
 
+export const KINDS = [
+  { value: 'Explainer video', label: 'Explainer video' },
+  { value: 'Feedback video', label: 'Feedback video from participants' },
+  { value: 'Audio', label: 'Audio only' },
+]
+
 export function blankDraft() {
-  return { video_title: '', topic: '', deadline: '', raw_video_url: '', caption_suggestions: '' }
+  return { kind: 'Explainer video', video_title: '', topic: '', deadline: '', raw_video_url: '', caption_suggestions: '' }
 }
 
 // Phones often copy "drive.google.com/…" without the scheme; add it.
@@ -24,9 +30,9 @@ export function isLink(value) {
 
 export function check(step, d) {
   const e = {}
-  if (!d.video_title.trim()) e.video_title = 'Give the video a title.'
+  if (!d.video_title.trim()) e.video_title = d.kind === 'Audio' ? 'Give the audio a title.' : 'Give the video a title.'
   if (!d.deadline) e.deadline = 'Choose your target date.'
-  if (!d.raw_video_url.trim()) e.raw_video_url = 'Paste the link to your video.'
+  if (!d.raw_video_url.trim()) e.raw_video_url = d.kind === 'Audio' ? 'Paste the link to your audio.' : 'Paste the link to your video.'
   else if (!isLink(d.raw_video_url)) e.raw_video_url = 'Paste the full link, starting with https://'
   return e
 }
@@ -35,6 +41,7 @@ export function check(step, d) {
 export function toDoc(d, user) {
   return {
     fellow: user,
+    kind: d.kind || 'Explainer video',
     video_title: d.video_title.trim(),
     topic: d.topic || '',
     deadline: d.deadline,

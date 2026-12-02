@@ -38,7 +38,7 @@ const groups = [
     title: 'Other work',
     options: [
       { kind: 'activity', label: 'Additional activity', hint: 'Panel discussion, stakeholder meeting or other event' },
-      { kind: 'video', label: 'Upload a video', hint: 'Share a short legal explainer or feedback video' },
+      { kind: 'video', label: 'Upload a video or audio', hint: 'Share an explainer, a feedback video or an audio recording' },
     ],
   },
 ]

@@ -206,6 +206,17 @@ for _doctype in ("Client Counselling", "Pre Litigation Support", "New Client Onb
 	_existing = _events.get("on_update")
 	_existing = [_existing] if isinstance(_existing, str) else list(_existing or [])
 	_events["on_update"] = _existing + ["fellowship_tool.nyaaya_fellowship.clients.advance_layer"]
+
+# State Managers and the Coordinator hear by email when a record waits for them.
+for _doctype in ("LLP Session", "Client Counselling", "Pre Litigation Support", "New Client Onboarding"):
+	_events = doc_events.setdefault(_doctype, {})
+	_existing = _events.get("on_update")
+	_existing = [_existing] if isinstance(_existing, str) else list(_existing or [])
+	_events["on_update"] = _existing + ["fellowship_tool.nyaaya_fellowship.notify.record_waiting"]
+# A partner a fellow typed that is not in the list yet is saved as a pending partner.
+for _doctype in ("LLP Session", "Client Counselling", "Pre Litigation Support"):
+	_events = doc_events.setdefault(_doctype, {})
+	_events["before_validate"] = "fellowship_tool.nyaaya_fellowship.partners.adopt"
 del _doctype, _events, _existing  # not hooks themselves
 
 # The Vue app lives at /fellowship; client-side routes fall through to it.

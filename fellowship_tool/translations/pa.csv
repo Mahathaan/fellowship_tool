@@ -1234,3 +1234,93 @@ Unknown list.,ਅਣਜਾਣ ਸੂਚੀ।
 This video is not waiting for an edit.,ਇਹ ਵੀਡੀਓ ਐਡਿਟ ਦੀ ਉਡੀਕ ਵਿੱਚ ਨਹੀਂ ਹੈ।
 Sent to Editor On,ਐਡੀਟਰ ਨੂੰ ਭੇਜਣ ਦੀ ਮਿਤੀ
 Set when the team approves the video for editing. The editor's queue is every video with this set.,ਟੀਮ ਵੱਲੋਂ ਵੀਡੀਓ ਐਡਿਟ ਲਈ ਮਨਜ਼ੂਰ ਕਰਨ ’ਤੇ ਭਰੀ ਜਾਂਦੀ ਹੈ। ਇਹ ਭਰੀਆਂ ਸਾਰੀਆਂ ਵੀਡੀਓ ਐਡੀਟਰ ਦੀ ਸੂਚੀ ਵਿੱਚ ਹੁੰਦੀਆਂ ਹਨ।
+Nothing flagged,ਕੁਝ ਵੀ ਫ਼ਲੈਗ ਨਹੀਂ ਕੀਤਾ
+Records you send back to a fellow stay here until they fix them.,ਤੁਸੀਂ ਫ਼ੈਲੋ ਨੂੰ ਵਾਪਸ ਭੇਜੇ ਰਿਕਾਰਡ ਠੀਕ ਹੋਣ ਤੱਕ ਇੱਥੇ ਰਹਿੰਦੇ ਹਨ।
+No records here yet,ਅਜੇ ਇੱਥੇ ਕੋਈ ਰਿਕਾਰਡ ਨਹੀਂ
+Records your fellows add will show here.,"ਤੁਹਾਡੇ ਫ਼ੈਲੋ ਜੋ ਰਿਕਾਰਡ ਜੋੜਨਗੇ, ਉਹ ਇੱਥੇ ਦਿਖਣਗੇ।"
+{0} fixed a flagged record,{0} ਨੇ ਫ਼ਲੈਗ ਕੀਤਾ ਰਿਕਾਰਡ ਠੀਕ ਕੀਤਾ
+"{0} fixed the fields you flagged on a record: {1}, {2}.","{0} ਨੇ ਤੁਹਾਡੇ ਫ਼ਲੈਗ ਕੀਤੇ ਖ਼ਾਨੇ ਠੀਕ ਕੀਤੇ: {1}, {2}।"
+New record to check from {0},{0} ਵੱਲੋਂ ਜਾਂਚ ਲਈ ਨਵਾਂ ਰਿਕਾਰਡ
+"{0} sent a record for checking: {1}, {2}.","{0} ਨੇ ਜਾਂਚ ਲਈ ਰਿਕਾਰਡ ਭੇਜਿਆ: {1}, {2}।"
+Open it in the app,ਐਪ ਵਿੱਚ ਖੋਲ੍ਹੋ
+Not in the list? Add it,ਸੂਚੀ ਵਿੱਚ ਨਹੀਂ ਹੈ? ਜੋੜੋ
+Name of the organisation,ਸੰਸਥਾ ਦਾ ਨਾਮ
+Your state manager checks a new name before it joins the list.,ਨਵਾਂ ਨਾਮ ਸੂਚੀ ਵਿੱਚ ਜੁੜਨ ਤੋਂ ਪਹਿਲਾਂ ਤੁਹਾਡੇ ਰਾਜ ਮੈਨੇਜਰ ਉਸ ਨੂੰ ਜਾਂਚਦੇ ਹਨ।
+Resources,ਸਰੋਤ
+Upload a resource,ਸਰੋਤ ਅੱਪਲੋਡ ਕਰੋ
+Fellows in your state will see it under Resources.,ਤੁਹਾਡੇ ਰਾਜ ਦੇ ਫੈਲੋ ਇਹ ਨੂੰ ਸਰੋਤਾਂ ਵਿੱਚ ਵੇਖਣਗੇ।
+What is it?,ਇਹ ਕੀ ਹੈ?
+A Google Drive link anyone in your state can open.,ਅਜਿਹਾ Google Drive ਲਿੰਕ ਜੋ ਤੁਹਾਡੇ ਰਾਜ ਵਿੱਚ ਕੋਈ ਵੀ ਖੋਲ੍ਹ ਸਕੇ।
+For example: Hindi,ਉਦਾਹਰਨ: ਹਿੰਦੀ
+Share it,ਸਾਂਝਾ ਕਰੋ
+Choose what kind of resource it is.,ਚੁਣੋ ਕਿ ਇਹ ਕਿਸ ਕਿਸਮ ਦਾ ਸਰੋਤ ਹੈ।
+Give the resource a title.,ਸਰੋਤ ਨੂੰ ਸਿਰਲੇਖ ਦਿਓ।
+Paste the link to the resource.,ਸਰੋਤ ਦਾ ਲਿੰਕ ਪੇਸਟ ਕਰੋ।
+"Guides, toolkits and videos for your work","ਤੁਹਾਡੇ ਕੰਮ ਲਈ ਗਾਈਡਾਂ, ਟੂਲਕਿੱਟਾਂ ਅਤੇ ਵੀਡੀਓ"
+From Nyaaya,Nyaaya ਵੱਲੋਂ
+Shared by fellows,ਫੈਲੋਆਂ ਵੱਲੋਂ ਸਾਂਝਾ ਕੀਤਾ
+"Toolkits, articles and session material shared by fellows in your state appear here.","ਤੁਹਾਡੇ ਰਾਜ ਦੇ ਫੈਲੋਆਂ ਵੱਲੋਂ ਸਾਂਝੀਆਂ ਕੀਤੀਆਂ ਟੂਲਕਿੱਟਾਂ, ਲੇਖ ਅਤੇ ਸੈਸ਼ਨ ਸਮੱਗਰੀ ਇੱਥੇ ਦਿਖਾਈ ਦੇਣਗੇ।"
+Shared by {0},{0} ਨੇ ਸਾਂਝਾ ਕੀਤਾ
+Who is running it,ਇਸ ਨੂੰ ਕੌਣ ਚਲਾ ਰਿਹਾ ਹੈ
+Me,ਮੈਂ
+A resource person,ਇੱਕ ਰਿਸੋਰਸ ਪਰਸਨ
+Name of the resource person,ਰਿਸੋਰਸ ਪਰਸਨ ਦਾ ਨਾਮ
+Add a question,ਸਵਾਲ ਜੋੜੋ
+How it came in,ਇਹ ਕਿਵੇਂ ਆਇਆ
+Give it to,ਇਹ ਕਿਸ ਨੂੰ ਦੇਣਾ ਹੈ
+Choose a fellow,ਫੈਲੋ ਚੁਣੋ
+Answer by,ਜਵਾਬ ਦੇਣ ਦੀ ਤਾਰੀਖ਼
+Assign,ਸੌਂਪੋ
+Use Add a question to give one to a fellow.,"ਫੈਲੋ ਨੂੰ ਸਵਾਲ ਦੇਣ ਲਈ ""ਸਵਾਲ ਜੋੜੋ"" ਦਬਾਓ।"
+Write the question.,ਸਵਾਲ ਲਿਖੋ।
+Choose the fellow who will answer it.,ਇਸ ਦਾ ਜਵਾਬ ਦੇਣ ਵਾਲਾ ਫੈਲੋ ਚੁਣੋ।
+Audio,ਆਡੀਓ
+Open the raw audio,ਕੱਚਾ ਆਡੀਓ ਖੋਲ੍ਹੋ
+No raw audio link yet.,ਕੱਚੇ ਆਡੀਓ ਦਾ ਲਿੰਕ ਅਜੇ ਨਹੀਂ ਹੈ।
+Edited audio,ਐਡਿਟ ਕੀਤਾ ਆਡੀਓ
+Fellows pick from this list when they record a session or a client.,ਸੈਸ਼ਨ ਜਾਂ ਕਲਾਇੰਟ ਦਰਜ ਕਰਦੇ ਸਮੇਂ ਫੈਲੋ ਇਸ ਸੂਚੀ ਵਿੱਚੋਂ ਚੁਣਦੇ ਹਨ।
+Name a fellow typed,ਫੈਲੋ ਵੱਲੋਂ ਲਿਖਿਆ ਨਾਮ
+Added by,ਕਿਸ ਨੇ ਜੋੜਿਆ
+What to do,ਕੀ ਕਰਨਾ ਹੈ
+Add to the list,ਸੂਚੀ ਵਿੱਚ ਜੋੜੋ
+Merge into,ਇਸ ਵਿੱਚ ਮਿਲਾਓ
+Merge into…,ਇਸ ਵਿੱਚ ਮਿਲਾਓ…
+Merge,ਮਿਲਾਓ
+It is on records. Merge it instead.,ਇਹ ਰਿਕਾਰਡਾਂ ਵਿੱਚ ਹੈ। ਇਸ ਦੀ ਥਾਂ ਮਿਲਾ ਦਿਓ।
+Nothing waiting,ਕੁਝ ਵੀ ਉਡੀਕ ਵਿੱਚ ਨਹੀਂ
+New names fellows type appear here.,ਫੈਲੋ ਜੋ ਨਵੇਂ ਨਾਮ ਲਿਖਣਗੇ ਉਹ ਇੱਥੇ ਦਿਖਣਗੇ।
+On the list,ਸੂਚੀ ਵਿੱਚ
+Organisation,ਸੰਸਥਾ
+"Add them in the Frappe desk, or fellows can type them in a form.","ਇਹਨਾਂ ਨੂੰ Frappe ਡੈਸਕ ਵਿੱਚ ਜੋੜੋ, ਜਾਂ ਫੈਲੋ ਫਾਰਮ ਵਿੱਚ ਟਾਈਪ ਕਰ ਸਕਦੇ ਹਨ।"
+Audio only,ਸਿਰਫ਼ ਆਡੀਓ
+Feedback video from participants,ਭਾਗੀਦਾਰਾਂ ਦਾ ਫੀਡਬੈਕ ਵੀਡੀਓ
+Feedback video,ਫੀਡਬੈਕ ਵੀਡੀਓ
+Explainer video,ਸਮਝਾਉਣ ਵਾਲਾ ਵੀਡੀਓ
+What are you sharing?,ਤੁਸੀਂ ਕੀ ਸਾਂਝਾ ਕਰ ਰਹੇ ਹੋ?
+Link to the audio,ਆਡੀਓ ਦਾ ਲਿੰਕ
+Up to 5 minutes. Record somewhere quiet.,5 ਮਿੰਟ ਤੱਕ। ਸ਼ਾਂਤ ਥਾਂ ਤੇ ਰਿਕਾਰਡ ਕਰੋ।
+"Upload the audio to Nyaaya's shared Drive folder first, then paste its link here. Check that Nyaaya's team can open it.","ਪਹਿਲਾਂ ਆਡੀਓ ਨੂੰ Nyaaya ਦੇ ਸਾਂਝੇ Drive ਫੋਲਡਰ ਵਿੱਚ ਅੱਪਲੋਡ ਕਰੋ, ਫਿਰ ਉਸ ਦਾ ਲਿੰਕ ਇੱਥੇ ਪੇਸਟ ਕਰੋ। ਵੇਖ ਲਓ ਕਿ Nyaaya ਦੀ ਟੀਮ ਇਸ ਨੂੰ ਖੋਲ੍ਹ ਸਕਦੀ ਹੈ।"
+Give the audio a title.,ਆਡੀਓ ਨੂੰ ਸਿਰਲੇਖ ਦਿਓ।
+Paste the link to your audio.,ਆਪਣੇ ਆਡੀਓ ਦਾ ਲਿੰਕ ਪੇਸਟ ਕਰੋ।
+Video or audio,ਵੀਡੀਓ ਜਾਂ ਆਡੀਓ
+Nyaaya's team will review it. Explainers and audio go on to the editor.,Nyaaya ਦੀ ਟੀਮ ਇਸ ਦੀ ਸਮੀਖਿਆ ਕਰੇਗੀ। ਸਮਝਾਉਣ ਵਾਲੇ ਵੀਡੀਓ ਅਤੇ ਆਡੀਓ ਅੱਗੇ ਐਡੀਟਰ ਕੋਲ ਜਾਂਦੇ ਹਨ।
+Upload a video or audio,ਵੀਡੀਓ ਜਾਂ ਆਡੀਓ ਅੱਪਲੋਡ ਕਰੋ
+"Share an explainer, a feedback video or an audio recording","ਕੋਈ ਸਮਝਾਉਣ ਵਾਲਾ ਵੀਡੀਓ, ਫੀਡਬੈਕ ਵੀਡੀਓ ਜਾਂ ਆਡੀਓ ਰਿਕਾਰਡਿੰਗ ਸਾਂਝੀ ਕਰੋ"
+Toolkit,ਟੂਲਕਿੱਟ
+Opinion piece,ਵਿਚਾਰ ਲੇਖ
+Session material,ਸੈਸ਼ਨ ਸਮੱਗਰੀ
+NGO,NGO
+CBO,CBO
+Only State Managers can manage partner organisations.,ਸਿਰਫ਼ ਰਾਜ ਮੈਨੇਜਰ ਹੀ ਭਾਈਵਾਲ ਸੰਸਥਾਵਾਂ ਨੂੰ ਸੰਭਾਲ ਸਕਦੇ ਹਨ।
+Choose a different organisation to merge into.,ਮਿਲਾਉਣ ਲਈ ਕੋਈ ਹੋਰ ਸੰਸਥਾ ਚੁਣੋ।
+Both organisations must be in the same state.,ਦੋਵੇਂ ਸੰਸਥਾਵਾਂ ਇੱਕੋ ਰਾਜ ਦੀਆਂ ਹੋਣੀਆਂ ਚਾਹੀਦੀਆਂ ਹਨ।
+{0} is named on {1} records. Merge it into another organisation instead.,{0} ਦਾ ਨਾਮ {1} ਰਿਕਾਰਡਾਂ ਵਿੱਚ ਹੈ। ਇਸ ਦੀ ਥਾਂ ਇਸ ਨੂੰ ਕਿਸੇ ਹੋਰ ਸੰਸਥਾ ਵਿੱਚ ਮਿਲਾ ਦਿਓ।
+{0} is in another state.,{0} ਕਿਸੇ ਹੋਰ ਰਾਜ ਵਿੱਚ ਹਨ।
+A feedback video from participants is kept as it is. It does not go to the editor.,ਭਾਗੀਦਾਰਾਂ ਦਾ ਫੀਡਬੈਕ ਵੀਡੀਓ ਜਿਵੇਂ ਹੈ ਉਵੇਂ ਹੀ ਰੱਖਿਆ ਜਾਂਦਾ ਹੈ। ਉਹ ਐਡੀਟਰ ਕੋਲ ਨਹੀਂ ਜਾਂਦਾ।
+Only fellows and State Managers can share a resource.,ਸਿਰਫ਼ ਫੈਲੋ ਅਤੇ ਰਾਜ ਮੈਨੇਜਰ ਹੀ ਸਰੋਤ ਸਾਂਝਾ ਕਰ ਸਕਦੇ ਹਨ।
+Only resources shared from the app can be removed here.,ਇੱਥੋਂ ਸਿਰਫ਼ ਐਪ ਤੋਂ ਸਾਂਝੇ ਕੀਤੇ ਸਰੋਤ ਹੀ ਹਟਾਏ ਜਾ ਸਕਦੇ ਹਨ।
+Only the person who shared it can remove it.,ਇਸ ਨੂੰ ਸਿਰਫ਼ ਸਾਂਝਾ ਕਰਨ ਵਾਲਾ ਹੀ ਹਟਾ ਸਕਦਾ ਹੈ।
+Only the programme team and State Managers can add a question.,ਸਿਰਫ਼ ਪ੍ਰੋਗਰਾਮ ਟੀਮ ਅਤੇ ਰਾਜ ਮੈਨੇਜਰ ਹੀ ਸਵਾਲ ਜੋੜ ਸਕਦੇ ਹਨ।
+A State Manager gives questions to fellows of their own state.,ਰਾਜ ਮੈਨੇਜਰ ਆਪਣੇ ਹੀ ਰਾਜ ਦੇ ਫੈਲੋਆਂ ਨੂੰ ਸਵਾਲ ਦਿੰਦੇ ਹਨ।
+Choose where the question came from.,ਚੁਣੋ ਕਿ ਸਵਾਲ ਕਿੱਥੋਂ ਆਇਆ।
+The due date cannot be in the past.,ਜਵਾਬ ਦੇਣ ਦੀ ਤਾਰੀਖ਼ ਬੀਤੀ ਹੋਈ ਨਹੀਂ ਹੋ ਸਕਦੀ।

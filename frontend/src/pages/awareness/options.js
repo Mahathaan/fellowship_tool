@@ -18,11 +18,16 @@ export const YES_NO = [
   { value: 'No', label: 'No' },
 ]
 
+// What a manager picks in "Who is running it" when the session is not their own.
+export const RESOURCE = '__resource'
+
 export const labelOf = (list, value) => list.find((o) => o.value === value)?.label || value || ''
 
 export function blankDraft() {
   return {
     held: '',
+    runner: '',
+    resource_person: '',
     partner_organisation: '',
     point_of_contact: '',
     date: '',
@@ -53,6 +58,7 @@ export function check(step, d) {
   }
   if (step === 'details') {
     need('held', 'Choose whether the session has happened.')
+    if (d.runner === RESOURCE) need('resource_person', 'Enter the name of the resource person.')
     need('date', 'Choose the date of the session.')
     need('venue', 'Enter where the session is held.')
     need('topic', 'Enter the topic of the session.')
@@ -72,10 +78,13 @@ export function check(step, d) {
 }
 
 // The draft as an LLP Session. State comes from the fellow on the server.
-export function toDoc(d, user) {
+export function toDoc(d, user, state) {
   const held = d.held === 'yes'
   const doc = {
-    fellow: user,
+    // A manager planning for someone else names a fellow, or a resource person.
+    fellow: d.runner && d.runner !== RESOURCE ? d.runner : user,
+    ...(state ? { state } : {}),
+    resource_person: d.runner === RESOURCE ? d.resource_person.trim() : '',
     status: held ? 'Conducted' : 'Planned',
     partner_organisation: d.partner_organisation || null,
     point_of_contact: d.point_of_contact,

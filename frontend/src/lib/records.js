@@ -85,6 +85,9 @@ export function outboxSummary(e) {
 }
 
 // Headings for the list: what is still to come, this week, this month, then by month.
+// Only planned work (a session or video not yet done) is "Coming up"; a record of
+// something already done that carries a later date (usually a mistyped date)
+// stays with this week's work instead of passing for a plan.
 export function groupByWhen(rows, fmt, day) {
   const today = new Date()
   today.setHours(0, 0, 0, 0)
@@ -96,7 +99,7 @@ export function groupByWhen(rows, fmt, day) {
     const date = r.date ? day(r.date) : null
     const title = !date
       ? 'No date'
-      : date > today
+      : date > today && r.status === 'Planned'
         ? 'Coming up'
         : date >= weekStart
           ? 'This week'

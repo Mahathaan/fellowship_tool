@@ -1,15 +1,23 @@
-<!-- Guides, templates and videos Nyaaya has published for fellows. -->
+<!-- Resources: what Nyaaya has published, and what fellows have shared with their state. -->
 <template>
   <main class="screen training">
     <BackButton @back="back" />
     <header>
-      <h1>{{ t('Training material') }}</h1>
-      <p class="intro">{{ t('Guides, documents and videos from Nyaaya') }}</p>
+      <h1>{{ t('Resources') }}</h1>
+      <p class="intro">{{ t('Guides, toolkits and videos for your work') }}</p>
     </header>
+    <div class="switch" role="tablist" :aria-label="t('Resources')">
+      <button v-for="k in ['nyaaya', 'shared']" :key="k" type="button" role="tab" :aria-selected="tab === k" @click="tab = k">
+        {{ t(k === 'nyaaya' ? 'From Nyaaya' : 'Shared by fellows') }}
+      </button>
+    </div>
+    <RouterLink v-if="tab === 'shared' && data?.can_share" to="/training/share" class="btn solid share">{{ t('Upload a resource') }}</RouterLink>
+    <p v-if="failure" class="error" role="alert">{{ failure }}</p>
     <StateBlock v-if="error" kind="error" :message="error" @retry="load" />
-    <StateBlock v-else-if="!sections" kind="loading" />
-    <StateBlock v-else-if="!sections.length" kind="empty" icon="file" :title="t('Nothing here yet')"
-      :message="t('Nyaaya will add guides and videos here.')" />
+    <StateBlock v-else-if="!data" kind="loading" />
+    <StateBlock v-else-if="!sections.length" kind="empty" icon="file"
+      :title="t('Nothing here yet')"
+      :message="t(tab === 'nyaaya' ? 'Nyaaya will add guides and videos here.' : 'Toolkits, articles and session material shared by fellows in your state appear here.')" />
     <section v-for="s in sections" :key="s.title">
       <h2 class="section-title">{{ tv(s.title) }}</h2>
       <ul class="items">
@@ -19,8 +27,10 @@
             <strong>{{ m.title }}</strong>
             <span class="small">{{ meta(m) }}</span>
             <span v-if="m.description" class="small">{{ m.description }}</span>
+            <span v-if="m.shared_by" class="small">{{ t('Shared by {0}', m.shared_by) }}</span>
           </span>
           <a :href="m.url" target="_blank" rel="noopener" class="open">{{ m.kind === 'Video' ? t('Watch') : t('Open') }}</a>
+          <button v-if="m.mine" type="button" class="link drop" @click="unshare(m)">{{ t('Remove') }}</button>
         </li>
       </ul>
     </section>
@@ -29,19 +39,22 @@
 </template>
 
 <script setup>
-import { ref, onMounted } from 'vue'
+import { ref, computed, onMounted } from 'vue'
 import { useRouter } from 'vue-router'
 import BackButton from '../components/BackButton.vue'
 import Icon from '../components/Icon.vue'
 import StateBlock from '../components/StateBlock.vue'
-import { trainingMaterials, isOffline } from '../api'
+import { trainingMaterials, unshareResource, isOffline } from '../api'
 import * as store from '../lib/store'
 import { size } from '../lib/image'
 import { t, tv } from '../i18n'
 
 const router = useRouter()
-const sections = ref(null)
+const data = ref(null)
+const tab = ref('nyaaya')
+const sections = computed(() => (data.value ? data.value[tab.value === 'nyaaya' ? 'sections' : 'shared'] : null))
 const error = ref('')
+const failure = ref('')
 const stale = ref(false)
 const meta = (m) =>
   [m.format, m.size && size(m.size), m.minutes && t(m.minutes === 1 ? '1 min' : '{0} min', m.minutes), tv(m.language)].filter(Boolean).join(' · ')
@@ -49,15 +62,25 @@ const meta = (m) =>
 async function load() {
   error.value = ''
   try {
-    sections.value = (await trainingMaterials()).sections
+    data.value = await trainingMaterials()
     stale.value = false
-    store.set('training', sections.value).catch(() => {})
+    store.set('resources', data.value).catch(() => {})
   } catch (e) {
-    const cached = isOffline(e) ? await store.get('training').catch(() => null) : null
+    const cached = isOffline(e) ? await store.get('resources').catch(() => null) : null
     if (cached) {
-      sections.value = cached
+      data.value = cached
       stale.value = true
     } else error.value = e.message
+  }
+}
+
+async function unshare(m) {
+  failure.value = ''
+  try {
+    await unshareResource(m.name)
+    await load()
+  } catch (e) {
+    failure.value = e.message
   }
 }
 const back = () => (window.history.state?.back ? router.back() : router.replace('/profile'))
@@ -65,6 +88,11 @@ onMounted(load)
 </script>
 
 <style scoped>
+.switch { display: flex; gap: 0.5rem; }
+.switch button { flex: 1; min-height: 2.75rem; border: 1px solid var(--border); border-radius: 0.5rem; background: var(--background); font-weight: 600; }
+.switch button[aria-selected='true'] { border-color: var(--primary); background: #e7f1f2; color: var(--primary); }
+.share { align-self: flex-start; }
+.drop { flex: none; align-self: center; color: var(--muted-foreground); }
 .training { gap: 1.5rem; padding-bottom: 2rem; }
 section { display: flex; flex-direction: column; gap: 0.25rem; }
 .items { list-style: none; margin: 0; padding: 0; }

@@ -68,7 +68,7 @@ const short = (d) => fmt(day(d), { day: 'numeric', month: 'short' })
 const when = (s) => (s ? fmt(new Date(String(s).replace(' ', 'T')), { day: 'numeric', month: 'short' }) : '')
 function sub(v) {
   if (v.status === 'Published' && v.published_on) return t('Published {0}', short(v.published_on))
-  return [v.status === 'Planned' ? t('Not uploaded yet') : t('Updated {0}', when(v.updated)), v.deadline && t('Target {0}', short(v.deadline))]
+  return [v.kind === 'Audio' && t('Audio'), v.kind === 'Feedback video' && t('Feedback video'), v.status === 'Planned' ? t('Not uploaded yet') : t('Updated {0}', when(v.updated)), v.deadline && t('Target {0}', short(v.deadline))]
     .filter(Boolean).join(' · ')
 }
 

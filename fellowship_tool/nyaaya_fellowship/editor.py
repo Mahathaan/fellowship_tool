@@ -13,7 +13,7 @@ from fellowship_tool.nyaaya_fellowship.office import IN_REVIEW
 from fellowship_tool.nyaaya_fellowship.pwa import _app_role
 from fellowship_tool.nyaaya_fellowship.setup import IT_ROLE, VIDEO_EDITOR_ROLE
 
-FIELDS = ["name", "video_title", "fellow", "state", "topic", "deadline", "status", "sent_to_editor_on", "modified", "published_on"]
+FIELDS = ["name", "video_title", "kind", "fellow", "state", "topic", "deadline", "status", "sent_to_editor_on", "modified", "published_on"]
 TABS = {
 	"todo": ([["status", "in", IN_REVIEW], ["sent_to_editor_on", "is", "set"]], "sent_to_editor_on asc"),
 	"edited": ([["status", "=", "Final Uploaded"]], "modified desc"),
@@ -30,6 +30,7 @@ def _row(r):
 	return {
 		"name": r.name,
 		"title": r.video_title,
+		"kind": r.kind or "Explainer video",
 		"fellow_name": frappe.utils.get_fullname(r.fellow) if r.fellow else "",
 		"state": r.state or "",
 		"topic": r.topic or "",

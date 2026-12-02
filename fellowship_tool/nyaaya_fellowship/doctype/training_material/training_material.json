@@ -23,6 +23,8 @@
   "enabled",
   "display_order",
   "language",
+  "shared_by",
+  "state",
   "content_section",
   "file",
   "url",
@@ -79,6 +81,22 @@
    "fieldtype": "Data",
    "label": "Language",
    "description": "e.g. Hindi and English"
+  },
+  {
+   "fieldname": "shared_by",
+   "fieldtype": "Link",
+   "label": "Shared by",
+   "options": "User",
+   "read_only": 1,
+   "description": "Set when a fellow or manager shares it from the app. Blank for what Nyaaya publishes."
+  },
+  {
+   "fieldname": "state",
+   "fieldtype": "Link",
+   "label": "State",
+   "options": "State",
+   "read_only": 1,
+   "description": "Shared resources are seen by the fellows of this state."
   },
   {
    "fieldname": "content_section",

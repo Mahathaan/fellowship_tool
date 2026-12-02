@@ -20,9 +20,7 @@
   </Field>
 
   <Field :label="t('Partner organisation')" id="partner">
-    <SelectBox id="partner" v-model="d.partner_organisation"
-      :placeholder="ctx.partners.value.length ? t('None') : t('No partners in your state yet')"
-      :options="ctx.partners.value.map((p) => ({ value: p, label: p }))" />
+    <PartnerPicker id="partner" v-model="d.partner_organisation" :options="ctx.partners.value" :placeholder="t('None')" />
   </Field>
 
   <Field :label="t('What happened?')" id="topic" required :error="t(errors.topic || '')">
@@ -38,7 +36,7 @@
 import { computed } from 'vue'
 import Field from '../../components/form/Field.vue'
 import Choices from '../../components/form/Choices.vue'
-import SelectBox from '../../components/form/SelectBox.vue'
+import PartnerPicker from '../../components/form/PartnerPicker.vue'
 import Files from '../../components/form/Files.vue'
 import Icon from '../../components/Icon.vue'
 import { formOptions } from '../../lib/formOptions'
