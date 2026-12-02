@@ -59,9 +59,9 @@
 
       <StateBlock v-if="loading && !rows.length" kind="loading" :message="t('Loading your records…')" />
       <StateBlock v-else-if="!error && !loading && !rows.length && !myDrafts.length && !myWaiting.length" kind="empty"
-        :title="search ? t('Nothing matches “{0}”', search) : show === 'flagged' ? t('Nothing to fix') : t('No records yet')"
-        :message="search ? t('Check the spelling, or try a client’s name or a venue.') : show === 'flagged' ? t('Records your state manager sends back will appear here.') : t('When you plan a session or add a client, it will show here.')">
-        <RouterLink v-if="!search && show !== 'flagged'" to="/add" class="button primary">+ {{ t('Add new record') }}</RouterLink>
+        :title="search ? t('Nothing matches “{0}”', search) : t(EMPTY[0])"
+        :message="search ? t('Check the spelling, or try a client’s name or a venue.') : t(EMPTY[1])">
+        <RouterLink v-if="!search && show !== 'flagged' && !overseer" to="/add" class="button primary">+ {{ t('Add new record') }}</RouterLink>
       </StateBlock>
       <button v-if="rows.length < total && !loading" type="button" class="primary outline more" @click="load(true)">
         {{ t('Show more') }}
@@ -81,6 +81,7 @@ import { listRecords, isOffline } from '../../api'
 import * as store from '../../lib/store'
 import { KIND_LABEL, badge, draftSummary, outboxSummary, groupByWhen } from '../../lib/records'
 import { t, fmt, day } from '../../i18n'
+import { session } from '../../session'
 
 const KINDS = [
   { value: '', label: 'All' },
@@ -99,6 +100,19 @@ const SHOW = [
 ]
 const route = useRoute()
 const PAGE = 30
+// Managers, coordinators and the central team see their fellows' records here, not their own.
+const overseer = session.user?.role !== 'Samvidhaan Fellow'
+const EMPTY_FOR = {
+  fellow: {
+    flagged: ['Nothing to fix', 'Records your state manager sends back will appear here.'],
+    any: ['No records yet', 'When you plan a session or add a client, it will show here.'],
+  },
+  overseer: {
+    flagged: ['Nothing flagged', 'Records you send back to a fellow stay here until they fix them.'],
+    any: ['No records here yet', 'Records your fellows add will show here.'],
+  },
+}
+const EMPTY = computed(() => EMPTY_FOR[overseer ? 'overseer' : 'fellow'][show.value === 'flagged' ? 'flagged' : 'any'])
 const CACHE = 'records:last'
 
 const search = ref('')

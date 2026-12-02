@@ -8,7 +8,7 @@
     <template v-else>
       <div class="head">
         <div>
-          <h1>{{ v.title }}</h1>
+          <h1>{{ v.title }}<span v-if="v.kind === 'Audio'" class="tag info kind">{{ t('Audio') }}</span></h1>
           <p class="sub">{{ [v.fellow_name, tv(v.district), tv(v.state)].filter(Boolean).join(' · ') }}</p>
         </div>
         <span class="tag" :class="STATUS[stage][1]">{{ t(STATUS[stage][0]) }}</span>
@@ -24,8 +24,8 @@
               <div v-if="v.deadline"><dt>{{ t('Target date') }}</dt><dd>{{ long(v.deadline) }}</dd></div>
               <div v-if="v.sent_on"><dt>{{ t('Sent for editing') }}</dt><dd>{{ long(v.sent_on) }}</dd></div>
             </dl>
-            <a v-if="v.raw_url" :href="v.raw_url" target="_blank" rel="noopener" class="btn outline">{{ t('Open the raw video') }}</a>
-            <p v-else class="muted">{{ t('No raw video link yet.') }}</p>
+            <a v-if="v.raw_url" :href="v.raw_url" target="_blank" rel="noopener" class="btn outline">{{ t(v.kind === 'Audio' ? 'Open the raw audio' : 'Open the raw video') }}</a>
+            <p v-else class="muted">{{ t(v.kind === 'Audio' ? 'No raw audio link yet.' : 'No raw video link yet.') }}</p>
             <template v-if="v.captions">
               <h3 class="label">{{ t('Caption suggestions') }}</h3>
               <p class="text">{{ v.captions }}</p>
@@ -45,7 +45,7 @@
         </div>
 
         <section class="panel">
-          <h2 class="section-title">{{ t('Edited video') }}</h2>
+          <h2 class="section-title">{{ t(v.kind === 'Audio' ? 'Edited audio' : 'Edited video') }}</h2>
           <template v-if="v.status === 'Published'">
             <p>{{ t('Published on {0}.', long(v.published_on)) }}</p>
             <a v-if="v.published_url" :href="v.published_url" target="_blank" rel="noopener" class="btn outline">{{ t('Open the published video') }}</a>
@@ -134,6 +134,7 @@ onMounted(load)
 
 <style scoped src="./office.css"></style>
 <style scoped>
+.kind { margin-left: 0.75rem; vertical-align: middle; }
 .back { color: var(--primary); font-weight: 600; text-decoration: none; margin-bottom: -1rem; }
 .split { grid-template-columns: 1fr 1fr; }
 @media (max-width: 1023px) { .split { grid-template-columns: 1fr; } }

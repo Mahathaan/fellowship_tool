@@ -8,6 +8,8 @@
  "field_order": [
   "organisation_name",
   "organisation_type",
+  "approval",
+  "added_by",
   "column_break_identity",
   "state",
   "district",
@@ -35,6 +37,22 @@
    "label": "Type",
    "options": "NGO\nCBO\nSchool\nCollege\nGovernment\nLegal Aid Clinic\nOther",
    "reqd": 1
+  },
+  {
+   "default": "Approved",
+   "description": "A name a fellow typed stays Pending until a State Manager adds it to the list.",
+   "fieldname": "approval",
+   "fieldtype": "Select",
+   "in_standard_filter": 1,
+   "label": "Approval",
+   "options": "Approved\nPending"
+  },
+  {
+   "fieldname": "added_by",
+   "fieldtype": "Link",
+   "label": "Added by",
+   "options": "User",
+   "read_only": 1
   },
   {
    "fieldname": "column_break_identity",

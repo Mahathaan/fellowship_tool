@@ -1234,3 +1234,93 @@ Unknown list.,ಗೊತ್ತಿಲ್ಲದ ಪಟ್ಟಿ.
 This video is not waiting for an edit.,ಈ ವೀಡಿಯೊ ಎಡಿಟ್‌ಗಾಗಿ ಕಾಯುತ್ತಿಲ್ಲ.
 Sent to Editor On,ಎಡಿಟರ್‌ಗೆ ಕಳುಹಿಸಿದ ದಿನ
 Set when the team approves the video for editing. The editor's queue is every video with this set.,ತಂಡ ವೀಡಿಯೊವನ್ನು ಎಡಿಟ್‌ಗೆ ಅನುಮೋದಿಸಿದಾಗ ತುಂಬಲಾಗುತ್ತದೆ. ಇದು ಇರುವ ಎಲ್ಲ ವೀಡಿಯೊಗಳು ಎಡಿಟರ್ ಪಟ್ಟಿಯಲ್ಲಿರುತ್ತವೆ.
+Nothing flagged,ಫ್ಲ್ಯಾಗ್ ಮಾಡಿದ್ದು ಏನೂ ಇಲ್ಲ
+Records you send back to a fellow stay here until they fix them.,ನೀವು ಫೆಲೋಗೆ ಹಿಂತಿರುಗಿಸಿದ ದಾಖಲೆಗಳು ಸರಿಪಡಿಸುವವರೆಗೆ ಇಲ್ಲಿರುತ್ತವೆ.
+No records here yet,ಇಲ್ಲಿ ಇನ್ನೂ ದಾಖಲೆಗಳಿಲ್ಲ
+Records your fellows add will show here.,ನಿಮ್ಮ ಫೆಲೋಗಳು ಸೇರಿಸುವ ದಾಖಲೆಗಳು ಇಲ್ಲಿ ಕಾಣಿಸುತ್ತವೆ.
+{0} fixed a flagged record,ಫ್ಲ್ಯಾಗ್ ಮಾಡಿದ ದಾಖಲೆಯನ್ನು {0} ಸರಿಪಡಿಸಿದ್ದಾರೆ
+"{0} fixed the fields you flagged on a record: {1}, {2}.","ನೀವು ಫ್ಲ್ಯಾಗ್ ಮಾಡಿದ ಕ್ಷೇತ್ರಗಳನ್ನು {0} ಸರಿಪಡಿಸಿದ್ದಾರೆ: {1}, {2}."
+New record to check from {0},{0} ಅವರಿಂದ ಪರಿಶೀಲನೆಗೆ ಹೊಸ ದಾಖಲೆ
+"{0} sent a record for checking: {1}, {2}.","{0} ಪರಿಶೀಲನೆಗೆ ದಾಖಲೆ ಕಳುಹಿಸಿದ್ದಾರೆ: {1}, {2}."
+Open it in the app,ಆ್ಯಪ್‌ನಲ್ಲಿ ತೆರೆಯಿರಿ
+Not in the list? Add it,ಪಟ್ಟಿಯಲ್ಲಿ ಇಲ್ಲವೇ? ಸೇರಿಸಿ
+Name of the organisation,ಸಂಸ್ಥೆಯ ಹೆಸರು
+Your state manager checks a new name before it joins the list.,ಹೊಸ ಹೆಸರು ಪಟ್ಟಿಗೆ ಸೇರುವ ಮೊದಲು ನಿಮ್ಮ ರಾಜ್ಯ ವ್ಯವಸ್ಥಾಪಕರು ಅದನ್ನು ಪರಿಶೀಲಿಸುತ್ತಾರೆ.
+Resources,ಸಂಪನ್ಮೂಲಗಳು
+Upload a resource,ಸಂಪನ್ಮೂಲ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ
+Fellows in your state will see it under Resources.,ನಿಮ್ಮ ರಾಜ್ಯದ ಫೆಲೋಗಳು ಇದನ್ನು ಸಂಪನ್ಮೂಲಗಳಲ್ಲಿ ನೋಡುತ್ತಾರೆ.
+What is it?,ಇದು ಏನು?
+A Google Drive link anyone in your state can open.,ನಿಮ್ಮ ರಾಜ್ಯದಲ್ಲಿ ಯಾರಾದರೂ ತೆರೆಯಬಹುದಾದ Google Drive ಲಿಂಕ್.
+For example: Hindi,ಉದಾಹರಣೆ: ಹಿಂದಿ
+Share it,ಹಂಚಿಕೊಳ್ಳಿ
+Choose what kind of resource it is.,ಇದು ಯಾವ ರೀತಿಯ ಸಂಪನ್ಮೂಲ ಎಂದು ಆರಿಸಿ.
+Give the resource a title.,ಸಂಪನ್ಮೂಲಕ್ಕೆ ಶೀರ್ಷಿಕೆ ನೀಡಿ.
+Paste the link to the resource.,ಸಂಪನ್ಮೂಲದ ಲಿಂಕ್ ಅಂಟಿಸಿ.
+"Guides, toolkits and videos for your work","ನಿಮ್ಮ ಕೆಲಸಕ್ಕಾಗಿ ಮಾರ್ಗದರ್ಶಿಗಳು, ಟೂಲ್‌ಕಿಟ್‌ಗಳು ಮತ್ತು ವೀಡಿಯೊಗಳು"
+From Nyaaya,Nyaaya ಕಡೆಯಿಂದ
+Shared by fellows,ಫೆಲೋಗಳು ಹಂಚಿಕೊಂಡದ್ದು
+"Toolkits, articles and session material shared by fellows in your state appear here.","ನಿಮ್ಮ ರಾಜ್ಯದ ಫೆಲೋಗಳು ಹಂಚಿಕೊಂಡ ಟೂಲ್‌ಕಿಟ್‌ಗಳು, ಲೇಖನಗಳು ಮತ್ತು ಅಧಿವೇಶನ ಸಾಮಗ್ರಿ ಇಲ್ಲಿ ಕಾಣಿಸುತ್ತವೆ."
+Shared by {0},{0} ಹಂಚಿಕೊಂಡಿದ್ದಾರೆ
+Who is running it,ಇದನ್ನು ಯಾರು ನಡೆಸುತ್ತಿದ್ದಾರೆ
+Me,ನಾನು
+A resource person,ಒಬ್ಬ ಸಂಪನ್ಮೂಲ ವ್ಯಕ್ತಿ
+Name of the resource person,ಸಂಪನ್ಮೂಲ ವ್ಯಕ್ತಿಯ ಹೆಸರು
+Add a question,ಪ್ರಶ್ನೆ ಸೇರಿಸಿ
+How it came in,ಇದು ಹೇಗೆ ಬಂತು
+Give it to,ಇದನ್ನು ಯಾರಿಗೆ ಕೊಡಬೇಕು
+Choose a fellow,ಫೆಲೋ ಆರಿಸಿ
+Answer by,ಉತ್ತರಿಸಬೇಕಾದ ದಿನಾಂಕ
+Assign,ನಿಯೋಜಿಸಿ
+Use Add a question to give one to a fellow.,"ಫೆಲೋಗೆ ಪ್ರಶ್ನೆ ಕೊಡಲು ""ಪ್ರಶ್ನೆ ಸೇರಿಸಿ"" ಒತ್ತಿ."
+Write the question.,ಪ್ರಶ್ನೆಯನ್ನು ಬರೆಯಿರಿ.
+Choose the fellow who will answer it.,ಇದಕ್ಕೆ ಉತ್ತರಿಸುವ ಫೆಲೋವನ್ನು ಆರಿಸಿ.
+Audio,ಆಡಿಯೊ
+Open the raw audio,ಮೂಲ ಆಡಿಯೊ ತೆರೆಯಿರಿ
+No raw audio link yet.,ಮೂಲ ಆಡಿಯೊ ಲಿಂಕ್ ಇನ್ನೂ ಇಲ್ಲ.
+Edited audio,ಎಡಿಟ್ ಮಾಡಿದ ಆಡಿಯೊ
+Fellows pick from this list when they record a session or a client.,ಅಧಿವೇಶನ ಅಥವಾ ಕಕ್ಷಿದಾರರನ್ನು ದಾಖಲಿಸುವಾಗ ಫೆಲೋಗಳು ಈ ಪಟ್ಟಿಯಿಂದ ಆರಿಸುತ್ತಾರೆ.
+Name a fellow typed,ಫೆಲೋ ಟೈಪ್ ಮಾಡಿದ ಹೆಸರು
+Added by,ಸೇರಿಸಿದವರು
+What to do,ಏನು ಮಾಡಬೇಕು
+Add to the list,ಪಟ್ಟಿಗೆ ಸೇರಿಸಿ
+Merge into,ಇದರೊಂದಿಗೆ ವಿಲೀನಗೊಳಿಸಿ
+Merge into…,ಇದರೊಂದಿಗೆ ವಿಲೀನಗೊಳಿಸಿ…
+Merge,ವಿಲೀನಗೊಳಿಸಿ
+It is on records. Merge it instead.,ಇದು ದಾಖಲೆಗಳಲ್ಲಿ ಇದೆ. ಬದಲಿಗೆ ವಿಲೀನಗೊಳಿಸಿ.
+Nothing waiting,ಕಾಯುತ್ತಿರುವುದು ಏನೂ ಇಲ್ಲ
+New names fellows type appear here.,ಫೆಲೋಗಳು ಟೈಪ್ ಮಾಡುವ ಹೊಸ ಹೆಸರುಗಳು ಇಲ್ಲಿ ಕಾಣಿಸುತ್ತವೆ.
+On the list,ಪಟ್ಟಿಯಲ್ಲಿರುವವು
+Organisation,ಸಂಸ್ಥೆ
+"Add them in the Frappe desk, or fellows can type them in a form.","ಇವನ್ನು Frappe ಡೆಸ್ಕ್‌ನಲ್ಲಿ ಸೇರಿಸಿ, ಅಥವಾ ಫೆಲೋಗಳು ಫಾರ್ಮ್‌ನಲ್ಲಿ ಟೈಪ್ ಮಾಡಬಹುದು."
+Audio only,ಆಡಿಯೊ ಮಾತ್ರ
+Feedback video from participants,ಭಾಗವಹಿಸಿದವರ ಅಭಿಪ್ರಾಯ ವೀಡಿಯೊ
+Feedback video,ಅಭಿಪ್ರಾಯ ವೀಡಿಯೊ
+Explainer video,ವಿವರಣಾ ವೀಡಿಯೊ
+What are you sharing?,ನೀವು ಏನನ್ನು ಹಂಚಿಕೊಳ್ಳುತ್ತಿದ್ದೀರಿ?
+Link to the audio,ಆಡಿಯೊ ಲಿಂಕ್
+Up to 5 minutes. Record somewhere quiet.,5 ನಿಮಿಷಗಳವರೆಗೆ. ಶಾಂತ ಸ್ಥಳದಲ್ಲಿ ರೆಕಾರ್ಡ್ ಮಾಡಿ.
+"Upload the audio to Nyaaya's shared Drive folder first, then paste its link here. Check that Nyaaya's team can open it.","ಮೊದಲು ಆಡಿಯೊವನ್ನು Nyaaya ಹಂಚಿಕೆಯ Drive ಫೋಲ್ಡರ್‌ಗೆ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ, ನಂತರ ಅದರ ಲಿಂಕ್ ಅನ್ನು ಇಲ್ಲಿ ಅಂಟಿಸಿ. Nyaaya ತಂಡ ಅದನ್ನು ತೆರೆಯಬಹುದೇ ಎಂದು ಪರಿಶೀಲಿಸಿ."
+Give the audio a title.,ಆಡಿಯೊಗೆ ಶೀರ್ಷಿಕೆ ನೀಡಿ.
+Paste the link to your audio.,ನಿಮ್ಮ ಆಡಿಯೊದ ಲಿಂಕ್ ಅಂಟಿಸಿ.
+Video or audio,ವೀಡಿಯೊ ಅಥವಾ ಆಡಿಯೊ
+Nyaaya's team will review it. Explainers and audio go on to the editor.,Nyaaya ತಂಡ ಇದನ್ನು ಪರಿಶೀಲಿಸುತ್ತದೆ. ವಿವರಣಾ ವೀಡಿಯೊಗಳು ಮತ್ತು ಆಡಿಯೊ ಮುಂದೆ ಎಡಿಟರ್‌ಗೆ ಹೋಗುತ್ತವೆ.
+Upload a video or audio,ವೀಡಿಯೊ ಅಥವಾ ಆಡಿಯೊ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ
+"Share an explainer, a feedback video or an audio recording","ವಿವರಣಾ ವೀಡಿಯೊ, ಅಭಿಪ್ರಾಯ ವೀಡಿಯೊ ಅಥವಾ ಆಡಿಯೊ ರೆಕಾರ್ಡಿಂಗ್ ಹಂಚಿಕೊಳ್ಳಿ"
+Toolkit,ಟೂಲ್‌ಕಿಟ್
+Opinion piece,ಅಭಿಪ್ರಾಯ ಲೇಖನ
+Session material,ಅಧಿವೇಶನ ಸಾಮಗ್ರಿ
+NGO,NGO
+CBO,CBO
+Only State Managers can manage partner organisations.,ರಾಜ್ಯ ವ್ಯವಸ್ಥಾಪಕರು ಮಾತ್ರ ಪಾಲುದಾರ ಸಂಸ್ಥೆಗಳನ್ನು ನಿರ್ವಹಿಸಬಹುದು.
+Choose a different organisation to merge into.,ವಿಲೀನಗೊಳಿಸಲು ಬೇರೆ ಸಂಸ್ಥೆಯನ್ನು ಆರಿಸಿ.
+Both organisations must be in the same state.,ಎರಡೂ ಸಂಸ್ಥೆಗಳು ಒಂದೇ ರಾಜ್ಯದಲ್ಲಿ ಇರಬೇಕು.
+{0} is named on {1} records. Merge it into another organisation instead.,{0} ಹೆಸರು {1} ದಾಖಲೆಗಳಲ್ಲಿ ಇದೆ. ಬದಲಿಗೆ ಅದನ್ನು ಬೇರೆ ಸಂಸ್ಥೆಯೊಂದಿಗೆ ವಿಲೀನಗೊಳಿಸಿ.
+{0} is in another state.,{0} ಬೇರೆ ರಾಜ್ಯದಲ್ಲಿದ್ದಾರೆ.
+A feedback video from participants is kept as it is. It does not go to the editor.,ಭಾಗವಹಿಸಿದವರ ಅಭಿಪ್ರಾಯ ವೀಡಿಯೊವನ್ನು ಇರುವಂತೆಯೇ ಇಡಲಾಗುತ್ತದೆ. ಅದು ಎಡಿಟರ್‌ಗೆ ಹೋಗುವುದಿಲ್ಲ.
+Only fellows and State Managers can share a resource.,ಫೆಲೋಗಳು ಮತ್ತು ರಾಜ್ಯ ವ್ಯವಸ್ಥಾಪಕರು ಮಾತ್ರ ಸಂಪನ್ಮೂಲ ಹಂಚಿಕೊಳ್ಳಬಹುದು.
+Only resources shared from the app can be removed here.,ಆ್ಯಪ್‌ನಿಂದ ಹಂಚಿಕೊಂಡ ಸಂಪನ್ಮೂಲಗಳನ್ನು ಮಾತ್ರ ಇಲ್ಲಿ ತೆಗೆಯಬಹುದು.
+Only the person who shared it can remove it.,ಹಂಚಿಕೊಂಡವರು ಮಾತ್ರ ಇದನ್ನು ತೆಗೆಯಬಹುದು.
+Only the programme team and State Managers can add a question.,ಕಾರ್ಯಕ್ರಮ ತಂಡ ಮತ್ತು ರಾಜ್ಯ ವ್ಯವಸ್ಥಾಪಕರು ಮಾತ್ರ ಪ್ರಶ್ನೆ ಸೇರಿಸಬಹುದು.
+A State Manager gives questions to fellows of their own state.,ರಾಜ್ಯ ವ್ಯವಸ್ಥಾಪಕರು ತಮ್ಮ ರಾಜ್ಯದ ಫೆಲೋಗಳಿಗೆ ಮಾತ್ರ ಪ್ರಶ್ನೆಗಳನ್ನು ಕೊಡುತ್ತಾರೆ.
+Choose where the question came from.,ಪ್ರಶ್ನೆ ಎಲ್ಲಿಂದ ಬಂತು ಎಂದು ಆರಿಸಿ.
+The due date cannot be in the past.,ಉತ್ತರಿಸುವ ದಿನಾಂಕ ಹಿಂದಿನ ದಿನಾಂಕ ಆಗಿರಬಾರದು.

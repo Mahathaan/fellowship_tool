@@ -11,6 +11,7 @@
   "scheduled_date",
   "partner_organisation",
   "point_of_contact",
+  "resource_person",
   "column_break_session",
   "session_date",
   "venue",
@@ -88,6 +89,12 @@
    "fieldtype": "Link",
    "label": "Partner organisation",
    "options": "Partner Organisation"
+  },
+  {
+   "description": "Fill this in when someone who is not a fellow is running the session.",
+   "fieldname": "resource_person",
+   "fieldtype": "Data",
+   "label": "Resource person"
   },
   {
    "description": "Name and number.",

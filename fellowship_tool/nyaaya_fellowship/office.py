@@ -44,6 +44,7 @@ DATE_FIELD = {
 # Feedback to the fellow clears it (video_documentation.py), so a video waiting
 # on the fellow is never in the editor's queue.
 IN_REVIEW = ("Raw Uploaded", "Revised")
+FEEDBACK_VIDEO = "Feedback video"
 VIDEO_STAGES = (
 	("Raw Uploaded", "Raw uploaded"),
 	("Feedback Given", "Feedback given"),
@@ -384,6 +385,41 @@ def review_question(name, decision, comment=None):
 	return {"status": doc.status}
 
 
+@frappe.whitelist(methods=["POST"])
+def add_question(question, fellow, source=None, tags=None, due_date=None):
+	"""The team adds a question that came in outside the app and gives it to a fellow."""
+	role = _app_role(frappe.get_roles())
+	if role not in REVIEWERS:
+		frappe.throw(_("Only the programme team and State Managers can add a question."), frappe.PermissionError)
+	question = (question or "").strip()
+	if not question:
+		frappe.throw(_("Write the question."))
+	if not frappe.db.get_value("User", {"name": fellow, "enabled": 1}):
+		frappe.throw(_("Choose the fellow who will answer it."))
+	state = frappe.db.get_value("User", fellow, "assigned_state")
+	if role == MANAGER_ROLE and state != frappe.db.get_value("User", frappe.session.user, "assigned_state"):
+		frappe.throw(_("A State Manager gives questions to fellows of their own state."), frappe.PermissionError)
+	if source and source not in frappe.get_meta("Ask Nyaaya Question").get_field("source").options.split("\n"):
+		frappe.throw(_("Choose where the question came from."))
+	if due_date and getdate(due_date) < getdate(nowdate()):
+		frappe.throw(_("The due date cannot be in the past."))
+	doc = frappe.get_doc(
+		{
+			"doctype": "Ask Nyaaya Question",
+			"question": question,
+			"fellow": fellow,
+			"state": state,
+			"source": source or "",
+			"tags": (tags or "").strip(),
+			"received_on": nowdate(),
+			"due_date": due_date or None,
+			"assigned_by": frappe.session.user,
+			"status": "Assigned",
+		}
+	).insert(ignore_permissions=True)
+	return {"name": doc.name}
+
+
 # --- Video pipeline ------------------------------------------------------------
 
 
@@ -398,7 +434,7 @@ def video_pipeline(state=None, month=None):
 	rows = frappe.get_list(
 		"Video Documentation",
 		filters=filters,
-		fields=["name", "video_title", "status", "fellow", "deadline", "modified", "published_on", "sent_to_editor_on"],
+		fields=["name", "video_title", "kind", "status", "fellow", "deadline", "modified", "published_on", "sent_to_editor_on"],
 		order_by="modified desc",
 		limit=300,
 	)
@@ -408,6 +444,7 @@ def video_pipeline(state=None, month=None):
 			{
 				"name": r.name,
 				"title": r.video_title,
+				"kind": r.kind or "Explainer video",
 				"fellow_name": frappe.utils.get_fullname(r.fellow) if r.fellow else "",
 				"date": str(r.published_on or getdate(r.modified)),
 			}
@@ -431,6 +468,8 @@ def send_to_editor(name):
 	doc.check_permission("read")
 	if doc.status not in IN_REVIEW:
 		frappe.throw(_("Only a video in review can go to the editor."))
+	if doc.kind == FEEDBACK_VIDEO:
+		frappe.throw(_("A feedback video from participants is kept as it is. It does not go to the editor."))
 	if not (doc.raw_video_url or doc.raw_video):
 		frappe.throw(_("Add the raw video link before sending it to the editor."))
 	# Central Team reads videos but does not edit them in the desk, so this one

@@ -43,6 +43,7 @@ const items = computed(() => editorOnly ? [{ to: '/office/editor', label: 'Video
   ...(national && user.role !== 'Central Team IT' ? [] : [{ to: '/office/validation', label: 'Validation', badge: attention.validations || null, also: '/office/validate' }]),
   { to: '/office/records', label: 'Records' },
   { to: '/office/fellows', label: 'Fellows' },
+  ...(user.role === 'State Manager' || user.role === 'Central Team IT' || user.role === 'Project Manager' ? [{ to: '/office/partners', label: 'Partner organisations', badge: attention.partners || null }] : []),
   { to: '/office/calendar', label: 'Calendar' },
   { to: '/office/issues', label: 'Systemic issues' },
   { to: '/office/reports', label: 'Reports' },

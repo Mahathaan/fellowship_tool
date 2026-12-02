@@ -992,6 +992,8 @@ def alerts():
 		"flagged": flagged,
 		"comments": comments,
 		"validations": validations,
+		# New partner names waiting for a manager's decision: shown on the desktop sidebar only.
+		"partners": _count("Partner Organisation", [["approval", "=", "Pending"]]) if role in (MANAGER_ROLE, IT_ROLE) else 0,
 		"hearings": hearings,
 		"approvals": approvals,
 		# News, not a task: shown in the list but never counted in the badge.

@@ -110,7 +110,11 @@ export const submitVideoLink = (name, url) => call(`${VIDEOS}.submit_link`, { na
 const OFFICE = 'fellowship_tool.nyaaya_fellowship.office'
 export const office = (method, args) => call(`${OFFICE}.${method}`, args)
 export const editor = (method, args) => call(`fellowship_tool.nyaaya_fellowship.editor.${method}`, args)
-export const trainingMaterials = () => call('fellowship_tool.nyaaya_fellowship.training.materials')
+export const partners = (method, args) => call(`fellowship_tool.nyaaya_fellowship.partners.${method}`, args)
+const TRAINING = 'fellowship_tool.nyaaya_fellowship.training'
+export const trainingMaterials = () => call(`${TRAINING}.materials`)
+export const shareResource = (args) => call(`${TRAINING}.share`, args)
+export const unshareResource = (name) => call(`${TRAINING}.unshare`, { name })
 const ASK = 'fellowship_tool.nyaaya_fellowship.ask'
 export const myQuestions = () => call(`${ASK}.my_questions`)
 export const getQuestion = (name) => call(`${ASK}.question`, { name })

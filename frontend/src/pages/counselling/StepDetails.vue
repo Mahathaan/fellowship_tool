@@ -15,8 +15,7 @@
   </Field>
 
   <Field :label="t('Partner organisation')" id="partner">
-    <SelectBox id="partner" v-model="d.partner_organisation" :placeholder="t('None')"
-      :options="ctx.partners.value.map((p) => ({ value: p, label: p }))" />
+    <PartnerPicker id="partner" v-model="d.partner_organisation" :options="ctx.partners.value" :placeholder="t('None')" />
   </Field>
 
   <Field :label="t('Venue / location')" id="venue">
@@ -42,6 +41,7 @@
 import { ref, watch } from 'vue'
 import Field from '../../components/form/Field.vue'
 import SelectBox from '../../components/form/SelectBox.vue'
+import PartnerPicker from '../../components/form/PartnerPicker.vue'
 import ClientPicker from '../../components/form/ClientPicker.vue'
 import Icon from '../../components/Icon.vue'
 import { VENUE, MODE } from './options'

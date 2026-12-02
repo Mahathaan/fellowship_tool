@@ -32,7 +32,7 @@ def my_videos():
 	rows = frappe.get_list(
 		"Video Documentation",
 		filters={"fellow": user},
-		fields=["name", "video_title", "topic", "deadline", "status", "raw_video_url", "published_on", "modified", "sent_to_editor_on"],
+		fields=["name", "video_title", "kind", "topic", "deadline", "status", "raw_video_url", "published_on", "modified", "sent_to_editor_on"],
 		order_by="modified desc",
 		limit=100,
 	)
@@ -67,6 +67,7 @@ def my_videos():
 			{
 				"name": r.name,
 				"title": r.video_title,
+				"kind": r.kind or "Explainer video",
 				"status": r.status,
 				"stage": _(_stage(r)[0]),
 				"tone": _stage(r)[1],

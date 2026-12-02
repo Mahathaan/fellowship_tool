@@ -23,7 +23,7 @@
       </div>
 
       <ul v-if="me.is_fellow" class="links">
-        <li><RouterLink to="/training">{{ t('Training material') }}<Icon name="chevron" :size="20" /></RouterLink></li>
+        <li><RouterLink to="/training">{{ t('Resources') }}<Icon name="chevron" :size="20" /></RouterLink></li>
         <li><RouterLink to="/videos">{{ t('My videos') }}<Icon name="chevron" :size="20" /></RouterLink></li>
         <li><RouterLink to="/ask">{{ t('Ask Nyaaya') }}<Icon name="chevron" :size="20" /></RouterLink></li>
       </ul>

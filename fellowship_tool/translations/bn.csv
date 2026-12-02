@@ -1234,3 +1234,93 @@ Unknown list.,অজানা তালিকা।
 This video is not waiting for an edit.,এই ভিডিওটি এডিটের অপেক্ষায় নেই।
 Sent to Editor On,এডিটরকে পাঠানোর তারিখ
 Set when the team approves the video for editing. The editor's queue is every video with this set.,টিম ভিডিওটি এডিটের জন্য অনুমোদন করলে পূরণ হয়। এটি থাকা সব ভিডিও এডিটরের তালিকায় থাকে।
+Nothing flagged,কিছুই ফ্ল্যাগ করা নেই
+Records you send back to a fellow stay here until they fix them.,আপনি ফেলোকে ফেরত পাঠানো রেকর্ড ঠিক না হওয়া পর্যন্ত এখানে থাকে।
+No records here yet,এখনও এখানে কোনো রেকর্ড নেই
+Records your fellows add will show here.,"আপনার ফেলোরা যে রেকর্ড যোগ করবেন, তা এখানে দেখা যাবে।"
+{0} fixed a flagged record,{0} ফ্ল্যাগ করা রেকর্ড ঠিক করেছেন
+"{0} fixed the fields you flagged on a record: {1}, {2}.","আপনার ফ্ল্যাগ করা ঘরগুলো {0} ঠিক করেছেন: {1}, {2}।"
+New record to check from {0},{0}-এর কাছ থেকে যাচাইয়ের জন্য নতুন রেকর্ড
+"{0} sent a record for checking: {1}, {2}.","{0} যাচাইয়ের জন্য রেকর্ড পাঠিয়েছেন: {1}, {2}।"
+Open it in the app,অ্যাপে খুলুন
+Not in the list? Add it,তালিকায় নেই? যোগ করুন
+Name of the organisation,সংস্থার নাম
+Your state manager checks a new name before it joins the list.,নতুন নাম তালিকায় যোগ হওয়ার আগে আপনার রাজ্য ম্যানেজার তা যাচাই করেন।
+Resources,রিসোর্স
+Upload a resource,রিসোর্স আপলোড করুন
+Fellows in your state will see it under Resources.,আপনার রাজ্যের ফেলোরা এটি রিসোর্সে দেখবেন।
+What is it?,এটি কী?
+A Google Drive link anyone in your state can open.,এমন একটি Google Drive লিংক যা আপনার রাজ্যের যে কেউ খুলতে পারবেন।
+For example: Hindi,যেমন: হিন্দি
+Share it,শেয়ার করুন
+Choose what kind of resource it is.,এটি কোন ধরনের রিসোর্স তা বেছে নিন।
+Give the resource a title.,রিসোর্সটিকে একটি শিরোনাম দিন।
+Paste the link to the resource.,রিসোর্সের লিংক পেস্ট করুন।
+"Guides, toolkits and videos for your work","আপনার কাজের জন্য গাইড, টুলকিট ও ভিডিও"
+From Nyaaya,Nyaaya-র পক্ষ থেকে
+Shared by fellows,ফেলোদের শেয়ার করা
+"Toolkits, articles and session material shared by fellows in your state appear here.","আপনার রাজ্যের ফেলোদের শেয়ার করা টুলকিট, লেখা ও সেশনের উপকরণ এখানে দেখা যাবে।"
+Shared by {0},{0} শেয়ার করেছেন
+Who is running it,এটি কে পরিচালনা করছেন
+Me,আমি
+A resource person,একজন রিসোর্স পার্সন
+Name of the resource person,রিসোর্স পার্সনের নাম
+Add a question,প্রশ্ন যোগ করুন
+How it came in,এটি কীভাবে এসেছে
+Give it to,এটি কাকে দেবেন
+Choose a fellow,ফেলো বেছে নিন
+Answer by,উত্তর দেওয়ার তারিখ
+Assign,দায়িত্ব দিন
+Use Add a question to give one to a fellow.,"কোনও ফেলোকে প্রশ্ন দিতে ""প্রশ্ন যোগ করুন"" চাপুন।"
+Write the question.,প্রশ্নটি লিখুন।
+Choose the fellow who will answer it.,যিনি এর উত্তর দেবেন সেই ফেলোকে বেছে নিন।
+Audio,অডিও
+Open the raw audio,কাঁচা অডিও খুলুন
+No raw audio link yet.,কাঁচা অডিওর লিংক এখনও নেই।
+Edited audio,এডিট করা অডিও
+Fellows pick from this list when they record a session or a client.,সেশন বা ক্লায়েন্ট নথিভুক্ত করার সময় ফেলোরা এই তালিকা থেকে বেছে নেন।
+Name a fellow typed,ফেলোর টাইপ করা নাম
+Added by,যিনি যোগ করেছেন
+What to do,কী করবেন
+Add to the list,তালিকায় যোগ করুন
+Merge into,এর সঙ্গে মিলিয়ে দিন
+Merge into…,এর সঙ্গে মিলিয়ে দিন…
+Merge,মিলিয়ে দিন
+It is on records. Merge it instead.,এটি রেকর্ডে আছে। এর বদলে মিলিয়ে দিন।
+Nothing waiting,অপেক্ষায় কিছু নেই
+New names fellows type appear here.,ফেলোরা যে নতুন নাম টাইপ করবেন তা এখানে দেখা যাবে।
+On the list,তালিকায় আছে
+Organisation,সংস্থা
+"Add them in the Frappe desk, or fellows can type them in a form.","এগুলি Frappe ডেস্কে যোগ করুন, অথবা ফেলোরা ফর্মে টাইপ করতে পারেন।"
+Audio only,শুধু অডিও
+Feedback video from participants,অংশগ্রহণকারীদের মতামতের ভিডিও
+Feedback video,মতামতের ভিডিও
+Explainer video,ব্যাখ্যামূলক ভিডিও
+What are you sharing?,আপনি কী শেয়ার করছেন?
+Link to the audio,অডিওর লিংক
+Up to 5 minutes. Record somewhere quiet.,৫ মিনিট পর্যন্ত। শান্ত জায়গায় রেকর্ড করুন।
+"Upload the audio to Nyaaya's shared Drive folder first, then paste its link here. Check that Nyaaya's team can open it.","আগে অডিওটি Nyaaya-র শেয়ার করা Drive ফোল্ডারে আপলোড করুন, তারপর তার লিংক এখানে পেস্ট করুন। Nyaaya-র টিম সেটি খুলতে পারছে কিনা দেখে নিন।"
+Give the audio a title.,অডিওকে একটি শিরোনাম দিন।
+Paste the link to your audio.,আপনার অডিওর লিংক পেস্ট করুন।
+Video or audio,ভিডিও বা অডিও
+Nyaaya's team will review it. Explainers and audio go on to the editor.,Nyaaya-র টিম এটি পর্যালোচনা করবে। ব্যাখ্যামূলক ভিডিও ও অডিও এরপর এডিটরের কাছে যায়।
+Upload a video or audio,ভিডিও বা অডিও আপলোড করুন
+"Share an explainer, a feedback video or an audio recording","একটি ব্যাখ্যামূলক ভিডিও, মতামতের ভিডিও বা অডিও রেকর্ডিং শেয়ার করুন"
+Toolkit,টুলকিট
+Opinion piece,মতামতমূলক লেখা
+Session material,সেশনের উপকরণ
+NGO,NGO
+CBO,CBO
+Only State Managers can manage partner organisations.,শুধু রাজ্য ম্যানেজাররাই সহযোগী সংস্থা পরিচালনা করতে পারেন।
+Choose a different organisation to merge into.,মিলিয়ে দেওয়ার জন্য অন্য একটি সংস্থা বেছে নিন।
+Both organisations must be in the same state.,দুটি সংস্থাই একই রাজ্যের হতে হবে।
+{0} is named on {1} records. Merge it into another organisation instead.,{0} নামটি {1}টি রেকর্ডে আছে। এর বদলে এটিকে অন্য একটি সংস্থার সঙ্গে মিলিয়ে দিন।
+{0} is in another state.,{0} অন্য রাজ্যে আছেন।
+A feedback video from participants is kept as it is. It does not go to the editor.,অংশগ্রহণকারীদের মতামতের ভিডিও যেমন আছে তেমনই রাখা হয়। সেটি এডিটরের কাছে যায় না।
+Only fellows and State Managers can share a resource.,শুধু ফেলো ও রাজ্য ম্যানেজাররাই রিসোর্স শেয়ার করতে পারেন।
+Only resources shared from the app can be removed here.,এখান থেকে শুধু অ্যাপ থেকে শেয়ার করা রিসোর্সই সরানো যায়।
+Only the person who shared it can remove it.,শুধু যিনি শেয়ার করেছেন তিনিই এটি সরাতে পারেন।
+Only the programme team and State Managers can add a question.,শুধু প্রোগ্রাম টিম ও রাজ্য ম্যানেজাররাই প্রশ্ন যোগ করতে পারেন।
+A State Manager gives questions to fellows of their own state.,রাজ্য ম্যানেজার নিজের রাজ্যের ফেলোদেরই প্রশ্ন দেন।
+Choose where the question came from.,প্রশ্নটি কোথা থেকে এসেছে তা বেছে নিন।
+The due date cannot be in the past.,উত্তর দেওয়ার তারিখ অতীতের হতে পারবে না।

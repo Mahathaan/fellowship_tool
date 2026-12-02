@@ -25,7 +25,7 @@
       </thead>
       <tbody>
         <tr v-for="v in rows" :key="v.name" class="clickable" @click="open(v)">
-          <td class="strong">{{ v.title }}</td>
+          <td class="strong">{{ v.title }}<span v-if="v.kind === 'Audio'" class="tag info">{{ t('Audio') }}</span></td>
           <td>{{ v.fellow_name }}</td>
           <td>{{ tv(v.state) }}</td>
           <td>{{ v.deadline ? short(v.deadline) : '' }}</td>

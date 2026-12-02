@@ -27,8 +27,12 @@ class LLPSession(Document):
 		# The fellow's form has no state field, but every permission query filters on
 		# one. Take it from the fellow. Left blank it stays mandatory and fails loudly,
 		# which is the right outcome: a session nobody's manager can see is worse.
+		home = frappe.db.get_value("User", self.fellow, "assigned_state")
 		if not self.state:
-			self.state = frappe.db.get_value("User", self.fellow, "assigned_state")
+			self.state = home
+		elif self.is_new() and home and self.state != home:
+			# A manager plans for a fellow of their own state only.
+			frappe.throw(_("{0} is in another state.").format(frappe.utils.get_fullname(self.fellow)))
 
 	def _check_participants(self):
 		"""Who took part is asked of awareness sessions only.
