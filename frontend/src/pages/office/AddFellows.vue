@@ -24,7 +24,7 @@
           <a class="btn solid" :href="fellowsTemplateUrl('xlsx')" download>{{ t('Download template (Excel)') }}</a>
           <a class="btn outline" :href="fellowsTemplateUrl('csv')" download>{{ t('Download as CSV') }}</a>
         </div>
-        <p>{{ t('Columns: Full name, Mobile number, Email, Bar Council ID, Role, State, District, Language, Coordinator email. Email, Language and Coordinator email can be left empty.') }}</p>
+        <p>{{ t('Columns: Full name, Mobile number, Email, Bar Council ID, Role, State, District, Language, Coordinator email. Bar Council ID, Email, Language and Coordinator email can be left empty.') }}</p>
         <p class="note">{{ t('Role, State, District and Language are dropdowns in the template, so you pick instead of typing. Type the mobile number as 10 digits, with no +91 and no spaces. One mobile number can belong to only one account.') }}</p>
       </section>
 

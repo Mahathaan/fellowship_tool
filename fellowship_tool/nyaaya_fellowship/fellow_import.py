@@ -158,8 +158,6 @@ def check_rows(rows, ref):
 		errors += _check_email(row, ref, seen_email)
 		if row["role"] not in ref["roles"]:
 			errors.append(_("Role must be one of: {0}").format(", ".join(ref["roles"])))
-		elif row["role"] == FELLOW_ROLE and not row["bar_council_id"]:
-			errors.append(_("Bar Council ID is missing"))
 		suggestion = _check_place(row, ref, errors)
 		if row["language"] and row["language"] not in ref["languages"]:
 			errors.append(_("Language not found"))

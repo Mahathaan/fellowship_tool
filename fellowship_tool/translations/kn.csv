@@ -1339,7 +1339,7 @@ Check before adding,ಸೇರಿಸುವ ಮೊದಲು ಪರಿಶೀಲಿ�
 Checking your file,ನಿಮ್ಮ ಫೈಲ್ ಪರಿಶೀಲಿಸಲಾಗುತ್ತಿದೆ
 Choose a file,ಫೈಲ್ ಆರಿಸಿ
 Choose a file to upload.,ಅಪ್‌ಲೋಡ್ ಮಾಡಲು ಫೈಲ್ ಆರಿಸಿ.
-"Columns: Full name, Mobile number, Email, Bar Council ID, Role, State, District, Language, Coordinator email. Email, Language and Coordinator email can be left empty.","ಕಾಲಮ್‌ಗಳು: ಪೂರ್ಣ ಹೆಸರು, ಮೊಬೈಲ್ ಸಂಖ್ಯೆ, ಇಮೇಲ್, ಬಾರ್ ಕೌನ್ಸಿಲ್ ಐಡಿ, ಪಾತ್ರ, ರಾಜ್ಯ, ಜಿಲ್ಲೆ, ಭಾಷೆ, ಸಂಯೋಜಕರ ಇಮೇಲ್. ಇಮೇಲ್, ಭಾಷೆ ಮತ್ತು ಸಂಯೋಜಕರ ಇಮೇಲ್ ಖಾಲಿ ಬಿಡಬಹುದು."
+"Columns: Full name, Mobile number, Email, Bar Council ID, Role, State, District, Language, Coordinator email. Bar Council ID, Email, Language and Coordinator email can be left empty.","ಕಾಲಮ್‌ಗಳು: ಪೂರ್ಣ ಹೆಸರು, ಮೊಬೈಲ್ ಸಂಖ್ಯೆ, ಇಮೇಲ್, ಬಾರ್ ಕೌನ್ಸಿಲ್ ಐಡಿ, ಪಾತ್ರ, ರಾಜ್ಯ, ಜಿಲ್ಲೆ, ಭಾಷೆ, ಸಂಯೋಜಕರ ಇಮೇಲ್. ಬಾರ್ ಕೌನ್ಸಿಲ್ ಐಡಿ, ಇಮೇಲ್, ಭಾಷೆ ಮತ್ತು ಸಂಯೋಜಕರ ಇಮೇಲ್ ಖಾಲಿ ಬಿಡಬಹುದು."
 Coordinator email is not a Coordinator account,ಸಂಯೋಜಕರ ಇಮೇಲ್ ಯಾವುದೇ ಸಂಯೋಜಕರ ಖಾತೆಯದ್ದಲ್ಲ
 District not found,ಜಿಲ್ಲೆ ಸಿಗಲಿಲ್ಲ
 Download as CSV,CSV ಆಗಿ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ

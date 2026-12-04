@@ -1339,7 +1339,7 @@ Check before adding,যোগ করার আগে যাচাই করু�
 Checking your file,আপনার ফাইল যাচাই করা হচ্ছে
 Choose a file,ফাইল বেছে নিন
 Choose a file to upload.,আপলোড করতে একটি ফাইল বেছে নিন।
-"Columns: Full name, Mobile number, Email, Bar Council ID, Role, State, District, Language, Coordinator email. Email, Language and Coordinator email can be left empty.","কলাম: পুরো নাম, মোবাইল নম্বর, ইমেল, বার কাউন্সিল আইডি, ভূমিকা, রাজ্য, জেলা, ভাষা, সমন্বয়কের ইমেল। ইমেল, ভাষা ও সমন্বয়কের ইমেল ফাঁকা রাখা যায়।"
+"Columns: Full name, Mobile number, Email, Bar Council ID, Role, State, District, Language, Coordinator email. Bar Council ID, Email, Language and Coordinator email can be left empty.","কলাম: পুরো নাম, মোবাইল নম্বর, ইমেল, বার কাউন্সিল আইডি, ভূমিকা, রাজ্য, জেলা, ভাষা, সমন্বয়কের ইমেল। বার কাউন্সিল আইডি, ইমেল, ভাষা ও সমন্বয়কের ইমেল ফাঁকা রাখা যায়।"
 Coordinator email is not a Coordinator account,সমন্বয়কের ইমেল কোনো সমন্বয়ক অ্যাকাউন্টের নয়
 District not found,জেলা পাওয়া যায়নি
 Download as CSV,CSV হিসেবে ডাউনলোড করুন

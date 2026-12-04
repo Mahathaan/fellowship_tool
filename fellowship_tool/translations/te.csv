@@ -1339,7 +1339,7 @@ Check before adding,జోడించే ముందు తనిఖీ చే
 Checking your file,మీ ఫైల్‌ను తనిఖీ చేస్తున్నాం
 Choose a file,ఫైల్‌ను ఎంచుకోండి
 Choose a file to upload.,అప్‌లోడ్ చేయడానికి ఫైల్‌ను ఎంచుకోండి.
-"Columns: Full name, Mobile number, Email, Bar Council ID, Role, State, District, Language, Coordinator email. Email, Language and Coordinator email can be left empty.","నిలువు వరుసలు: పూర్తి పేరు, మొబైల్ నంబర్, ఇమెయిల్, బార్ కౌన్సిల్ ఐడి, పాత్ర, రాష్ట్రం, జిల్లా, భాష, సమన్వయకర్త ఇమెయిల్. ఇమెయిల్, భాష, సమన్వయకర్త ఇమెయిల్‌ను ఖాళీగా వదిలేయవచ్చు."
+"Columns: Full name, Mobile number, Email, Bar Council ID, Role, State, District, Language, Coordinator email. Bar Council ID, Email, Language and Coordinator email can be left empty.","నిలువు వరుసలు: పూర్తి పేరు, మొబైల్ నంబర్, ఇమెయిల్, బార్ కౌన్సిల్ ఐడి, పాత్ర, రాష్ట్రం, జిల్లా, భాష, సమన్వయకర్త ఇమెయిల్. బార్ కౌన్సిల్ ఐడి, ఇమెయిల్, భాష, సమన్వయకర్త ఇమెయిల్‌ను ఖాళీగా వదిలేయవచ్చు."
 Coordinator email is not a Coordinator account,సమన్వయకర్త ఇమెయిల్ ఏ సమన్వయకర్త ఖాతాదీ కాదు
 District not found,జిల్లా దొరకలేదు
 Download as CSV,CSVగా డౌన్‌లోడ్ చేయండి

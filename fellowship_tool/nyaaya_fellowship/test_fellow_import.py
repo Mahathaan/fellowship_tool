@@ -45,8 +45,8 @@ class TestCheckRows(FrappeTestCase):
 	def test_mobile_already_in_use(self):
 		self.assertEqual(len(_errors(mobile="9820000001")["errors"]), 1)
 
-	def test_fellow_needs_bar_council_id(self):
-		self.assertEqual(len(_errors(bar_council_id="")["errors"]), 1)
+	def test_bar_council_id_is_optional(self):
+		self.assertEqual(_errors(bar_council_id="")["errors"], [])
 
 	def test_misspelt_district_gets_a_suggestion(self):
 		row = _errors(district="Mumbay")

@@ -1339,7 +1339,7 @@ Check before adding,சேர்க்கும் முன் சரிபா�
 Checking your file,உங்கள் கோப்பு சரிபார்க்கப்படுகிறது
 Choose a file,கோப்பைத் தேர்ந்தெடுக்கவும்
 Choose a file to upload.,பதிவேற்ற ஒரு கோப்பைத் தேர்ந்தெடுக்கவும்.
-"Columns: Full name, Mobile number, Email, Bar Council ID, Role, State, District, Language, Coordinator email. Email, Language and Coordinator email can be left empty.","நெடுவரிசைகள்: முழுப் பெயர், மொபைல் எண், மின்னஞ்சல், பார் கவுன்சில் ஐடி, பங்கு, மாநிலம், மாவட்டம், மொழி, ஒருங்கிணைப்பாளர் மின்னஞ்சல். மின்னஞ்சல், மொழி, ஒருங்கிணைப்பாளர் மின்னஞ்சலை வெறுமையாக விடலாம்."
+"Columns: Full name, Mobile number, Email, Bar Council ID, Role, State, District, Language, Coordinator email. Bar Council ID, Email, Language and Coordinator email can be left empty.","நெடுவரிசைகள்: முழுப் பெயர், மொபைல் எண், மின்னஞ்சல், பார் கவுன்சில் ஐடி, பங்கு, மாநிலம், மாவட்டம், மொழி, ஒருங்கிணைப்பாளர் மின்னஞ்சல். பார் கவுன்சில் ஐடி, மின்னஞ்சல், மொழி, ஒருங்கிணைப்பாளர் மின்னஞ்சலை வெறுமையாக விடலாம்."
 Coordinator email is not a Coordinator account,ஒருங்கிணைப்பாளர் மின்னஞ்சல் எந்த ஒருங்கிணைப்பாளர் கணக்கினுடையதும் அல்ல
 District not found,மாவட்டம் கிடைக்கவில்லை
 Download as CSV,CSV ஆகப் பதிவிறக்கவும்

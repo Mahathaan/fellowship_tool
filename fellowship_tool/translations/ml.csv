@@ -1339,7 +1339,7 @@ Check before adding,ചേർക്കുന്നതിന് മുമ്പ�
 Checking your file,നിങ്ങളുടെ ഫയൽ പരിശോധിക്കുന്നു
 Choose a file,ഫയൽ തിരഞ്ഞെടുക്കുക
 Choose a file to upload.,അപ്‌ലോഡ് ചെയ്യാൻ ഒരു ഫയൽ തിരഞ്ഞെടുക്കുക.
-"Columns: Full name, Mobile number, Email, Bar Council ID, Role, State, District, Language, Coordinator email. Email, Language and Coordinator email can be left empty.","കോളങ്ങൾ: പൂർണ്ണ പേര്, മൊബൈൽ നമ്പർ, ഇമെയിൽ, ബാർ കൗൺസിൽ ഐഡി, റോൾ, സംസ്ഥാനം, ജില്ല, ഭാഷ, കോർഡിനേറ്റർ ഇമെയിൽ. ഇമെയിൽ, ഭാഷ, കോർഡിനേറ്റർ ഇമെയിൽ എന്നിവ ഒഴിച്ചിടാം."
+"Columns: Full name, Mobile number, Email, Bar Council ID, Role, State, District, Language, Coordinator email. Bar Council ID, Email, Language and Coordinator email can be left empty.","കോളങ്ങൾ: പൂർണ്ണ പേര്, മൊബൈൽ നമ്പർ, ഇമെയിൽ, ബാർ കൗൺസിൽ ഐഡി, റോൾ, സംസ്ഥാനം, ജില്ല, ഭാഷ, കോർഡിനേറ്റർ ഇമെയിൽ. ബാർ കൗൺസിൽ ഐഡി, ഇമെയിൽ, ഭാഷ, കോർഡിനേറ്റർ ഇമെയിൽ എന്നിവ ഒഴിച്ചിടാം."
 Coordinator email is not a Coordinator account,കോർഡിനേറ്റർ ഇമെയിൽ ഒരു കോർഡിനേറ്റർ അക്കൗണ്ടിന്റേതല്ല
 District not found,ജില്ല കണ്ടെത്തിയില്ല
 Download as CSV,CSV ആയി ഡൗൺലോഡ് ചെയ്യുക

@@ -1339,7 +1339,7 @@ Check before adding,जोड़ने से पहले जाँचें
 Checking your file,आपकी फ़ाइल जाँची जा रही है
 Choose a file,फ़ाइल चुनें
 Choose a file to upload.,अपलोड करने के लिए फ़ाइल चुनें।
-"Columns: Full name, Mobile number, Email, Bar Council ID, Role, State, District, Language, Coordinator email. Email, Language and Coordinator email can be left empty.","कॉलम: पूरा नाम, मोबाइल नंबर, ईमेल, बार काउंसिल आईडी, भूमिका, राज्य, ज़िला, भाषा, समन्वयक का ईमेल। ईमेल, भाषा और समन्वयक का ईमेल खाली छोड़ा जा सकता है।"
+"Columns: Full name, Mobile number, Email, Bar Council ID, Role, State, District, Language, Coordinator email. Bar Council ID, Email, Language and Coordinator email can be left empty.","कॉलम: पूरा नाम, मोबाइल नंबर, ईमेल, बार काउंसिल आईडी, भूमिका, राज्य, ज़िला, भाषा, समन्वयक का ईमेल। बार काउंसिल आईडी, ईमेल, भाषा और समन्वयक का ईमेल खाली छोड़ा जा सकता है।"
 Coordinator email is not a Coordinator account,समन्वयक का ईमेल किसी समन्वयक खाते का नहीं है
 District not found,ज़िला नहीं मिला
 Download as CSV,CSV के रूप में डाउनलोड करें

@@ -943,7 +943,7 @@ Build: `cd frontend && npm ci && npm run build`. The build output is committed s
 - **Fellow Application** DocType holds each application (Waiting, Approved, Rejected). A State Manager sees their own state; the central team, Project Manager and IT see all states, read-only. Nobody below IT can delete one.
 - **Approval** (`/fellowship/office/fellows/applications`, a Fellows/Applications switch on the Fellows page, a count on the Fellows sidebar item, a banner on the State Manager's home): only the State Manager of the applicant's state approves or rejects. Approving creates the fellow's login (Samvidhaan Fellow role, state, district, language); rejecting needs a reason.
 - **Telling the applicant**: an email in their chosen language if they gave one, sent through Frappe's outgoing Email Account (set up Brevo SMTP there; the key never goes in the repo). Either way, logging in shows "Waiting for approval" or "Application not approved" with the reason, after the WhatsApp code proves the number. Login still says nothing about a number before that code.
-- **Bar Council ID is optional for fellows** now; `onboarding.validate_user` no longer requires it. The bulk import still asks for it (unchanged; say if it should follow).
+- **Bar Council ID is optional for fellows everywhere**: `onboarding.validate_user`, the bulk import check and the missing-details report no longer ask for it.
 - `otp.py`: the send and check steps are shared (`send_code`, `check_code`) so the form uses the same rate limits, lockouts and channels as login.
 - 55 new strings in all 11 catalogues (1,451 each).
 - Tests: `test_applications` (6). Not yet run on a bench. Front end checked in a browser against mocked responses.
