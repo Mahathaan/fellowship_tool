@@ -27,6 +27,7 @@
 
       <div class="bottom">
         <p class="note">{{ t('Having trouble? Contact your coordinator.') }}</p>
+        <p class="apply">{{ t('New Samvidhaan Fellow?') }} <RouterLink to="/apply">{{ t('Apply to join') }}</RouterLink></p>
         <button class="primary" :disabled="mobile.length !== 10 || busy">
           {{ busy ? t('Sending code…') : t('Continue') }}
         </button>
@@ -80,6 +81,8 @@ async function submit() {
 
 <style scoped>
 .logo { width: 142px; height: auto; margin: 2.5rem auto 3.5rem; }
+.apply { text-align: center; color: var(--muted-foreground); }
+.apply a { color: var(--primary); font-weight: 700; text-underline-offset: 3px; }
 .form { flex: 1; display: flex; flex-direction: column; gap: 1.5rem; }
 
 .phone {

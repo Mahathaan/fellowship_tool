@@ -1324,3 +1324,128 @@ Only the programme team and State Managers can add a question.,फक्त क�
 A State Manager gives questions to fellows of their own state.,राज्य व्यवस्थापक आपल्याच राज्यातील फेलोंना प्रश्न देतात.
 Choose where the question came from.,प्रश्न कुठून आला ते निवडा.
 The due date cannot be in the past.,उत्तराची तारीख भूतकाळातील असू शकत नाही.
+1 row,1 ओळ
+1. Download the template,1. टेम्पलेट डाउनलोड करा
+2. Upload the filled file,2. भरलेली फाइल अपलोड करा
+Add fellows,फेलो जोडा
+Add {0} fellows,{0} फेलो जोडा
+Added,जोडले
+All {0},सर्व {0}
+An account with this email already exists,या ईमेलचे खाते आधीपासून आहे
+An account with this name already exists. Add an email to tell them apart,या नावाचे खाते आधीपासून आहे. त्यांना वेगळे ओळखण्यासाठी ईमेल जोडा
+Bar Council ID is missing,बार कौन्सिल आयडी नाही
+Check,तपासणी
+Check before adding,जोडण्यापूर्वी तपासा
+Checking your file,तुमची फाइल तपासली जात आहे
+Choose a file,फाइल निवडा
+Choose a file to upload.,अपलोड करण्यासाठी फाइल निवडा.
+"Columns: Full name, Mobile number, Email, Bar Council ID, Role, State, District, Language, Coordinator email. Bar Council ID, Email, Language and Coordinator email can be left empty.","स्तंभ: पूर्ण नाव, मोबाइल नंबर, ईमेल, बार कौन्सिल आयडी, भूमिका, राज्य, जिल्हा, भाषा, समन्वयकाचा ईमेल. बार कौन्सिल आयडी, ईमेल, भाषा आणि समन्वयकाचा ईमेल रिकामे ठेवता येतात."
+Coordinator email is not a Coordinator account,समन्वयकाचा ईमेल कोणत्याही समन्वयक खात्याचा नाही
+District not found,जिल्हा सापडला नाही
+Download as CSV,CSV म्हणून डाउनलोड करा
+Download template (Excel),टेम्पलेट डाउनलोड करा (Excel)
+Download the list of added fellows,जोडलेल्या फेलोंची यादी डाउनलोड करा
+"Download the template, fill in one row for each fellow, then upload it. Every row is checked and shown to you before anything is added.","टेम्पलेट डाउनलोड करा, प्रत्येक फेलोसाठी एक ओळ भरा, मग ते अपलोड करा. काहीही जोडण्यापूर्वी प्रत्येक ओळ तपासून तुम्हाला दाखवली जाते."
+Download the {0} rows to fix,सुधारायच्या {0} ओळी डाउनलोड करा
+Download the {0} rows with reasons,कारणांसह {0} ओळी डाउनलोड करा
+Drop the file here,फाइल इथे टाका
+Email appears twice in this file,हा ईमेल या फाइलमध्ये दोनदा आहे
+Email is not valid,ईमेल बरोबर नाही
+"Every row needs a fix, so nothing will be added.","प्रत्येक ओळीत सुधारणा हवी, म्हणून काहीही जोडले जाणार नाही."
+"Excel or CSV, up to {0} rows","Excel किंवा CSV, कमाल {0} ओळी"
+"Fix the rows marked in red in your file and upload it again, or add the ready rows now.","तुमच्या फाइलमधील लाल खूण असलेल्या ओळी सुधारून पुन्हा अपलोड करा, किंवा आत्ता तयार ओळी जोडा."
+"Fix these in your file, using the dropdowns in the template, then upload it again.","या तुमच्या फाइलमध्ये सुधारा, टेम्पलेटमधील ड्रॉपडाउन वापरा, मग पुन्हा अपलोड करा."
+Full name,पूर्ण नाव
+Full name is missing,पूर्ण नाव नाही
+Go to Fellows,फेलो पानावर जा
+Language not found,भाषा सापडली नाही
+Mobile,मोबाइल
+Mobile needs 10 digits,मोबाइलमध्ये 10 अंक हवेत
+Mobile number already has an account,या मोबाइल नंबरचे खाते आधीपासून आहे
+Mobile number appears twice in this file,हा मोबाइल नंबर या फाइलमध्ये दोनदा आहे
+Most common problem,सर्वात सामान्य अडचण
+Need a fix {0},सुधारणा हवी {0}
+No rows can be added yet,अजून एकही ओळ जोडता येणार नाही
+Nothing has been added yet.,अजून काहीही जोडलेले नाही.
+One row for each fellow. The first row has the column names and the second row is an example you can delete.,प्रत्येक फेलोसाठी एक ओळ. पहिल्या ओळीत स्तंभांची नावे आहेत आणि दुसरी ओळ तुम्ही काढू शकता असे उदाहरण आहे.
+Only a Project Manager or a State Manager can add fellows.,फेलो फक्त प्रोजेक्ट मॅनेजर किंवा स्टेट मॅनेजर जोडू शकतात.
+Ready,तयार
+Ready {0},तयार {0}
+Role must be one of: {0},भूमिका यापैकी एक असावी: {0}
+"Role, State, District and Language are dropdowns in the template, so you pick instead of typing. Type the mobile number as 10 digits, with no +91 and no spaces. One mobile number can belong to only one account.","भूमिका, राज्य, जिल्हा आणि भाषा टेम्पलेटमध्ये ड्रॉपडाउन आहेत, म्हणून टाइप करण्याऐवजी निवडा. मोबाइल नंबर 10 अंकांत, +91 आणि मोकळ्या जागेशिवाय लिहा. एक मोबाइल नंबर फक्त एका खात्याचा असू शकतो."
+Row,ओळ
+"Row numbers are the rows in your file. Nothing is added until you press Add, and the rows that need a fix are skipped.","ओळ क्रमांक म्हणजे तुमच्या फाइलमधील ओळी. जोडा दाबेपर्यंत काहीही जोडले जात नाही, आणि सुधारणा हव्या असलेल्या ओळी वगळल्या जातात."
+Row {0} {1},ओळ {0} {1}
+Send at most {0} rows.,कमाल {0} ओळी पाठवा.
+State must be one of: {0},राज्य यापैकी एक असावे: {0}
+Steps,पायऱ्या
+Template and upload,टेम्पलेट आणि अपलोड
+That is not an Excel or CSV file. Upload the Excel template or a CSV file.,ही Excel किंवा CSV फाइल नाही. Excel टेम्पलेट किंवा CSV फाइल अपलोड करा.
+The file has {0} rows. Upload at most {1} at a time.,फाइलमध्ये {0} ओळी आहेत. एका वेळी कमाल {1} अपलोड करा.
+The file is empty.,फाइल रिकामी आहे.
+"The list has names, mobile numbers and districts only. It does not include login codes or Bar Council IDs.","यादीत फक्त नावे, मोबाइल नंबर आणि जिल्हे आहेत. त्यात लॉगिन कोड किंवा बार कौन्सिल आयडी नाहीत."
+These columns are missing: {0}. Download the template again and copy your rows into it.,हे स्तंभ नाहीत: {0}. टेम्पलेट पुन्हा डाउनलोड करा आणि तुमच्या ओळी त्यात कॉपी करा.
+They can sign in with their mobile number and the code sent on WhatsApp. They appear in Fellows now.,ते त्यांच्या मोबाइल नंबरने आणि WhatsApp वर आलेल्या कोडने साइन इन करू शकतात. ते आता फेलोमध्ये दिसतील.
+This can take a few seconds.,यासाठी काही सेकंद लागू शकतात.
+This file can’t be read,ही फाइल वाचता येत नाही
+Upload a corrected file,दुरुस्त केलेली फाइल अपलोड करा
+Use {0},{0} निवडा
+{0} added,{0} जोडले
+{0} fellows added,{0} फेलो जोडले
+{0} rows,{0} ओळी
+{0} rows were not added,{0} ओळी जोडल्या नाहीत
+(optional),(ऐच्छिक)
+1 fellow application is waiting for you,1 फेलो अर्ज तुमची वाट पाहत आहे
+An account with this email already exists.,या ईमेलचे खाते आधीपासून आहे.
+An application from this number is already waiting.,या नंबरवरून एक अर्ज आधीच प्रलंबित आहे.
+Application not approved,अर्ज मंजूर झाला नाही
+Application sent,अर्ज पाठवला
+Applications {0},अर्ज {0}
+Applied,अर्ज केला
+Apply again,पुन्हा अर्ज करा
+Apply to join,सहभागी होण्यासाठी अर्ज करा
+Change number,नंबर बदला
+Choose your district,तुमचा जिल्हा निवडा
+Choose your district.,तुमचा जिल्हा निवडा.
+Choose your state,तुमचे राज्य निवडा
+Choose your state.,तुमचे राज्य निवडा.
+Enter the code sent on WhatsApp to {0},{0} वर WhatsApp वर पाठवलेला कोड टाका
+Enter your full name.,तुमचे पूर्ण नाव लिहा.
+For Samvidhaan Fellows. Your State Manager checks your details before you can log in.,संविधान फेलोंसाठी. तुम्ही लॉग इन करण्यापूर्वी तुमचे स्टेट मॅनेजर तुमची माहिती तपासतील.
+"Hello {0},<br><br>Your application to join the Samvidhaan Fellowship is approved. Log in at {1} with your mobile number ending {2}.","नमस्कार {0},<br><br>संविधान फेलोशिपमध्ये सहभागी होण्याचा तुमचा अर्ज मंजूर झाला आहे. {1} वर {2} ने संपणाऱ्या तुमच्या मोबाइल नंबरने लॉग इन करा."
+"Hello {0},<br><br>Your application to join the Samvidhaan Fellowship was not approved. Reason from your State Manager: {1}<br><br>You can apply again at {2}.","नमस्कार {0},<br><br>संविधान फेलोशिपमध्ये सहभागी होण्याचा तुमचा अर्ज मंजूर झाला नाही. तुमच्या स्टेट मॅनेजरचे कारण: {1}<br><br>तुम्ही {2} वर पुन्हा अर्ज करू शकता."
+"If you gave an email, we will email you when it is decided.","तुम्ही ईमेल दिला असल्यास, निर्णय झाल्यावर आम्ही तुम्हाला ईमेल करू."
+"If you think this is a mistake, contact the Nyaaya state office.","ही चूक आहे असे वाटत असल्यास, न्यायाच्या राज्य कार्यालयाशी संपर्क साधा."
+Language for the app,ॲपची भाषा
+Log in,लॉग इन करा
+New Samvidhaan Fellow?,नवीन संविधान फेलो?
+New applications appear here.,नवीन अर्ज इथे दिसतील.
+No applications here,इथे एकही अर्ज नाही
+Nyaaya keeps these details to run the fellowship. Only your State Manager and the central team see them.,न्याया ही माहिती फेलोशिप चालवण्यासाठी ठेवते. ती फक्त तुमचे स्टेट मॅनेजर आणि केंद्रीय टीम पाहतात.
+Only State Managers and the central team see applications.,अर्ज फक्त स्टेट मॅनेजर आणि केंद्रीय टीम पाहतात.
+Only the State Manager for {0} can decide this application.,या अर्जावर फक्त {0} चे स्टेट मॅनेजर निर्णय घेऊ शकतात.
+Reason from your State Manager:,तुमच्या स्टेट मॅनेजरचे कारण:
+Reject,नाकारा
+Reject application,अर्ज नाकारा
+Reject {0}’s application?,{0} यांचा अर्ज नाकारायचा?
+Review applications,अर्ज पाहा
+Send application,अर्ज पाठवा
+Tell them why. They see this when they try to log in.,त्यांना कारण सांगा. लॉग इन करताना त्यांना हे दिसेल.
+That email address is not valid.,हा ईमेल पत्ता बरोबर नाही.
+"The number stays free, so they can apply again.","नंबर मोकळा राहतो, त्यामुळे ते पुन्हा अर्ज करू शकतात."
+"Their WhatsApp numbers are verified. Approving creates their login and emails them, if they gave an email.",त्यांचे WhatsApp नंबर सत्यापित आहेत. मंजूर केल्यावर त्यांचे लॉगिन तयार होते आणि त्यांनी ईमेल दिला असल्यास त्यांना ईमेल जातो.
+This application was already decided.,या अर्जावर आधीच निर्णय झाला आहे.
+This number already has an account.,या नंबरचे खाते आधीपासून आहे.
+This number already has an account. Log in instead.,या नंबरचे खाते आधीपासून आहे. लॉग इन करा.
+Verify,सत्यापित करा
+Verify your WhatsApp number first.,आधी तुमचा WhatsApp नंबर सत्यापित करा.
+Verify your WhatsApp number to send the application.,अर्ज पाठवण्यासाठी तुमचा WhatsApp नंबर सत्यापित करा.
+Waiting for State Manager,स्टेट मॅनेजरची प्रतीक्षा
+We will send a code on WhatsApp. This number is how you will log in.,आम्ही WhatsApp वर एक कोड पाठवू. याच नंबरने तुम्ही लॉग इन कराल.
+WhatsApp,WhatsApp
+WhatsApp number,WhatsApp नंबर
+Your Samvidhaan Fellowship application,तुमचा संविधान फेलोशिप अर्ज
+Your Samvidhaan Fellowship application is approved,तुमचा संविधान फेलोशिप अर्ज मंजूर झाला
+Your State Manager for {0} will check it. Once it is approved you can log in with {1}.,{0} चे तुमचे स्टेट मॅनेजर तो तपासतील. मंजूर झाल्यावर तुम्ही {1} ने लॉग इन करू शकता.
+"Your application was sent on {0}. Your State Manager has not decided yet. Try again later. If you gave an email, we will write to you.","तुमचा अर्ज {0} रोजी पाठवला होता. तुमच्या स्टेट मॅनेजरनी अजून निर्णय घेतलेला नाही. नंतर पुन्हा प्रयत्न करा. तुम्ही ईमेल दिला असल्यास, आम्ही तुम्हाला कळवू."
+{0} fellow applications are waiting for you,{0} फेलो अर्ज तुमची वाट पाहत आहेत

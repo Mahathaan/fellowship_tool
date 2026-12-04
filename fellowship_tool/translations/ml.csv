@@ -1324,3 +1324,128 @@ Only the programme team and State Managers can add a question.,പ്രോഗ�
 A State Manager gives questions to fellows of their own state.,സംസ്ഥാന മാനേജർ സ്വന്തം സംസ്ഥാനത്തെ ഫെല്ലോകൾക്ക് മാത്രമേ ചോദ്യങ്ങൾ നൽകൂ.
 Choose where the question came from.,ചോദ്യം എവിടെ നിന്ന് വന്നു എന്ന് തിരഞ്ഞെടുക്കുക.
 The due date cannot be in the past.,ഉത്തരം നൽകേണ്ട തീയതി കഴിഞ്ഞ തീയതിയാകരുത്.
+1 row,1 വരി
+1. Download the template,1. ടെംപ്ലേറ്റ് ഡൗൺലോഡ് ചെയ്യുക
+2. Upload the filled file,2. പൂരിപ്പിച്ച ഫയൽ അപ്‌ലോഡ് ചെയ്യുക
+Add fellows,ഫെല്ലോകളെ ചേർക്കുക
+Add {0} fellows,{0} ഫെല്ലോകളെ ചേർക്കുക
+Added,ചേർത്തു
+All {0},എല്ലാം {0}
+An account with this email already exists,ഈ ഇമെയിലിൽ ഇതിനകം അക്കൗണ്ട് ഉണ്ട്
+An account with this name already exists. Add an email to tell them apart,ഈ പേരിൽ ഇതിനകം അക്കൗണ്ട് ഉണ്ട്. അവരെ വേർതിരിച്ചറിയാൻ ഇമെയിൽ ചേർക്കുക
+Bar Council ID is missing,ബാർ കൗൺസിൽ ഐഡി ഇല്ല
+Check,പരിശോധന
+Check before adding,ചേർക്കുന്നതിന് മുമ്പ് പരിശോധിക്കുക
+Checking your file,നിങ്ങളുടെ ഫയൽ പരിശോധിക്കുന്നു
+Choose a file,ഫയൽ തിരഞ്ഞെടുക്കുക
+Choose a file to upload.,അപ്‌ലോഡ് ചെയ്യാൻ ഒരു ഫയൽ തിരഞ്ഞെടുക്കുക.
+"Columns: Full name, Mobile number, Email, Bar Council ID, Role, State, District, Language, Coordinator email. Bar Council ID, Email, Language and Coordinator email can be left empty.","കോളങ്ങൾ: പൂർണ്ണ പേര്, മൊബൈൽ നമ്പർ, ഇമെയിൽ, ബാർ കൗൺസിൽ ഐഡി, റോൾ, സംസ്ഥാനം, ജില്ല, ഭാഷ, കോർഡിനേറ്റർ ഇമെയിൽ. ബാർ കൗൺസിൽ ഐഡി, ഇമെയിൽ, ഭാഷ, കോർഡിനേറ്റർ ഇമെയിൽ എന്നിവ ഒഴിച്ചിടാം."
+Coordinator email is not a Coordinator account,കോർഡിനേറ്റർ ഇമെയിൽ ഒരു കോർഡിനേറ്റർ അക്കൗണ്ടിന്റേതല്ല
+District not found,ജില്ല കണ്ടെത്തിയില്ല
+Download as CSV,CSV ആയി ഡൗൺലോഡ് ചെയ്യുക
+Download template (Excel),ടെംപ്ലേറ്റ് ഡൗൺലോഡ് ചെയ്യുക (Excel)
+Download the list of added fellows,ചേർത്ത ഫെല്ലോകളുടെ പട്ടിക ഡൗൺലോഡ് ചെയ്യുക
+"Download the template, fill in one row for each fellow, then upload it. Every row is checked and shown to you before anything is added.","ടെംപ്ലേറ്റ് ഡൗൺലോഡ് ചെയ്ത്, ഓരോ ഫെല്ലോയ്ക്കും ഒരു വരി പൂരിപ്പിച്ച്, അപ്‌ലോഡ് ചെയ്യുക. എന്തെങ്കിലും ചേർക്കുന്നതിന് മുമ്പ് ഓരോ വരിയും പരിശോധിച്ച് നിങ്ങളെ കാണിക്കും."
+Download the {0} rows to fix,തിരുത്തേണ്ട {0} വരികൾ ഡൗൺലോഡ് ചെയ്യുക
+Download the {0} rows with reasons,കാരണങ്ങളോടെ {0} വരികൾ ഡൗൺലോഡ് ചെയ്യുക
+Drop the file here,ഫയൽ ഇവിടെ ഇടുക
+Email appears twice in this file,ഈ ഇമെയിൽ ഈ ഫയലിൽ രണ്ടുതവണ ഉണ്ട്
+Email is not valid,ഇമെയിൽ ശരിയല്ല
+"Every row needs a fix, so nothing will be added.","എല്ലാ വരികളും തിരുത്തണം, അതിനാൽ ഒന്നും ചേർക്കില്ല."
+"Excel or CSV, up to {0} rows","Excel അല്ലെങ്കിൽ CSV, പരമാവധി {0} വരികൾ"
+"Fix the rows marked in red in your file and upload it again, or add the ready rows now.","നിങ്ങളുടെ ഫയലിൽ ചുവപ്പ് അടയാളമുള്ള വരികൾ തിരുത്തി വീണ്ടും അപ്‌ലോഡ് ചെയ്യുക, അല്ലെങ്കിൽ തയ്യാറായ വരികൾ ഇപ്പോൾ ചേർക്കുക."
+"Fix these in your file, using the dropdowns in the template, then upload it again.","ഇവ നിങ്ങളുടെ ഫയലിൽ തിരുത്തുക, ടെംപ്ലേറ്റിലെ ഡ്രോപ്പ്ഡൗൺ ഉപയോഗിക്കുക, എന്നിട്ട് വീണ്ടും അപ്‌ലോഡ് ചെയ്യുക."
+Full name,പൂർണ്ണ പേര്
+Full name is missing,പൂർണ്ണ പേര് ഇല്ല
+Go to Fellows,ഫെല്ലോകളിലേക്ക് പോകുക
+Language not found,ഭാഷ കണ്ടെത്തിയില്ല
+Mobile,മൊബൈൽ
+Mobile needs 10 digits,മൊബൈലിന് 10 അക്കങ്ങൾ വേണം
+Mobile number already has an account,ഈ മൊബൈൽ നമ്പറിന് ഇതിനകം അക്കൗണ്ട് ഉണ്ട്
+Mobile number appears twice in this file,ഈ മൊബൈൽ നമ്പർ ഈ ഫയലിൽ രണ്ടുതവണ ഉണ്ട്
+Most common problem,ഏറ്റവും സാധാരണ പ്രശ്നം
+Need a fix {0},തിരുത്തണം {0}
+No rows can be added yet,ഇതുവരെ ഒരു വരിയും ചേർക്കാൻ കഴിയില്ല
+Nothing has been added yet.,ഇതുവരെ ഒന്നും ചേർത്തിട്ടില്ല.
+One row for each fellow. The first row has the column names and the second row is an example you can delete.,"ഓരോ ഫെല്ലോയ്ക്കും ഒരു വരി. ആദ്യ വരിയിൽ കോളം പേരുകളാണ്, രണ്ടാമത്തെ വരി നിങ്ങൾക്ക് ഒഴിവാക്കാവുന്ന ഒരു ഉദാഹരണമാണ്."
+Only a Project Manager or a State Manager can add fellows.,പ്രോജക്ട് മാനേജർക്കോ സ്റ്റേറ്റ് മാനേജർക്കോ മാത്രമേ ഫെല്ലോകളെ ചേർക്കാൻ കഴിയൂ.
+Ready,തയ്യാർ
+Ready {0},തയ്യാർ {0}
+Role must be one of: {0},റോൾ ഇവയിലൊന്നായിരിക്കണം: {0}
+"Role, State, District and Language are dropdowns in the template, so you pick instead of typing. Type the mobile number as 10 digits, with no +91 and no spaces. One mobile number can belong to only one account.","റോൾ, സംസ്ഥാനം, ജില്ല, ഭാഷ എന്നിവ ടെംപ്ലേറ്റിൽ ഡ്രോപ്പ്ഡൗൺ ആണ്, അതിനാൽ ടൈപ്പ് ചെയ്യാതെ തിരഞ്ഞെടുക്കുക. മൊബൈൽ നമ്പർ +91 ഉം ഇടവേളകളും ഇല്ലാതെ 10 അക്കമായി എഴുതുക. ഒരു മൊബൈൽ നമ്പർ ഒരു അക്കൗണ്ടിന് മാത്രമേ ആകാവൂ."
+Row,വരി
+"Row numbers are the rows in your file. Nothing is added until you press Add, and the rows that need a fix are skipped.","വരി നമ്പറുകൾ നിങ്ങളുടെ ഫയലിലെ വരികളാണ്. ചേർക്കുക അമർത്തുന്നതുവരെ ഒന്നും ചേർക്കില്ല, തിരുത്തേണ്ട വരികൾ ഒഴിവാക്കും."
+Row {0} {1},വരി {0} {1}
+Send at most {0} rows.,പരമാവധി {0} വരികൾ അയയ്ക്കുക.
+State must be one of: {0},സംസ്ഥാനം ഇവയിലൊന്നായിരിക്കണം: {0}
+Steps,ഘട്ടങ്ങൾ
+Template and upload,ടെംപ്ലേറ്റും അപ്‌ലോഡും
+That is not an Excel or CSV file. Upload the Excel template or a CSV file.,ഇത് Excel അല്ലെങ്കിൽ CSV ഫയൽ അല്ല. Excel ടെംപ്ലേറ്റ് അല്ലെങ്കിൽ CSV ഫയൽ അപ്‌ലോഡ് ചെയ്യുക.
+The file has {0} rows. Upload at most {1} at a time.,ഫയലിൽ {0} വരികളുണ്ട്. ഒരു തവണ പരമാവധി {1} അപ്‌ലോഡ് ചെയ്യുക.
+The file is empty.,ഫയൽ ശൂന്യമാണ്.
+"The list has names, mobile numbers and districts only. It does not include login codes or Bar Council IDs.",പട്ടികയിൽ പേരുകളും മൊബൈൽ നമ്പറുകളും ജില്ലകളും മാത്രമേ ഉള്ളൂ. ലോഗിൻ കോഡുകളോ ബാർ കൗൺസിൽ ഐഡികളോ ഇല്ല.
+These columns are missing: {0}. Download the template again and copy your rows into it.,ഈ കോളങ്ങൾ ഇല്ല: {0}. ടെംപ്ലേറ്റ് വീണ്ടും ഡൗൺലോഡ് ചെയ്ത് നിങ്ങളുടെ വരികൾ അതിലേക്ക് പകർത്തുക.
+They can sign in with their mobile number and the code sent on WhatsApp. They appear in Fellows now.,അവർക്ക് മൊബൈൽ നമ്പറും WhatsApp-ൽ വന്ന കോഡും ഉപയോഗിച്ച് സൈൻ ഇൻ ചെയ്യാം. അവർ ഇപ്പോൾ ഫെല്ലോകളിൽ കാണും.
+This can take a few seconds.,ഇതിന് കുറച്ച് സെക്കൻഡ് എടുത്തേക്കാം.
+This file can’t be read,ഈ ഫയൽ വായിക്കാൻ കഴിയില്ല
+Upload a corrected file,തിരുത്തിയ ഫയൽ അപ്‌ലോഡ് ചെയ്യുക
+Use {0},{0} ഉപയോഗിക്കുക
+{0} added,{0} ചേർത്തു
+{0} fellows added,{0} ഫെല്ലോകളെ ചേർത്തു
+{0} rows,{0} വരികൾ
+{0} rows were not added,{0} വരികൾ ചേർത്തില്ല
+(optional),(ഐച്ഛികം)
+1 fellow application is waiting for you,1 ഫെല്ലോ അപേക്ഷ നിങ്ങളെ കാത്തിരിക്കുന്നു
+An account with this email already exists.,ഈ ഇമെയിലിൽ ഇതിനകം അക്കൗണ്ട് ഉണ്ട്.
+An application from this number is already waiting.,ഈ നമ്പറിൽ നിന്നുള്ള ഒരു അപേക്ഷ ഇതിനകം കാത്തിരിക്കുന്നു.
+Application not approved,അപേക്ഷ അംഗീകരിച്ചില്ല
+Application sent,അപേക്ഷ അയച്ചു
+Applications {0},അപേക്ഷകൾ {0}
+Applied,അപേക്ഷിച്ച തീയതി
+Apply again,വീണ്ടും അപേക്ഷിക്കുക
+Apply to join,ചേരാൻ അപേക്ഷിക്കുക
+Change number,നമ്പർ മാറ്റുക
+Choose your district,നിങ്ങളുടെ ജില്ല തിരഞ്ഞെടുക്കുക
+Choose your district.,നിങ്ങളുടെ ജില്ല തിരഞ്ഞെടുക്കുക.
+Choose your state,നിങ്ങളുടെ സംസ്ഥാനം തിരഞ്ഞെടുക്കുക
+Choose your state.,നിങ്ങളുടെ സംസ്ഥാനം തിരഞ്ഞെടുക്കുക.
+Enter the code sent on WhatsApp to {0},{0} ലേക്ക് WhatsApp-ൽ അയച്ച കോഡ് നൽകുക
+Enter your full name.,നിങ്ങളുടെ പൂർണ്ണ പേര് എഴുതുക.
+For Samvidhaan Fellows. Your State Manager checks your details before you can log in.,സംവിധാൻ ഫെല്ലോകൾക്ക്. ലോഗിൻ ചെയ്യുന്നതിന് മുമ്പ് നിങ്ങളുടെ സ്റ്റേറ്റ് മാനേജർ വിവരങ്ങൾ പരിശോധിക്കും.
+"Hello {0},<br><br>Your application to join the Samvidhaan Fellowship is approved. Log in at {1} with your mobile number ending {2}.","നമസ്കാരം {0},<br><br>സംവിധാൻ ഫെല്ലോഷിപ്പിൽ ചേരാനുള്ള നിങ്ങളുടെ അപേക്ഷ അംഗീകരിച്ചു. {1} ൽ {2} ൽ അവസാനിക്കുന്ന നിങ്ങളുടെ മൊബൈൽ നമ്പർ ഉപയോഗിച്ച് ലോഗിൻ ചെയ്യുക."
+"Hello {0},<br><br>Your application to join the Samvidhaan Fellowship was not approved. Reason from your State Manager: {1}<br><br>You can apply again at {2}.","നമസ്കാരം {0},<br><br>സംവിധാൻ ഫെല്ലോഷിപ്പിൽ ചേരാനുള്ള നിങ്ങളുടെ അപേക്ഷ അംഗീകരിച്ചില്ല. നിങ്ങളുടെ സ്റ്റേറ്റ് മാനേജറുടെ കാരണം: {1}<br><br>നിങ്ങൾക്ക് {2} ൽ വീണ്ടും അപേക്ഷിക്കാം."
+"If you gave an email, we will email you when it is decided.","നിങ്ങൾ ഇമെയിൽ നൽകിയിട്ടുണ്ടെങ്കിൽ, തീരുമാനമാകുമ്പോൾ ഞങ്ങൾ ഇമെയിൽ അയയ്ക്കും."
+"If you think this is a mistake, contact the Nyaaya state office.","ഇത് തെറ്റാണെന്ന് തോന്നിയാൽ, ന്യായയുടെ സംസ്ഥാന ഓഫീസുമായി ബന്ധപ്പെടുക."
+Language for the app,ആപ്പിന്റെ ഭാഷ
+Log in,ലോഗിൻ ചെയ്യുക
+New Samvidhaan Fellow?,പുതിയ സംവിധാൻ ഫെല്ലോ ആണോ?
+New applications appear here.,പുതിയ അപേക്ഷകൾ ഇവിടെ കാണാം.
+No applications here,ഇവിടെ അപേക്ഷകളൊന്നുമില്ല
+Nyaaya keeps these details to run the fellowship. Only your State Manager and the central team see them.,ഫെല്ലോഷിപ്പ് നടത്താൻ ന്യായ ഈ വിവരങ്ങൾ സൂക്ഷിക്കുന്നു. നിങ്ങളുടെ സ്റ്റേറ്റ് മാനേജറും കേന്ദ്ര ടീമും മാത്രമേ ഇവ കാണൂ.
+Only State Managers and the central team see applications.,അപേക്ഷകൾ സ്റ്റേറ്റ് മാനേജർമാരും കേന്ദ്ര ടീമും മാത്രമേ കാണൂ.
+Only the State Manager for {0} can decide this application.,ഈ അപേക്ഷയിൽ {0} ന്റെ സ്റ്റേറ്റ് മാനേജർക്ക് മാത്രമേ തീരുമാനമെടുക്കാൻ കഴിയൂ.
+Reason from your State Manager:,നിങ്ങളുടെ സ്റ്റേറ്റ് മാനേജറുടെ കാരണം:
+Reject,നിരസിക്കുക
+Reject application,അപേക്ഷ നിരസിക്കുക
+Reject {0}’s application?,{0} ന്റെ അപേക്ഷ നിരസിക്കണോ?
+Review applications,അപേക്ഷകൾ കാണുക
+Send application,അപേക്ഷ അയയ്ക്കുക
+Tell them why. They see this when they try to log in.,കാരണം പറയുക. ലോഗിൻ ചെയ്യുമ്പോൾ അവർക്ക് ഇത് കാണാം.
+That email address is not valid.,ഈ ഇമെയിൽ വിലാസം ശരിയല്ല.
+"The number stays free, so they can apply again.","നമ്പർ സ്വതന്ത്രമായി തുടരും, അതിനാൽ അവർക്ക് വീണ്ടും അപേക്ഷിക്കാം."
+"Their WhatsApp numbers are verified. Approving creates their login and emails them, if they gave an email.","അവരുടെ WhatsApp നമ്പറുകൾ സ്ഥിരീകരിച്ചതാണ്. അംഗീകരിച്ചാൽ അവരുടെ ലോഗിൻ ഉണ്ടാകും, ഇമെയിൽ നൽകിയിട്ടുണ്ടെങ്കിൽ ഇമെയിലും പോകും."
+This application was already decided.,ഈ അപേക്ഷയിൽ ഇതിനകം തീരുമാനമായി.
+This number already has an account.,ഈ നമ്പറിന് ഇതിനകം അക്കൗണ്ട് ഉണ്ട്.
+This number already has an account. Log in instead.,ഈ നമ്പറിന് ഇതിനകം അക്കൗണ്ട് ഉണ്ട്. ലോഗിൻ ചെയ്യുക.
+Verify,സ്ഥിരീകരിക്കുക
+Verify your WhatsApp number first.,ആദ്യം നിങ്ങളുടെ WhatsApp നമ്പർ സ്ഥിരീകരിക്കുക.
+Verify your WhatsApp number to send the application.,അപേക്ഷ അയയ്ക്കാൻ നിങ്ങളുടെ WhatsApp നമ്പർ സ്ഥിരീകരിക്കുക.
+Waiting for State Manager,സ്റ്റേറ്റ് മാനേജറെ കാത്തിരിക്കുന്നു
+We will send a code on WhatsApp. This number is how you will log in.,ഞങ്ങൾ WhatsApp-ൽ ഒരു കോഡ് അയയ്ക്കും. ഈ നമ്പർ ഉപയോഗിച്ചാണ് നിങ്ങൾ ലോഗിൻ ചെയ്യുക.
+WhatsApp,WhatsApp
+WhatsApp number,WhatsApp നമ്പർ
+Your Samvidhaan Fellowship application,നിങ്ങളുടെ സംവിധാൻ ഫെല്ലോഷിപ്പ് അപേക്ഷ
+Your Samvidhaan Fellowship application is approved,നിങ്ങളുടെ സംവിധാൻ ഫെല്ലോഷിപ്പ് അപേക്ഷ അംഗീകരിച്ചു
+Your State Manager for {0} will check it. Once it is approved you can log in with {1}.,{0} ലെ നിങ്ങളുടെ സ്റ്റേറ്റ് മാനേജർ ഇത് പരിശോധിക്കും. അംഗീകരിച്ചാൽ നിങ്ങൾക്ക് {1} ഉപയോഗിച്ച് ലോഗിൻ ചെയ്യാം.
+"Your application was sent on {0}. Your State Manager has not decided yet. Try again later. If you gave an email, we will write to you.",നിങ്ങളുടെ അപേക്ഷ {0} ന് അയച്ചു. നിങ്ങളുടെ സ്റ്റേറ്റ് മാനേജർ ഇതുവരെ തീരുമാനിച്ചിട്ടില്ല. പിന്നീട് വീണ്ടും ശ്രമിക്കുക. ഇമെയിൽ നൽകിയിട്ടുണ്ടെങ്കിൽ ഞങ്ങൾ എഴുതാം.
+{0} fellow applications are waiting for you,{0} ഫെല്ലോ അപേക്ഷകൾ നിങ്ങളെ കാത്തിരിക്കുന്നു

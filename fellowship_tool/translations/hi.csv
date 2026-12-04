@@ -1324,3 +1324,128 @@ Only the programme team and State Managers can add a question.,केवल प�
 A State Manager gives questions to fellows of their own state.,राज्य प्रबंधक अपने ही राज्य के फ़ेलो को सवाल देते हैं।
 Choose where the question came from.,चुनें कि सवाल कहाँ से आया।
 The due date cannot be in the past.,जवाब की तारीख बीती हुई नहीं हो सकती।
+1 row,1 पंक्ति
+1. Download the template,1. टेम्पलेट डाउनलोड करें
+2. Upload the filled file,2. भरी हुई फ़ाइल अपलोड करें
+Add fellows,फ़ेलो जोड़ें
+Add {0} fellows,{0} फ़ेलो जोड़ें
+Added,जोड़े गए
+All {0},सभी {0}
+An account with this email already exists,इस ईमेल से खाता पहले से मौजूद है
+An account with this name already exists. Add an email to tell them apart,इस नाम से खाता पहले से मौजूद है। उन्हें अलग पहचानने के लिए ईमेल जोड़ें
+Bar Council ID is missing,बार काउंसिल आईडी नहीं है
+Check,जाँच
+Check before adding,जोड़ने से पहले जाँचें
+Checking your file,आपकी फ़ाइल जाँची जा रही है
+Choose a file,फ़ाइल चुनें
+Choose a file to upload.,अपलोड करने के लिए फ़ाइल चुनें।
+"Columns: Full name, Mobile number, Email, Bar Council ID, Role, State, District, Language, Coordinator email. Bar Council ID, Email, Language and Coordinator email can be left empty.","कॉलम: पूरा नाम, मोबाइल नंबर, ईमेल, बार काउंसिल आईडी, भूमिका, राज्य, ज़िला, भाषा, समन्वयक का ईमेल। बार काउंसिल आईडी, ईमेल, भाषा और समन्वयक का ईमेल खाली छोड़ा जा सकता है।"
+Coordinator email is not a Coordinator account,समन्वयक का ईमेल किसी समन्वयक खाते का नहीं है
+District not found,ज़िला नहीं मिला
+Download as CSV,CSV के रूप में डाउनलोड करें
+Download template (Excel),टेम्पलेट डाउनलोड करें (Excel)
+Download the list of added fellows,जोड़े गए फ़ेलो की सूची डाउनलोड करें
+"Download the template, fill in one row for each fellow, then upload it. Every row is checked and shown to you before anything is added.","टेम्पलेट डाउनलोड करें, हर फ़ेलो के लिए एक पंक्ति भरें, फिर उसे अपलोड करें। कुछ भी जोड़ने से पहले हर पंक्ति जाँचकर आपको दिखाई जाती है।"
+Download the {0} rows to fix,सुधारने वाली {0} पंक्तियाँ डाउनलोड करें
+Download the {0} rows with reasons,कारण सहित {0} पंक्तियाँ डाउनलोड करें
+Drop the file here,फ़ाइल यहाँ छोड़ें
+Email appears twice in this file,यह ईमेल इस फ़ाइल में दो बार है
+Email is not valid,ईमेल सही नहीं है
+"Every row needs a fix, so nothing will be added.","हर पंक्ति में सुधार चाहिए, इसलिए कुछ भी नहीं जोड़ा जाएगा।"
+"Excel or CSV, up to {0} rows","Excel या CSV, अधिकतम {0} पंक्तियाँ"
+"Fix the rows marked in red in your file and upload it again, or add the ready rows now.","अपनी फ़ाइल में लाल निशान वाली पंक्तियाँ सुधारकर दोबारा अपलोड करें, या अभी सही पंक्तियाँ जोड़ें।"
+"Fix these in your file, using the dropdowns in the template, then upload it again.","इन्हें अपनी फ़ाइल में सुधारें, टेम्पलेट के ड्रॉपडाउन का उपयोग करें, फिर दोबारा अपलोड करें।"
+Full name,पूरा नाम
+Full name is missing,पूरा नाम नहीं है
+Go to Fellows,फ़ेलो पर जाएँ
+Language not found,भाषा नहीं मिली
+Mobile,मोबाइल
+Mobile needs 10 digits,मोबाइल में 10 अंक होने चाहिए
+Mobile number already has an account,इस मोबाइल नंबर का खाता पहले से है
+Mobile number appears twice in this file,यह मोबाइल नंबर इस फ़ाइल में दो बार है
+Most common problem,सबसे आम समस्या
+Need a fix {0},सुधार चाहिए {0}
+No rows can be added yet,अभी कोई पंक्ति नहीं जोड़ी जा सकती
+Nothing has been added yet.,अभी कुछ भी नहीं जोड़ा गया है।
+One row for each fellow. The first row has the column names and the second row is an example you can delete.,हर फ़ेलो के लिए एक पंक्ति। पहली पंक्ति में कॉलम के नाम हैं और दूसरी पंक्ति एक उदाहरण है जिसे आप हटा सकते हैं।
+Only a Project Manager or a State Manager can add fellows.,फ़ेलो केवल प्रोजेक्ट मैनेजर या स्टेट मैनेजर जोड़ सकते हैं।
+Ready,तैयार
+Ready {0},तैयार {0}
+Role must be one of: {0},भूमिका इनमें से एक होनी चाहिए: {0}
+"Role, State, District and Language are dropdowns in the template, so you pick instead of typing. Type the mobile number as 10 digits, with no +91 and no spaces. One mobile number can belong to only one account.","भूमिका, राज्य, ज़िला और भाषा टेम्पलेट में ड्रॉपडाउन हैं, इसलिए टाइप करने के बजाय चुनें। मोबाइल नंबर 10 अंकों में लिखें, +91 और खाली जगह के बिना। एक मोबाइल नंबर केवल एक खाते का हो सकता है।"
+Row,पंक्ति
+"Row numbers are the rows in your file. Nothing is added until you press Add, and the rows that need a fix are skipped.","पंक्ति संख्या आपकी फ़ाइल की पंक्तियाँ हैं। जोड़ें दबाने तक कुछ भी नहीं जुड़ता, और सुधार वाली पंक्तियाँ छोड़ दी जाती हैं।"
+Row {0} {1},पंक्ति {0} {1}
+Send at most {0} rows.,अधिकतम {0} पंक्तियाँ भेजें।
+State must be one of: {0},राज्य इनमें से एक होना चाहिए: {0}
+Steps,चरण
+Template and upload,टेम्पलेट और अपलोड
+That is not an Excel or CSV file. Upload the Excel template or a CSV file.,यह Excel या CSV फ़ाइल नहीं है। Excel टेम्पलेट या CSV फ़ाइल अपलोड करें।
+The file has {0} rows. Upload at most {1} at a time.,फ़ाइल में {0} पंक्तियाँ हैं। एक बार में अधिकतम {1} अपलोड करें।
+The file is empty.,फ़ाइल खाली है।
+"The list has names, mobile numbers and districts only. It does not include login codes or Bar Council IDs.","सूची में केवल नाम, मोबाइल नंबर और ज़िले हैं। इसमें लॉगिन कोड या बार काउंसिल आईडी नहीं हैं।"
+These columns are missing: {0}. Download the template again and copy your rows into it.,ये कॉलम नहीं हैं: {0}। टेम्पलेट दोबारा डाउनलोड करें और अपनी पंक्तियाँ उसमें कॉपी करें।
+They can sign in with their mobile number and the code sent on WhatsApp. They appear in Fellows now.,वे अपने मोबाइल नंबर और WhatsApp पर आए कोड से साइन इन कर सकते हैं। वे अब फ़ेलो में दिखेंगे।
+This can take a few seconds.,इसमें कुछ सेकंड लग सकते हैं।
+This file can’t be read,यह फ़ाइल पढ़ी नहीं जा सकती
+Upload a corrected file,सुधारी हुई फ़ाइल अपलोड करें
+Use {0},{0} चुनें
+{0} added,{0} जोड़े गए
+{0} fellows added,{0} फ़ेलो जोड़े गए
+{0} rows,{0} पंक्तियाँ
+{0} rows were not added,{0} पंक्तियाँ नहीं जोड़ी गईं
+(optional),(वैकल्पिक)
+1 fellow application is waiting for you,1 फ़ेलो आवेदन आपकी प्रतीक्षा में है
+An account with this email already exists.,इस ईमेल से खाता पहले से मौजूद है।
+An application from this number is already waiting.,इस नंबर से एक आवेदन पहले से प्रतीक्षा में है।
+Application not approved,आवेदन स्वीकार नहीं हुआ
+Application sent,आवेदन भेज दिया गया
+Applications {0},आवेदन {0}
+Applied,आवेदन किया
+Apply again,फिर से आवेदन करें
+Apply to join,जुड़ने के लिए आवेदन करें
+Change number,नंबर बदलें
+Choose your district,अपना ज़िला चुनें
+Choose your district.,अपना ज़िला चुनें।
+Choose your state,अपना राज्य चुनें
+Choose your state.,अपना राज्य चुनें।
+Enter the code sent on WhatsApp to {0},{0} पर WhatsApp पर भेजा गया कोड डालें
+Enter your full name.,अपना पूरा नाम लिखें।
+For Samvidhaan Fellows. Your State Manager checks your details before you can log in.,संविधान फ़ेलो के लिए। लॉग इन करने से पहले आपके स्टेट मैनेजर आपकी जानकारी जाँचेंगे।
+"Hello {0},<br><br>Your application to join the Samvidhaan Fellowship is approved. Log in at {1} with your mobile number ending {2}.","नमस्ते {0},<br><br>संविधान फ़ेलोशिप से जुड़ने का आपका आवेदन स्वीकार हो गया है। {1} पर {2} पर ख़त्म होने वाले अपने मोबाइल नंबर से लॉग इन करें।"
+"Hello {0},<br><br>Your application to join the Samvidhaan Fellowship was not approved. Reason from your State Manager: {1}<br><br>You can apply again at {2}.","नमस्ते {0},<br><br>संविधान फ़ेलोशिप से जुड़ने का आपका आवेदन स्वीकार नहीं हुआ। आपके स्टेट मैनेजर का कारण: {1}<br><br>आप {2} पर फिर से आवेदन कर सकते हैं।"
+"If you gave an email, we will email you when it is decided.","अगर आपने ईमेल दिया है, तो फ़ैसला होने पर हम आपको ईमेल करेंगे।"
+"If you think this is a mistake, contact the Nyaaya state office.","अगर आपको लगता है कि यह ग़लती है, तो न्याया के राज्य कार्यालय से संपर्क करें।"
+Language for the app,ऐप की भाषा
+Log in,लॉग इन करें
+New Samvidhaan Fellow?,नए संविधान फ़ेलो?
+New applications appear here.,नए आवेदन यहाँ दिखेंगे।
+No applications here,यहाँ कोई आवेदन नहीं
+Nyaaya keeps these details to run the fellowship. Only your State Manager and the central team see them.,न्याया ये जानकारी फ़ेलोशिप चलाने के लिए रखता है। इन्हें केवल आपके स्टेट मैनेजर और केंद्रीय टीम देखते हैं।
+Only State Managers and the central team see applications.,आवेदन केवल स्टेट मैनेजर और केंद्रीय टीम देखते हैं।
+Only the State Manager for {0} can decide this application.,इस आवेदन पर केवल {0} के स्टेट मैनेजर फ़ैसला कर सकते हैं।
+Reason from your State Manager:,आपके स्टेट मैनेजर का कारण:
+Reject,अस्वीकार करें
+Reject application,आवेदन अस्वीकार करें
+Reject {0}’s application?,{0} का आवेदन अस्वीकार करें?
+Review applications,आवेदन देखें
+Send application,आवेदन भेजें
+Tell them why. They see this when they try to log in.,उन्हें कारण बताएँ। लॉग इन करने पर उन्हें यह दिखेगा।
+That email address is not valid.,यह ईमेल पता सही नहीं है।
+"The number stays free, so they can apply again.","नंबर ख़ाली रहता है, इसलिए वे फिर से आवेदन कर सकते हैं।"
+"Their WhatsApp numbers are verified. Approving creates their login and emails them, if they gave an email.","इनके WhatsApp नंबर सत्यापित हैं। स्वीकार करने पर इनका लॉगिन बनता है और ईमेल जाता है, अगर उन्होंने ईमेल दिया है।"
+This application was already decided.,इस आवेदन पर पहले ही फ़ैसला हो चुका है।
+This number already has an account.,इस नंबर का खाता पहले से है।
+This number already has an account. Log in instead.,इस नंबर का खाता पहले से है। लॉग इन करें।
+Verify,सत्यापित करें
+Verify your WhatsApp number first.,पहले अपना WhatsApp नंबर सत्यापित करें।
+Verify your WhatsApp number to send the application.,आवेदन भेजने के लिए अपना WhatsApp नंबर सत्यापित करें।
+Waiting for State Manager,स्टेट मैनेजर की प्रतीक्षा
+We will send a code on WhatsApp. This number is how you will log in.,हम WhatsApp पर एक कोड भेजेंगे। इसी नंबर से आप लॉग इन करेंगे।
+WhatsApp,WhatsApp
+WhatsApp number,WhatsApp नंबर
+Your Samvidhaan Fellowship application,आपका संविधान फ़ेलोशिप आवेदन
+Your Samvidhaan Fellowship application is approved,आपका संविधान फ़ेलोशिप आवेदन स्वीकार हो गया
+Your State Manager for {0} will check it. Once it is approved you can log in with {1}.,{0} के आपके स्टेट मैनेजर इसे जाँचेंगे। स्वीकार होने के बाद आप {1} से लॉग इन कर सकते हैं।
+"Your application was sent on {0}. Your State Manager has not decided yet. Try again later. If you gave an email, we will write to you.","आपका आवेदन {0} को भेजा गया था। आपके स्टेट मैनेजर ने अभी फ़ैसला नहीं किया है। बाद में फिर कोशिश करें। अगर आपने ईमेल दिया है, तो हम आपको लिखेंगे।"
+{0} fellow applications are waiting for you,{0} फ़ेलो आवेदन आपकी प्रतीक्षा में हैं

@@ -5,7 +5,14 @@
         <h1>{{ t('Fellows') }}</h1>
         <p class="sub">{{ rows ? t(rows.length === 1 ? '1 fellow' : '{0} fellows', rows.length) + (user.state ? ` · ${tv(user.state)}` : '') : '' }}</p>
       </div>
-      <div class="actions"><button type="button" class="btn outline" :disabled="!rows" @click="exportCsv">{{ t('Export') }}</button></div>
+      <div class="actions">
+        <button type="button" class="btn outline" :disabled="!rows" @click="exportCsv">{{ t('Export') }}</button>
+        <router-link v-if="canAdd" to="/office/fellows/add" class="btn solid">{{ t('Add fellows') }}</router-link>
+      </div>
+    </div>
+    <div v-if="seesApplications" class="subtabs">
+      <span class="chip" aria-pressed="true">{{ t('Fellows') }}</span>
+      <RouterLink to="/office/fellows/applications" class="chip">{{ t('Applications {0}', attention.applications || '') }}</RouterLink>
     </div>
     <div class="filters">
       <label class="sr" for="district">{{ t('District') }}</label>
@@ -51,9 +58,12 @@ import StateBlock from '../../components/StateBlock.vue'
 import { office } from '../../api'
 import { downloadCsv } from '../../lib/csv'
 import { session } from '../../session'
+import { attention } from '../../lib/alerts'
 import { t, fmt, tv } from '../../i18n'
 
 const user = session.user
+const canAdd = ['Project Manager', 'Central Team IT', 'State Manager'].includes(user.role)
+const seesApplications = ['State Manager', 'Central Team', 'Central Team IT', 'Project Manager'].includes(user.role)
 const rows = ref(null)
 const districts = ref([])
 const district = ref('')
@@ -85,4 +95,6 @@ onMounted(load)
 .muted { color: var(--muted-foreground); font-weight: 400; }
 td .tag + .tag { margin-left: 0.375rem; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.subtabs { display: flex; gap: 0.625rem; margin-top: -1rem; }
+.subtabs .chip { display: inline-flex; align-items: center; text-decoration: none; }
 </style>

@@ -1324,3 +1324,128 @@ Only the programme team and State Managers can add a question.,କେବଳ ପ�
 A State Manager gives questions to fellows of their own state.,ରାଜ୍ୟ ମ୍ୟାନେଜର ନିଜ ରାଜ୍ୟର ଫେଲୋମାନଙ୍କୁ ହିଁ ପ୍ରଶ୍ନ ଦିଅନ୍ତି।
 Choose where the question came from.,ପ୍ରଶ୍ନ କେଉଁଠୁ ଆସିଲା ତାହା ବାଛନ୍ତୁ।
 The due date cannot be in the past.,ଉତ୍ତର ଦେବାର ତାରିଖ ଅତୀତର ହୋଇପାରିବ ନାହିଁ।
+1 row,1 ଧାଡ଼ି
+1. Download the template,1. ଟେମ୍ପ୍ଲେଟ୍ ଡାଉନଲୋଡ୍ କରନ୍ତୁ
+2. Upload the filled file,2. ପୂରଣ କରାଯାଇଥିବା ଫାଇଲ୍ ଅପଲୋଡ୍ କରନ୍ତୁ
+Add fellows,ଫେଲୋ ଯୋଡ଼ନ୍ତୁ
+Add {0} fellows,{0} ଫେଲୋ ଯୋଡ଼ନ୍ତୁ
+Added,ଯୋଡ଼ାଗଲା
+All {0},ସମସ୍ତ {0}
+An account with this email already exists,ଏହି ଇମେଲରେ ପୂର୍ବରୁ ଖାତା ଅଛି
+An account with this name already exists. Add an email to tell them apart,ଏହି ନାମରେ ପୂର୍ବରୁ ଖାତା ଅଛି। ସେମାନଙ୍କୁ ଅଲଗା ଚିହ୍ନିବା ପାଇଁ ଇମେଲ ଯୋଡ଼ନ୍ତୁ
+Bar Council ID is missing,ବାର୍ କାଉନସିଲ୍ ଆଇଡି ନାହିଁ
+Check,ଯାଞ୍ଚ
+Check before adding,ଯୋଡ଼ିବା ପୂର୍ବରୁ ଯାଞ୍ଚ କରନ୍ତୁ
+Checking your file,ଆପଣଙ୍କ ଫାଇଲ୍ ଯାଞ୍ଚ ହେଉଛି
+Choose a file,ଫାଇଲ୍ ବାଛନ୍ତୁ
+Choose a file to upload.,ଅପଲୋଡ୍ କରିବାକୁ ଏକ ଫାଇଲ୍ ବାଛନ୍ତୁ।
+"Columns: Full name, Mobile number, Email, Bar Council ID, Role, State, District, Language, Coordinator email. Bar Council ID, Email, Language and Coordinator email can be left empty.","ସ୍ତମ୍ଭ: ପୂରା ନାମ, ମୋବାଇଲ୍ ନମ୍ବର, ଇମେଲ, ବାର୍ କାଉନସିଲ୍ ଆଇଡି, ଭୂମିକା, ରାଜ୍ୟ, ଜିଲ୍ଲା, ଭାଷା, ସମନ୍ୱୟକାରୀଙ୍କ ଇମେଲ। ବାର୍ କାଉନସିଲ୍ ଆଇଡି, ଇମେଲ, ଭାଷା ଏବଂ ସମନ୍ୱୟକାରୀଙ୍କ ଇମେଲ ଖାଲି ଛାଡ଼ିହେବ।"
+Coordinator email is not a Coordinator account,ସମନ୍ୱୟକାରୀଙ୍କ ଇମେଲ କୌଣସି ସମନ୍ୱୟକାରୀ ଖାତାର ନୁହେଁ
+District not found,ଜିଲ୍ଲା ମିଳିଲା ନାହିଁ
+Download as CSV,CSV ଭାବେ ଡାଉନଲୋଡ୍ କରନ୍ତୁ
+Download template (Excel),ଟେମ୍ପ୍ଲେଟ୍ ଡାଉନଲୋଡ୍ କରନ୍ତୁ (Excel)
+Download the list of added fellows,ଯୋଡ଼ାଯାଇଥିବା ଫେଲୋଙ୍କ ତାଲିକା ଡାଉନଲୋଡ୍ କରନ୍ତୁ
+"Download the template, fill in one row for each fellow, then upload it. Every row is checked and shown to you before anything is added.","ଟେମ୍ପ୍ଲେଟ୍ ଡାଉନଲୋଡ୍ କରନ୍ତୁ, ପ୍ରତ୍ୟେକ ଫେଲୋ ପାଇଁ ଗୋଟିଏ ଧାଡ଼ି ପୂରଣ କରନ୍ତୁ, ତା'ପରେ ଅପଲୋଡ୍ କରନ୍ତୁ। କିଛି ଯୋଡ଼ିବା ପୂର୍ବରୁ ପ୍ରତ୍ୟେକ ଧାଡ଼ି ଯାଞ୍ଚ କରି ଆପଣଙ୍କୁ ଦେଖାଯାଏ।"
+Download the {0} rows to fix,ସଂଶୋଧନ ଦରକାର {0} ଧାଡ଼ି ଡାଉନଲୋଡ୍ କରନ୍ତୁ
+Download the {0} rows with reasons,କାରଣ ସହିତ {0} ଧାଡ଼ି ଡାଉନଲୋଡ୍ କରନ୍ତୁ
+Drop the file here,ଫାଇଲ୍ ଏଠାରେ ଛାଡ଼ନ୍ତୁ
+Email appears twice in this file,ଏହି ଇମେଲ ଏହି ଫାଇଲରେ ଦୁଇଥର ଅଛି
+Email is not valid,ଇମେଲ ଠିକ୍ ନୁହେଁ
+"Every row needs a fix, so nothing will be added.","ପ୍ରତ୍ୟେକ ଧାଡ଼ି ସଂଶୋଧନ ଦରକାର, ତେଣୁ କିଛି ଯୋଡ଼ାଯିବ ନାହିଁ।"
+"Excel or CSV, up to {0} rows","Excel କିମ୍ବା CSV, ସର୍ବାଧିକ {0} ଧାଡ଼ି"
+"Fix the rows marked in red in your file and upload it again, or add the ready rows now.","ଆପଣଙ୍କ ଫାଇଲରେ ଲାଲ୍ ଚିହ୍ନିତ ଧାଡ଼ିଗୁଡ଼ିକ ସଂଶୋଧନ କରି ପୁଣି ଅପଲୋଡ୍ କରନ୍ତୁ, କିମ୍ବା ଏବେ ପ୍ରସ୍ତୁତ ଧାଡ଼ିଗୁଡ଼ିକ ଯୋଡ଼ନ୍ତୁ।"
+"Fix these in your file, using the dropdowns in the template, then upload it again.","ଏଗୁଡ଼ିକୁ ଆପଣଙ୍କ ଫାଇଲରେ ସଂଶୋଧନ କରନ୍ତୁ, ଟେମ୍ପ୍ଲେଟ୍‌ର ଡ୍ରପଡାଉନ୍ ବ୍ୟବହାର କରନ୍ତୁ, ତା'ପରେ ପୁଣି ଅପଲୋଡ୍ କରନ୍ତୁ।"
+Full name,ପୂରା ନାମ
+Full name is missing,ପୂରା ନାମ ନାହିଁ
+Go to Fellows,ଫେଲୋ ପୃଷ୍ଠାକୁ ଯାଆନ୍ତୁ
+Language not found,ଭାଷା ମିଳିଲା ନାହିଁ
+Mobile,ମୋବାଇଲ୍
+Mobile needs 10 digits,ମୋବାଇଲ୍‌ରେ 10 ଅଙ୍କ ଦରକାର
+Mobile number already has an account,ଏହି ମୋବାଇଲ୍ ନମ୍ବରରେ ପୂର୍ବରୁ ଖାତା ଅଛି
+Mobile number appears twice in this file,ଏହି ମୋବାଇଲ୍ ନମ୍ବର ଏହି ଫାଇଲରେ ଦୁଇଥର ଅଛି
+Most common problem,ସବୁଠାରୁ ସାଧାରଣ ସମସ୍ୟା
+Need a fix {0},ସଂଶୋଧନ ଦରକାର {0}
+No rows can be added yet,ଏପର୍ଯ୍ୟନ୍ତ କୌଣସି ଧାଡ଼ି ଯୋଡ଼ିହେବ ନାହିଁ
+Nothing has been added yet.,ଏପର୍ଯ୍ୟନ୍ତ କିଛି ଯୋଡ଼ାଯାଇ ନାହିଁ।
+One row for each fellow. The first row has the column names and the second row is an example you can delete.,ପ୍ରତ୍ୟେକ ଫେଲୋ ପାଇଁ ଗୋଟିଏ ଧାଡ଼ି। ପ୍ରଥମ ଧାଡ଼ିରେ ସ୍ତମ୍ଭ ନାମ ଅଛି ଏବଂ ଦ୍ୱିତୀୟ ଧାଡ଼ି ଆପଣ ହଟାଇପାରିବେ ଏପରି ଏକ ଉଦାହରଣ।
+Only a Project Manager or a State Manager can add fellows.,କେବଳ ପ୍ରୋଜେକ୍ଟ ମ୍ୟାନେଜର୍ କିମ୍ବା ଷ୍ଟେଟ୍ ମ୍ୟାନେଜର୍ ଫେଲୋ ଯୋଡ଼ିପାରିବେ।
+Ready,ପ୍ରସ୍ତୁତ
+Ready {0},ପ୍ରସ୍ତୁତ {0}
+Role must be one of: {0},ଭୂମିକା ଏଥିମଧ୍ୟରୁ ଗୋଟିଏ ହେବା ଉଚିତ: {0}
+"Role, State, District and Language are dropdowns in the template, so you pick instead of typing. Type the mobile number as 10 digits, with no +91 and no spaces. One mobile number can belong to only one account.","ଭୂମିକା, ରାଜ୍ୟ, ଜିଲ୍ଲା ଏବଂ ଭାଷା ଟେମ୍ପ୍ଲେଟ୍‌ରେ ଡ୍ରପଡାଉନ୍, ତେଣୁ ଟାଇପ୍ ନକରି ବାଛନ୍ତୁ। ମୋବାଇଲ୍ ନମ୍ବର +91 ଏବଂ ଖାଲି ସ୍ଥାନ ବିନା 10 ଅଙ୍କରେ ଲେଖନ୍ତୁ। ଗୋଟିଏ ମୋବାଇଲ୍ ନମ୍ବର କେବଳ ଗୋଟିଏ ଖାତାର ହୋଇପାରିବ।"
+Row,ଧାଡ଼ି
+"Row numbers are the rows in your file. Nothing is added until you press Add, and the rows that need a fix are skipped.","ଧାଡ଼ି ସଂଖ୍ୟା ହେଉଛି ଆପଣଙ୍କ ଫାଇଲର ଧାଡ଼ି। ଯୋଡ଼ନ୍ତୁ ଦବାଇବା ପର୍ଯ୍ୟନ୍ତ କିଛି ଯୋଡ଼ାଯାଏ ନାହିଁ, ଏବଂ ସଂଶୋଧନ ଦରକାର ଧାଡ଼ିଗୁଡ଼ିକ ଛାଡ଼ି ଦିଆଯାଏ।"
+Row {0} {1},ଧାଡ଼ି {0} {1}
+Send at most {0} rows.,ସର୍ବାଧିକ {0} ଧାଡ଼ି ପଠାନ୍ତୁ।
+State must be one of: {0},ରାଜ୍ୟ ଏଥିମଧ୍ୟରୁ ଗୋଟିଏ ହେବା ଉଚିତ: {0}
+Steps,ପଦକ୍ଷେପ
+Template and upload,ଟେମ୍ପ୍ଲେଟ୍ ଓ ଅପଲୋଡ୍
+That is not an Excel or CSV file. Upload the Excel template or a CSV file.,ଏହା Excel କିମ୍ବା CSV ଫାଇଲ୍ ନୁହେଁ। Excel ଟେମ୍ପ୍ଲେଟ୍ କିମ୍ବା CSV ଫାଇଲ୍ ଅପଲୋଡ୍ କରନ୍ତୁ।
+The file has {0} rows. Upload at most {1} at a time.,ଫାଇଲରେ {0} ଧାଡ଼ି ଅଛି। ଥରକେ ସର୍ବାଧିକ {1} ଅପଲୋଡ୍ କରନ୍ତୁ।
+The file is empty.,ଫାଇଲ୍ ଖାଲି ଅଛି।
+"The list has names, mobile numbers and districts only. It does not include login codes or Bar Council IDs.","ତାଲିକାରେ କେବଳ ନାମ, ମୋବାଇଲ୍ ନମ୍ବର ଓ ଜିଲ୍ଲା ଅଛି। ଏଥିରେ ଲଗଇନ୍ କୋଡ୍ କିମ୍ବା ବାର୍ କାଉନସିଲ୍ ଆଇଡି ନାହିଁ।"
+These columns are missing: {0}. Download the template again and copy your rows into it.,ଏହି ସ୍ତମ୍ଭ ନାହିଁ: {0}। ଟେମ୍ପ୍ଲେଟ୍ ପୁଣି ଡାଉନଲୋଡ୍ କରି ଆପଣଙ୍କ ଧାଡ଼ିଗୁଡ଼ିକ ଏଥିରେ କପି କରନ୍ତୁ।
+They can sign in with their mobile number and the code sent on WhatsApp. They appear in Fellows now.,ସେମାନେ ସେମାନଙ୍କ ମୋବାଇଲ୍ ନମ୍ବର ଏବଂ WhatsApp ରେ ଆସିଥିବା କୋଡ୍ ଦ୍ୱାରା ସାଇନ୍ ଇନ୍ କରିପାରିବେ। ସେମାନେ ବର୍ତ୍ତମାନ ଫେଲୋରେ ଦେଖାଯିବେ।
+This can take a few seconds.,ଏଥିରେ କିଛି ସେକେଣ୍ଡ ଲାଗିପାରେ।
+This file can’t be read,ଏହି ଫାଇଲ୍ ପଢ଼ାଯାଇପାରିବ ନାହିଁ
+Upload a corrected file,ସଂଶୋଧିତ ଫାଇଲ୍ ଅପଲୋଡ୍ କରନ୍ତୁ
+Use {0},{0} ବ୍ୟବହାର କରନ୍ତୁ
+{0} added,{0} ଯୋଡ଼ାଗଲା
+{0} fellows added,{0} ଫେଲୋ ଯୋଡ଼ାଗଲେ
+{0} rows,{0} ଧାଡ଼ି
+{0} rows were not added,{0} ଧାଡ଼ି ଯୋଡ଼ାଗଲା ନାହିଁ
+(optional),(ଇଚ୍ଛାଧୀନ)
+1 fellow application is waiting for you,1ଟି ଫେଲୋ ଆବେଦନ ଆପଣଙ୍କ ଅପେକ୍ଷାରେ ଅଛି
+An account with this email already exists.,ଏହି ଇମେଲରେ ପୂର୍ବରୁ ଖାତା ଅଛି।
+An application from this number is already waiting.,ଏହି ନମ୍ବରରୁ ଗୋଟିଏ ଆବେଦନ ପୂର୍ବରୁ ଅପେକ୍ଷାରେ ଅଛି।
+Application not approved,ଆବେଦନ ଅନୁମୋଦିତ ହେଲା ନାହିଁ
+Application sent,ଆବେଦନ ପଠାଗଲା
+Applications {0},ଆବେଦନ {0}
+Applied,ଆବେଦନ ତାରିଖ
+Apply again,ପୁଣି ଆବେଦନ କରନ୍ତୁ
+Apply to join,ଯୋଗ ଦେବାକୁ ଆବେଦନ କରନ୍ତୁ
+Change number,ନମ୍ବର ବଦଳାନ୍ତୁ
+Choose your district,ଆପଣଙ୍କ ଜିଲ୍ଲା ବାଛନ୍ତୁ
+Choose your district.,ଆପଣଙ୍କ ଜିଲ୍ଲା ବାଛନ୍ତୁ।
+Choose your state,ଆପଣଙ୍କ ରାଜ୍ୟ ବାଛନ୍ତୁ
+Choose your state.,ଆପଣଙ୍କ ରାଜ୍ୟ ବାଛନ୍ତୁ।
+Enter the code sent on WhatsApp to {0},{0} କୁ WhatsApp ରେ ପଠାଯାଇଥିବା କୋଡ୍ ଲେଖନ୍ତୁ
+Enter your full name.,ଆପଣଙ୍କ ପୂରା ନାମ ଲେଖନ୍ତୁ।
+For Samvidhaan Fellows. Your State Manager checks your details before you can log in.,ସମ୍ବିଧାନ ଫେଲୋଙ୍କ ପାଇଁ। ଲଗଇନ୍ କରିବା ପୂର୍ବରୁ ଆପଣଙ୍କ ଷ୍ଟେଟ୍ ମ୍ୟାନେଜର୍ ଆପଣଙ୍କ ବିବରଣୀ ଯାଞ୍ଚ କରିବେ।
+"Hello {0},<br><br>Your application to join the Samvidhaan Fellowship is approved. Log in at {1} with your mobile number ending {2}.","ନମସ୍କାର {0},<br><br>ସମ୍ବିଧାନ ଫେଲୋସିପରେ ଯୋଗ ଦେବାର ଆପଣଙ୍କ ଆବେଦନ ଅନୁମୋଦିତ ହୋଇଛି। {1} ରେ {2} ରେ ଶେଷ ହେଉଥିବା ଆପଣଙ୍କ ମୋବାଇଲ୍ ନମ୍ବର ଦ୍ୱାରା ଲଗଇନ୍ କରନ୍ତୁ।"
+"Hello {0},<br><br>Your application to join the Samvidhaan Fellowship was not approved. Reason from your State Manager: {1}<br><br>You can apply again at {2}.","ନମସ୍କାର {0},<br><br>ସମ୍ବିଧାନ ଫେଲୋସିପରେ ଯୋଗ ଦେବାର ଆପଣଙ୍କ ଆବେଦନ ଅନୁମୋଦିତ ହୋଇନାହିଁ। ଆପଣଙ୍କ ଷ୍ଟେଟ୍ ମ୍ୟାନେଜରଙ୍କ କାରଣ: {1}<br><br>ଆପଣ {2} ରେ ପୁଣି ଆବେଦନ କରିପାରିବେ।"
+"If you gave an email, we will email you when it is decided.","ଆପଣ ଇମେଲ ଦେଇଥିଲେ, ନିଷ୍ପତ୍ତି ହେଲେ ଆମେ ଆପଣଙ୍କୁ ଇମେଲ କରିବୁ।"
+"If you think this is a mistake, contact the Nyaaya state office.","ଏହା ଭୁଲ ବୋଲି ଲାଗିଲେ, ନ୍ୟାୟାର ରାଜ୍ୟ କାର୍ଯ୍ୟାଳୟ ସହ ଯୋଗାଯୋଗ କରନ୍ତୁ।"
+Language for the app,ଆପ୍‌ର ଭାଷା
+Log in,ଲଗଇନ୍ କରନ୍ତୁ
+New Samvidhaan Fellow?,ନୂଆ ସମ୍ବିଧାନ ଫେଲୋ?
+New applications appear here.,ନୂଆ ଆବେଦନ ଏଠାରେ ଦେଖାଯିବ।
+No applications here,ଏଠାରେ କୌଣସି ଆବେଦନ ନାହିଁ
+Nyaaya keeps these details to run the fellowship. Only your State Manager and the central team see them.,ଫେଲୋସିପ୍ ଚଳାଇବା ପାଇଁ ନ୍ୟାୟା ଏହି ବିବରଣୀ ରଖେ। କେବଳ ଆପଣଙ୍କ ଷ୍ଟେଟ୍ ମ୍ୟାନେଜର୍ ଓ କେନ୍ଦ୍ରୀୟ ଦଳ ଏହା ଦେଖନ୍ତି।
+Only State Managers and the central team see applications.,ଆବେଦନ କେବଳ ଷ୍ଟେଟ୍ ମ୍ୟାନେଜର୍ ଓ କେନ୍ଦ୍ରୀୟ ଦଳ ଦେଖନ୍ତି।
+Only the State Manager for {0} can decide this application.,ଏହି ଆବେଦନ ଉପରେ କେବଳ {0} ର ଷ୍ଟେଟ୍ ମ୍ୟାନେଜର୍ ନିଷ୍ପତ୍ତି ନେଇପାରିବେ।
+Reason from your State Manager:,ଆପଣଙ୍କ ଷ୍ଟେଟ୍ ମ୍ୟାନେଜରଙ୍କ କାରଣ:
+Reject,ପ୍ରତ୍ୟାଖ୍ୟାନ କରନ୍ତୁ
+Reject application,ଆବେଦନ ପ୍ରତ୍ୟାଖ୍ୟାନ କରନ୍ତୁ
+Reject {0}’s application?,{0} ଙ୍କ ଆବେଦନ ପ୍ରତ୍ୟାଖ୍ୟାନ କରିବେ?
+Review applications,ଆବେଦନ ଦେଖନ୍ତୁ
+Send application,ଆବେଦନ ପଠାନ୍ତୁ
+Tell them why. They see this when they try to log in.,ସେମାନଙ୍କୁ କାରଣ କୁହନ୍ତୁ। ଲଗଇନ୍ କଲାବେଳେ ସେମାନେ ଏହା ଦେଖିବେ।
+That email address is not valid.,ଏହି ଇମେଲ ଠିକଣା ଠିକ୍ ନୁହେଁ।
+"The number stays free, so they can apply again.","ନମ୍ବର ଖାଲି ରହେ, ତେଣୁ ସେମାନେ ପୁଣି ଆବେଦନ କରିପାରିବେ।"
+"Their WhatsApp numbers are verified. Approving creates their login and emails them, if they gave an email.",ସେମାନଙ୍କ WhatsApp ନମ୍ବର ଯାଞ୍ଚ ହୋଇଛି। ଅନୁମୋଦନ କଲେ ସେମାନଙ୍କ ଲଗଇନ୍ ତିଆରି ହୁଏ ଏବଂ ଇମେଲ ଦେଇଥିଲେ ଇମେଲ ଯାଏ।
+This application was already decided.,ଏହି ଆବେଦନ ଉପରେ ପୂର୍ବରୁ ନିଷ୍ପତ୍ତି ହୋଇସାରିଛି।
+This number already has an account.,ଏହି ନମ୍ବରରେ ପୂର୍ବରୁ ଖାତା ଅଛି।
+This number already has an account. Log in instead.,ଏହି ନମ୍ବରରେ ପୂର୍ବରୁ ଖାତା ଅଛି। ଲଗଇନ୍ କରନ୍ତୁ।
+Verify,ଯାଞ୍ଚ କରନ୍ତୁ
+Verify your WhatsApp number first.,ପ୍ରଥମେ ଆପଣଙ୍କ WhatsApp ନମ୍ବର ଯାଞ୍ଚ କରନ୍ତୁ।
+Verify your WhatsApp number to send the application.,ଆବେଦନ ପଠାଇବାକୁ ଆପଣଙ୍କ WhatsApp ନମ୍ବର ଯାଞ୍ଚ କରନ୍ତୁ।
+Waiting for State Manager,ଷ୍ଟେଟ୍ ମ୍ୟାନେଜରଙ୍କ ଅପେକ୍ଷାରେ
+We will send a code on WhatsApp. This number is how you will log in.,ଆମେ WhatsApp ରେ ଏକ କୋଡ୍ ପଠାଇବୁ। ଏହି ନମ୍ବରରେ ଆପଣ ଲଗଇନ୍ କରିବେ।
+WhatsApp,WhatsApp
+WhatsApp number,WhatsApp ନମ୍ବର
+Your Samvidhaan Fellowship application,ଆପଣଙ୍କ ସମ୍ବିଧାନ ଫେଲୋସିପ୍ ଆବେଦନ
+Your Samvidhaan Fellowship application is approved,ଆପଣଙ୍କ ସମ୍ବିଧାନ ଫେଲୋସିପ୍ ଆବେଦନ ଅନୁମୋଦିତ ହୋଇଛି
+Your State Manager for {0} will check it. Once it is approved you can log in with {1}.,{0} ର ଆପଣଙ୍କ ଷ୍ଟେଟ୍ ମ୍ୟାନେଜର୍ ଏହା ଯାଞ୍ଚ କରିବେ। ଅନୁମୋଦନ ପରେ ଆପଣ {1} ରେ ଲଗଇନ୍ କରିପାରିବେ।
+"Your application was sent on {0}. Your State Manager has not decided yet. Try again later. If you gave an email, we will write to you.",ଆପଣଙ୍କ ଆବେଦନ {0} ରେ ପଠାଯାଇଥିଲା। ଆପଣଙ୍କ ଷ୍ଟେଟ୍ ମ୍ୟାନେଜର୍ ଏପର୍ଯ୍ୟନ୍ତ ନିଷ୍ପତ୍ତି ନେଇନାହାନ୍ତି। ପରେ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ। ଇମେଲ ଦେଇଥିଲେ ଆମେ ଆପଣଙ୍କୁ ଲେଖିବୁ।
+{0} fellow applications are waiting for you,{0}ଟି ଫେଲୋ ଆବେଦନ ଆପଣଙ୍କ ଅପେକ୍ଷାରେ ଅଛି

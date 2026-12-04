@@ -205,7 +205,7 @@ ONBOARDING_FIELDS = (
 		"label": "Bar Council ID",
 		"fieldtype": "Data",
 		"insert_after": "assigned_coordinator",
-		"description": "Enrolment number. Required for a Samvidhaan Fellow.",
+		"description": "Enrolment number. Optional; a fellow can add it later.",
 	},
 	{
 		"fieldname": "preferred_channel",

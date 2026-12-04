@@ -28,15 +28,17 @@ function message(body) {
 
 export async function call(method, args, { get = false } = {}) {
   let res
+  // A FormData body (a file) carries its own content type, boundary included.
+  const upload = args instanceof FormData
   try {
     res = await fetch(`/api/method/${method}`, {
       method: get ? 'GET' : 'POST',
       headers: {
         Accept: 'application/json',
-        ...(get ? {} : { 'Content-Type': 'application/json' }),
+        ...(get || upload ? {} : { 'Content-Type': 'application/json' }),
         ...(csrf() ? { 'X-Frappe-CSRF-Token': csrf() } : {}),
       },
-      body: get ? undefined : JSON.stringify(args || {}),
+      body: get ? undefined : upload ? args : JSON.stringify(args || {}),
     })
   } catch {
     throw new ApiError(NO_SIGNAL, { offline: true })
@@ -110,6 +112,21 @@ export const submitVideoLink = (name, url) => call(`${VIDEOS}.submit_link`, { na
 const OFFICE = 'fellowship_tool.nyaaya_fellowship.office'
 export const office = (method, args) => call(`${OFFICE}.${method}`, args)
 export const editor = (method, args) => call(`fellowship_tool.nyaaya_fellowship.editor.${method}`, args)
+const APPLY = 'fellowship_tool.nyaaya_fellowship.applications'
+export const applyOptions = () => call(`${APPLY}.options`, null, { get: true })
+export const applySendCode = (mobile) => call(`${APPLY}.send_code`, { mobile })
+export const applyVerifyCode = (mobile, otp_code) => call(`${APPLY}.verify_code`, { mobile, otp_code })
+export const applySubmit = (form) => call(`${APPLY}.submit`, form)
+export const applications = (method, args) => call(`${APPLY}.${method}`, args)
+const FELLOWS = 'fellowship_tool.nyaaya_fellowship.fellow_import'
+export const checkFellowsFile = (file) => {
+  const form = new FormData()
+  form.append('file', file)
+  return call(`${FELLOWS}.check`, form)
+}
+export const recheckFellows = (rows) => call(`${FELLOWS}.recheck`, { rows: JSON.stringify(rows) })
+export const addFellows = (rows) => call(`${FELLOWS}.add`, { rows: JSON.stringify(rows) })
+export const fellowsTemplateUrl = (fmt) => `/api/method/${FELLOWS}.template?fmt=${fmt}`
 export const partners = (method, args) => call(`fellowship_tool.nyaaya_fellowship.partners.${method}`, args)
 const TRAINING = 'fellowship_tool.nyaaya_fellowship.training'
 export const trainingMaterials = () => call(`${TRAINING}.materials`)

@@ -2,7 +2,23 @@
   <main class="screen">
     <BackButton @back="router.replace('/login')" />
 
-    <form class="form" novalidate @submit.prevent="submit()">
+    <section v-if="application" class="status">
+      <span class="badge" :class="application.status === 'Rejected' ? 'bad' : ''" aria-hidden="true">{{ application.status === 'Rejected' ? '!' : '…' }}</span>
+      <template v-if="application.status === 'Rejected'">
+        <h1>{{ t('Application not approved') }}</h1>
+        <p class="lede">{{ t('Reason from your State Manager:') }}</p>
+        <p class="reason">{{ application.reason }}</p>
+        <p class="note">{{ t('If you think this is a mistake, contact the Nyaaya state office.') }}</p>
+        <div class="bottom"><RouterLink to="/apply" class="primary outline as-button">{{ t('Apply again') }}</RouterLink></div>
+      </template>
+      <template v-else>
+        <h1>{{ t('Waiting for approval') }}</h1>
+        <p class="lede">{{ t('Your application was sent on {0}. Your State Manager has not decided yet. Try again later. If you gave an email, we will write to you.', applied) }}</p>
+        <div class="bottom"><button class="primary" type="button" @click="router.replace('/login')">{{ t('OK') }}</button></div>
+      </template>
+    </section>
+
+    <form v-else class="form" novalidate @submit.prevent="submit()">
       <header>
         <h1>{{ t('Verification code') }}</h1>
         <p class="lede">
@@ -44,7 +60,7 @@
 </template>
 
 <script setup>
-import { t } from '../i18n'
+import { t, fmt, day } from '../i18n'
 import { ref, computed, onMounted, onBeforeUnmount } from 'vue'
 import { useRouter } from 'vue-router'
 import OtpBoxes from '../components/OtpBoxes.vue'
@@ -57,6 +73,9 @@ const code = ref('')
 const error = ref('')
 const busy = ref(false)
 const sentAgain = ref(false)
+// Someone who applied but is not approved yet: verify_otp says where it stands.
+const application = ref(null)
+const applied = computed(() => application.value && fmt(day(application.value.applied_on), { day: 'numeric', month: 'short' }))
 const wait = ref(session.resendAfter)
 let timer
 
@@ -79,7 +98,12 @@ async function submit() {
   if (busy.value || code.value.length !== session.otpLength) return
   busy.value = true
   try {
-    await verifyCode(session.mobile, code.value)
+    const res = await verifyCode(session.mobile, code.value)
+    if (res?.application) {
+      application.value = res.application
+      busy.value = false
+      return
+    }
     // A full load picks up the new session cookie and its CSRF token.
     window.location.replace('/fellowship/welcome')
   } catch (e) {
@@ -113,4 +137,9 @@ async function resend() {
 .number { color: var(--foreground); white-space: nowrap; }
 .label { display: block; margin-bottom: 0.5rem; font-family: var(--font-label); font-weight: 500; color: var(--primary); }
 .resend { color: var(--muted-foreground); margin: 0; }
+.status { flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 1rem; }
+.badge { display: grid; place-items: center; width: 4.5rem; height: 4.5rem; border-radius: 50%; background: var(--muted); color: var(--muted-foreground); font-size: 2rem; font-weight: 700; }
+.badge.bad { background: #fdeceb; color: var(--danger); }
+.reason { padding: 1rem; border: 1px solid var(--danger); border-radius: 0.5rem; background: #fdeceb; }
+.as-button { display: grid; place-items: center; min-height: 4rem; border: 2px solid var(--primary); border-radius: 0.625rem; color: var(--primary); font-size: 1.25rem; font-weight: 700; text-decoration: none; }
 </style>

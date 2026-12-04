@@ -1324,3 +1324,128 @@ Only the programme team and State Managers can add a question.,ಕಾರ್ಯ�
 A State Manager gives questions to fellows of their own state.,ರಾಜ್ಯ ವ್ಯವಸ್ಥಾಪಕರು ತಮ್ಮ ರಾಜ್ಯದ ಫೆಲೋಗಳಿಗೆ ಮಾತ್ರ ಪ್ರಶ್ನೆಗಳನ್ನು ಕೊಡುತ್ತಾರೆ.
 Choose where the question came from.,ಪ್ರಶ್ನೆ ಎಲ್ಲಿಂದ ಬಂತು ಎಂದು ಆರಿಸಿ.
 The due date cannot be in the past.,ಉತ್ತರಿಸುವ ದಿನಾಂಕ ಹಿಂದಿನ ದಿನಾಂಕ ಆಗಿರಬಾರದು.
+1 row,1 ಸಾಲು
+1. Download the template,1. ಟೆಂಪ್ಲೇಟ್ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ
+2. Upload the filled file,2. ಭರ್ತಿ ಮಾಡಿದ ಫೈಲ್ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ
+Add fellows,ಫೆಲೋಗಳನ್ನು ಸೇರಿಸಿ
+Add {0} fellows,{0} ಫೆಲೋಗಳನ್ನು ಸೇರಿಸಿ
+Added,ಸೇರಿಸಲಾಗಿದೆ
+All {0},ಎಲ್ಲಾ {0}
+An account with this email already exists,ಈ ಇಮೇಲ್‌ನ ಖಾತೆ ಈಗಾಗಲೇ ಇದೆ
+An account with this name already exists. Add an email to tell them apart,ಈ ಹೆಸರಿನ ಖಾತೆ ಈಗಾಗಲೇ ಇದೆ. ಅವರನ್ನು ಬೇರೆ ಗುರುತಿಸಲು ಇಮೇಲ್ ಸೇರಿಸಿ
+Bar Council ID is missing,ಬಾರ್ ಕೌನ್ಸಿಲ್ ಐಡಿ ಇಲ್ಲ
+Check,ಪರಿಶೀಲನೆ
+Check before adding,ಸೇರಿಸುವ ಮೊದಲು ಪರಿಶೀಲಿಸಿ
+Checking your file,ನಿಮ್ಮ ಫೈಲ್ ಪರಿಶೀಲಿಸಲಾಗುತ್ತಿದೆ
+Choose a file,ಫೈಲ್ ಆರಿಸಿ
+Choose a file to upload.,ಅಪ್‌ಲೋಡ್ ಮಾಡಲು ಫೈಲ್ ಆರಿಸಿ.
+"Columns: Full name, Mobile number, Email, Bar Council ID, Role, State, District, Language, Coordinator email. Bar Council ID, Email, Language and Coordinator email can be left empty.","ಕಾಲಮ್‌ಗಳು: ಪೂರ್ಣ ಹೆಸರು, ಮೊಬೈಲ್ ಸಂಖ್ಯೆ, ಇಮೇಲ್, ಬಾರ್ ಕೌನ್ಸಿಲ್ ಐಡಿ, ಪಾತ್ರ, ರಾಜ್ಯ, ಜಿಲ್ಲೆ, ಭಾಷೆ, ಸಂಯೋಜಕರ ಇಮೇಲ್. ಬಾರ್ ಕೌನ್ಸಿಲ್ ಐಡಿ, ಇಮೇಲ್, ಭಾಷೆ ಮತ್ತು ಸಂಯೋಜಕರ ಇಮೇಲ್ ಖಾಲಿ ಬಿಡಬಹುದು."
+Coordinator email is not a Coordinator account,ಸಂಯೋಜಕರ ಇಮೇಲ್ ಯಾವುದೇ ಸಂಯೋಜಕರ ಖಾತೆಯದ್ದಲ್ಲ
+District not found,ಜಿಲ್ಲೆ ಸಿಗಲಿಲ್ಲ
+Download as CSV,CSV ಆಗಿ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ
+Download template (Excel),ಟೆಂಪ್ಲೇಟ್ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ (Excel)
+Download the list of added fellows,ಸೇರಿಸಿದ ಫೆಲೋಗಳ ಪಟ್ಟಿ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ
+"Download the template, fill in one row for each fellow, then upload it. Every row is checked and shown to you before anything is added.","ಟೆಂಪ್ಲೇಟ್ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ, ಪ್ರತಿ ಫೆಲೋಗೆ ಒಂದು ಸಾಲು ಭರ್ತಿ ಮಾಡಿ, ನಂತರ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ. ಏನನ್ನಾದರೂ ಸೇರಿಸುವ ಮೊದಲು ಪ್ರತಿ ಸಾಲನ್ನೂ ಪರಿಶೀಲಿಸಿ ನಿಮಗೆ ತೋರಿಸಲಾಗುತ್ತದೆ."
+Download the {0} rows to fix,ಸರಿಪಡಿಸಬೇಕಾದ {0} ಸಾಲುಗಳನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ
+Download the {0} rows with reasons,ಕಾರಣಗಳೊಂದಿಗೆ {0} ಸಾಲುಗಳನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ
+Drop the file here,ಫೈಲ್ ಅನ್ನು ಇಲ್ಲಿ ಬಿಡಿ
+Email appears twice in this file,ಈ ಇಮೇಲ್ ಈ ಫೈಲ್‌ನಲ್ಲಿ ಎರಡು ಬಾರಿ ಇದೆ
+Email is not valid,ಇಮೇಲ್ ಸರಿಯಾಗಿಲ್ಲ
+"Every row needs a fix, so nothing will be added.","ಪ್ರತಿ ಸಾಲಿಗೂ ತಿದ್ದುಪಡಿ ಬೇಕು, ಆದ್ದರಿಂದ ಏನನ್ನೂ ಸೇರಿಸುವುದಿಲ್ಲ."
+"Excel or CSV, up to {0} rows","Excel ಅಥವಾ CSV, ಗರಿಷ್ಠ {0} ಸಾಲುಗಳು"
+"Fix the rows marked in red in your file and upload it again, or add the ready rows now.","ನಿಮ್ಮ ಫೈಲ್‌ನಲ್ಲಿ ಕೆಂಪು ಗುರುತಿನ ಸಾಲುಗಳನ್ನು ಸರಿಪಡಿಸಿ ಮತ್ತೆ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ, ಅಥವಾ ಈಗ ಸಿದ್ಧ ಸಾಲುಗಳನ್ನು ಸೇರಿಸಿ."
+"Fix these in your file, using the dropdowns in the template, then upload it again.","ಇವುಗಳನ್ನು ನಿಮ್ಮ ಫೈಲ್‌ನಲ್ಲಿ ಸರಿಪಡಿಸಿ, ಟೆಂಪ್ಲೇಟ್‌ನ ಡ್ರಾಪ್‌ಡೌನ್ ಬಳಸಿ, ನಂತರ ಮತ್ತೆ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ."
+Full name,ಪೂರ್ಣ ಹೆಸರು
+Full name is missing,ಪೂರ್ಣ ಹೆಸರು ಇಲ್ಲ
+Go to Fellows,ಫೆಲೋಗಳ ಪುಟಕ್ಕೆ ಹೋಗಿ
+Language not found,ಭಾಷೆ ಸಿಗಲಿಲ್ಲ
+Mobile,ಮೊಬೈಲ್
+Mobile needs 10 digits,ಮೊಬೈಲ್‌ಗೆ 10 ಅಂಕಿಗಳು ಬೇಕು
+Mobile number already has an account,ಈ ಮೊಬೈಲ್ ಸಂಖ್ಯೆಯ ಖಾತೆ ಈಗಾಗಲೇ ಇದೆ
+Mobile number appears twice in this file,ಈ ಮೊಬೈಲ್ ಸಂಖ್ಯೆ ಈ ಫೈಲ್‌ನಲ್ಲಿ ಎರಡು ಬಾರಿ ಇದೆ
+Most common problem,ಅತ್ಯಂತ ಸಾಮಾನ್ಯ ಸಮಸ್ಯೆ
+Need a fix {0},ತಿದ್ದುಪಡಿ ಬೇಕು {0}
+No rows can be added yet,ಇನ್ನೂ ಯಾವುದೇ ಸಾಲು ಸೇರಿಸಲಾಗುವುದಿಲ್ಲ
+Nothing has been added yet.,ಇನ್ನೂ ಏನನ್ನೂ ಸೇರಿಸಿಲ್ಲ.
+One row for each fellow. The first row has the column names and the second row is an example you can delete.,ಪ್ರತಿ ಫೆಲೋಗೆ ಒಂದು ಸಾಲು. ಮೊದಲ ಸಾಲಿನಲ್ಲಿ ಕಾಲಮ್ ಹೆಸರುಗಳಿವೆ ಮತ್ತು ಎರಡನೇ ಸಾಲು ನೀವು ಅಳಿಸಬಹುದಾದ ಉದಾಹರಣೆ.
+Only a Project Manager or a State Manager can add fellows.,ಪ್ರಾಜೆಕ್ಟ್ ಮ್ಯಾನೇಜರ್ ಅಥವಾ ರಾಜ್ಯ ವ್ಯವಸ್ಥಾಪಕರು ಮಾತ್ರ ಫೆಲೋಗಳನ್ನು ಸೇರಿಸಬಹುದು.
+Ready,ಸಿದ್ಧ
+Ready {0},ಸಿದ್ಧ {0}
+Role must be one of: {0},ಪಾತ್ರ ಇವುಗಳಲ್ಲಿ ಒಂದಾಗಿರಬೇಕು: {0}
+"Role, State, District and Language are dropdowns in the template, so you pick instead of typing. Type the mobile number as 10 digits, with no +91 and no spaces. One mobile number can belong to only one account.","ಪಾತ್ರ, ರಾಜ್ಯ, ಜಿಲ್ಲೆ ಮತ್ತು ಭಾಷೆ ಟೆಂಪ್ಲೇಟ್‌ನಲ್ಲಿ ಡ್ರಾಪ್‌ಡೌನ್‌ಗಳಾಗಿವೆ, ಆದ್ದರಿಂದ ಟೈಪ್ ಮಾಡುವ ಬದಲು ಆರಿಸಿ. ಮೊಬೈಲ್ ಸಂಖ್ಯೆಯನ್ನು 10 ಅಂಕಿಗಳಲ್ಲಿ, +91 ಮತ್ತು ಖಾಲಿ ಜಾಗ ಇಲ್ಲದೆ ಬರೆಯಿರಿ. ಒಂದು ಮೊಬೈಲ್ ಸಂಖ್ಯೆ ಒಂದೇ ಖಾತೆಗೆ ಸೇರಬಹುದು."
+Row,ಸಾಲು
+"Row numbers are the rows in your file. Nothing is added until you press Add, and the rows that need a fix are skipped.","ಸಾಲು ಸಂಖ್ಯೆಗಳು ನಿಮ್ಮ ಫೈಲ್‌ನ ಸಾಲುಗಳು. ಸೇರಿಸಿ ಒತ್ತುವವರೆಗೆ ಏನನ್ನೂ ಸೇರಿಸುವುದಿಲ್ಲ, ಮತ್ತು ತಿದ್ದುಪಡಿ ಬೇಕಾದ ಸಾಲುಗಳನ್ನು ಬಿಡಲಾಗುತ್ತದೆ."
+Row {0} {1},ಸಾಲು {0} {1}
+Send at most {0} rows.,ಗರಿಷ್ಠ {0} ಸಾಲುಗಳನ್ನು ಕಳುಹಿಸಿ.
+State must be one of: {0},ರಾಜ್ಯ ಇವುಗಳಲ್ಲಿ ಒಂದಾಗಿರಬೇಕು: {0}
+Steps,ಹಂತಗಳು
+Template and upload,ಟೆಂಪ್ಲೇಟ್ ಮತ್ತು ಅಪ್‌ಲೋಡ್
+That is not an Excel or CSV file. Upload the Excel template or a CSV file.,ಇದು Excel ಅಥವಾ CSV ಫೈಲ್ ಅಲ್ಲ. Excel ಟೆಂಪ್ಲೇಟ್ ಅಥವಾ CSV ಫೈಲ್ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ.
+The file has {0} rows. Upload at most {1} at a time.,ಫೈಲ್‌ನಲ್ಲಿ {0} ಸಾಲುಗಳಿವೆ. ಒಮ್ಮೆಗೆ ಗರಿಷ್ಠ {1} ಅಪ್‌ಲೋಡ್ ಮಾಡಿ.
+The file is empty.,ಫೈಲ್ ಖಾಲಿಯಾಗಿದೆ.
+"The list has names, mobile numbers and districts only. It does not include login codes or Bar Council IDs.","ಪಟ್ಟಿಯಲ್ಲಿ ಹೆಸರುಗಳು, ಮೊಬೈಲ್ ಸಂಖ್ಯೆಗಳು ಮತ್ತು ಜಿಲ್ಲೆಗಳು ಮಾತ್ರ ಇವೆ. ಲಾಗಿನ್ ಕೋಡ್‌ಗಳು ಅಥವಾ ಬಾರ್ ಕೌನ್ಸಿಲ್ ಐಡಿಗಳು ಇಲ್ಲ."
+These columns are missing: {0}. Download the template again and copy your rows into it.,ಈ ಕಾಲಮ್‌ಗಳು ಇಲ್ಲ: {0}. ಟೆಂಪ್ಲೇಟ್ ಅನ್ನು ಮತ್ತೆ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ ಮತ್ತು ನಿಮ್ಮ ಸಾಲುಗಳನ್ನು ಅದಕ್ಕೆ ನಕಲಿಸಿ.
+They can sign in with their mobile number and the code sent on WhatsApp. They appear in Fellows now.,ಅವರು ತಮ್ಮ ಮೊಬೈಲ್ ಸಂಖ್ಯೆ ಮತ್ತು WhatsApp ನಲ್ಲಿ ಬಂದ ಕೋಡ್‌ನಿಂದ ಸೈನ್ ಇನ್ ಮಾಡಬಹುದು. ಅವರು ಈಗ ಫೆಲೋಗಳಲ್ಲಿ ಕಾಣುತ್ತಾರೆ.
+This can take a few seconds.,ಇದಕ್ಕೆ ಕೆಲವು ಸೆಕೆಂಡುಗಳು ಬೇಕಾಗಬಹುದು.
+This file can’t be read,ಈ ಫೈಲ್ ಓದಲು ಸಾಧ್ಯವಿಲ್ಲ
+Upload a corrected file,ಸರಿಪಡಿಸಿದ ಫೈಲ್ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ
+Use {0},{0} ಆರಿಸಿ
+{0} added,{0} ಸೇರಿಸಲಾಗಿದೆ
+{0} fellows added,{0} ಫೆಲೋಗಳನ್ನು ಸೇರಿಸಲಾಗಿದೆ
+{0} rows,{0} ಸಾಲುಗಳು
+{0} rows were not added,{0} ಸಾಲುಗಳನ್ನು ಸೇರಿಸಿಲ್ಲ
+(optional),(ಐಚ್ಛಿಕ)
+1 fellow application is waiting for you,1 ಫೆಲೋ ಅರ್ಜಿ ನಿಮಗಾಗಿ ಕಾಯುತ್ತಿದೆ
+An account with this email already exists.,ಈ ಇಮೇಲ್‌ನ ಖಾತೆ ಈಗಾಗಲೇ ಇದೆ.
+An application from this number is already waiting.,ಈ ಸಂಖ್ಯೆಯಿಂದ ಒಂದು ಅರ್ಜಿ ಈಗಾಗಲೇ ಕಾಯುತ್ತಿದೆ.
+Application not approved,ಅರ್ಜಿ ಅನುಮೋದನೆಯಾಗಿಲ್ಲ
+Application sent,ಅರ್ಜಿ ಕಳುಹಿಸಲಾಗಿದೆ
+Applications {0},ಅರ್ಜಿಗಳು {0}
+Applied,ಅರ್ಜಿ ಹಾಕಿದ ದಿನ
+Apply again,ಮತ್ತೆ ಅರ್ಜಿ ಹಾಕಿ
+Apply to join,ಸೇರಲು ಅರ್ಜಿ ಹಾಕಿ
+Change number,ಸಂಖ್ಯೆ ಬದಲಿಸಿ
+Choose your district,ನಿಮ್ಮ ಜಿಲ್ಲೆ ಆರಿಸಿ
+Choose your district.,ನಿಮ್ಮ ಜಿಲ್ಲೆ ಆರಿಸಿ.
+Choose your state,ನಿಮ್ಮ ರಾಜ್ಯ ಆರಿಸಿ
+Choose your state.,ನಿಮ್ಮ ರಾಜ್ಯ ಆರಿಸಿ.
+Enter the code sent on WhatsApp to {0},{0} ಗೆ WhatsApp ನಲ್ಲಿ ಕಳುಹಿಸಿದ ಕೋಡ್ ನಮೂದಿಸಿ
+Enter your full name.,ನಿಮ್ಮ ಪೂರ್ಣ ಹೆಸರು ಬರೆಯಿರಿ.
+For Samvidhaan Fellows. Your State Manager checks your details before you can log in.,ಸಂವಿಧಾನ ಫೆಲೋಗಳಿಗೆ. ನೀವು ಲಾಗಿನ್ ಆಗುವ ಮೊದಲು ನಿಮ್ಮ ರಾಜ್ಯ ವ್ಯವಸ್ಥಾಪಕರು ನಿಮ್ಮ ವಿವರಗಳನ್ನು ಪರಿಶೀಲಿಸುತ್ತಾರೆ.
+"Hello {0},<br><br>Your application to join the Samvidhaan Fellowship is approved. Log in at {1} with your mobile number ending {2}.","ನಮಸ್ಕಾರ {0},<br><br>ಸಂವಿಧಾನ ಫೆಲೋಶಿಪ್‌ಗೆ ಸೇರುವ ನಿಮ್ಮ ಅರ್ಜಿ ಅನುಮೋದನೆಯಾಗಿದೆ. {1} ನಲ್ಲಿ {2} ರಲ್ಲಿ ಕೊನೆಗೊಳ್ಳುವ ನಿಮ್ಮ ಮೊಬೈಲ್ ಸಂಖ್ಯೆಯಿಂದ ಲಾಗಿನ್ ಆಗಿ."
+"Hello {0},<br><br>Your application to join the Samvidhaan Fellowship was not approved. Reason from your State Manager: {1}<br><br>You can apply again at {2}.","ನಮಸ್ಕಾರ {0},<br><br>ಸಂವಿಧಾನ ಫೆಲೋಶಿಪ್‌ಗೆ ಸೇರುವ ನಿಮ್ಮ ಅರ್ಜಿ ಅನುಮೋದನೆಯಾಗಿಲ್ಲ. ನಿಮ್ಮ ರಾಜ್ಯ ವ್ಯವಸ್ಥಾಪಕರ ಕಾರಣ: {1}<br><br>ನೀವು {2} ನಲ್ಲಿ ಮತ್ತೆ ಅರ್ಜಿ ಹಾಕಬಹುದು."
+"If you gave an email, we will email you when it is decided.","ನೀವು ಇಮೇಲ್ ನೀಡಿದ್ದರೆ, ನಿರ್ಧಾರವಾದಾಗ ನಾವು ನಿಮಗೆ ಇಮೇಲ್ ಮಾಡುತ್ತೇವೆ."
+"If you think this is a mistake, contact the Nyaaya state office.","ಇದು ತಪ್ಪು ಎಂದು ಅನಿಸಿದರೆ, ನ್ಯಾಯದ ರಾಜ್ಯ ಕಚೇರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ."
+Language for the app,ಆ್ಯಪ್‌ನ ಭಾಷೆ
+Log in,ಲಾಗಿನ್ ಆಗಿ
+New Samvidhaan Fellow?,ಹೊಸ ಸಂವಿಧಾನ ಫೆಲೋ?
+New applications appear here.,ಹೊಸ ಅರ್ಜಿಗಳು ಇಲ್ಲಿ ಕಾಣಿಸುತ್ತವೆ.
+No applications here,ಇಲ್ಲಿ ಯಾವುದೇ ಅರ್ಜಿ ಇಲ್ಲ
+Nyaaya keeps these details to run the fellowship. Only your State Manager and the central team see them.,ನ್ಯಾಯ ಈ ವಿವರಗಳನ್ನು ಫೆಲೋಶಿಪ್ ನಡೆಸಲು ಇಟ್ಟುಕೊಳ್ಳುತ್ತದೆ. ನಿಮ್ಮ ರಾಜ್ಯ ವ್ಯವಸ್ಥಾಪಕರು ಮತ್ತು ಕೇಂದ್ರ ತಂಡ ಮಾತ್ರ ಇವನ್ನು ನೋಡುತ್ತಾರೆ.
+Only State Managers and the central team see applications.,ಅರ್ಜಿಗಳನ್ನು ರಾಜ್ಯ ವ್ಯವಸ್ಥಾಪಕರು ಮತ್ತು ಕೇಂದ್ರ ತಂಡ ಮಾತ್ರ ನೋಡುತ್ತಾರೆ.
+Only the State Manager for {0} can decide this application.,ಈ ಅರ್ಜಿಯ ಬಗ್ಗೆ {0} ರ ರಾಜ್ಯ ವ್ಯವಸ್ಥಾಪಕರು ಮಾತ್ರ ನಿರ್ಧರಿಸಬಹುದು.
+Reason from your State Manager:,ನಿಮ್ಮ ರಾಜ್ಯ ವ್ಯವಸ್ಥಾಪಕರ ಕಾರಣ:
+Reject,ತಿರಸ್ಕರಿಸಿ
+Reject application,ಅರ್ಜಿ ತಿರಸ್ಕರಿಸಿ
+Reject {0}’s application?,{0} ಅವರ ಅರ್ಜಿ ತಿರಸ್ಕರಿಸಬೇಕೇ?
+Review applications,ಅರ್ಜಿಗಳನ್ನು ನೋಡಿ
+Send application,ಅರ್ಜಿ ಕಳುಹಿಸಿ
+Tell them why. They see this when they try to log in.,ಅವರಿಗೆ ಕಾರಣ ತಿಳಿಸಿ. ಲಾಗಿನ್ ಆಗುವಾಗ ಅವರಿಗೆ ಇದು ಕಾಣಿಸುತ್ತದೆ.
+That email address is not valid.,ಈ ಇಮೇಲ್ ವಿಳಾಸ ಸರಿಯಾಗಿಲ್ಲ.
+"The number stays free, so they can apply again.","ಸಂಖ್ಯೆ ಖಾಲಿ ಉಳಿಯುತ್ತದೆ, ಆದ್ದರಿಂದ ಅವರು ಮತ್ತೆ ಅರ್ಜಿ ಹಾಕಬಹುದು."
+"Their WhatsApp numbers are verified. Approving creates their login and emails them, if they gave an email.",ಅವರ WhatsApp ಸಂಖ್ಯೆಗಳು ಪರಿಶೀಲಿಸಲ್ಪಟ್ಟಿವೆ. ಅನುಮೋದಿಸಿದರೆ ಅವರ ಲಾಗಿನ್ ಸೃಷ್ಟಿಯಾಗುತ್ತದೆ ಮತ್ತು ಅವರು ಇಮೇಲ್ ನೀಡಿದ್ದರೆ ಇಮೇಲ್ ಹೋಗುತ್ತದೆ.
+This application was already decided.,ಈ ಅರ್ಜಿಯ ಬಗ್ಗೆ ಈಗಾಗಲೇ ನಿರ್ಧಾರವಾಗಿದೆ.
+This number already has an account.,ಈ ಸಂಖ್ಯೆಯ ಖಾತೆ ಈಗಾಗಲೇ ಇದೆ.
+This number already has an account. Log in instead.,ಈ ಸಂಖ್ಯೆಯ ಖಾತೆ ಈಗಾಗಲೇ ಇದೆ. ಲಾಗಿನ್ ಆಗಿ.
+Verify,ಪರಿಶೀಲಿಸಿ
+Verify your WhatsApp number first.,ಮೊದಲು ನಿಮ್ಮ WhatsApp ಸಂಖ್ಯೆಯನ್ನು ಪರಿಶೀಲಿಸಿ.
+Verify your WhatsApp number to send the application.,ಅರ್ಜಿ ಕಳುಹಿಸಲು ನಿಮ್ಮ WhatsApp ಸಂಖ್ಯೆಯನ್ನು ಪರಿಶೀಲಿಸಿ.
+Waiting for State Manager,ರಾಜ್ಯ ವ್ಯವಸ್ಥಾಪಕರಿಗಾಗಿ ಕಾಯುತ್ತಿದೆ
+We will send a code on WhatsApp. This number is how you will log in.,ನಾವು WhatsApp ನಲ್ಲಿ ಕೋಡ್ ಕಳುಹಿಸುತ್ತೇವೆ. ಇದೇ ಸಂಖ್ಯೆಯಿಂದ ನೀವು ಲಾಗಿನ್ ಆಗುತ್ತೀರಿ.
+WhatsApp,WhatsApp
+WhatsApp number,WhatsApp ಸಂಖ್ಯೆ
+Your Samvidhaan Fellowship application,ನಿಮ್ಮ ಸಂವಿಧಾನ ಫೆಲೋಶಿಪ್ ಅರ್ಜಿ
+Your Samvidhaan Fellowship application is approved,ನಿಮ್ಮ ಸಂವಿಧಾನ ಫೆಲೋಶಿಪ್ ಅರ್ಜಿ ಅನುಮೋದನೆಯಾಗಿದೆ
+Your State Manager for {0} will check it. Once it is approved you can log in with {1}.,{0} ರ ನಿಮ್ಮ ರಾಜ್ಯ ವ್ಯವಸ್ಥಾಪಕರು ಇದನ್ನು ಪರಿಶೀಲಿಸುತ್ತಾರೆ. ಅನುಮೋದನೆಯಾದ ನಂತರ ನೀವು {1} ಮೂಲಕ ಲಾಗಿನ್ ಆಗಬಹುದು.
+"Your application was sent on {0}. Your State Manager has not decided yet. Try again later. If you gave an email, we will write to you.","ನಿಮ್ಮ ಅರ್ಜಿಯನ್ನು {0} ರಂದು ಕಳುಹಿಸಲಾಗಿದೆ. ನಿಮ್ಮ ರಾಜ್ಯ ವ್ಯವಸ್ಥಾಪಕರು ಇನ್ನೂ ನಿರ್ಧರಿಸಿಲ್ಲ. ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ. ನೀವು ಇಮೇಲ್ ನೀಡಿದ್ದರೆ, ನಾವು ನಿಮಗೆ ಬರೆಯುತ್ತೇವೆ."
+{0} fellow applications are waiting for you,{0} ಫೆಲೋ ಅರ್ಜಿಗಳು ನಿಮಗಾಗಿ ಕಾಯುತ್ತಿವೆ

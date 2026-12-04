@@ -111,19 +111,13 @@ def _set_district_defaults(user, state, district):
 
 
 def report_missing_login_details():
-	"""Fellows who cannot log in yet: OTP login needs a mobile number, and the
-	DocType needs an enrolment number before anyone edits the account by hand."""
+	"""Fellows who cannot log in yet: OTP login needs a mobile number."""
 	lines = []
 	for full_name, email, *_rest in roster.ROSTER:
 		address = roster.email_for(full_name, email)
-		row = frappe.db.get_value("User", address, ["mobile_no", "bar_council_id"], as_dict=True)
-		if not row:
+		if not frappe.db.exists("User", address):
 			continue
-		missing = [
-			label
-			for label, value in (("mobile number", row.mobile_no), ("Bar Council ID", row.bar_council_id))
-			if not (value or "").strip()
-		]
+		missing = [] if (frappe.db.get_value("User", address, "mobile_no") or "").strip() else ["mobile number"]
 		if address.endswith(roster.PLACEHOLDER_DOMAIN):
 			missing.append("email address")
 		if missing:

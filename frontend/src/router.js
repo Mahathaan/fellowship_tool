@@ -40,6 +40,8 @@ const routes = [
       { path: 'clients/:name', component: () => import('./pages/clients/Profile.vue') },
       { path: 'cases/:name', component: () => import('./pages/clients/Case.vue') },
       { path: 'fellows', component: () => import('./pages/office/Fellows.vue') },
+      { path: 'fellows/add', component: () => import('./pages/office/AddFellows.vue') },
+      { path: 'fellows/applications', component: () => import('./pages/office/Applications.vue') },
       { path: 'partners', component: () => import('./pages/office/Partners.vue') },
       { path: 'calendar', component: () => import('./pages/calendar/Calendar.vue') },
       { path: 'issues', component: () => import('./pages/office/Issues.vue') },
@@ -82,6 +84,7 @@ const routes = [
   { path: '/welcome', component: () => import('./pages/Welcome.vue'), meta: { auth: true } },
   { path: '/login', component: () => import('./pages/Login.vue'), meta: { guest: true } },
   { path: '/login/code', component: () => import('./pages/Code.vue'), meta: { guest: true } },
+  { path: '/apply', component: () => import('./pages/Apply.vue'), meta: { guest: true } },
   { path: '/:rest(.*)*', redirect: '/' },
 ]
 

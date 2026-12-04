@@ -1324,3 +1324,128 @@ Only the programme team and State Managers can add a question.,শুধু প�
 A State Manager gives questions to fellows of their own state.,রাজ্য ম্যানেজার নিজের রাজ্যের ফেলোদেরই প্রশ্ন দেন।
 Choose where the question came from.,প্রশ্নটি কোথা থেকে এসেছে তা বেছে নিন।
 The due date cannot be in the past.,উত্তর দেওয়ার তারিখ অতীতের হতে পারবে না।
+1 row,১টি সারি
+1. Download the template,১. টেমপ্লেট ডাউনলোড করুন
+2. Upload the filled file,২. পূরণ করা ফাইল আপলোড করুন
+Add fellows,ফেলো যোগ করুন
+Add {0} fellows,{0} জন ফেলো যোগ করুন
+Added,যোগ হয়েছে
+All {0},সব {0}
+An account with this email already exists,এই ইমেলে আগে থেকেই অ্যাকাউন্ট আছে
+An account with this name already exists. Add an email to tell them apart,এই নামে আগে থেকেই অ্যাকাউন্ট আছে। তাঁদের আলাদা করতে ইমেল যোগ করুন
+Bar Council ID is missing,বার কাউন্সিল আইডি নেই
+Check,যাচাই
+Check before adding,যোগ করার আগে যাচাই করুন
+Checking your file,আপনার ফাইল যাচাই করা হচ্ছে
+Choose a file,ফাইল বেছে নিন
+Choose a file to upload.,আপলোড করতে একটি ফাইল বেছে নিন।
+"Columns: Full name, Mobile number, Email, Bar Council ID, Role, State, District, Language, Coordinator email. Bar Council ID, Email, Language and Coordinator email can be left empty.","কলাম: পুরো নাম, মোবাইল নম্বর, ইমেল, বার কাউন্সিল আইডি, ভূমিকা, রাজ্য, জেলা, ভাষা, সমন্বয়কের ইমেল। বার কাউন্সিল আইডি, ইমেল, ভাষা ও সমন্বয়কের ইমেল ফাঁকা রাখা যায়।"
+Coordinator email is not a Coordinator account,সমন্বয়কের ইমেল কোনো সমন্বয়ক অ্যাকাউন্টের নয়
+District not found,জেলা পাওয়া যায়নি
+Download as CSV,CSV হিসেবে ডাউনলোড করুন
+Download template (Excel),টেমপ্লেট ডাউনলোড করুন (Excel)
+Download the list of added fellows,যোগ করা ফেলোদের তালিকা ডাউনলোড করুন
+"Download the template, fill in one row for each fellow, then upload it. Every row is checked and shown to you before anything is added.","টেমপ্লেট ডাউনলোড করুন, প্রতিটি ফেলোর জন্য একটি সারি পূরণ করুন, তারপর আপলোড করুন। কিছু যোগ করার আগে প্রতিটি সারি যাচাই করে আপনাকে দেখানো হয়।"
+Download the {0} rows to fix,ঠিক করার {0}টি সারি ডাউনলোড করুন
+Download the {0} rows with reasons,কারণসহ {0}টি সারি ডাউনলোড করুন
+Drop the file here,ফাইলটি এখানে ছাড়ুন
+Email appears twice in this file,এই ইমেল এই ফাইলে দুবার আছে
+Email is not valid,ইমেল সঠিক নয়
+"Every row needs a fix, so nothing will be added.","প্রতিটি সারিই ঠিক করতে হবে, তাই কিছুই যোগ হবে না।"
+"Excel or CSV, up to {0} rows","Excel বা CSV, সর্বাধিক {0}টি সারি"
+"Fix the rows marked in red in your file and upload it again, or add the ready rows now.","আপনার ফাইলে লাল চিহ্নিত সারিগুলো ঠিক করে আবার আপলোড করুন, অথবা এখনই তৈরি সারিগুলো যোগ করুন।"
+"Fix these in your file, using the dropdowns in the template, then upload it again.","এগুলো আপনার ফাইলে ঠিক করুন, টেমপ্লেটের ড্রপডাউন ব্যবহার করুন, তারপর আবার আপলোড করুন।"
+Full name,পুরো নাম
+Full name is missing,পুরো নাম নেই
+Go to Fellows,ফেলো পাতায় যান
+Language not found,ভাষা পাওয়া যায়নি
+Mobile,মোবাইল
+Mobile needs 10 digits,মোবাইলে ১০টি সংখ্যা লাগবে
+Mobile number already has an account,এই মোবাইল নম্বরে আগে থেকেই অ্যাকাউন্ট আছে
+Mobile number appears twice in this file,এই মোবাইল নম্বর এই ফাইলে দুবার আছে
+Most common problem,সবচেয়ে সাধারণ সমস্যা
+Need a fix {0},ঠিক করতে হবে {0}
+No rows can be added yet,এখনো কোনো সারি যোগ করা যাবে না
+Nothing has been added yet.,এখনো কিছুই যোগ করা হয়নি।
+One row for each fellow. The first row has the column names and the second row is an example you can delete.,"প্রতিটি ফেলোর জন্য একটি সারি। প্রথম সারিতে কলামের নাম আছে আর দ্বিতীয় সারিটি একটি উদাহরণ, যা আপনি মুছে দিতে পারেন।"
+Only a Project Manager or a State Manager can add fellows.,শুধু প্রজেক্ট ম্যানেজার বা স্টেট ম্যানেজার ফেলো যোগ করতে পারেন।
+Ready,তৈরি
+Ready {0},তৈরি {0}
+Role must be one of: {0},ভূমিকা এগুলোর একটি হতে হবে: {0}
+"Role, State, District and Language are dropdowns in the template, so you pick instead of typing. Type the mobile number as 10 digits, with no +91 and no spaces. One mobile number can belong to only one account.","ভূমিকা, রাজ্য, জেলা ও ভাষা টেমপ্লেটে ড্রপডাউন, তাই টাইপ না করে বেছে নিন। মোবাইল নম্বর +91 ও ফাঁকা জায়গা ছাড়া ১০ সংখ্যায় লিখুন। একটি মোবাইল নম্বর শুধু একটি অ্যাকাউন্টের হতে পারে।"
+Row,সারি
+"Row numbers are the rows in your file. Nothing is added until you press Add, and the rows that need a fix are skipped.","সারি নম্বর মানে আপনার ফাইলের সারি। যোগ করুন চাপার আগে কিছুই যোগ হয় না, আর যে সারিগুলো ঠিক করতে হবে সেগুলো বাদ যায়।"
+Row {0} {1},সারি {0} {1}
+Send at most {0} rows.,সর্বাধিক {0}টি সারি পাঠান।
+State must be one of: {0},রাজ্য এগুলোর একটি হতে হবে: {0}
+Steps,ধাপ
+Template and upload,টেমপ্লেট ও আপলোড
+That is not an Excel or CSV file. Upload the Excel template or a CSV file.,এটি Excel বা CSV ফাইল নয়। Excel টেমপ্লেট বা CSV ফাইল আপলোড করুন।
+The file has {0} rows. Upload at most {1} at a time.,ফাইলে {0}টি সারি আছে। একবারে সর্বাধিক {1}টি আপলোড করুন।
+The file is empty.,ফাইলটি খালি।
+"The list has names, mobile numbers and districts only. It does not include login codes or Bar Council IDs.","তালিকায় শুধু নাম, মোবাইল নম্বর ও জেলা আছে। লগইন কোড বা বার কাউন্সিল আইডি নেই।"
+These columns are missing: {0}. Download the template again and copy your rows into it.,এই কলামগুলো নেই: {0}। টেমপ্লেট আবার ডাউনলোড করে আপনার সারিগুলো তাতে কপি করুন।
+They can sign in with their mobile number and the code sent on WhatsApp. They appear in Fellows now.,তাঁরা মোবাইল নম্বর ও WhatsApp-এ আসা কোড দিয়ে সাইন ইন করতে পারবেন। তাঁরা এখন ফেলো তালিকায় দেখা যাবেন।
+This can take a few seconds.,এতে কয়েক সেকেন্ড লাগতে পারে।
+This file can’t be read,এই ফাইল পড়া যাচ্ছে না
+Upload a corrected file,ঠিক করা ফাইল আপলোড করুন
+Use {0},{0} ব্যবহার করুন
+{0} added,{0} যোগ হয়েছে
+{0} fellows added,{0} জন ফেলো যোগ হয়েছেন
+{0} rows,{0}টি সারি
+{0} rows were not added,{0}টি সারি যোগ করা হয়নি
+(optional),(ঐচ্ছিক)
+1 fellow application is waiting for you,১টি ফেলো আবেদন আপনার অপেক্ষায় আছে
+An account with this email already exists.,এই ইমেলে আগে থেকেই অ্যাকাউন্ট আছে।
+An application from this number is already waiting.,এই নম্বর থেকে একটি আবেদন আগে থেকেই অপেক্ষায় আছে।
+Application not approved,আবেদন অনুমোদিত হয়নি
+Application sent,আবেদন পাঠানো হয়েছে
+Applications {0},আবেদন {0}
+Applied,আবেদনের তারিখ
+Apply again,আবার আবেদন করুন
+Apply to join,যোগ দিতে আবেদন করুন
+Change number,নম্বর বদলান
+Choose your district,আপনার জেলা বেছে নিন
+Choose your district.,আপনার জেলা বেছে নিন।
+Choose your state,আপনার রাজ্য বেছে নিন
+Choose your state.,আপনার রাজ্য বেছে নিন।
+Enter the code sent on WhatsApp to {0},{0}-এ WhatsApp-এ পাঠানো কোডটি লিখুন
+Enter your full name.,আপনার পুরো নাম লিখুন।
+For Samvidhaan Fellows. Your State Manager checks your details before you can log in.,সংবিধান ফেলোদের জন্য। লগ ইন করার আগে আপনার স্টেট ম্যানেজার আপনার তথ্য যাচাই করবেন।
+"Hello {0},<br><br>Your application to join the Samvidhaan Fellowship is approved. Log in at {1} with your mobile number ending {2}.","নমস্কার {0},<br><br>সংবিধান ফেলোশিপে যোগ দেওয়ার আপনার আবেদন অনুমোদিত হয়েছে। {1}-এ {2} দিয়ে শেষ হওয়া আপনার মোবাইল নম্বর দিয়ে লগ ইন করুন।"
+"Hello {0},<br><br>Your application to join the Samvidhaan Fellowship was not approved. Reason from your State Manager: {1}<br><br>You can apply again at {2}.","নমস্কার {0},<br><br>সংবিধান ফেলোশিপে যোগ দেওয়ার আপনার আবেদন অনুমোদিত হয়নি। আপনার স্টেট ম্যানেজারের কারণ: {1}<br><br>আপনি {2}-এ আবার আবেদন করতে পারেন।"
+"If you gave an email, we will email you when it is decided.","আপনি ইমেল দিয়ে থাকলে, সিদ্ধান্ত হলে আমরা আপনাকে ইমেল করব।"
+"If you think this is a mistake, contact the Nyaaya state office.","এটি ভুল মনে হলে, ন্যায়ার রাজ্য অফিসে যোগাযোগ করুন।"
+Language for the app,অ্যাপের ভাষা
+Log in,লগ ইন করুন
+New Samvidhaan Fellow?,নতুন সংবিধান ফেলো?
+New applications appear here.,নতুন আবেদন এখানে দেখা যাবে।
+No applications here,এখানে কোনো আবেদন নেই
+Nyaaya keeps these details to run the fellowship. Only your State Manager and the central team see them.,ফেলোশিপ চালাতে ন্যায়া এই তথ্য রাখে। শুধু আপনার স্টেট ম্যানেজার ও কেন্দ্রীয় দল এগুলি দেখেন।
+Only State Managers and the central team see applications.,আবেদন শুধু স্টেট ম্যানেজার ও কেন্দ্রীয় দল দেখেন।
+Only the State Manager for {0} can decide this application.,এই আবেদনের সিদ্ধান্ত শুধু {0}-এর স্টেট ম্যানেজার নিতে পারেন।
+Reason from your State Manager:,আপনার স্টেট ম্যানেজারের কারণ:
+Reject,বাতিল করুন
+Reject application,আবেদন বাতিল করুন
+Reject {0}’s application?,{0}-এর আবেদন বাতিল করবেন?
+Review applications,আবেদন দেখুন
+Send application,আবেদন পাঠান
+Tell them why. They see this when they try to log in.,কারণটি জানান। লগ ইন করার সময় তাঁরা এটি দেখবেন।
+That email address is not valid.,এই ইমেল ঠিকানাটি সঠিক নয়।
+"The number stays free, so they can apply again.","নম্বরটি খালি থাকে, তাই তাঁরা আবার আবেদন করতে পারেন।"
+"Their WhatsApp numbers are verified. Approving creates their login and emails them, if they gave an email.",তাঁদের WhatsApp নম্বর যাচাই করা। অনুমোদন দিলে তাঁদের লগইন তৈরি হয় এবং ইমেল দিয়ে থাকলে ইমেল যায়।
+This application was already decided.,এই আবেদনের সিদ্ধান্ত আগেই হয়ে গেছে।
+This number already has an account.,এই নম্বরে আগে থেকেই অ্যাকাউন্ট আছে।
+This number already has an account. Log in instead.,এই নম্বরে আগে থেকেই অ্যাকাউন্ট আছে। লগ ইন করুন।
+Verify,যাচাই করুন
+Verify your WhatsApp number first.,আগে আপনার WhatsApp নম্বর যাচাই করুন।
+Verify your WhatsApp number to send the application.,আবেদন পাঠাতে আপনার WhatsApp নম্বর যাচাই করুন।
+Waiting for State Manager,স্টেট ম্যানেজারের অপেক্ষায়
+We will send a code on WhatsApp. This number is how you will log in.,আমরা WhatsApp-এ একটি কোড পাঠাব। এই নম্বর দিয়েই আপনি লগ ইন করবেন।
+WhatsApp,WhatsApp
+WhatsApp number,WhatsApp নম্বর
+Your Samvidhaan Fellowship application,আপনার সংবিধান ফেলোশিপ আবেদন
+Your Samvidhaan Fellowship application is approved,আপনার সংবিধান ফেলোশিপ আবেদন অনুমোদিত হয়েছে
+Your State Manager for {0} will check it. Once it is approved you can log in with {1}.,{0}-এর আপনার স্টেট ম্যানেজার এটি যাচাই করবেন। অনুমোদন হলে আপনি {1} দিয়ে লগ ইন করতে পারবেন।
+"Your application was sent on {0}. Your State Manager has not decided yet. Try again later. If you gave an email, we will write to you.",আপনার আবেদন {0} তারিখে পাঠানো হয়েছিল। আপনার স্টেট ম্যানেজার এখনো সিদ্ধান্ত নেননি। পরে আবার চেষ্টা করুন। ইমেল দিয়ে থাকলে আমরা আপনাকে লিখব।
+{0} fellow applications are waiting for you,{0}টি ফেলো আবেদন আপনার অপেক্ষায় আছে
