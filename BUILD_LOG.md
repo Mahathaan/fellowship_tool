@@ -937,3 +937,13 @@ Build: `cd frontend && npm ci && npm run build`. The build output is committed s
 - 70 new strings in all 11 catalogues (1,396 each).
 - Tests: `test_fellow_import` (16). The row checks were run against a stub of Frappe; the full set has not been run on a bench.
 - Not done: nothing here deletes or changes existing users; a mobile number already on an account is reported, never overwritten.
+
+### Fellows apply to join; their State Manager approves (4 Dec 2026)
+- **Apply to join** (`/fellowship/apply`, linked from the login screen): full name, WhatsApp number, Bar Council ID (optional), state, district, email (optional), app language. The number is proven with a WhatsApp code inside the form before "Send application" unlocks. Designed in Figma first ("Fellow applications · phone" and "· office" rows).
+- **Fellow Application** DocType holds each application (Waiting, Approved, Rejected). A State Manager sees their own state; the central team, Project Manager and IT see all states, read-only. Nobody below IT can delete one.
+- **Approval** (`/fellowship/office/fellows/applications`, a Fellows/Applications switch on the Fellows page, a count on the Fellows sidebar item, a banner on the State Manager's home): only the State Manager of the applicant's state approves or rejects. Approving creates the fellow's login (Samvidhaan Fellow role, state, district, language); rejecting needs a reason.
+- **Telling the applicant**: an email in their chosen language if they gave one, sent through Frappe's outgoing Email Account (set up Brevo SMTP there; the key never goes in the repo). Either way, logging in shows "Waiting for approval" or "Application not approved" with the reason, after the WhatsApp code proves the number. Login still says nothing about a number before that code.
+- **Bar Council ID is optional for fellows** now; `onboarding.validate_user` no longer requires it. The bulk import still asks for it (unchanged; say if it should follow).
+- `otp.py`: the send and check steps are shared (`send_code`, `check_code`) so the form uses the same rate limits, lockouts and channels as login.
+- 55 new strings in all 11 catalogues (1,451 each).
+- Tests: `test_applications` (6). Not yet run on a bench. Front end checked in a browser against mocked responses.

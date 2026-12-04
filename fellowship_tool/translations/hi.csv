@@ -1394,3 +1394,58 @@ Use {0},{0} चुनें
 {0} fellows added,{0} फ़ेलो जोड़े गए
 {0} rows,{0} पंक्तियाँ
 {0} rows were not added,{0} पंक्तियाँ नहीं जोड़ी गईं
+(optional),(वैकल्पिक)
+1 fellow application is waiting for you,1 फ़ेलो आवेदन आपकी प्रतीक्षा में है
+An account with this email already exists.,इस ईमेल से खाता पहले से मौजूद है।
+An application from this number is already waiting.,इस नंबर से एक आवेदन पहले से प्रतीक्षा में है।
+Application not approved,आवेदन स्वीकार नहीं हुआ
+Application sent,आवेदन भेज दिया गया
+Applications {0},आवेदन {0}
+Applied,आवेदन किया
+Apply again,फिर से आवेदन करें
+Apply to join,जुड़ने के लिए आवेदन करें
+Change number,नंबर बदलें
+Choose your district,अपना ज़िला चुनें
+Choose your district.,अपना ज़िला चुनें।
+Choose your state,अपना राज्य चुनें
+Choose your state.,अपना राज्य चुनें।
+Enter the code sent on WhatsApp to {0},{0} पर WhatsApp पर भेजा गया कोड डालें
+Enter your full name.,अपना पूरा नाम लिखें।
+For Samvidhaan Fellows. Your State Manager checks your details before you can log in.,संविधान फ़ेलो के लिए। लॉग इन करने से पहले आपके स्टेट मैनेजर आपकी जानकारी जाँचेंगे।
+"Hello {0},<br><br>Your application to join the Samvidhaan Fellowship is approved. Log in at {1} with your mobile number ending {2}.","नमस्ते {0},<br><br>संविधान फ़ेलोशिप से जुड़ने का आपका आवेदन स्वीकार हो गया है। {1} पर {2} पर ख़त्म होने वाले अपने मोबाइल नंबर से लॉग इन करें।"
+"Hello {0},<br><br>Your application to join the Samvidhaan Fellowship was not approved. Reason from your State Manager: {1}<br><br>You can apply again at {2}.","नमस्ते {0},<br><br>संविधान फ़ेलोशिप से जुड़ने का आपका आवेदन स्वीकार नहीं हुआ। आपके स्टेट मैनेजर का कारण: {1}<br><br>आप {2} पर फिर से आवेदन कर सकते हैं।"
+"If you gave an email, we will email you when it is decided.","अगर आपने ईमेल दिया है, तो फ़ैसला होने पर हम आपको ईमेल करेंगे।"
+"If you think this is a mistake, contact the Nyaaya state office.","अगर आपको लगता है कि यह ग़लती है, तो न्याया के राज्य कार्यालय से संपर्क करें।"
+Language for the app,ऐप की भाषा
+Log in,लॉग इन करें
+New Samvidhaan Fellow?,नए संविधान फ़ेलो?
+New applications appear here.,नए आवेदन यहाँ दिखेंगे।
+No applications here,यहाँ कोई आवेदन नहीं
+Nyaaya keeps these details to run the fellowship. Only your State Manager and the central team see them.,न्याया ये जानकारी फ़ेलोशिप चलाने के लिए रखता है। इन्हें केवल आपके स्टेट मैनेजर और केंद्रीय टीम देखते हैं।
+Only State Managers and the central team see applications.,आवेदन केवल स्टेट मैनेजर और केंद्रीय टीम देखते हैं।
+Only the State Manager for {0} can decide this application.,इस आवेदन पर केवल {0} के स्टेट मैनेजर फ़ैसला कर सकते हैं।
+Reason from your State Manager:,आपके स्टेट मैनेजर का कारण:
+Reject,अस्वीकार करें
+Reject application,आवेदन अस्वीकार करें
+Reject {0}’s application?,{0} का आवेदन अस्वीकार करें?
+Review applications,आवेदन देखें
+Send application,आवेदन भेजें
+Tell them why. They see this when they try to log in.,उन्हें कारण बताएँ। लॉग इन करने पर उन्हें यह दिखेगा।
+That email address is not valid.,यह ईमेल पता सही नहीं है।
+"The number stays free, so they can apply again.","नंबर ख़ाली रहता है, इसलिए वे फिर से आवेदन कर सकते हैं।"
+"Their WhatsApp numbers are verified. Approving creates their login and emails them, if they gave an email.","इनके WhatsApp नंबर सत्यापित हैं। स्वीकार करने पर इनका लॉगिन बनता है और ईमेल जाता है, अगर उन्होंने ईमेल दिया है।"
+This application was already decided.,इस आवेदन पर पहले ही फ़ैसला हो चुका है।
+This number already has an account.,इस नंबर का खाता पहले से है।
+This number already has an account. Log in instead.,इस नंबर का खाता पहले से है। लॉग इन करें।
+Verify,सत्यापित करें
+Verify your WhatsApp number first.,पहले अपना WhatsApp नंबर सत्यापित करें।
+Verify your WhatsApp number to send the application.,आवेदन भेजने के लिए अपना WhatsApp नंबर सत्यापित करें।
+Waiting for State Manager,स्टेट मैनेजर की प्रतीक्षा
+We will send a code on WhatsApp. This number is how you will log in.,हम WhatsApp पर एक कोड भेजेंगे। इसी नंबर से आप लॉग इन करेंगे।
+WhatsApp,WhatsApp
+WhatsApp number,WhatsApp नंबर
+Your Samvidhaan Fellowship application,आपका संविधान फ़ेलोशिप आवेदन
+Your Samvidhaan Fellowship application is approved,आपका संविधान फ़ेलोशिप आवेदन स्वीकार हो गया
+Your State Manager for {0} will check it. Once it is approved you can log in with {1}.,{0} के आपके स्टेट मैनेजर इसे जाँचेंगे। स्वीकार होने के बाद आप {1} से लॉग इन कर सकते हैं।
+"Your application was sent on {0}. Your State Manager has not decided yet. Try again later. If you gave an email, we will write to you.","आपका आवेदन {0} को भेजा गया था। आपके स्टेट मैनेजर ने अभी फ़ैसला नहीं किया है। बाद में फिर कोशिश करें। अगर आपने ईमेल दिया है, तो हम आपको लिखेंगे।"
+{0} fellow applications are waiting for you,{0} फ़ेलो आवेदन आपकी प्रतीक्षा में हैं

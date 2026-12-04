@@ -36,9 +36,8 @@ def validate_user(doc, method=None):
 	"""
 	if frappe.flags.in_import:
 		return
+	# Bar Council ID is optional: a fellow who applies without one can add it later.
 	roles = {row.role for row in doc.get("roles", [])}
-	if FELLOW_ROLE in roles and not (doc.get("bar_council_id") or "").strip():
-		frappe.throw(_("Bar Council ID is required for a Samvidhaan Fellow."))
 	if PARTNER_ROLE in roles and not doc.get("partner_organisation"):
 		frappe.throw(_("A partner point of contact must be linked to a Partner Organisation."))
 	if (FELLOW_ROLE in roles or PARTNER_ROLE in roles) and not (doc.get("mobile_no") or "").strip():

@@ -1394,3 +1394,58 @@ Use {0},{0} ব্যৱহাৰ কৰক
 {0} fellows added,{0} জন ফেল' যোগ কৰা হ'ল
 {0} rows,{0}টা শাৰী
 {0} rows were not added,{0}টা শাৰী যোগ কৰা হোৱা নাই
+(optional),(ঐচ্ছিক)
+1 fellow application is waiting for you,১টা ফেল' আবেদন আপোনাৰ বাবে অপেক্ষা কৰি আছে
+An account with this email already exists.,এই ইমেইলত আগতেই একাউণ্ট আছে।
+An application from this number is already waiting.,এই নম্বৰৰ পৰা এটা আবেদন আগতেই অপেক্ষাত আছে।
+Application not approved,আবেদন অনুমোদিত হোৱা নাই
+Application sent,আবেদন পঠোৱা হ'ল
+Applications {0},আবেদন {0}
+Applied,আবেদনৰ তাৰিখ
+Apply again,পুনৰ আবেদন কৰক
+Apply to join,যোগদান কৰিবলৈ আবেদন কৰক
+Change number,নম্বৰ সলনি কৰক
+Choose your district,আপোনাৰ জিলা বাছনি কৰক
+Choose your district.,আপোনাৰ জিলা বাছনি কৰক।
+Choose your state,আপোনাৰ ৰাজ্য বাছনি কৰক
+Choose your state.,আপোনাৰ ৰাজ্য বাছনি কৰক।
+Enter the code sent on WhatsApp to {0},{0} লৈ WhatsApp ত পঠোৱা ক'ডটো লিখক
+Enter your full name.,আপোনাৰ সম্পূৰ্ণ নাম লিখক।
+For Samvidhaan Fellows. Your State Manager checks your details before you can log in.,সংবিধান ফেল'সকলৰ বাবে। লগ ইন কৰাৰ আগতে আপোনাৰ ষ্টেট মেনেজাৰে আপোনাৰ তথ্য পৰীক্ষা কৰিব।
+"Hello {0},<br><br>Your application to join the Samvidhaan Fellowship is approved. Log in at {1} with your mobile number ending {2}.","নমস্কাৰ {0},<br><br>সংবিধান ফেল'শ্বিপত যোগদান কৰাৰ আপোনাৰ আবেদন অনুমোদিত হৈছে। {1} ত {2} ৰে শেষ হোৱা আপোনাৰ মোবাইল নম্বৰেৰে লগ ইন কৰক।"
+"Hello {0},<br><br>Your application to join the Samvidhaan Fellowship was not approved. Reason from your State Manager: {1}<br><br>You can apply again at {2}.","নমস্কাৰ {0},<br><br>সংবিধান ফেল'শ্বিপত যোগদান কৰাৰ আপোনাৰ আবেদন অনুমোদিত হোৱা নাই। আপোনাৰ ষ্টেট মেনেজাৰৰ কাৰণ: {1}<br><br>আপুনি {2} ত পুনৰ আবেদন কৰিব পাৰে।"
+"If you gave an email, we will email you when it is decided.","আপুনি ইমেইল দিছে যদি, সিদ্ধান্ত হ'লে আমি আপোনাক ইমেইল কৰিম।"
+"If you think this is a mistake, contact the Nyaaya state office.","এইটো ভুল বুলি ভাবিলে, ন্যায়াৰ ৰাজ্যিক কাৰ্যালয়ৰ সৈতে যোগাযোগ কৰক।"
+Language for the app,এপৰ ভাষা
+Log in,লগ ইন কৰক
+New Samvidhaan Fellow?,নতুন সংবিধান ফেল'?
+New applications appear here.,নতুন আবেদন ইয়াত দেখা যাব।
+No applications here,ইয়াত কোনো আবেদন নাই
+Nyaaya keeps these details to run the fellowship. Only your State Manager and the central team see them.,ফেল'শ্বিপ চলাবলৈ ন্যায়াই এই তথ্য ৰাখে। কেৱল আপোনাৰ ষ্টেট মেনেজাৰ আৰু কেন্দ্ৰীয় দলে এইবোৰ চায়।
+Only State Managers and the central team see applications.,আবেদন কেৱল ষ্টেট মেনেজাৰ আৰু কেন্দ্ৰীয় দলে চায়।
+Only the State Manager for {0} can decide this application.,এই আবেদনৰ সিদ্ধান্ত কেৱল {0} ৰ ষ্টেট মেনেজাৰে ল'ব পাৰে।
+Reason from your State Manager:,আপোনাৰ ষ্টেট মেনেজাৰৰ কাৰণ:
+Reject,নাকচ কৰক
+Reject application,আবেদন নাকচ কৰক
+Reject {0}’s application?,{0} ৰ আবেদন নাকচ কৰিব নেকি?
+Review applications,আবেদন চাওক
+Send application,আবেদন পঠিয়াওক
+Tell them why. They see this when they try to log in.,তেওঁলোকক কাৰণ কওক। লগ ইন কৰোঁতে তেওঁলোকে এইটো দেখিব।
+That email address is not valid.,এই ইমেইল ঠিকনা শুদ্ধ নহয়।
+"The number stays free, so they can apply again.","নম্বৰটো খালী থাকে, গতিকে তেওঁলোকে পুনৰ আবেদন কৰিব পাৰে।"
+"Their WhatsApp numbers are verified. Approving creates their login and emails them, if they gave an email.",তেওঁলোকৰ WhatsApp নম্বৰ পৰীক্ষিত। অনুমোদন দিলে তেওঁলোকৰ লগইন সৃষ্টি হয় আৰু ইমেইল দিলে ইমেইল যায়।
+This application was already decided.,এই আবেদনৰ সিদ্ধান্ত আগতেই হৈ গৈছে।
+This number already has an account.,এই নম্বৰত আগতেই একাউণ্ট আছে।
+This number already has an account. Log in instead.,এই নম্বৰত আগতেই একাউণ্ট আছে। লগ ইন কৰক।
+Verify,পৰীক্ষা কৰক
+Verify your WhatsApp number first.,প্ৰথমে আপোনাৰ WhatsApp নম্বৰ পৰীক্ষা কৰক।
+Verify your WhatsApp number to send the application.,আবেদন পঠিয়াবলৈ আপোনাৰ WhatsApp নম্বৰ পৰীক্ষা কৰক।
+Waiting for State Manager,ষ্টেট মেনেজাৰৰ অপেক্ষাত
+We will send a code on WhatsApp. This number is how you will log in.,আমি WhatsApp ত এটা ক'ড পঠিয়াম। এই নম্বৰেৰেই আপুনি লগ ইন কৰিব।
+WhatsApp,WhatsApp
+WhatsApp number,WhatsApp নম্বৰ
+Your Samvidhaan Fellowship application,আপোনাৰ সংবিধান ফেল'শ্বিপ আবেদন
+Your Samvidhaan Fellowship application is approved,আপোনাৰ সংবিধান ফেল'শ্বিপ আবেদন অনুমোদিত হৈছে
+Your State Manager for {0} will check it. Once it is approved you can log in with {1}.,{0} ৰ আপোনাৰ ষ্টেট মেনেজাৰে ইয়াক পৰীক্ষা কৰিব। অনুমোদন হ'লে আপুনি {1} ৰে লগ ইন কৰিব পাৰিব।
+"Your application was sent on {0}. Your State Manager has not decided yet. Try again later. If you gave an email, we will write to you.",আপোনাৰ আবেদন {0} ত পঠোৱা হৈছিল। আপোনাৰ ষ্টেট মেনেজাৰে এতিয়াও সিদ্ধান্ত লোৱা নাই। পিছত পুনৰ চেষ্টা কৰক। ইমেইল দিছে যদি আমি আপোনাক লিখিম।
+{0} fellow applications are waiting for you,{0}টা ফেল' আবেদন আপোনাৰ বাবে অপেক্ষা কৰি আছে

@@ -1394,3 +1394,58 @@ Use {0},{0} ବ୍ୟବହାର କରନ୍ତୁ
 {0} fellows added,{0} ଫେଲୋ ଯୋଡ଼ାଗଲେ
 {0} rows,{0} ଧାଡ଼ି
 {0} rows were not added,{0} ଧାଡ଼ି ଯୋଡ଼ାଗଲା ନାହିଁ
+(optional),(ଇଚ୍ଛାଧୀନ)
+1 fellow application is waiting for you,1ଟି ଫେଲୋ ଆବେଦନ ଆପଣଙ୍କ ଅପେକ୍ଷାରେ ଅଛି
+An account with this email already exists.,ଏହି ଇମେଲରେ ପୂର୍ବରୁ ଖାତା ଅଛି।
+An application from this number is already waiting.,ଏହି ନମ୍ବରରୁ ଗୋଟିଏ ଆବେଦନ ପୂର୍ବରୁ ଅପେକ୍ଷାରେ ଅଛି।
+Application not approved,ଆବେଦନ ଅନୁମୋଦିତ ହେଲା ନାହିଁ
+Application sent,ଆବେଦନ ପଠାଗଲା
+Applications {0},ଆବେଦନ {0}
+Applied,ଆବେଦନ ତାରିଖ
+Apply again,ପୁଣି ଆବେଦନ କରନ୍ତୁ
+Apply to join,ଯୋଗ ଦେବାକୁ ଆବେଦନ କରନ୍ତୁ
+Change number,ନମ୍ବର ବଦଳାନ୍ତୁ
+Choose your district,ଆପଣଙ୍କ ଜିଲ୍ଲା ବାଛନ୍ତୁ
+Choose your district.,ଆପଣଙ୍କ ଜିଲ୍ଲା ବାଛନ୍ତୁ।
+Choose your state,ଆପଣଙ୍କ ରାଜ୍ୟ ବାଛନ୍ତୁ
+Choose your state.,ଆପଣଙ୍କ ରାଜ୍ୟ ବାଛନ୍ତୁ।
+Enter the code sent on WhatsApp to {0},{0} କୁ WhatsApp ରେ ପଠାଯାଇଥିବା କୋଡ୍ ଲେଖନ୍ତୁ
+Enter your full name.,ଆପଣଙ୍କ ପୂରା ନାମ ଲେଖନ୍ତୁ।
+For Samvidhaan Fellows. Your State Manager checks your details before you can log in.,ସମ୍ବିଧାନ ଫେଲୋଙ୍କ ପାଇଁ। ଲଗଇନ୍ କରିବା ପୂର୍ବରୁ ଆପଣଙ୍କ ଷ୍ଟେଟ୍ ମ୍ୟାନେଜର୍ ଆପଣଙ୍କ ବିବରଣୀ ଯାଞ୍ଚ କରିବେ।
+"Hello {0},<br><br>Your application to join the Samvidhaan Fellowship is approved. Log in at {1} with your mobile number ending {2}.","ନମସ୍କାର {0},<br><br>ସମ୍ବିଧାନ ଫେଲୋସିପରେ ଯୋଗ ଦେବାର ଆପଣଙ୍କ ଆବେଦନ ଅନୁମୋଦିତ ହୋଇଛି। {1} ରେ {2} ରେ ଶେଷ ହେଉଥିବା ଆପଣଙ୍କ ମୋବାଇଲ୍ ନମ୍ବର ଦ୍ୱାରା ଲଗଇନ୍ କରନ୍ତୁ।"
+"Hello {0},<br><br>Your application to join the Samvidhaan Fellowship was not approved. Reason from your State Manager: {1}<br><br>You can apply again at {2}.","ନମସ୍କାର {0},<br><br>ସମ୍ବିଧାନ ଫେଲୋସିପରେ ଯୋଗ ଦେବାର ଆପଣଙ୍କ ଆବେଦନ ଅନୁମୋଦିତ ହୋଇନାହିଁ। ଆପଣଙ୍କ ଷ୍ଟେଟ୍ ମ୍ୟାନେଜରଙ୍କ କାରଣ: {1}<br><br>ଆପଣ {2} ରେ ପୁଣି ଆବେଦନ କରିପାରିବେ।"
+"If you gave an email, we will email you when it is decided.","ଆପଣ ଇମେଲ ଦେଇଥିଲେ, ନିଷ୍ପତ୍ତି ହେଲେ ଆମେ ଆପଣଙ୍କୁ ଇମେଲ କରିବୁ।"
+"If you think this is a mistake, contact the Nyaaya state office.","ଏହା ଭୁଲ ବୋଲି ଲାଗିଲେ, ନ୍ୟାୟାର ରାଜ୍ୟ କାର୍ଯ୍ୟାଳୟ ସହ ଯୋଗାଯୋଗ କରନ୍ତୁ।"
+Language for the app,ଆପ୍‌ର ଭାଷା
+Log in,ଲଗଇନ୍ କରନ୍ତୁ
+New Samvidhaan Fellow?,ନୂଆ ସମ୍ବିଧାନ ଫେଲୋ?
+New applications appear here.,ନୂଆ ଆବେଦନ ଏଠାରେ ଦେଖାଯିବ।
+No applications here,ଏଠାରେ କୌଣସି ଆବେଦନ ନାହିଁ
+Nyaaya keeps these details to run the fellowship. Only your State Manager and the central team see them.,ଫେଲୋସିପ୍ ଚଳାଇବା ପାଇଁ ନ୍ୟାୟା ଏହି ବିବରଣୀ ରଖେ। କେବଳ ଆପଣଙ୍କ ଷ୍ଟେଟ୍ ମ୍ୟାନେଜର୍ ଓ କେନ୍ଦ୍ରୀୟ ଦଳ ଏହା ଦେଖନ୍ତି।
+Only State Managers and the central team see applications.,ଆବେଦନ କେବଳ ଷ୍ଟେଟ୍ ମ୍ୟାନେଜର୍ ଓ କେନ୍ଦ୍ରୀୟ ଦଳ ଦେଖନ୍ତି।
+Only the State Manager for {0} can decide this application.,ଏହି ଆବେଦନ ଉପରେ କେବଳ {0} ର ଷ୍ଟେଟ୍ ମ୍ୟାନେଜର୍ ନିଷ୍ପତ୍ତି ନେଇପାରିବେ।
+Reason from your State Manager:,ଆପଣଙ୍କ ଷ୍ଟେଟ୍ ମ୍ୟାନେଜରଙ୍କ କାରଣ:
+Reject,ପ୍ରତ୍ୟାଖ୍ୟାନ କରନ୍ତୁ
+Reject application,ଆବେଦନ ପ୍ରତ୍ୟାଖ୍ୟାନ କରନ୍ତୁ
+Reject {0}’s application?,{0} ଙ୍କ ଆବେଦନ ପ୍ରତ୍ୟାଖ୍ୟାନ କରିବେ?
+Review applications,ଆବେଦନ ଦେଖନ୍ତୁ
+Send application,ଆବେଦନ ପଠାନ୍ତୁ
+Tell them why. They see this when they try to log in.,ସେମାନଙ୍କୁ କାରଣ କୁହନ୍ତୁ। ଲଗଇନ୍ କଲାବେଳେ ସେମାନେ ଏହା ଦେଖିବେ।
+That email address is not valid.,ଏହି ଇମେଲ ଠିକଣା ଠିକ୍ ନୁହେଁ।
+"The number stays free, so they can apply again.","ନମ୍ବର ଖାଲି ରହେ, ତେଣୁ ସେମାନେ ପୁଣି ଆବେଦନ କରିପାରିବେ।"
+"Their WhatsApp numbers are verified. Approving creates their login and emails them, if they gave an email.",ସେମାନଙ୍କ WhatsApp ନମ୍ବର ଯାଞ୍ଚ ହୋଇଛି। ଅନୁମୋଦନ କଲେ ସେମାନଙ୍କ ଲଗଇନ୍ ତିଆରି ହୁଏ ଏବଂ ଇମେଲ ଦେଇଥିଲେ ଇମେଲ ଯାଏ।
+This application was already decided.,ଏହି ଆବେଦନ ଉପରେ ପୂର୍ବରୁ ନିଷ୍ପତ୍ତି ହୋଇସାରିଛି।
+This number already has an account.,ଏହି ନମ୍ବରରେ ପୂର୍ବରୁ ଖାତା ଅଛି।
+This number already has an account. Log in instead.,ଏହି ନମ୍ବରରେ ପୂର୍ବରୁ ଖାତା ଅଛି। ଲଗଇନ୍ କରନ୍ତୁ।
+Verify,ଯାଞ୍ଚ କରନ୍ତୁ
+Verify your WhatsApp number first.,ପ୍ରଥମେ ଆପଣଙ୍କ WhatsApp ନମ୍ବର ଯାଞ୍ଚ କରନ୍ତୁ।
+Verify your WhatsApp number to send the application.,ଆବେଦନ ପଠାଇବାକୁ ଆପଣଙ୍କ WhatsApp ନମ୍ବର ଯାଞ୍ଚ କରନ୍ତୁ।
+Waiting for State Manager,ଷ୍ଟେଟ୍ ମ୍ୟାନେଜରଙ୍କ ଅପେକ୍ଷାରେ
+We will send a code on WhatsApp. This number is how you will log in.,ଆମେ WhatsApp ରେ ଏକ କୋଡ୍ ପଠାଇବୁ। ଏହି ନମ୍ବରରେ ଆପଣ ଲଗଇନ୍ କରିବେ।
+WhatsApp,WhatsApp
+WhatsApp number,WhatsApp ନମ୍ବର
+Your Samvidhaan Fellowship application,ଆପଣଙ୍କ ସମ୍ବିଧାନ ଫେଲୋସିପ୍ ଆବେଦନ
+Your Samvidhaan Fellowship application is approved,ଆପଣଙ୍କ ସମ୍ବିଧାନ ଫେଲୋସିପ୍ ଆବେଦନ ଅନୁମୋଦିତ ହୋଇଛି
+Your State Manager for {0} will check it. Once it is approved you can log in with {1}.,{0} ର ଆପଣଙ୍କ ଷ୍ଟେଟ୍ ମ୍ୟାନେଜର୍ ଏହା ଯାଞ୍ଚ କରିବେ। ଅନୁମୋଦନ ପରେ ଆପଣ {1} ରେ ଲଗଇନ୍ କରିପାରିବେ।
+"Your application was sent on {0}. Your State Manager has not decided yet. Try again later. If you gave an email, we will write to you.",ଆପଣଙ୍କ ଆବେଦନ {0} ରେ ପଠାଯାଇଥିଲା। ଆପଣଙ୍କ ଷ୍ଟେଟ୍ ମ୍ୟାନେଜର୍ ଏପର୍ଯ୍ୟନ୍ତ ନିଷ୍ପତ୍ତି ନେଇନାହାନ୍ତି। ପରେ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ। ଇମେଲ ଦେଇଥିଲେ ଆମେ ଆପଣଙ୍କୁ ଲେଖିବୁ।
+{0} fellow applications are waiting for you,{0}ଟି ଫେଲୋ ଆବେଦନ ଆପଣଙ୍କ ଅପେକ୍ଷାରେ ଅଛି

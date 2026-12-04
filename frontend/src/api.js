@@ -112,6 +112,12 @@ export const submitVideoLink = (name, url) => call(`${VIDEOS}.submit_link`, { na
 const OFFICE = 'fellowship_tool.nyaaya_fellowship.office'
 export const office = (method, args) => call(`${OFFICE}.${method}`, args)
 export const editor = (method, args) => call(`fellowship_tool.nyaaya_fellowship.editor.${method}`, args)
+const APPLY = 'fellowship_tool.nyaaya_fellowship.applications'
+export const applyOptions = () => call(`${APPLY}.options`, null, { get: true })
+export const applySendCode = (mobile) => call(`${APPLY}.send_code`, { mobile })
+export const applyVerifyCode = (mobile, otp_code) => call(`${APPLY}.verify_code`, { mobile, otp_code })
+export const applySubmit = (form) => call(`${APPLY}.submit`, form)
+export const applications = (method, args) => call(`${APPLY}.${method}`, args)
 const FELLOWS = 'fellowship_tool.nyaaya_fellowship.fellow_import'
 export const checkFellowsFile = (file) => {
   const form = new FormData()

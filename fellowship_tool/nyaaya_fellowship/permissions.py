@@ -162,6 +162,34 @@ def block_delete(doctype):
 	)
 
 
+def fellow_application_query_conditions(user=None, doctype=None):
+	"""A State Manager sees applications to their own state; the central team sees all, read-only."""
+	user = user or frappe.session.user
+	if is_unrestricted(user):
+		return ""
+	roles = frappe.get_roles(user)
+	if set(NATIONAL_ROLES) & set(roles):
+		return ""
+	if MANAGER_ROLE in roles:
+		return _state_condition("Fellow Application", user)
+	return DENY_ALL
+
+
+def fellow_application_has_permission(doc, ptype=None, user=None):
+	user = user or frappe.session.user
+	if is_unrestricted(user):
+		return True
+	if ptype not in ("read", "print", "report"):
+		# Decisions go through applications.approve/reject, which check the state.
+		return False
+	roles = frappe.get_roles(user)
+	if set(NATIONAL_ROLES) & set(roles):
+		return True
+	if MANAGER_ROLE in roles:
+		return _matches_assigned_state(doc, user)
+	return False
+
+
 def is_unrestricted(user):
 	roles = frappe.get_roles(user)
 	return user == "Administrator" or "System Manager" in roles or IT_ROLE in roles

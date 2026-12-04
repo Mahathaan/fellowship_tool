@@ -74,23 +74,12 @@ def send_otp(mobile):
 	if _bump("sends", number, SEND_WINDOW) > MAX_SENDS:
 		frappe.throw(_(ERR_LOCKED))
 
-	user = _find_user(number)
-	if user:
-		if channel == "msg91":
-			_msg91_send(number, otp_length)
-		else:
-			code = _new_code(number, otp_length)
-			if channel == "whatsapp":
-				_whatsapp_send(number, code)
-			else:
-				print(f"\n[dev OTP] ...{number[-4:]} -> {code}  (valid {OTP_MINUTES} min)\n", flush=True)
+	# Someone who applied but is not a user yet still gets a code: proving the
+	# number is what lets verify_otp tell them where their application stands.
+	if _find_user(number) or _application(number):
+		_deliver(number, channel, otp_length)
 
-	return {
-		"sent": True,
-		"channel": "sms" if channel == "msg91" else channel,
-		"otp_length": otp_length,
-		"resend_after": RESEND_AFTER,
-	}
+	return _sent(channel, otp_length)
 
 
 @frappe.whitelist(allow_guest=True, methods=["POST"])
@@ -105,17 +94,20 @@ def verify_otp(mobile, otp):
 		frappe.throw(_(ERR_LOCKED))
 
 	user = _find_user(number)
-	if not user:
+	application = None if user else _application(number)
+	if not user and not application:
 		# No such user, so no code can match. Fail like a wrong code rather
 		# than saying the number is unknown, and charge an attempt so that
 		# guessing at numbers hits the same lockout.
 		_bump("attempts", number, ATTEMPT_WINDOW)
 		frappe.throw(_(ERR_WRONG))
 
-	if channel == "msg91":
-		_msg91_verify(number, code)
-	else:
-		_check_code(number, code)
+	_confirm(number, code, channel)
+
+	if application:
+		# The number is proven, so its owner may hear the decision. No session.
+		_clear(number)
+		return {"application": application}
 
 	if not hasattr(frappe.local, "login_manager"):
 		# login_as needs a real web request; these endpoints only have one.
@@ -126,6 +118,66 @@ def verify_otp(mobile, otp):
 	frappe.db.commit()
 
 	return {"user": user.name, "full_name": user.full_name}
+
+
+# ---------- codes for any number (used by applications.py too) ----------
+
+
+def send_code(mobile):
+	"""Send a code to any number, to prove the person typing it holds it.
+
+	The same counters as login apply, so this cannot be used to flood a number.
+	"""
+	number = _normalise(mobile)
+	otp_length, channel = _otp_length(), _channel()
+	if _bump("sends", number, SEND_WINDOW) > MAX_SENDS:
+		frappe.throw(_(ERR_LOCKED))
+	_deliver(number, channel, otp_length)
+	return number, _sent(channel, otp_length)
+
+
+def check_code(mobile, otp):
+	"""Throw unless `otp` is the code sent to `mobile`. Returns the ten digits."""
+	number = _normalise(mobile)
+	if _count("attempts", number) >= MAX_ATTEMPTS:
+		frappe.throw(_(ERR_LOCKED))
+	_confirm(number, re.sub(r"\D", "", str(otp or "")), _channel())
+	_clear(number)
+	return number
+
+
+def _deliver(number, channel, otp_length):
+	if channel == "msg91":
+		_msg91_send(number, otp_length)
+		return
+	code = _new_code(number, otp_length)
+	if channel == "whatsapp":
+		_whatsapp_send(number, code)
+	else:
+		print(f"\n[dev OTP] ...{number[-4:]} -> {code}  (valid {OTP_MINUTES} min)\n", flush=True)
+
+
+def _confirm(number, code, channel):
+	if channel == "msg91":
+		_msg91_verify(number, code)
+	else:
+		_check_code(number, code)
+
+
+def _sent(channel, otp_length):
+	return {
+		"sent": True,
+		"channel": "sms" if channel == "msg91" else channel,
+		"otp_length": otp_length,
+		"resend_after": RESEND_AFTER,
+	}
+
+
+def _application(number):
+	"""Where this number's latest application stands, or None."""
+	from fellowship_tool.nyaaya_fellowship.applications import latest_for
+
+	return latest_for(number)
 
 
 # ---------- numbers and users ----------

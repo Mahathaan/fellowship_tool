@@ -1394,3 +1394,58 @@ Use {0},{0} निवडा
 {0} fellows added,{0} फेलो जोडले
 {0} rows,{0} ओळी
 {0} rows were not added,{0} ओळी जोडल्या नाहीत
+(optional),(ऐच्छिक)
+1 fellow application is waiting for you,1 फेलो अर्ज तुमची वाट पाहत आहे
+An account with this email already exists.,या ईमेलचे खाते आधीपासून आहे.
+An application from this number is already waiting.,या नंबरवरून एक अर्ज आधीच प्रलंबित आहे.
+Application not approved,अर्ज मंजूर झाला नाही
+Application sent,अर्ज पाठवला
+Applications {0},अर्ज {0}
+Applied,अर्ज केला
+Apply again,पुन्हा अर्ज करा
+Apply to join,सहभागी होण्यासाठी अर्ज करा
+Change number,नंबर बदला
+Choose your district,तुमचा जिल्हा निवडा
+Choose your district.,तुमचा जिल्हा निवडा.
+Choose your state,तुमचे राज्य निवडा
+Choose your state.,तुमचे राज्य निवडा.
+Enter the code sent on WhatsApp to {0},{0} वर WhatsApp वर पाठवलेला कोड टाका
+Enter your full name.,तुमचे पूर्ण नाव लिहा.
+For Samvidhaan Fellows. Your State Manager checks your details before you can log in.,संविधान फेलोंसाठी. तुम्ही लॉग इन करण्यापूर्वी तुमचे स्टेट मॅनेजर तुमची माहिती तपासतील.
+"Hello {0},<br><br>Your application to join the Samvidhaan Fellowship is approved. Log in at {1} with your mobile number ending {2}.","नमस्कार {0},<br><br>संविधान फेलोशिपमध्ये सहभागी होण्याचा तुमचा अर्ज मंजूर झाला आहे. {1} वर {2} ने संपणाऱ्या तुमच्या मोबाइल नंबरने लॉग इन करा."
+"Hello {0},<br><br>Your application to join the Samvidhaan Fellowship was not approved. Reason from your State Manager: {1}<br><br>You can apply again at {2}.","नमस्कार {0},<br><br>संविधान फेलोशिपमध्ये सहभागी होण्याचा तुमचा अर्ज मंजूर झाला नाही. तुमच्या स्टेट मॅनेजरचे कारण: {1}<br><br>तुम्ही {2} वर पुन्हा अर्ज करू शकता."
+"If you gave an email, we will email you when it is decided.","तुम्ही ईमेल दिला असल्यास, निर्णय झाल्यावर आम्ही तुम्हाला ईमेल करू."
+"If you think this is a mistake, contact the Nyaaya state office.","ही चूक आहे असे वाटत असल्यास, न्यायाच्या राज्य कार्यालयाशी संपर्क साधा."
+Language for the app,ॲपची भाषा
+Log in,लॉग इन करा
+New Samvidhaan Fellow?,नवीन संविधान फेलो?
+New applications appear here.,नवीन अर्ज इथे दिसतील.
+No applications here,इथे एकही अर्ज नाही
+Nyaaya keeps these details to run the fellowship. Only your State Manager and the central team see them.,न्याया ही माहिती फेलोशिप चालवण्यासाठी ठेवते. ती फक्त तुमचे स्टेट मॅनेजर आणि केंद्रीय टीम पाहतात.
+Only State Managers and the central team see applications.,अर्ज फक्त स्टेट मॅनेजर आणि केंद्रीय टीम पाहतात.
+Only the State Manager for {0} can decide this application.,या अर्जावर फक्त {0} चे स्टेट मॅनेजर निर्णय घेऊ शकतात.
+Reason from your State Manager:,तुमच्या स्टेट मॅनेजरचे कारण:
+Reject,नाकारा
+Reject application,अर्ज नाकारा
+Reject {0}’s application?,{0} यांचा अर्ज नाकारायचा?
+Review applications,अर्ज पाहा
+Send application,अर्ज पाठवा
+Tell them why. They see this when they try to log in.,त्यांना कारण सांगा. लॉग इन करताना त्यांना हे दिसेल.
+That email address is not valid.,हा ईमेल पत्ता बरोबर नाही.
+"The number stays free, so they can apply again.","नंबर मोकळा राहतो, त्यामुळे ते पुन्हा अर्ज करू शकतात."
+"Their WhatsApp numbers are verified. Approving creates their login and emails them, if they gave an email.",त्यांचे WhatsApp नंबर सत्यापित आहेत. मंजूर केल्यावर त्यांचे लॉगिन तयार होते आणि त्यांनी ईमेल दिला असल्यास त्यांना ईमेल जातो.
+This application was already decided.,या अर्जावर आधीच निर्णय झाला आहे.
+This number already has an account.,या नंबरचे खाते आधीपासून आहे.
+This number already has an account. Log in instead.,या नंबरचे खाते आधीपासून आहे. लॉग इन करा.
+Verify,सत्यापित करा
+Verify your WhatsApp number first.,आधी तुमचा WhatsApp नंबर सत्यापित करा.
+Verify your WhatsApp number to send the application.,अर्ज पाठवण्यासाठी तुमचा WhatsApp नंबर सत्यापित करा.
+Waiting for State Manager,स्टेट मॅनेजरची प्रतीक्षा
+We will send a code on WhatsApp. This number is how you will log in.,आम्ही WhatsApp वर एक कोड पाठवू. याच नंबरने तुम्ही लॉग इन कराल.
+WhatsApp,WhatsApp
+WhatsApp number,WhatsApp नंबर
+Your Samvidhaan Fellowship application,तुमचा संविधान फेलोशिप अर्ज
+Your Samvidhaan Fellowship application is approved,तुमचा संविधान फेलोशिप अर्ज मंजूर झाला
+Your State Manager for {0} will check it. Once it is approved you can log in with {1}.,{0} चे तुमचे स्टेट मॅनेजर तो तपासतील. मंजूर झाल्यावर तुम्ही {1} ने लॉग इन करू शकता.
+"Your application was sent on {0}. Your State Manager has not decided yet. Try again later. If you gave an email, we will write to you.","तुमचा अर्ज {0} रोजी पाठवला होता. तुमच्या स्टेट मॅनेजरनी अजून निर्णय घेतलेला नाही. नंतर पुन्हा प्रयत्न करा. तुम्ही ईमेल दिला असल्यास, आम्ही तुम्हाला कळवू."
+{0} fellow applications are waiting for you,{0} फेलो अर्ज तुमची वाट पाहत आहेत

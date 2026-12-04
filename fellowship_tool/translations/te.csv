@@ -1394,3 +1394,58 @@ Use {0},{0} వాడండి
 {0} fellows added,{0} ఫెలోలను జోడించారు
 {0} rows,{0} వరుసలు
 {0} rows were not added,{0} వరుసలు జోడించలేదు
+(optional),(ఐచ్ఛికం)
+1 fellow application is waiting for you,1 ఫెలో దరఖాస్తు మీ కోసం వేచి ఉంది
+An account with this email already exists.,ఈ ఇమెయిల్‌తో ఖాతా ఇప్పటికే ఉంది.
+An application from this number is already waiting.,ఈ నంబర్ నుండి ఒక దరఖాస్తు ఇప్పటికే వేచి ఉంది.
+Application not approved,దరఖాస్తు ఆమోదం పొందలేదు
+Application sent,దరఖాస్తు పంపబడింది
+Applications {0},దరఖాస్తులు {0}
+Applied,దరఖాస్తు చేసిన రోజు
+Apply again,మళ్లీ దరఖాస్తు చేయండి
+Apply to join,చేరడానికి దరఖాస్తు చేయండి
+Change number,నంబర్ మార్చండి
+Choose your district,మీ జిల్లాను ఎంచుకోండి
+Choose your district.,మీ జిల్లాను ఎంచుకోండి.
+Choose your state,మీ రాష్ట్రాన్ని ఎంచుకోండి
+Choose your state.,మీ రాష్ట్రాన్ని ఎంచుకోండి.
+Enter the code sent on WhatsApp to {0},{0} కు WhatsApp లో పంపిన కోడ్ నమోదు చేయండి
+Enter your full name.,మీ పూర్తి పేరు రాయండి.
+For Samvidhaan Fellows. Your State Manager checks your details before you can log in.,సంవిధాన్ ఫెలోల కోసం. మీరు లాగిన్ అయ్యే ముందు మీ స్టేట్ మేనేజర్ మీ వివరాలు తనిఖీ చేస్తారు.
+"Hello {0},<br><br>Your application to join the Samvidhaan Fellowship is approved. Log in at {1} with your mobile number ending {2}.","నమస్తే {0},<br><br>సంవిధాన్ ఫెలోషిప్‌లో చేరడానికి మీ దరఖాస్తు ఆమోదం పొందింది. {1} లో {2} తో ముగిసే మీ మొబైల్ నంబర్‌తో లాగిన్ అవ్వండి."
+"Hello {0},<br><br>Your application to join the Samvidhaan Fellowship was not approved. Reason from your State Manager: {1}<br><br>You can apply again at {2}.","నమస్తే {0},<br><br>సంవిధాన్ ఫెలోషిప్‌లో చేరడానికి మీ దరఖాస్తు ఆమోదం పొందలేదు. మీ స్టేట్ మేనేజర్ కారణం: {1}<br><br>మీరు {2} లో మళ్లీ దరఖాస్తు చేయవచ్చు."
+"If you gave an email, we will email you when it is decided.","మీరు ఇమెయిల్ ఇచ్చి ఉంటే, నిర్ణయం అయ్యాక మీకు ఇమెయిల్ చేస్తాం."
+"If you think this is a mistake, contact the Nyaaya state office.","ఇది పొరపాటు అనిపిస్తే, న్యాయ రాష్ట్ర కార్యాలయాన్ని సంప్రదించండి."
+Language for the app,యాప్ భాష
+Log in,లాగిన్ అవ్వండి
+New Samvidhaan Fellow?,కొత్త సంవిధాన్ ఫెలోనా?
+New applications appear here.,కొత్త దరఖాస్తులు ఇక్కడ కనిపిస్తాయి.
+No applications here,ఇక్కడ దరఖాస్తులు లేవు
+Nyaaya keeps these details to run the fellowship. Only your State Manager and the central team see them.,"ఫెలోషిప్ నడపడానికి న్యాయ ఈ వివరాలు ఉంచుకుంటుంది. మీ స్టేట్ మేనేజర్, కేంద్ర బృందం మాత్రమే వీటిని చూస్తారు."
+Only State Managers and the central team see applications.,"దరఖాస్తులను స్టేట్ మేనేజర్లు, కేంద్ర బృందం మాత్రమే చూస్తారు."
+Only the State Manager for {0} can decide this application.,ఈ దరఖాస్తుపై {0} స్టేట్ మేనేజర్ మాత్రమే నిర్ణయించగలరు.
+Reason from your State Manager:,మీ స్టేట్ మేనేజర్ కారణం:
+Reject,తిరస్కరించండి
+Reject application,దరఖాస్తును తిరస్కరించండి
+Reject {0}’s application?,{0} దరఖాస్తును తిరస్కరించాలా?
+Review applications,దరఖాస్తులు చూడండి
+Send application,దరఖాస్తు పంపండి
+Tell them why. They see this when they try to log in.,కారణం చెప్పండి. లాగిన్ అవుతున్నప్పుడు వారికి ఇది కనిపిస్తుంది.
+That email address is not valid.,ఈ ఇమెయిల్ చిరునామా సరైనది కాదు.
+"The number stays free, so they can apply again.","నంబర్ ఖాళీగా ఉంటుంది, కాబట్టి వారు మళ్లీ దరఖాస్తు చేయవచ్చు."
+"Their WhatsApp numbers are verified. Approving creates their login and emails them, if they gave an email.","వారి WhatsApp నంబర్లు ధృవీకరించబడ్డాయి. ఆమోదిస్తే వారి లాగిన్ సృష్టించబడుతుంది, ఇమెయిల్ ఇచ్చి ఉంటే ఇమెయిల్ వెళ్తుంది."
+This application was already decided.,ఈ దరఖాస్తుపై ఇప్పటికే నిర్ణయం జరిగింది.
+This number already has an account.,ఈ నంబర్‌కు ఖాతా ఇప్పటికే ఉంది.
+This number already has an account. Log in instead.,ఈ నంబర్‌కు ఖాతా ఇప్పటికే ఉంది. లాగిన్ అవ్వండి.
+Verify,ధృవీకరించండి
+Verify your WhatsApp number first.,ముందు మీ WhatsApp నంబర్‌ను ధృవీకరించండి.
+Verify your WhatsApp number to send the application.,దరఖాస్తు పంపడానికి మీ WhatsApp నంబర్‌ను ధృవీకరించండి.
+Waiting for State Manager,స్టేట్ మేనేజర్ కోసం వేచి ఉంది
+We will send a code on WhatsApp. This number is how you will log in.,మేము WhatsApp లో ఒక కోడ్ పంపుతాం. ఈ నంబర్‌తోనే మీరు లాగిన్ అవుతారు.
+WhatsApp,WhatsApp
+WhatsApp number,WhatsApp నంబర్
+Your Samvidhaan Fellowship application,మీ సంవిధాన్ ఫెలోషిప్ దరఖాస్తు
+Your Samvidhaan Fellowship application is approved,మీ సంవిధాన్ ఫెలోషిప్ దరఖాస్తు ఆమోదం పొందింది
+Your State Manager for {0} will check it. Once it is approved you can log in with {1}.,{0} లోని మీ స్టేట్ మేనేజర్ దీన్ని తనిఖీ చేస్తారు. ఆమోదం పొందాక మీరు {1} తో లాగిన్ అవ్వవచ్చు.
+"Your application was sent on {0}. Your State Manager has not decided yet. Try again later. If you gave an email, we will write to you.","మీ దరఖాస్తు {0} న పంపబడింది. మీ స్టేట్ మేనేజర్ ఇంకా నిర్ణయించలేదు. తర్వాత మళ్లీ ప్రయత్నించండి. మీరు ఇమెయిల్ ఇచ్చి ఉంటే, మేము మీకు రాస్తాం."
+{0} fellow applications are waiting for you,{0} ఫెలో దరఖాస్తులు మీ కోసం వేచి ఉన్నాయి

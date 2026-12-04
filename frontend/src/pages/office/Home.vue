@@ -17,6 +17,10 @@
     <StateBlock v-else-if="!d" kind="loading" />
 
     <template v-if="d">
+      <div v-if="attention.applications" class="banner">
+        <strong>{{ attention.applications === 1 ? t('1 fellow application is waiting for you') : t('{0} fellow applications are waiting for you', attention.applications) }}</strong>
+        <RouterLink to="/office/fellows/applications" class="btn solid">{{ t('Review applications') }}</RouterLink>
+      </div>
       <ul class="cards">
         <li><b>{{ d.stats.sessions }}</b><span>{{ t('Awareness sessions') }}</span><RouterLink to="/office/records?kind=awareness">{{ t('View list') }} →</RouterLink></li>
         <li><b>{{ d.stats.counselling }}</b><span>{{ t('Counselling') }}</span><RouterLink to="/office/records?kind=counselling">{{ t('View list') }} →</RouterLink></li>
@@ -129,6 +133,7 @@ import { DOCTYPE_SLUG } from '../../lib/records'
 import { downloadCsv } from '../../lib/csv'
 import { session } from '../../session'
 import { t, fmt, day, tv } from '../../i18n'
+import { attention } from '../../lib/alerts'
 
 const user = session.user
 const firstName = (user.full_name || '').split(' ')[0]
@@ -181,4 +186,5 @@ onMounted(load)
 <style scoped src="./office.css"></style>
 <style scoped>
 .month { margin-top: -1.25rem; }
+.banner { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: 1rem 1.25rem; border: 1px solid var(--primary); border-radius: 0.5rem; background: #e7f1f2; }
 </style>

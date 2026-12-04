@@ -1394,3 +1394,58 @@ Use {0},{0} ಆರಿಸಿ
 {0} fellows added,{0} ಫೆಲೋಗಳನ್ನು ಸೇರಿಸಲಾಗಿದೆ
 {0} rows,{0} ಸಾಲುಗಳು
 {0} rows were not added,{0} ಸಾಲುಗಳನ್ನು ಸೇರಿಸಿಲ್ಲ
+(optional),(ಐಚ್ಛಿಕ)
+1 fellow application is waiting for you,1 ಫೆಲೋ ಅರ್ಜಿ ನಿಮಗಾಗಿ ಕಾಯುತ್ತಿದೆ
+An account with this email already exists.,ಈ ಇಮೇಲ್‌ನ ಖಾತೆ ಈಗಾಗಲೇ ಇದೆ.
+An application from this number is already waiting.,ಈ ಸಂಖ್ಯೆಯಿಂದ ಒಂದು ಅರ್ಜಿ ಈಗಾಗಲೇ ಕಾಯುತ್ತಿದೆ.
+Application not approved,ಅರ್ಜಿ ಅನುಮೋದನೆಯಾಗಿಲ್ಲ
+Application sent,ಅರ್ಜಿ ಕಳುಹಿಸಲಾಗಿದೆ
+Applications {0},ಅರ್ಜಿಗಳು {0}
+Applied,ಅರ್ಜಿ ಹಾಕಿದ ದಿನ
+Apply again,ಮತ್ತೆ ಅರ್ಜಿ ಹಾಕಿ
+Apply to join,ಸೇರಲು ಅರ್ಜಿ ಹಾಕಿ
+Change number,ಸಂಖ್ಯೆ ಬದಲಿಸಿ
+Choose your district,ನಿಮ್ಮ ಜಿಲ್ಲೆ ಆರಿಸಿ
+Choose your district.,ನಿಮ್ಮ ಜಿಲ್ಲೆ ಆರಿಸಿ.
+Choose your state,ನಿಮ್ಮ ರಾಜ್ಯ ಆರಿಸಿ
+Choose your state.,ನಿಮ್ಮ ರಾಜ್ಯ ಆರಿಸಿ.
+Enter the code sent on WhatsApp to {0},{0} ಗೆ WhatsApp ನಲ್ಲಿ ಕಳುಹಿಸಿದ ಕೋಡ್ ನಮೂದಿಸಿ
+Enter your full name.,ನಿಮ್ಮ ಪೂರ್ಣ ಹೆಸರು ಬರೆಯಿರಿ.
+For Samvidhaan Fellows. Your State Manager checks your details before you can log in.,ಸಂವಿಧಾನ ಫೆಲೋಗಳಿಗೆ. ನೀವು ಲಾಗಿನ್ ಆಗುವ ಮೊದಲು ನಿಮ್ಮ ರಾಜ್ಯ ವ್ಯವಸ್ಥಾಪಕರು ನಿಮ್ಮ ವಿವರಗಳನ್ನು ಪರಿಶೀಲಿಸುತ್ತಾರೆ.
+"Hello {0},<br><br>Your application to join the Samvidhaan Fellowship is approved. Log in at {1} with your mobile number ending {2}.","ನಮಸ್ಕಾರ {0},<br><br>ಸಂವಿಧಾನ ಫೆಲೋಶಿಪ್‌ಗೆ ಸೇರುವ ನಿಮ್ಮ ಅರ್ಜಿ ಅನುಮೋದನೆಯಾಗಿದೆ. {1} ನಲ್ಲಿ {2} ರಲ್ಲಿ ಕೊನೆಗೊಳ್ಳುವ ನಿಮ್ಮ ಮೊಬೈಲ್ ಸಂಖ್ಯೆಯಿಂದ ಲಾಗಿನ್ ಆಗಿ."
+"Hello {0},<br><br>Your application to join the Samvidhaan Fellowship was not approved. Reason from your State Manager: {1}<br><br>You can apply again at {2}.","ನಮಸ್ಕಾರ {0},<br><br>ಸಂವಿಧಾನ ಫೆಲೋಶಿಪ್‌ಗೆ ಸೇರುವ ನಿಮ್ಮ ಅರ್ಜಿ ಅನುಮೋದನೆಯಾಗಿಲ್ಲ. ನಿಮ್ಮ ರಾಜ್ಯ ವ್ಯವಸ್ಥಾಪಕರ ಕಾರಣ: {1}<br><br>ನೀವು {2} ನಲ್ಲಿ ಮತ್ತೆ ಅರ್ಜಿ ಹಾಕಬಹುದು."
+"If you gave an email, we will email you when it is decided.","ನೀವು ಇಮೇಲ್ ನೀಡಿದ್ದರೆ, ನಿರ್ಧಾರವಾದಾಗ ನಾವು ನಿಮಗೆ ಇಮೇಲ್ ಮಾಡುತ್ತೇವೆ."
+"If you think this is a mistake, contact the Nyaaya state office.","ಇದು ತಪ್ಪು ಎಂದು ಅನಿಸಿದರೆ, ನ್ಯಾಯದ ರಾಜ್ಯ ಕಚೇರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ."
+Language for the app,ಆ್ಯಪ್‌ನ ಭಾಷೆ
+Log in,ಲಾಗಿನ್ ಆಗಿ
+New Samvidhaan Fellow?,ಹೊಸ ಸಂವಿಧಾನ ಫೆಲೋ?
+New applications appear here.,ಹೊಸ ಅರ್ಜಿಗಳು ಇಲ್ಲಿ ಕಾಣಿಸುತ್ತವೆ.
+No applications here,ಇಲ್ಲಿ ಯಾವುದೇ ಅರ್ಜಿ ಇಲ್ಲ
+Nyaaya keeps these details to run the fellowship. Only your State Manager and the central team see them.,ನ್ಯಾಯ ಈ ವಿವರಗಳನ್ನು ಫೆಲೋಶಿಪ್ ನಡೆಸಲು ಇಟ್ಟುಕೊಳ್ಳುತ್ತದೆ. ನಿಮ್ಮ ರಾಜ್ಯ ವ್ಯವಸ್ಥಾಪಕರು ಮತ್ತು ಕೇಂದ್ರ ತಂಡ ಮಾತ್ರ ಇವನ್ನು ನೋಡುತ್ತಾರೆ.
+Only State Managers and the central team see applications.,ಅರ್ಜಿಗಳನ್ನು ರಾಜ್ಯ ವ್ಯವಸ್ಥಾಪಕರು ಮತ್ತು ಕೇಂದ್ರ ತಂಡ ಮಾತ್ರ ನೋಡುತ್ತಾರೆ.
+Only the State Manager for {0} can decide this application.,ಈ ಅರ್ಜಿಯ ಬಗ್ಗೆ {0} ರ ರಾಜ್ಯ ವ್ಯವಸ್ಥಾಪಕರು ಮಾತ್ರ ನಿರ್ಧರಿಸಬಹುದು.
+Reason from your State Manager:,ನಿಮ್ಮ ರಾಜ್ಯ ವ್ಯವಸ್ಥಾಪಕರ ಕಾರಣ:
+Reject,ತಿರಸ್ಕರಿಸಿ
+Reject application,ಅರ್ಜಿ ತಿರಸ್ಕರಿಸಿ
+Reject {0}’s application?,{0} ಅವರ ಅರ್ಜಿ ತಿರಸ್ಕರಿಸಬೇಕೇ?
+Review applications,ಅರ್ಜಿಗಳನ್ನು ನೋಡಿ
+Send application,ಅರ್ಜಿ ಕಳುಹಿಸಿ
+Tell them why. They see this when they try to log in.,ಅವರಿಗೆ ಕಾರಣ ತಿಳಿಸಿ. ಲಾಗಿನ್ ಆಗುವಾಗ ಅವರಿಗೆ ಇದು ಕಾಣಿಸುತ್ತದೆ.
+That email address is not valid.,ಈ ಇಮೇಲ್ ವಿಳಾಸ ಸರಿಯಾಗಿಲ್ಲ.
+"The number stays free, so they can apply again.","ಸಂಖ್ಯೆ ಖಾಲಿ ಉಳಿಯುತ್ತದೆ, ಆದ್ದರಿಂದ ಅವರು ಮತ್ತೆ ಅರ್ಜಿ ಹಾಕಬಹುದು."
+"Their WhatsApp numbers are verified. Approving creates their login and emails them, if they gave an email.",ಅವರ WhatsApp ಸಂಖ್ಯೆಗಳು ಪರಿಶೀಲಿಸಲ್ಪಟ್ಟಿವೆ. ಅನುಮೋದಿಸಿದರೆ ಅವರ ಲಾಗಿನ್ ಸೃಷ್ಟಿಯಾಗುತ್ತದೆ ಮತ್ತು ಅವರು ಇಮೇಲ್ ನೀಡಿದ್ದರೆ ಇಮೇಲ್ ಹೋಗುತ್ತದೆ.
+This application was already decided.,ಈ ಅರ್ಜಿಯ ಬಗ್ಗೆ ಈಗಾಗಲೇ ನಿರ್ಧಾರವಾಗಿದೆ.
+This number already has an account.,ಈ ಸಂಖ್ಯೆಯ ಖಾತೆ ಈಗಾಗಲೇ ಇದೆ.
+This number already has an account. Log in instead.,ಈ ಸಂಖ್ಯೆಯ ಖಾತೆ ಈಗಾಗಲೇ ಇದೆ. ಲಾಗಿನ್ ಆಗಿ.
+Verify,ಪರಿಶೀಲಿಸಿ
+Verify your WhatsApp number first.,ಮೊದಲು ನಿಮ್ಮ WhatsApp ಸಂಖ್ಯೆಯನ್ನು ಪರಿಶೀಲಿಸಿ.
+Verify your WhatsApp number to send the application.,ಅರ್ಜಿ ಕಳುಹಿಸಲು ನಿಮ್ಮ WhatsApp ಸಂಖ್ಯೆಯನ್ನು ಪರಿಶೀಲಿಸಿ.
+Waiting for State Manager,ರಾಜ್ಯ ವ್ಯವಸ್ಥಾಪಕರಿಗಾಗಿ ಕಾಯುತ್ತಿದೆ
+We will send a code on WhatsApp. This number is how you will log in.,ನಾವು WhatsApp ನಲ್ಲಿ ಕೋಡ್ ಕಳುಹಿಸುತ್ತೇವೆ. ಇದೇ ಸಂಖ್ಯೆಯಿಂದ ನೀವು ಲಾಗಿನ್ ಆಗುತ್ತೀರಿ.
+WhatsApp,WhatsApp
+WhatsApp number,WhatsApp ಸಂಖ್ಯೆ
+Your Samvidhaan Fellowship application,ನಿಮ್ಮ ಸಂವಿಧಾನ ಫೆಲೋಶಿಪ್ ಅರ್ಜಿ
+Your Samvidhaan Fellowship application is approved,ನಿಮ್ಮ ಸಂವಿಧಾನ ಫೆಲೋಶಿಪ್ ಅರ್ಜಿ ಅನುಮೋದನೆಯಾಗಿದೆ
+Your State Manager for {0} will check it. Once it is approved you can log in with {1}.,{0} ರ ನಿಮ್ಮ ರಾಜ್ಯ ವ್ಯವಸ್ಥಾಪಕರು ಇದನ್ನು ಪರಿಶೀಲಿಸುತ್ತಾರೆ. ಅನುಮೋದನೆಯಾದ ನಂತರ ನೀವು {1} ಮೂಲಕ ಲಾಗಿನ್ ಆಗಬಹುದು.
+"Your application was sent on {0}. Your State Manager has not decided yet. Try again later. If you gave an email, we will write to you.","ನಿಮ್ಮ ಅರ್ಜಿಯನ್ನು {0} ರಂದು ಕಳುಹಿಸಲಾಗಿದೆ. ನಿಮ್ಮ ರಾಜ್ಯ ವ್ಯವಸ್ಥಾಪಕರು ಇನ್ನೂ ನಿರ್ಧರಿಸಿಲ್ಲ. ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ. ನೀವು ಇಮೇಲ್ ನೀಡಿದ್ದರೆ, ನಾವು ನಿಮಗೆ ಬರೆಯುತ್ತೇವೆ."
+{0} fellow applications are waiting for you,{0} ಫೆಲೋ ಅರ್ಜಿಗಳು ನಿಮಗಾಗಿ ಕಾಯುತ್ತಿವೆ

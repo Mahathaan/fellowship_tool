@@ -1394,3 +1394,58 @@ Use {0},{0} ব্যবহার করুন
 {0} fellows added,{0} জন ফেলো যোগ হয়েছেন
 {0} rows,{0}টি সারি
 {0} rows were not added,{0}টি সারি যোগ করা হয়নি
+(optional),(ঐচ্ছিক)
+1 fellow application is waiting for you,১টি ফেলো আবেদন আপনার অপেক্ষায় আছে
+An account with this email already exists.,এই ইমেলে আগে থেকেই অ্যাকাউন্ট আছে।
+An application from this number is already waiting.,এই নম্বর থেকে একটি আবেদন আগে থেকেই অপেক্ষায় আছে।
+Application not approved,আবেদন অনুমোদিত হয়নি
+Application sent,আবেদন পাঠানো হয়েছে
+Applications {0},আবেদন {0}
+Applied,আবেদনের তারিখ
+Apply again,আবার আবেদন করুন
+Apply to join,যোগ দিতে আবেদন করুন
+Change number,নম্বর বদলান
+Choose your district,আপনার জেলা বেছে নিন
+Choose your district.,আপনার জেলা বেছে নিন।
+Choose your state,আপনার রাজ্য বেছে নিন
+Choose your state.,আপনার রাজ্য বেছে নিন।
+Enter the code sent on WhatsApp to {0},{0}-এ WhatsApp-এ পাঠানো কোডটি লিখুন
+Enter your full name.,আপনার পুরো নাম লিখুন।
+For Samvidhaan Fellows. Your State Manager checks your details before you can log in.,সংবিধান ফেলোদের জন্য। লগ ইন করার আগে আপনার স্টেট ম্যানেজার আপনার তথ্য যাচাই করবেন।
+"Hello {0},<br><br>Your application to join the Samvidhaan Fellowship is approved. Log in at {1} with your mobile number ending {2}.","নমস্কার {0},<br><br>সংবিধান ফেলোশিপে যোগ দেওয়ার আপনার আবেদন অনুমোদিত হয়েছে। {1}-এ {2} দিয়ে শেষ হওয়া আপনার মোবাইল নম্বর দিয়ে লগ ইন করুন।"
+"Hello {0},<br><br>Your application to join the Samvidhaan Fellowship was not approved. Reason from your State Manager: {1}<br><br>You can apply again at {2}.","নমস্কার {0},<br><br>সংবিধান ফেলোশিপে যোগ দেওয়ার আপনার আবেদন অনুমোদিত হয়নি। আপনার স্টেট ম্যানেজারের কারণ: {1}<br><br>আপনি {2}-এ আবার আবেদন করতে পারেন।"
+"If you gave an email, we will email you when it is decided.","আপনি ইমেল দিয়ে থাকলে, সিদ্ধান্ত হলে আমরা আপনাকে ইমেল করব।"
+"If you think this is a mistake, contact the Nyaaya state office.","এটি ভুল মনে হলে, ন্যায়ার রাজ্য অফিসে যোগাযোগ করুন।"
+Language for the app,অ্যাপের ভাষা
+Log in,লগ ইন করুন
+New Samvidhaan Fellow?,নতুন সংবিধান ফেলো?
+New applications appear here.,নতুন আবেদন এখানে দেখা যাবে।
+No applications here,এখানে কোনো আবেদন নেই
+Nyaaya keeps these details to run the fellowship. Only your State Manager and the central team see them.,ফেলোশিপ চালাতে ন্যায়া এই তথ্য রাখে। শুধু আপনার স্টেট ম্যানেজার ও কেন্দ্রীয় দল এগুলি দেখেন।
+Only State Managers and the central team see applications.,আবেদন শুধু স্টেট ম্যানেজার ও কেন্দ্রীয় দল দেখেন।
+Only the State Manager for {0} can decide this application.,এই আবেদনের সিদ্ধান্ত শুধু {0}-এর স্টেট ম্যানেজার নিতে পারেন।
+Reason from your State Manager:,আপনার স্টেট ম্যানেজারের কারণ:
+Reject,বাতিল করুন
+Reject application,আবেদন বাতিল করুন
+Reject {0}’s application?,{0}-এর আবেদন বাতিল করবেন?
+Review applications,আবেদন দেখুন
+Send application,আবেদন পাঠান
+Tell them why. They see this when they try to log in.,কারণটি জানান। লগ ইন করার সময় তাঁরা এটি দেখবেন।
+That email address is not valid.,এই ইমেল ঠিকানাটি সঠিক নয়।
+"The number stays free, so they can apply again.","নম্বরটি খালি থাকে, তাই তাঁরা আবার আবেদন করতে পারেন।"
+"Their WhatsApp numbers are verified. Approving creates their login and emails them, if they gave an email.",তাঁদের WhatsApp নম্বর যাচাই করা। অনুমোদন দিলে তাঁদের লগইন তৈরি হয় এবং ইমেল দিয়ে থাকলে ইমেল যায়।
+This application was already decided.,এই আবেদনের সিদ্ধান্ত আগেই হয়ে গেছে।
+This number already has an account.,এই নম্বরে আগে থেকেই অ্যাকাউন্ট আছে।
+This number already has an account. Log in instead.,এই নম্বরে আগে থেকেই অ্যাকাউন্ট আছে। লগ ইন করুন।
+Verify,যাচাই করুন
+Verify your WhatsApp number first.,আগে আপনার WhatsApp নম্বর যাচাই করুন।
+Verify your WhatsApp number to send the application.,আবেদন পাঠাতে আপনার WhatsApp নম্বর যাচাই করুন।
+Waiting for State Manager,স্টেট ম্যানেজারের অপেক্ষায়
+We will send a code on WhatsApp. This number is how you will log in.,আমরা WhatsApp-এ একটি কোড পাঠাব। এই নম্বর দিয়েই আপনি লগ ইন করবেন।
+WhatsApp,WhatsApp
+WhatsApp number,WhatsApp নম্বর
+Your Samvidhaan Fellowship application,আপনার সংবিধান ফেলোশিপ আবেদন
+Your Samvidhaan Fellowship application is approved,আপনার সংবিধান ফেলোশিপ আবেদন অনুমোদিত হয়েছে
+Your State Manager for {0} will check it. Once it is approved you can log in with {1}.,{0}-এর আপনার স্টেট ম্যানেজার এটি যাচাই করবেন। অনুমোদন হলে আপনি {1} দিয়ে লগ ইন করতে পারবেন।
+"Your application was sent on {0}. Your State Manager has not decided yet. Try again later. If you gave an email, we will write to you.",আপনার আবেদন {0} তারিখে পাঠানো হয়েছিল। আপনার স্টেট ম্যানেজার এখনো সিদ্ধান্ত নেননি। পরে আবার চেষ্টা করুন। ইমেল দিয়ে থাকলে আমরা আপনাকে লিখব।
+{0} fellow applications are waiting for you,{0}টি ফেলো আবেদন আপনার অপেক্ষায় আছে

@@ -1394,3 +1394,58 @@ Use {0},{0} ഉപയോഗിക്കുക
 {0} fellows added,{0} ഫെല്ലോകളെ ചേർത്തു
 {0} rows,{0} വരികൾ
 {0} rows were not added,{0} വരികൾ ചേർത്തില്ല
+(optional),(ഐച്ഛികം)
+1 fellow application is waiting for you,1 ഫെല്ലോ അപേക്ഷ നിങ്ങളെ കാത്തിരിക്കുന്നു
+An account with this email already exists.,ഈ ഇമെയിലിൽ ഇതിനകം അക്കൗണ്ട് ഉണ്ട്.
+An application from this number is already waiting.,ഈ നമ്പറിൽ നിന്നുള്ള ഒരു അപേക്ഷ ഇതിനകം കാത്തിരിക്കുന്നു.
+Application not approved,അപേക്ഷ അംഗീകരിച്ചില്ല
+Application sent,അപേക്ഷ അയച്ചു
+Applications {0},അപേക്ഷകൾ {0}
+Applied,അപേക്ഷിച്ച തീയതി
+Apply again,വീണ്ടും അപേക്ഷിക്കുക
+Apply to join,ചേരാൻ അപേക്ഷിക്കുക
+Change number,നമ്പർ മാറ്റുക
+Choose your district,നിങ്ങളുടെ ജില്ല തിരഞ്ഞെടുക്കുക
+Choose your district.,നിങ്ങളുടെ ജില്ല തിരഞ്ഞെടുക്കുക.
+Choose your state,നിങ്ങളുടെ സംസ്ഥാനം തിരഞ്ഞെടുക്കുക
+Choose your state.,നിങ്ങളുടെ സംസ്ഥാനം തിരഞ്ഞെടുക്കുക.
+Enter the code sent on WhatsApp to {0},{0} ലേക്ക് WhatsApp-ൽ അയച്ച കോഡ് നൽകുക
+Enter your full name.,നിങ്ങളുടെ പൂർണ്ണ പേര് എഴുതുക.
+For Samvidhaan Fellows. Your State Manager checks your details before you can log in.,സംവിധാൻ ഫെല്ലോകൾക്ക്. ലോഗിൻ ചെയ്യുന്നതിന് മുമ്പ് നിങ്ങളുടെ സ്റ്റേറ്റ് മാനേജർ വിവരങ്ങൾ പരിശോധിക്കും.
+"Hello {0},<br><br>Your application to join the Samvidhaan Fellowship is approved. Log in at {1} with your mobile number ending {2}.","നമസ്കാരം {0},<br><br>സംവിധാൻ ഫെല്ലോഷിപ്പിൽ ചേരാനുള്ള നിങ്ങളുടെ അപേക്ഷ അംഗീകരിച്ചു. {1} ൽ {2} ൽ അവസാനിക്കുന്ന നിങ്ങളുടെ മൊബൈൽ നമ്പർ ഉപയോഗിച്ച് ലോഗിൻ ചെയ്യുക."
+"Hello {0},<br><br>Your application to join the Samvidhaan Fellowship was not approved. Reason from your State Manager: {1}<br><br>You can apply again at {2}.","നമസ്കാരം {0},<br><br>സംവിധാൻ ഫെല്ലോഷിപ്പിൽ ചേരാനുള്ള നിങ്ങളുടെ അപേക്ഷ അംഗീകരിച്ചില്ല. നിങ്ങളുടെ സ്റ്റേറ്റ് മാനേജറുടെ കാരണം: {1}<br><br>നിങ്ങൾക്ക് {2} ൽ വീണ്ടും അപേക്ഷിക്കാം."
+"If you gave an email, we will email you when it is decided.","നിങ്ങൾ ഇമെയിൽ നൽകിയിട്ടുണ്ടെങ്കിൽ, തീരുമാനമാകുമ്പോൾ ഞങ്ങൾ ഇമെയിൽ അയയ്ക്കും."
+"If you think this is a mistake, contact the Nyaaya state office.","ഇത് തെറ്റാണെന്ന് തോന്നിയാൽ, ന്യായയുടെ സംസ്ഥാന ഓഫീസുമായി ബന്ധപ്പെടുക."
+Language for the app,ആപ്പിന്റെ ഭാഷ
+Log in,ലോഗിൻ ചെയ്യുക
+New Samvidhaan Fellow?,പുതിയ സംവിധാൻ ഫെല്ലോ ആണോ?
+New applications appear here.,പുതിയ അപേക്ഷകൾ ഇവിടെ കാണാം.
+No applications here,ഇവിടെ അപേക്ഷകളൊന്നുമില്ല
+Nyaaya keeps these details to run the fellowship. Only your State Manager and the central team see them.,ഫെല്ലോഷിപ്പ് നടത്താൻ ന്യായ ഈ വിവരങ്ങൾ സൂക്ഷിക്കുന്നു. നിങ്ങളുടെ സ്റ്റേറ്റ് മാനേജറും കേന്ദ്ര ടീമും മാത്രമേ ഇവ കാണൂ.
+Only State Managers and the central team see applications.,അപേക്ഷകൾ സ്റ്റേറ്റ് മാനേജർമാരും കേന്ദ്ര ടീമും മാത്രമേ കാണൂ.
+Only the State Manager for {0} can decide this application.,ഈ അപേക്ഷയിൽ {0} ന്റെ സ്റ്റേറ്റ് മാനേജർക്ക് മാത്രമേ തീരുമാനമെടുക്കാൻ കഴിയൂ.
+Reason from your State Manager:,നിങ്ങളുടെ സ്റ്റേറ്റ് മാനേജറുടെ കാരണം:
+Reject,നിരസിക്കുക
+Reject application,അപേക്ഷ നിരസിക്കുക
+Reject {0}’s application?,{0} ന്റെ അപേക്ഷ നിരസിക്കണോ?
+Review applications,അപേക്ഷകൾ കാണുക
+Send application,അപേക്ഷ അയയ്ക്കുക
+Tell them why. They see this when they try to log in.,കാരണം പറയുക. ലോഗിൻ ചെയ്യുമ്പോൾ അവർക്ക് ഇത് കാണാം.
+That email address is not valid.,ഈ ഇമെയിൽ വിലാസം ശരിയല്ല.
+"The number stays free, so they can apply again.","നമ്പർ സ്വതന്ത്രമായി തുടരും, അതിനാൽ അവർക്ക് വീണ്ടും അപേക്ഷിക്കാം."
+"Their WhatsApp numbers are verified. Approving creates their login and emails them, if they gave an email.","അവരുടെ WhatsApp നമ്പറുകൾ സ്ഥിരീകരിച്ചതാണ്. അംഗീകരിച്ചാൽ അവരുടെ ലോഗിൻ ഉണ്ടാകും, ഇമെയിൽ നൽകിയിട്ടുണ്ടെങ്കിൽ ഇമെയിലും പോകും."
+This application was already decided.,ഈ അപേക്ഷയിൽ ഇതിനകം തീരുമാനമായി.
+This number already has an account.,ഈ നമ്പറിന് ഇതിനകം അക്കൗണ്ട് ഉണ്ട്.
+This number already has an account. Log in instead.,ഈ നമ്പറിന് ഇതിനകം അക്കൗണ്ട് ഉണ്ട്. ലോഗിൻ ചെയ്യുക.
+Verify,സ്ഥിരീകരിക്കുക
+Verify your WhatsApp number first.,ആദ്യം നിങ്ങളുടെ WhatsApp നമ്പർ സ്ഥിരീകരിക്കുക.
+Verify your WhatsApp number to send the application.,അപേക്ഷ അയയ്ക്കാൻ നിങ്ങളുടെ WhatsApp നമ്പർ സ്ഥിരീകരിക്കുക.
+Waiting for State Manager,സ്റ്റേറ്റ് മാനേജറെ കാത്തിരിക്കുന്നു
+We will send a code on WhatsApp. This number is how you will log in.,ഞങ്ങൾ WhatsApp-ൽ ഒരു കോഡ് അയയ്ക്കും. ഈ നമ്പർ ഉപയോഗിച്ചാണ് നിങ്ങൾ ലോഗിൻ ചെയ്യുക.
+WhatsApp,WhatsApp
+WhatsApp number,WhatsApp നമ്പർ
+Your Samvidhaan Fellowship application,നിങ്ങളുടെ സംവിധാൻ ഫെല്ലോഷിപ്പ് അപേക്ഷ
+Your Samvidhaan Fellowship application is approved,നിങ്ങളുടെ സംവിധാൻ ഫെല്ലോഷിപ്പ് അപേക്ഷ അംഗീകരിച്ചു
+Your State Manager for {0} will check it. Once it is approved you can log in with {1}.,{0} ലെ നിങ്ങളുടെ സ്റ്റേറ്റ് മാനേജർ ഇത് പരിശോധിക്കും. അംഗീകരിച്ചാൽ നിങ്ങൾക്ക് {1} ഉപയോഗിച്ച് ലോഗിൻ ചെയ്യാം.
+"Your application was sent on {0}. Your State Manager has not decided yet. Try again later. If you gave an email, we will write to you.",നിങ്ങളുടെ അപേക്ഷ {0} ന് അയച്ചു. നിങ്ങളുടെ സ്റ്റേറ്റ് മാനേജർ ഇതുവരെ തീരുമാനിച്ചിട്ടില്ല. പിന്നീട് വീണ്ടും ശ്രമിക്കുക. ഇമെയിൽ നൽകിയിട്ടുണ്ടെങ്കിൽ ഞങ്ങൾ എഴുതാം.
+{0} fellow applications are waiting for you,{0} ഫെല്ലോ അപേക്ഷകൾ നിങ്ങളെ കാത്തിരിക്കുന്നു

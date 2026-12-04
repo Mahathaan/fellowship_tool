@@ -1394,3 +1394,58 @@ Use {0},{0} વાપરો
 {0} fellows added,{0} ફેલો ઉમેર્યા
 {0} rows,{0} પંક્તિઓ
 {0} rows were not added,{0} પંક્તિઓ ઉમેરાઈ નથી
+(optional),(વૈકલ્પિક)
+1 fellow application is waiting for you,1 ફેલો અરજી તમારી રાહ જુએ છે
+An account with this email already exists.,આ ઇમેઇલનું ખાતું પહેલેથી છે.
+An application from this number is already waiting.,આ નંબરથી એક અરજી પહેલેથી રાહમાં છે.
+Application not approved,અરજી મંજૂર થઈ નથી
+Application sent,અરજી મોકલાઈ
+Applications {0},અરજીઓ {0}
+Applied,અરજીની તારીખ
+Apply again,ફરી અરજી કરો
+Apply to join,જોડાવા માટે અરજી કરો
+Change number,નંબર બદલો
+Choose your district,તમારો જિલ્લો પસંદ કરો
+Choose your district.,તમારો જિલ્લો પસંદ કરો.
+Choose your state,તમારું રાજ્ય પસંદ કરો
+Choose your state.,તમારું રાજ્ય પસંદ કરો.
+Enter the code sent on WhatsApp to {0},{0} પર WhatsApp પર મોકલેલો કોડ લખો
+Enter your full name.,તમારું પૂરું નામ લખો.
+For Samvidhaan Fellows. Your State Manager checks your details before you can log in.,સંવિધાન ફેલો માટે. તમે લૉગ ઇન કરો તે પહેલાં તમારા સ્ટેટ મેનેજર તમારી વિગતો તપાસશે.
+"Hello {0},<br><br>Your application to join the Samvidhaan Fellowship is approved. Log in at {1} with your mobile number ending {2}.","નમસ્તે {0},<br><br>સંવિધાન ફેલોશિપમાં જોડાવાની તમારી અરજી મંજૂર થઈ છે. {1} પર {2} થી પૂરા થતા તમારા મોબાઇલ નંબરથી લૉગ ઇન કરો."
+"Hello {0},<br><br>Your application to join the Samvidhaan Fellowship was not approved. Reason from your State Manager: {1}<br><br>You can apply again at {2}.","નમસ્તે {0},<br><br>સંવિધાન ફેલોશિપમાં જોડાવાની તમારી અરજી મંજૂર થઈ નથી. તમારા સ્ટેટ મેનેજરનું કારણ: {1}<br><br>તમે {2} પર ફરી અરજી કરી શકો છો."
+"If you gave an email, we will email you when it is decided.","તમે ઇમેઇલ આપ્યો હોય તો, નિર્ણય થાય ત્યારે અમે તમને ઇમેઇલ કરીશું."
+"If you think this is a mistake, contact the Nyaaya state office.","આ ભૂલ લાગે તો, ન્યાયાની રાજ્ય કચેરીનો સંપર્ક કરો."
+Language for the app,ઍપની ભાષા
+Log in,લૉગ ઇન કરો
+New Samvidhaan Fellow?,નવા સંવિધાન ફેલો?
+New applications appear here.,નવી અરજીઓ અહીં દેખાશે.
+No applications here,અહીં કોઈ અરજી નથી
+Nyaaya keeps these details to run the fellowship. Only your State Manager and the central team see them.,ફેલોશિપ ચલાવવા માટે ન્યાયા આ વિગતો રાખે છે. ફક્ત તમારા સ્ટેટ મેનેજર અને કેન્દ્રીય ટીમ તે જુએ છે.
+Only State Managers and the central team see applications.,અરજીઓ ફક્ત સ્ટેટ મેનેજર અને કેન્દ્રીય ટીમ જુએ છે.
+Only the State Manager for {0} can decide this application.,આ અરજી પર ફક્ત {0} ના સ્ટેટ મેનેજર નિર્ણય લઈ શકે છે.
+Reason from your State Manager:,તમારા સ્ટેટ મેનેજરનું કારણ:
+Reject,નકારો
+Reject application,અરજી નકારો
+Reject {0}’s application?,{0} ની અરજી નકારવી છે?
+Review applications,અરજીઓ જુઓ
+Send application,અરજી મોકલો
+Tell them why. They see this when they try to log in.,તેમને કારણ જણાવો. લૉગ ઇન કરતી વખતે તેમને આ દેખાશે.
+That email address is not valid.,આ ઇમેઇલ સરનામું સાચું નથી.
+"The number stays free, so they can apply again.","નંબર ખાલી રહે છે, તેથી તેઓ ફરી અરજી કરી શકે છે."
+"Their WhatsApp numbers are verified. Approving creates their login and emails them, if they gave an email.",તેમના WhatsApp નંબર ચકાસાયેલા છે. મંજૂર કરવાથી તેમનું લૉગિન બને છે અને ઇમેઇલ આપ્યો હોય તો ઇમેઇલ જાય છે.
+This application was already decided.,આ અરજી પર પહેલેથી નિર્ણય થઈ ગયો છે.
+This number already has an account.,આ નંબરનું ખાતું પહેલેથી છે.
+This number already has an account. Log in instead.,આ નંબરનું ખાતું પહેલેથી છે. લૉગ ઇન કરો.
+Verify,ચકાસો
+Verify your WhatsApp number first.,પહેલા તમારો WhatsApp નંબર ચકાસો.
+Verify your WhatsApp number to send the application.,અરજી મોકલવા માટે તમારો WhatsApp નંબર ચકાસો.
+Waiting for State Manager,સ્ટેટ મેનેજરની રાહ
+We will send a code on WhatsApp. This number is how you will log in.,અમે WhatsApp પર કોડ મોકલીશું. આ જ નંબરથી તમે લૉગ ઇન કરશો.
+WhatsApp,WhatsApp
+WhatsApp number,WhatsApp નંબર
+Your Samvidhaan Fellowship application,તમારી સંવિધાન ફેલોશિપ અરજી
+Your Samvidhaan Fellowship application is approved,તમારી સંવિધાન ફેલોશિપ અરજી મંજૂર થઈ
+Your State Manager for {0} will check it. Once it is approved you can log in with {1}.,{0} ના તમારા સ્ટેટ મેનેજર તે તપાસશે. મંજૂર થયા પછી તમે {1} થી લૉગ ઇન કરી શકો છો.
+"Your application was sent on {0}. Your State Manager has not decided yet. Try again later. If you gave an email, we will write to you.",તમારી અરજી {0} ના રોજ મોકલાઈ હતી. તમારા સ્ટેટ મેનેજરે હજી નિર્ણય લીધો નથી. પછી ફરી પ્રયાસ કરો. ઇમેઇલ આપ્યો હોય તો અમે તમને લખીશું.
+{0} fellow applications are waiting for you,{0} ફેલો અરજીઓ તમારી રાહ જુએ છે

@@ -968,6 +968,12 @@ def _upcoming(days=UPCOMING_WINDOW_DAYS):
 # --- Alerts -----------------------------------------------------------------
 
 
+def _waiting_applications():
+	from fellowship_tool.nyaaya_fellowship.applications import waiting_count
+
+	return waiting_count()
+
+
 @frappe.whitelist()
 def alerts():
 	"""Everything asking for this user's attention, in one call.
@@ -994,6 +1000,8 @@ def alerts():
 		"validations": validations,
 		# New partner names waiting for a manager's decision: shown on the desktop sidebar only.
 		"partners": _count("Partner Organisation", [["approval", "=", "Pending"]]) if role in (MANAGER_ROLE, IT_ROLE) else 0,
+		# People asking to join as fellows in this manager's state: sidebar badge and home banner.
+		"applications": _waiting_applications() if role == MANAGER_ROLE else 0,
 		"hearings": hearings,
 		"approvals": approvals,
 		# News, not a task: shown in the list but never counted in the badge.
