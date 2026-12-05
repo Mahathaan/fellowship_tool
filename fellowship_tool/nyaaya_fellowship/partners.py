@@ -4,6 +4,8 @@ an existing one, or removed).
 
 A typed name is saved as a pending partner when the record that names it is
 saved, so it works the same for a record filled offline and synced later.
+Frappe checks Link fields before `before_validate`, so the records whose field
+is a Link call `adopt` from `_validate_links` (see `LinkAdopter`).
 """
 
 from contextlib import contextmanager
@@ -21,7 +23,7 @@ DECIDERS = (MANAGER_ROLE, PM_ROLE, IT_ROLE)
 
 
 def adopt(doc, method=None):
-	"""`before_validate` on the records that name a partner."""
+	"""Turn a typed partner name into the partner it names, adding it as Pending if it is new."""
 	name = " ".join((doc.get("partner_organisation") or "").split())[:140]
 	if not name or frappe.flags.in_import:
 		return
@@ -29,7 +31,8 @@ def adopt(doc, method=None):
 	if found:
 		doc.partner_organisation = found
 		return
-	state = doc.get("state") or assigned_state(frappe.session.user)
+	# A State Manager or the central team may save a fellow's record: use the fellow's state.
+	state = doc.get("state") or assigned_state(doc.get("fellow")) or assigned_state(frappe.session.user)
 	if not state:
 		return
 	frappe.get_doc(
@@ -43,6 +46,14 @@ def adopt(doc, method=None):
 		}
 	).insert(ignore_permissions=True)
 	doc.partner_organisation = name
+
+
+class LinkAdopter:
+	"""For controllers whose `partner_organisation` is a Link: adopt before the Link is checked."""
+
+	def _validate_links(self):
+		adopt(self)
+		super()._validate_links()
 
 
 def _decider():

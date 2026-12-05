@@ -947,3 +947,9 @@ Build: `cd frontend && npm ci && npm run build`. The build output is committed s
 - `otp.py`: the send and check steps are shared (`send_code`, `check_code`) so the form uses the same rate limits, lockouts and channels as login.
 - 55 new strings in all 11 catalogues (1,451 each).
 - Tests: `test_applications` (6). Not yet run on a bench. Front end checked in a browser against mocked responses.
+
+### New partner names were rejected on save (5 Dec 2026)
+- A fellow typing a partner that is not in the list got "Could not find Partner organisation". Frappe v15 checks Link fields (`Document._validate_links`) before it runs `before_validate`, so the hook that adds the name as a Pending partner never got to run. The unit tests called `adopt` directly and missed it.
+- LLP Session and Client Counselling now adopt the name from `_validate_links` (`partners.LinkAdopter`), on insert and on save. Pre Litigation Support keeps the hook: its partner field is Data, not a Link.
+- A pending partner takes the record's state, else the fellow's, else the saver's, so a State Manager planning for a fellow works too.
+- Tests: `test_partners` gains a link-check case. Not yet run on a bench.
