@@ -216,9 +216,9 @@ for _doctype in ("LLP Session", "Client Counselling", "Pre Litigation Support", 
 	_existing = [_existing] if isinstance(_existing, str) else list(_existing or [])
 	_events["on_update"] = _existing + ["fellowship_tool.nyaaya_fellowship.notify.record_waiting"]
 # A partner a fellow typed that is not in the list yet is saved as a pending partner.
-for _doctype in ("LLP Session", "Client Counselling", "Pre Litigation Support"):
-	_events = doc_events.setdefault(_doctype, {})
-	_events["before_validate"] = "fellowship_tool.nyaaya_fellowship.partners.adopt"
+# Pre Litigation Support holds the name as Data; the Link doctypes adopt in their
+# controllers (partners.LinkAdopter), because Frappe checks Links before this hook.
+doc_events.setdefault("Pre Litigation Support", {})["before_validate"] = "fellowship_tool.nyaaya_fellowship.partners.adopt"
 del _doctype, _events, _existing  # not hooks themselves
 
 # The Vue app lives at /fellowship; client-side routes fall through to it.

@@ -2,6 +2,7 @@ import frappe
 from frappe import _
 from frappe.model.document import Document
 
+from fellowship_tool.nyaaya_fellowship.partners import LinkAdopter
 from fellowship_tool.nyaaya_fellowship.permissions import block_delete
 
 # A flagged participant's next layer, as it is named on Client.current_layer.
@@ -20,7 +21,7 @@ def is_awareness(kind):
 	return "awareness session" in (kind or "").lower()
 
 
-class LLPSession(Document):
+class LLPSession(LinkAdopter, Document):
 	def validate(self):
 		self._check_participants()
 		self._check_status_evidence()

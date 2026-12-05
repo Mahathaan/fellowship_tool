@@ -31,6 +31,13 @@ class TestPartners(FrappeTestCase):
 		row = frappe.get_doc("Partner Organisation", "Test Mahila Samiti")
 		self.assertEqual((row.approval, row.state), ("Pending", state))
 
+	def test_typed_name_passes_link_check(self):
+		# Frappe checks Links before before_validate; the session must adopt first.
+		state = _state()
+		doc = _session("Test K.C. Law College", state)
+		doc._validate_links()
+		self.assertEqual(frappe.db.get_value("Partner Organisation", "Test K.C. Law College", "approval"), "Pending")
+
 	def test_existing_name_is_reused(self):
 		state = _state()
 		_partner("Test Gram Vikas", state)
