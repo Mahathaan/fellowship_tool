@@ -1494,3 +1494,9 @@ Enter the organisation’s name.,संस्थेचे नाव लिहा
 Choose a state.,राज्य निवडा.
 "Add one with the button above, or fellows can type them in a form.","वरील बटणाने जोडा, किंवा फेलो फॉर्ममध्ये टाइप करू शकतात."
 Another manager of your state checks your own records.,तुमच्या स्वतःच्या नोंदी तुमच्या राज्यातील दुसरा व्यवस्थापक तपासतो.
+Participant feedback,सहभागींचा अभिप्राय
+"Video, audio, photo or document. Videos up to 5 minutes each.","व्हिडिओ, ऑडिओ, फोटो किंवा दस्तऐवज. प्रत्येक व्हिडिओ 5 मिनिटांपर्यंत."
+{0} file,{0} फाइल
+{0} files,{0} फाइल
+1 record could not be sent.,1 नोंद पाठवता आली नाही.
+{0} records could not be sent.,{0} नोंदी पाठवता आल्या नाहीत.

@@ -12,6 +12,8 @@
       {{ t('Add new record') }}
     </RouterLink>
 
+    <OutboxNotice v-if="canAdd" />
+
     <p v-if="error" class="error" role="alert">
       {{ error }} <button class="link" type="button" @click="load">{{ t('Try again') }}</button>
     </p>
@@ -77,6 +79,7 @@
 <script setup>
 import { ref, computed, onMounted } from 'vue'
 import Icon from '../components/Icon.vue'
+import OutboxNotice from '../components/OutboxNotice.vue'
 import RecordRow from '../components/RecordRow.vue'
 import { dashboard } from '../api'
 import { DOCTYPE_SLUG, KIND_LABEL, recordLink, waitingLine } from '../lib/records'

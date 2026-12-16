@@ -4,7 +4,8 @@ import { reactive } from 'vue'
 import * as store from './store'
 import { insertDoc, uploadFile, setValue, isOffline } from '../api'
 
-export const outbox = reactive({ pending: 0, sending: false, progress: '' })
+// `failed` counts waiting records the server or the phone refused; `error` is the latest reason.
+export const outbox = reactive({ pending: 0, failed: 0, error: '', sending: false, progress: '' })
 
 // entry: { id, doctype, doc, files: [{ field, key, name }] } — file blobs live at `key`.
 // With `update: true` and a `name`, the doc's fields are written onto that existing record.
@@ -40,6 +41,7 @@ export async function flush(except) {
         const entry = await store.get(key)
         if (!entry || entry.id === except) continue
         try {
+          if (entry.error) await store.set(key, { ...entry, error: '' })
           await sendOnce(entry)
           progress = true
         } catch (e) {
@@ -107,7 +109,11 @@ async function send(entry) {
 }
 
 async function count() {
-  outbox.pending = (await store.keys('outbox:')).length
+  const entries = await Promise.all((await store.keys('outbox:')).map((k) => store.get(k)))
+  const failed = entries.filter((e) => e?.error)
+  outbox.pending = entries.length
+  outbox.failed = failed.length
+  outbox.error = failed[0]?.error || ''
 }
 
 window.addEventListener('online', () => flush().catch(() => {}))

@@ -40,7 +40,7 @@ const all = computed(() => {
     docs: [
       { label: t('Photos'), value: count(d.photos, '{0} photo', '{0} photos') },
       { label: t('Attendance sheet'), value: count(d.attendance_sheet, '{0} photo', '{0} photos') },
-      { label: t('Feedback videos'), value: count(d.feedback_videos, '{0} video', '{0} videos') },
+      { label: t('Participant feedback'), value: count(d.feedback_videos, '{0} file', '{0} files') },
     ],
   }
 })

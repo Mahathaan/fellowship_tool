@@ -2,8 +2,9 @@
   <Field :label="t('Photos')" id="photos" group>
     <Files v-model="d.photos" accept="image/jpeg,image/png" :action="t('Add photos')" :hint="t('JPG or PNG, up to 10 MB each')" />
   </Field>
-  <Field :label="t('Feedback videos')" id="videos" group>
-    <Files v-model="d.feedback_videos" accept="video/*" :action="t('Add videos')" :hint="t('Up to 5 minutes each')" :max-mb="100" />
+  <Field :label="t('Participant feedback')" id="videos" group>
+    <Files v-model="d.feedback_videos" accept="video/*,audio/*,image/*,application/pdf,.doc,.docx" :action="t('Add files')"
+      :hint="t('Video, audio, photo or document. Videos up to 5 minutes each.')" :max-mb="100" />
   </Field>
   <Field :label="t('Attendance sheet')" id="attendance" group>
     <Files v-model="d.attendance_sheet" accept="image/*" :action="t('Add a photo of the sheet')"

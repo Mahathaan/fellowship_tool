@@ -1494,3 +1494,9 @@ Enter the organisation’s name.,സംഘടനയുടെ പേര് നൽ
 Choose a state.,സംസ്ഥാനം തിരഞ്ഞെടുക്കുക.
 "Add one with the button above, or fellows can type them in a form.","മുകളിലെ ബട്ടൺ ഉപയോഗിച്ച് ചേർക്കുക, അല്ലെങ്കിൽ ഫെലോകൾക്ക് ഫോമിൽ ടൈപ്പ് ചെയ്യാം."
 Another manager of your state checks your own records.,നിങ്ങളുടെ സ്വന്തം രേഖകൾ നിങ്ങളുടെ സംസ്ഥാനത്തെ മറ്റൊരു മാനേജർ പരിശോധിക്കും.
+Participant feedback,പങ്കെടുത്തവരുടെ പ്രതികരണം
+"Video, audio, photo or document. Videos up to 5 minutes each.","വീഡിയോ, ഓഡിയോ, ഫോട്ടോ അല്ലെങ്കിൽ രേഖ. ഓരോ വീഡിയോയും 5 മിനിറ്റ് വരെ."
+{0} file,{0} ഫയൽ
+{0} files,{0} ഫയലുകൾ
+1 record could not be sent.,1 രേഖ അയയ്ക്കാനായില്ല.
+{0} records could not be sent.,{0} രേഖകൾ അയയ്ക്കാനായില്ല.

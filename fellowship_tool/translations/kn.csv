@@ -1494,3 +1494,9 @@ Enter the organisation’s name.,ಸಂಸ್ಥೆಯ ಹೆಸರನ್ನು 
 Choose a state.,ರಾಜ್ಯವನ್ನು ಆರಿಸಿ.
 "Add one with the button above, or fellows can type them in a form.","ಮೇಲಿನ ಬಟನ್‌ನಿಂದ ಸೇರಿಸಿ, ಅಥವಾ ಫೆಲೋಗಳು ಫಾರ್ಮ್‌ನಲ್ಲಿ ಟೈಪ್ ಮಾಡಬಹುದು."
 Another manager of your state checks your own records.,ನಿಮ್ಮ ಸ್ವಂತ ದಾಖಲೆಗಳನ್ನು ನಿಮ್ಮ ರಾಜ್ಯದ ಇನ್ನೊಬ್ಬ ಮ್ಯಾನೇಜರ್ ಪರಿಶೀಲಿಸುತ್ತಾರೆ.
+Participant feedback,ಭಾಗವಹಿಸಿದವರ ಪ್ರತಿಕ್ರಿಯೆ
+"Video, audio, photo or document. Videos up to 5 minutes each.","ವೀಡಿಯೊ, ಆಡಿಯೊ, ಫೋಟೋ ಅಥವಾ ದಾಖಲೆ. ಪ್ರತಿ ವೀಡಿಯೊ 5 ನಿಮಿಷದವರೆಗೆ."
+{0} file,{0} ಫೈಲ್
+{0} files,{0} ಫೈಲ್‌ಗಳು
+1 record could not be sent.,1 ದಾಖಲೆಯನ್ನು ಕಳುಹಿಸಲು ಆಗಲಿಲ್ಲ.
+{0} records could not be sent.,{0} ದಾಖಲೆಗಳನ್ನು ಕಳುಹಿಸಲು ಆಗಲಿಲ್ಲ.

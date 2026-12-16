@@ -1494,3 +1494,9 @@ Enter the organisation’s name.,அமைப்பின் பெயரை உ
 Choose a state.,மாநிலத்தைத் தேர்ந்தெடுக்கவும்.
 "Add one with the button above, or fellows can type them in a form.","மேலுள்ள பொத்தானால் சேர்க்கவும், அல்லது ஃபெலோக்கள் படிவத்தில் தட்டச்சு செய்யலாம்."
 Another manager of your state checks your own records.,உங்கள் சொந்தப் பதிவுகளை உங்கள் மாநிலத்தின் மற்றொரு மேலாளர் சரிபார்க்கிறார்.
+Participant feedback,பங்கேற்பாளர் கருத்து
+"Video, audio, photo or document. Videos up to 5 minutes each.","வீடியோ, ஆடியோ, படம் அல்லது ஆவணம். ஒவ்வொரு வீடியோவும் 5 நிமிடம் வரை."
+{0} file,{0} கோப்பு
+{0} files,{0} கோப்புகள்
+1 record could not be sent.,1 பதிவை அனுப்ப முடியவில்லை.
+{0} records could not be sent.,{0} பதிவுகளை அனுப்ப முடியவில்லை.
