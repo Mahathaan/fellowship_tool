@@ -1449,3 +1449,34 @@ Your Samvidhaan Fellowship application is approved,உங்கள் சம்�
 Your State Manager for {0} will check it. Once it is approved you can log in with {1}.,{0} இன் உங்கள் மாநில மேலாளர் இதைச் சரிபார்ப்பார். ஏற்கப்பட்டதும் {1} மூலம் உள்நுழையலாம்.
 "Your application was sent on {0}. Your State Manager has not decided yet. Try again later. If you gave an email, we will write to you.","உங்கள் விண்ணப்பம் {0} அன்று அனுப்பப்பட்டது. உங்கள் மாநில மேலாளர் இன்னும் முடிவு செய்யவில்லை. பிறகு முயற்சிக்கவும். மின்னஞ்சல் தந்திருந்தால், உங்களுக்கு எழுதுவோம்."
 {0} fellow applications are waiting for you,{0} ஃபெலோ விண்ணப்பங்கள் உங்களுக்காகக் காத்திருக்கின்றன
+Record waiting for your check,சரிபார்ப்புக்கான பதிவு உங்களுக்காகக் காத்திருக்கிறது
+Approve or reject them under Fellows.,இவற்றை ஃபெலோக்கள் பக்கத்தில் ஏற்கவும் அல்லது நிராகரிக்கவும்.
+"Add them to the list, merge them or remove them.","இவற்றைப் பட்டியலில் சேர்க்கவும், இணைக்கவும் அல்லது நீக்கவும்."
+1 person asked to join as a fellow,1 நபர் ஃபெலோவாகச் சேர விண்ணப்பித்துள்ளார்
+{0} people asked to join as fellows,{0} பேர் ஃபெலோவாகச் சேர விண்ணப்பித்துள்ளனர்
+1 new partner name to review,மதிப்பாய்வுக்கு 1 புதிய கூட்டாளர் பெயர்
+{0} new partner names to review,மதிப்பாய்வுக்கு {0} புதிய கூட்டாளர் பெயர்கள்
+Notifications,அறிவிப்புகள்
+Notifications are blocked. Allow them for this app in your browser settings.,அறிவிப்புகள் தடுக்கப்பட்டுள்ளன. உங்கள் உலாவி அமைப்புகளில் இந்த ஆப்புக்கு அவற்றை அனுமதிக்கவும்.
+"Get a message on this phone when a record, a comment or a hearing needs you.","ஒரு பதிவு, கருத்து அல்லது விசாரணைக்கு நீங்கள் தேவைப்படும்போது இந்த ஃபோனில் செய்தி பெறுங்கள்."
+Turn off notifications,அறிவிப்புகளை அணைக்கவும்
+Turn on notifications,அறிவிப்புகளை இயக்கவும்
+Record to check again,மீண்டும் சரிபார்க்க வேண்டிய பதிவு
+New record to check,சரிபார்க்க புதிய பதிவு
+A fellow fixed a flagged record.,ஒரு ஃபெலோ குறிக்கப்பட்ட பதிவைத் திருத்தியுள்ளார்.
+A fellow sent a record for checking.,ஒரு ஃபெலோ சரிபார்ப்புக்காகப் பதிவை அனுப்பியுள்ளார்.
+Record sent back,பதிவு திருப்பி அனுப்பப்பட்டது
+Record checked,பதிவு சரிபார்க்கப்பட்டது
+A manager sent a record back with fields to fix.,திருத்த வேண்டிய புலங்களுடன் ஒரு மேலாளர் பதிவைத் திருப்பி அனுப்பியுள்ளார்.
+A manager checked your record.,ஒரு மேலாளர் உங்கள் பதிவைச் சரிபார்த்துள்ளார்.
+Someone commented on a record.,யாரோ ஒரு பதிவில் கருத்து தெரிவித்துள்ளனர்.
+Request decided,கோரிக்கை மீது முடிவு எடுக்கப்பட்டது
+A manager decided on your request.,ஒரு மேலாளர் உங்கள் கோரிக்கை மீது முடிவு எடுத்துள்ளார்.
+New question for you,உங்களுக்கு புதிய கேள்வி
+A question was assigned to you in Ask Nyaaya.,Ask Nyaaya-வில் ஒரு கேள்வி உங்களுக்கு ஒதுக்கப்பட்டுள்ளது.
+Open Ask Nyaaya to see it.,பார்க்க Ask Nyaaya-ஐத் திறக்கவும்.
+New fellow application,புதிய ஃபெலோ விண்ணப்பம்
+Someone asked to join as a fellow.,யாரோ ஃபெலோவாகச் சேர விண்ணப்பித்துள்ளனர்.
+You have a hearing tomorrow. Open the calendar.,நாளை உங்களுக்கு ஒரு விசாரணை உள்ளது. நாட்காட்டியைத் திறக்கவும்.
+Follow-up due tomorrow,நாளை பின்தொடர்தல் உள்ளது
+Someone is waiting to hear from you tomorrow.,யாரோ நாளை உங்களிடமிருந்து தகவலுக்காகக் காத்திருக்கிறார்கள்.

@@ -12,6 +12,7 @@ import frappe
 from frappe import _
 from frappe.utils import get_url
 
+from fellowship_tool.nyaaya_fellowship import push
 from fellowship_tool.nyaaya_fellowship.records import SLUG
 from fellowship_tool.nyaaya_fellowship.setup import MANAGER_ROLE
 
@@ -33,15 +34,18 @@ def _waiting(doc):
 	return True
 
 
+def managers_of(state):
+	users = frappe.get_all("User", filters={"enabled": 1, "assigned_state": state}, pluck="name")
+	return set(
+		frappe.get_all("Has Role", filters={"role": MANAGER_ROLE, "parenttype": "User", "parent": ["in", users or ["-"]]}, pluck="parent")
+	)
+
+
 def recipients(doc):
 	"""State Managers of the record's state, and the fellow's Coordinator."""
 	out = set()
 	if doc.get("state"):
-		users = frappe.get_all("User", filters={"enabled": 1, "assigned_state": doc.state}, pluck="name")
-		managers = set(
-			frappe.get_all("Has Role", filters={"role": MANAGER_ROLE, "parenttype": "User", "parent": ["in", users or ["-"]]}, pluck="parent")
-		)
-		out |= managers
+		out |= managers_of(doc.state)
 	coordinator = frappe.db.get_value("User", doc.get("fellow"), "assigned_coordinator") if doc.get("fellow") else None
 	if coordinator and frappe.db.get_value("User", coordinator, "enabled"):
 		out.add(coordinator)
@@ -68,6 +72,12 @@ def record_waiting(doc, method=None):
 	fixed = bool(before and before.validation_status == "Flagged")
 	fellow = frappe.utils.get_fullname(doc.fellow)
 	link = get_url(f"/fellowship/validate/{SLUG[doc.doctype]}/{doc.name}")
+	push.notify(
+		to,
+		"Record to check again" if fixed else "New record to check",
+		"A fellow fixed a flagged record." if fixed else "A fellow sent a record for checking.",
+		f"/fellowship/validate/{SLUG[doc.doctype]}/{doc.name}",
+	)
 	for user in to:
 		lang = frappe.db.get_value("User", user, "language") or None
 		kind = _(LABEL[doc.doctype], lang=lang)

@@ -16,7 +16,7 @@ from frappe import _
 from frappe.rate_limiter import rate_limit
 from frappe.utils import escape_html, get_url, now_datetime, validate_email_address
 
-from fellowship_tool.nyaaya_fellowship import otp
+from fellowship_tool.nyaaya_fellowship import notify, otp, push
 from fellowship_tool.nyaaya_fellowship.account import LANGUAGES
 from fellowship_tool.nyaaya_fellowship.permissions import NATIONAL_ROLES, assigned_state, is_unrestricted
 from fellowship_tool.nyaaya_fellowship.roster import email_for
@@ -100,6 +100,9 @@ def submit(full_name, mobile, state, district, bar_council_id=None, email=None, 
 		"status": WAITING,
 	}).insert(ignore_permissions=True)
 	frappe.cache.delete_value(_verified_key(number))
+	push.notify(
+		notify.managers_of(state), "New fellow application", "Someone asked to join as a fellow.", "/fellowship/office/fellows/applications"
+	)
 	return {"name": doc.name, "state": state}
 
 

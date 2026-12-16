@@ -1449,3 +1449,34 @@ Your Samvidhaan Fellowship application is approved,നിങ്ങളുടെ �
 Your State Manager for {0} will check it. Once it is approved you can log in with {1}.,{0} ലെ നിങ്ങളുടെ സ്റ്റേറ്റ് മാനേജർ ഇത് പരിശോധിക്കും. അംഗീകരിച്ചാൽ നിങ്ങൾക്ക് {1} ഉപയോഗിച്ച് ലോഗിൻ ചെയ്യാം.
 "Your application was sent on {0}. Your State Manager has not decided yet. Try again later. If you gave an email, we will write to you.",നിങ്ങളുടെ അപേക്ഷ {0} ന് അയച്ചു. നിങ്ങളുടെ സ്റ്റേറ്റ് മാനേജർ ഇതുവരെ തീരുമാനിച്ചിട്ടില്ല. പിന്നീട് വീണ്ടും ശ്രമിക്കുക. ഇമെയിൽ നൽകിയിട്ടുണ്ടെങ്കിൽ ഞങ്ങൾ എഴുതാം.
 {0} fellow applications are waiting for you,{0} ഫെല്ലോ അപേക്ഷകൾ നിങ്ങളെ കാത്തിരിക്കുന്നു
+Record waiting for your check,പരിശോധനയ്ക്കായി രേഖ നിങ്ങളെ കാത്തിരിക്കുന്നു
+Approve or reject them under Fellows.,ഫെലോകളുടെ പേജിൽ ഇവ അംഗീകരിക്കുകയോ നിരസിക്കുകയോ ചെയ്യുക.
+"Add them to the list, merge them or remove them.","ഇവ പട്ടികയിൽ ചേർക്കുക, ലയിപ്പിക്കുക അല്ലെങ്കിൽ നീക്കം ചെയ്യുക."
+1 person asked to join as a fellow,1 വ്യക്തി ഫെലോ ആയി ചേരാൻ അപേക്ഷിച്ചു
+{0} people asked to join as fellows,{0} പേർ ഫെലോ ആയി ചേരാൻ അപേക്ഷിച്ചു
+1 new partner name to review,അവലോകനത്തിന് 1 പുതിയ പങ്കാളി പേര്
+{0} new partner names to review,അവലോകനത്തിന് {0} പുതിയ പങ്കാളി പേരുകൾ
+Notifications,അറിയിപ്പുകൾ
+Notifications are blocked. Allow them for this app in your browser settings.,അറിയിപ്പുകൾ തടഞ്ഞിരിക്കുന്നു. നിങ്ങളുടെ ബ്രൗസർ ക്രമീകരണത്തിൽ ഈ ആപ്പിന് അവ അനുവദിക്കുക.
+"Get a message on this phone when a record, a comment or a hearing needs you.",ഒരു രേഖയ്ക്കോ അഭിപ്രായത്തിനോ വാദം കേൾക്കലിനോ നിങ്ങളെ ആവശ്യമുള്ളപ്പോൾ ഈ ഫോണിൽ സന്ദേശം ലഭിക്കും.
+Turn off notifications,അറിയിപ്പുകൾ ഓഫാക്കുക
+Turn on notifications,അറിയിപ്പുകൾ ഓണാക്കുക
+Record to check again,വീണ്ടും പരിശോധിക്കേണ്ട രേഖ
+New record to check,പരിശോധിക്കാൻ പുതിയ രേഖ
+A fellow fixed a flagged record.,ഒരു ഫെലോ അടയാളപ്പെടുത്തിയ രേഖ തിരുത്തി.
+A fellow sent a record for checking.,ഒരു ഫെലോ പരിശോധനയ്ക്കായി രേഖ അയച്ചു.
+Record sent back,രേഖ തിരിച്ചയച്ചു
+Record checked,രേഖ പരിശോധിച്ചു
+A manager sent a record back with fields to fix.,തിരുത്തേണ്ട ഫീൽഡുകളോടെ ഒരു മാനേജർ രേഖ തിരിച്ചയച്ചു.
+A manager checked your record.,ഒരു മാനേജർ നിങ്ങളുടെ രേഖ പരിശോധിച്ചു.
+Someone commented on a record.,ആരോ ഒരു രേഖയിൽ അഭിപ്രായം എഴുതി.
+Request decided,അഭ്യർത്ഥനയിൽ തീരുമാനമായി
+A manager decided on your request.,ഒരു മാനേജർ നിങ്ങളുടെ അഭ്യർത്ഥനയിൽ തീരുമാനമെടുത്തു.
+New question for you,നിങ്ങൾക്ക് പുതിയ ചോദ്യം
+A question was assigned to you in Ask Nyaaya.,Ask Nyaaya-യിൽ ഒരു ചോദ്യം നിങ്ങൾക്ക് നൽകി.
+Open Ask Nyaaya to see it.,കാണാൻ Ask Nyaaya തുറക്കുക.
+New fellow application,പുതിയ ഫെലോ അപേക്ഷ
+Someone asked to join as a fellow.,ആരോ ഫെലോ ആയി ചേരാൻ അപേക്ഷിച്ചു.
+You have a hearing tomorrow. Open the calendar.,നാളെ നിങ്ങൾക്ക് ഒരു വാദം കേൾക്കൽ ഉണ്ട്. കലണ്ടർ തുറക്കുക.
+Follow-up due tomorrow,നാളെ ഫോളോ-അപ്പ് ബാക്കി
+Someone is waiting to hear from you tomorrow.,ആരോ നാളെ നിങ്ങളിൽ നിന്നുള്ള വിവരത്തിനായി കാത്തിരിക്കുന്നു.

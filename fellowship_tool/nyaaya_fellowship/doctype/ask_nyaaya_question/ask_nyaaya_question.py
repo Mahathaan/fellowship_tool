@@ -3,6 +3,7 @@ from frappe import _
 from frappe.model.document import Document
 from frappe.utils import now_datetime
 
+from fellowship_tool.nyaaya_fellowship import push
 from fellowship_tool.nyaaya_fellowship.permissions import block_delete
 
 REVIEW_STATUSES = ("Needs Revision", "Approved")
@@ -41,7 +42,11 @@ class AskNyaayaQuestion(Document):
 
 	def on_update(self):
 		before = self.get_doc_before_save()
-		if not before or before.status == self.status:
+		if not before:
+			if self.status == "Assigned" and self.fellow:
+				push.notify([self.fellow], "New question for you", "A question was assigned to you in Ask Nyaaya.", f"/fellowship/ask/{self.name}")
+			return
+		if before.status == self.status:
 			return
 
 		# The programme manager has to know an answer is waiting; the fellow has to
@@ -54,6 +59,7 @@ class AskNyaayaQuestion(Document):
 	def notify(self, user, subject):
 		if user == frappe.session.user:
 			return
+		push.notify([user], subject, "Open Ask Nyaaya to see it.", f"/fellowship/ask/{self.name}")
 		frappe.get_doc(
 			{
 				"doctype": "Notification Log",

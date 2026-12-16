@@ -1,0 +1,38 @@
+{
+ "actions": [],
+ "creation": "2026-12-16 10:00:00.000000",
+ "modified": "2026-12-16 10:00:00.000000",
+ "modified_by": "Administrator",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "module": "Nyaaya Fellowship",
+ "name": "Push Settings",
+ "owner": "Administrator",
+ "issingle": 1,
+ "description": "The key pair that signs push notifications. Made by the app the first time it is needed; nobody types or copies it.",
+ "field_order": ["public_key", "private_key"],
+ "fields": [
+  {
+   "fieldname": "public_key",
+   "fieldtype": "Data",
+   "label": "Public key",
+   "read_only": 1
+  },
+  {
+   "fieldname": "private_key",
+   "fieldtype": "Password",
+   "label": "Private key",
+   "read_only": 1
+  }
+ ],
+ "permissions": [
+  {
+   "read": 1,
+   "role": "System Manager",
+   "write": 1
+  }
+ ],
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

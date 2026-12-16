@@ -251,7 +251,10 @@ website_route_rules = [
 
 # Next hearings from eCourts, so the calendar does not wait for a fellow to retype them.
 scheduler_events = {
-	"daily": ["fellowship_tool.nyaaya_fellowship.hearings.refresh_hearings"],
+	"daily": [
+		"fellowship_tool.nyaaya_fellowship.hearings.refresh_hearings",
+		"fellowship_tool.nyaaya_fellowship.push.daily",
+	],
 }
 
 # scheduler_events = {

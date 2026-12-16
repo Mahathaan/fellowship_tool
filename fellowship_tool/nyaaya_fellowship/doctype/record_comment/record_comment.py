@@ -28,6 +28,23 @@ class RecordComment(Document):
 		if self.parent_comment:
 			self._validate_reply()
 
+	def after_insert(self):
+		from fellowship_tool.nyaaya_fellowship import notify, push
+		from fellowship_tool.nyaaya_fellowship.records import SLUG
+
+		parent = frappe.get_doc(self.parent_doctype, self.parent_name)
+		fellow = parent.get("fellow")
+		# The fellow writing goes to the people who check; anyone else goes to the fellow.
+		to = notify.recipients(parent) if self.author == fellow else [fellow]
+		slug = SLUG.get(self.parent_doctype)
+		if not slug:
+			path = "/fellowship/alerts"
+		elif self.author == fellow:
+			path = f"/fellowship/validate/{slug}/{self.parent_name}"
+		else:
+			path = f"/fellowship/records/{slug}/{self.parent_name}"
+		push.notify(to, "New comment", "Someone commented on a record.", path)
+
 	def _validate_reply(self):
 		parent = frappe.db.get_value(
 			"Record Comment", self.parent_comment, ["parent_doctype", "parent_name", "parent_comment"],

@@ -1449,3 +1449,34 @@ Your Samvidhaan Fellowship application is approved,ನಿಮ್ಮ ಸಂವಿ�
 Your State Manager for {0} will check it. Once it is approved you can log in with {1}.,{0} ರ ನಿಮ್ಮ ರಾಜ್ಯ ವ್ಯವಸ್ಥಾಪಕರು ಇದನ್ನು ಪರಿಶೀಲಿಸುತ್ತಾರೆ. ಅನುಮೋದನೆಯಾದ ನಂತರ ನೀವು {1} ಮೂಲಕ ಲಾಗಿನ್ ಆಗಬಹುದು.
 "Your application was sent on {0}. Your State Manager has not decided yet. Try again later. If you gave an email, we will write to you.","ನಿಮ್ಮ ಅರ್ಜಿಯನ್ನು {0} ರಂದು ಕಳುಹಿಸಲಾಗಿದೆ. ನಿಮ್ಮ ರಾಜ್ಯ ವ್ಯವಸ್ಥಾಪಕರು ಇನ್ನೂ ನಿರ್ಧರಿಸಿಲ್ಲ. ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ. ನೀವು ಇಮೇಲ್ ನೀಡಿದ್ದರೆ, ನಾವು ನಿಮಗೆ ಬರೆಯುತ್ತೇವೆ."
 {0} fellow applications are waiting for you,{0} ಫೆಲೋ ಅರ್ಜಿಗಳು ನಿಮಗಾಗಿ ಕಾಯುತ್ತಿವೆ
+Record waiting for your check,ಪರಿಶೀಲನೆಗಾಗಿ ದಾಖಲೆ ನಿಮಗಾಗಿ ಕಾಯುತ್ತಿದೆ
+Approve or reject them under Fellows.,ಫೆಲೋಗಳ ಪುಟದಲ್ಲಿ ಇವುಗಳನ್ನು ಒಪ್ಪಿ ಅಥವಾ ತಿರಸ್ಕರಿಸಿ.
+"Add them to the list, merge them or remove them.","ಇವುಗಳನ್ನು ಪಟ್ಟಿಗೆ ಸೇರಿಸಿ, ವಿಲೀನಗೊಳಿಸಿ ಅಥವಾ ತೆಗೆದುಹಾಕಿ."
+1 person asked to join as a fellow,1 ವ್ಯಕ್ತಿ ಫೆಲೋ ಆಗಿ ಸೇರಲು ಅರ್ಜಿ ಸಲ್ಲಿಸಿದ್ದಾರೆ
+{0} people asked to join as fellows,{0} ಜನರು ಫೆಲೋ ಆಗಿ ಸೇರಲು ಅರ್ಜಿ ಸಲ್ಲಿಸಿದ್ದಾರೆ
+1 new partner name to review,ಪರಿಶೀಲಿಸಲು 1 ಹೊಸ ಪಾಲುದಾರ ಹೆಸರು
+{0} new partner names to review,ಪರಿಶೀಲಿಸಲು {0} ಹೊಸ ಪಾಲುದಾರ ಹೆಸರುಗಳು
+Notifications,ಅಧಿಸೂಚನೆಗಳು
+Notifications are blocked. Allow them for this app in your browser settings.,ಅಧಿಸೂಚನೆಗಳನ್ನು ನಿರ್ಬಂಧಿಸಲಾಗಿದೆ. ನಿಮ್ಮ ಬ್ರೌಸರ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಈ ಆ್ಯಪ್‌ಗೆ ಅವುಗಳನ್ನು ಅನುಮತಿಸಿ.
+"Get a message on this phone when a record, a comment or a hearing needs you.","ದಾಖಲೆ, ಟಿಪ್ಪಣಿ ಅಥವಾ ವಿಚಾರಣೆಗೆ ನಿಮ್ಮ ಅಗತ್ಯವಿದ್ದಾಗ ಈ ಫೋನ್‌ನಲ್ಲಿ ಸಂದೇಶ ಪಡೆಯಿರಿ."
+Turn off notifications,ಅಧಿಸೂಚನೆಗಳನ್ನು ಆಫ್ ಮಾಡಿ
+Turn on notifications,ಅಧಿಸೂಚನೆಗಳನ್ನು ಆನ್ ಮಾಡಿ
+Record to check again,ಮತ್ತೆ ಪರಿಶೀಲಿಸಬೇಕಾದ ದಾಖಲೆ
+New record to check,ಪರಿಶೀಲಿಸಲು ಹೊಸ ದಾಖಲೆ
+A fellow fixed a flagged record.,ಒಬ್ಬ ಫೆಲೋ ಗುರುತಿಸಿದ ದಾಖಲೆಯನ್ನು ಸರಿಪಡಿಸಿದ್ದಾರೆ.
+A fellow sent a record for checking.,ಒಬ್ಬ ಫೆಲೋ ಪರಿಶೀಲನೆಗಾಗಿ ದಾಖಲೆ ಕಳುಹಿಸಿದ್ದಾರೆ.
+Record sent back,ದಾಖಲೆಯನ್ನು ಹಿಂದೆ ಕಳುಹಿಸಲಾಗಿದೆ
+Record checked,ದಾಖಲೆ ಪರಿಶೀಲಿಸಲಾಗಿದೆ
+A manager sent a record back with fields to fix.,ಸರಿಪಡಿಸಬೇಕಾದ ಕ್ಷೇತ್ರಗಳೊಂದಿಗೆ ಮ್ಯಾನೇಜರ್ ದಾಖಲೆಯನ್ನು ಹಿಂದೆ ಕಳುಹಿಸಿದ್ದಾರೆ.
+A manager checked your record.,ಮ್ಯಾನೇಜರ್ ನಿಮ್ಮ ದಾಖಲೆಯನ್ನು ಪರಿಶೀಲಿಸಿದ್ದಾರೆ.
+Someone commented on a record.,ಯಾರೋ ದಾಖಲೆಯ ಮೇಲೆ ಟಿಪ್ಪಣಿ ಬರೆದಿದ್ದಾರೆ.
+Request decided,ವಿನಂತಿಯ ಮೇಲೆ ನಿರ್ಧಾರವಾಗಿದೆ
+A manager decided on your request.,ಮ್ಯಾನೇಜರ್ ನಿಮ್ಮ ವಿನಂತಿಯ ಮೇಲೆ ನಿರ್ಧರಿಸಿದ್ದಾರೆ.
+New question for you,ನಿಮಗೆ ಹೊಸ ಪ್ರಶ್ನೆ
+A question was assigned to you in Ask Nyaaya.,Ask Nyaaya ನಲ್ಲಿ ಒಂದು ಪ್ರಶ್ನೆಯನ್ನು ನಿಮಗೆ ನಿಯೋಜಿಸಲಾಗಿದೆ.
+Open Ask Nyaaya to see it.,ನೋಡಲು Ask Nyaaya ತೆರೆಯಿರಿ.
+New fellow application,ಹೊಸ ಫೆಲೋ ಅರ್ಜಿ
+Someone asked to join as a fellow.,ಯಾರೋ ಫೆಲೋ ಆಗಿ ಸೇರಲು ಅರ್ಜಿ ಸಲ್ಲಿಸಿದ್ದಾರೆ.
+You have a hearing tomorrow. Open the calendar.,ನಾಳೆ ನಿಮಗೆ ಒಂದು ವಿಚಾರಣೆ ಇದೆ. ಕ್ಯಾಲೆಂಡರ್ ತೆರೆಯಿರಿ.
+Follow-up due tomorrow,ನಾಳೆ ಫಾಲೋ-ಅಪ್ ಬಾಕಿ
+Someone is waiting to hear from you tomorrow.,ಯಾರೋ ನಾಳೆ ನಿಮ್ಮಿಂದ ಸುದ್ದಿಗಾಗಿ ಕಾಯುತ್ತಿದ್ದಾರೆ.

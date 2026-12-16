@@ -47,3 +47,30 @@ self.addEventListener('fetch', (event) => {
     )
   }
 })
+
+// Push: the payload is {title, body, url}; it never names a client.
+self.addEventListener('push', (event) => {
+  let data = {}
+  try {
+    data = event.data ? event.data.json() : {}
+  } catch {}
+  event.waitUntil(
+    self.registration.showNotification(data.title || 'Nyaaya Fellowship', {
+      body: data.body || '',
+      icon: '/assets/fellowship_tool/app/icon-192.png',
+      tag: data.url,
+      data: { url: data.url || SHELL },
+    }),
+  )
+})
+
+self.addEventListener('notificationclick', (event) => {
+  event.notification.close()
+  const url = event.notification.data.url
+  event.waitUntil(
+    self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then((wins) => {
+      const open = wins.find((w) => w.url.startsWith(location.origin + SHELL))
+      return open ? open.navigate(url).then((w) => w && w.focus()) : self.clients.openWindow(url)
+    }),
+  )
+})

@@ -1449,3 +1449,34 @@ Your Samvidhaan Fellowship application is approved,ଆପଣଙ୍କ ସମ୍�
 Your State Manager for {0} will check it. Once it is approved you can log in with {1}.,{0} ର ଆପଣଙ୍କ ଷ୍ଟେଟ୍ ମ୍ୟାନେଜର୍ ଏହା ଯାଞ୍ଚ କରିବେ। ଅନୁମୋଦନ ପରେ ଆପଣ {1} ରେ ଲଗଇନ୍ କରିପାରିବେ।
 "Your application was sent on {0}. Your State Manager has not decided yet. Try again later. If you gave an email, we will write to you.",ଆପଣଙ୍କ ଆବେଦନ {0} ରେ ପଠାଯାଇଥିଲା। ଆପଣଙ୍କ ଷ୍ଟେଟ୍ ମ୍ୟାନେଜର୍ ଏପର୍ଯ୍ୟନ୍ତ ନିଷ୍ପତ୍ତି ନେଇନାହାନ୍ତି। ପରେ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ। ଇମେଲ ଦେଇଥିଲେ ଆମେ ଆପଣଙ୍କୁ ଲେଖିବୁ।
 {0} fellow applications are waiting for you,{0}ଟି ଫେଲୋ ଆବେଦନ ଆପଣଙ୍କ ଅପେକ୍ଷାରେ ଅଛି
+Record waiting for your check,ଯାଞ୍ଚ ପାଇଁ ରେକର୍ଡ ଆପଣଙ୍କ ଅପେକ୍ଷାରେ
+Approve or reject them under Fellows.,ଫେଲୋ ପୃଷ୍ଠାରେ ଏମାନଙ୍କୁ ଅନୁମୋଦନ କିମ୍ବା ପ୍ରତ୍ୟାଖ୍ୟାନ କରନ୍ତୁ।
+"Add them to the list, merge them or remove them.","ଏମାନଙ୍କୁ ତାଲିକାରେ ଯୋଡ଼ନ୍ତୁ, ମିଶାନ୍ତୁ କିମ୍ବା ହଟାନ୍ତୁ।"
+1 person asked to join as a fellow,1 ଜଣ ଫେଲୋ ଭାବେ ଯୋଗ ଦେବାକୁ ଆବେଦନ କରିଛନ୍ତି
+{0} people asked to join as fellows,{0} ଜଣ ଫେଲୋ ଭାବେ ଯୋଗ ଦେବାକୁ ଆବେଦନ କରିଛନ୍ତି
+1 new partner name to review,ସମୀକ୍ଷା ପାଇଁ 1ଟି ନୂଆ ସହଯୋଗୀ ନାମ
+{0} new partner names to review,ସମୀକ୍ଷା ପାଇଁ {0}ଟି ନୂଆ ସହଯୋଗୀ ନାମ
+Notifications,ବିଜ୍ଞପ୍ତି
+Notifications are blocked. Allow them for this app in your browser settings.,ବିଜ୍ଞପ୍ତି ବ୍ଲକ୍ ହୋଇଛି। ଆପଣଙ୍କ ବ୍ରାଉଜର ସେଟିଂସରେ ଏହି ଆପ୍ ପାଇଁ ଏହାକୁ ଅନୁମତି ଦିଅନ୍ତୁ।
+"Get a message on this phone when a record, a comment or a hearing needs you.","କୌଣସି ରେକର୍ଡ, ମନ୍ତବ୍ୟ କିମ୍ବା ଶୁଣାଣିରେ ଆପଣଙ୍କ ଦରକାର ହେଲେ ଏହି ଫୋନରେ ବାର୍ତ୍ତା ପାଆନ୍ତୁ।"
+Turn off notifications,ବିଜ୍ଞପ୍ତି ବନ୍ଦ କରନ୍ତୁ
+Turn on notifications,ବିଜ୍ଞପ୍ତି ଚାଲୁ କରନ୍ତୁ
+Record to check again,ପୁଣି ଯାଞ୍ଚ ପାଇଁ ରେକର୍ଡ
+New record to check,ଯାଞ୍ଚ ପାଇଁ ନୂଆ ରେକର୍ଡ
+A fellow fixed a flagged record.,ଜଣେ ଫେଲୋ ଚିହ୍ନିତ ରେକର୍ଡ ସୁଧାରିଛନ୍ତି।
+A fellow sent a record for checking.,ଜଣେ ଫେଲୋ ଯାଞ୍ଚ ପାଇଁ ରେକର୍ଡ ପଠାଇଛନ୍ତି।
+Record sent back,ରେକର୍ଡ ଫେରାଇ ପଠାଯାଇଛି
+Record checked,ରେକର୍ଡ ଯାଞ୍ଚ ହୋଇଛି
+A manager sent a record back with fields to fix.,ଜଣେ ମ୍ୟାନେଜର ସୁଧାରିବାକୁ ଥିବା ଘର ସହ ରେକର୍ଡ ଫେରାଇ ପଠାଇଛନ୍ତି।
+A manager checked your record.,ଜଣେ ମ୍ୟାନେଜର ଆପଣଙ୍କ ରେକର୍ଡ ଯାଞ୍ଚ କରିଛନ୍ତି।
+Someone commented on a record.,କେହି ଜଣେ ଗୋଟିଏ ରେକର୍ଡରେ ମନ୍ତବ୍ୟ ଦେଇଛନ୍ତି।
+Request decided,ଅନୁରୋଧ ଉପରେ ନିଷ୍ପତ୍ତି ହୋଇଛି
+A manager decided on your request.,ଜଣେ ମ୍ୟାନେଜର ଆପଣଙ୍କ ଅନୁରୋଧ ଉପରେ ନିଷ୍ପତ୍ତି ନେଇଛନ୍ତି।
+New question for you,ଆପଣଙ୍କ ପାଇଁ ନୂଆ ପ୍ରଶ୍ନ
+A question was assigned to you in Ask Nyaaya.,Ask Nyaaya ରେ ଗୋଟିଏ ପ୍ରଶ୍ନ ଆପଣଙ୍କୁ ଦିଆଯାଇଛି।
+Open Ask Nyaaya to see it.,ଦେଖିବାକୁ Ask Nyaaya ଖୋଲନ୍ତୁ।
+New fellow application,ନୂଆ ଫେଲୋ ଆବେଦନ
+Someone asked to join as a fellow.,କେହି ଜଣେ ଫେଲୋ ଭାବେ ଯୋଗ ଦେବାକୁ ଆବେଦନ କରିଛନ୍ତି।
+You have a hearing tomorrow. Open the calendar.,ଆସନ୍ତାକାଲି ଆପଣଙ୍କର ଗୋଟିଏ ଶୁଣାଣି ଅଛି। କ୍ୟାଲେଣ୍ଡର ଖୋଲନ୍ତୁ।
+Follow-up due tomorrow,ଆସନ୍ତାକାଲି ଫଲୋ-ଅପ୍ ବାକି
+Someone is waiting to hear from you tomorrow.,କେହି ଜଣେ ଆସନ୍ତାକାଲି ଆପଣଙ୍କ ଖବର ପାଇଁ ଅପେକ୍ଷା କରିଛନ୍ତି।
