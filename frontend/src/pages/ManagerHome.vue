@@ -7,6 +7,11 @@
       <p class="intro">{{ intro }}</p>
     </header>
 
+    <RouterLink v-if="canAdd" to="/add" class="add">
+      <Icon name="plus" />
+      {{ t('Add new record') }}
+    </RouterLink>
+
     <p v-if="error" class="error" role="alert">
       {{ error }} <button class="link" type="button" @click="load">{{ t('Try again') }}</button>
     </p>
@@ -71,6 +76,7 @@
 
 <script setup>
 import { ref, computed, onMounted } from 'vue'
+import Icon from '../components/Icon.vue'
 import RecordRow from '../components/RecordRow.vue'
 import { dashboard } from '../api'
 import { DOCTYPE_SLUG, KIND_LABEL, recordLink, waitingLine } from '../lib/records'
@@ -82,6 +88,8 @@ const firstName = (user.full_name || '').split(' ')[0]
 const data = ref(null)
 const error = ref('')
 
+// State Managers file records like fellows; coordinators and IT only check them.
+const canAdd = user.role === 'State Manager'
 const s = computed(() => data.value?.stats || {})
 const queue = computed(() => data.value?.pending_validations || [])
 const hearings = computed(() => data.value?.hearings_week || [])
@@ -105,6 +113,20 @@ onMounted(load)
 
 <style scoped>
 .mhome { gap: 2rem; padding-bottom: 2rem; min-height: 0; }
+.add {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.625rem;
+  min-height: 4rem;
+  padding: 1.125rem 1.25rem;
+  border-radius: 0.625rem;
+  background: var(--primary);
+  color: var(--primary-foreground);
+  font-size: 1.25rem;
+  font-weight: 700;
+  text-decoration: none;
+}
 .counts { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
 .counts li, .counts a { display: flex; flex-direction: column; gap: 2px; }
 .counts li { padding: 0.875rem 1rem; border: 1px solid var(--primary); border-radius: 5px; }

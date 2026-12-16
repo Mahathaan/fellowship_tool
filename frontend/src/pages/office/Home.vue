@@ -8,6 +8,7 @@
         <p class="sub">{{ intro }}</p>
       </div>
       <div class="actions">
+        <RouterLink v-if="isManager" to="/add" class="btn solid">{{ t('Add new record') }}</RouterLink>
         <button v-if="d && !d.national" type="button" class="btn outline" @click="exportFellows">{{ t('Export') }}</button>
         <RouterLink v-if="d?.national" to="/office/reports" class="btn outline">{{ t('Reports') }}</RouterLink>
       </div>
@@ -137,6 +138,7 @@ import { attention } from '../../lib/alerts'
 
 const user = session.user
 const firstName = (user.full_name || '').split(' ')[0]
+const isManager = user.role === 'State Manager'
 const d = ref(null)
 const error = ref('')
 const SHORT = { awareness: 'Awareness', activity: 'Activity', counselling: 'Counselling', prelitigation: 'Pre-litigation', onboarding: 'Onboarding' }

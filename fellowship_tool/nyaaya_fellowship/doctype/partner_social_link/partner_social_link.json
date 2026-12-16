@@ -1,0 +1,35 @@
+{
+ "actions": [],
+ "creation": "2026-12-16 11:00:00.000000",
+ "modified": "2026-12-16 11:00:00.000000",
+ "modified_by": "Administrator",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "module": "Nyaaya Fellowship",
+ "name": "Partner Social Link",
+ "owner": "Administrator",
+ "istable": 1,
+ "editable_grid": 1,
+ "field_order": ["platform", "url"],
+ "fields": [
+  {
+   "fieldname": "platform",
+   "fieldtype": "Select",
+   "label": "Platform",
+   "options": "Website\nFacebook\nInstagram\nX\nLinkedIn\nYouTube\nWhatsApp\nOther",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "url",
+   "fieldtype": "Data",
+   "label": "Link",
+   "reqd": 1,
+   "in_list_view": 1
+  }
+ ],
+ "permissions": [],
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

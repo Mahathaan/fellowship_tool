@@ -1,5 +1,5 @@
 <template>
-  <Field v-if="!ctx.manager" :label="t('Has this session happened yet?')" id="held" required group :error="t(errors.held || '')">
+  <Field :label="t('Has this session happened yet?')" id="held" required group :error="t(errors.held || '')">
     <Choices v-model="d.held" name="held" :options="HELD.map((o) => ({ ...o, label: t(o.label) }))" />
   </Field>
 

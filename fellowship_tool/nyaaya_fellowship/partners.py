@@ -145,3 +145,56 @@ def remove(name):
 		frappe.throw(_("{0} is named on {1} records. Merge it into another organisation instead.").format(doc.name, used))
 	with _elevated():
 		frappe.delete_doc(DOCTYPE, doc.name, ignore_permissions=True)
+
+
+PROFILE_FIELDS = (
+	"organisation_type", "district", "place", "contact_person", "contact_designation", "contact_number",
+	"contact_email", "contact_address", "nyaaya_poc", "partnership_since", "focus_area",
+)
+PLATFORMS = ("Website", "Facebook", "Instagram", "X", "LinkedIn", "YouTube", "WhatsApp", "Other")
+
+
+@frappe.whitelist()
+def detail(name):
+	_decider()
+	doc = _partner(name)
+	out = {f: doc.get(f) or "" for f in ("organisation_name", "state", "approval", *PROFILE_FIELDS)}
+	out["partnership_since"] = str(doc.partnership_since or "")
+	out["socials"] = [{"platform": s.platform, "url": s.url} for s in doc.socials]
+	return out
+
+
+@frappe.whitelist(methods=["POST"])
+def save(values, name=None):
+	"""Add a partner, or change one's profile. A manager's own partners are on the
+	list straight away; the name of an existing partner never changes here, because
+	records point at it."""
+	_decider()
+	values = frappe.parse_json(values) if isinstance(values, str) else values
+	if name:
+		doc = _partner(name)
+	else:
+		organisation = " ".join(str(values.get("organisation_name") or "").split())
+		if not organisation:
+			frappe.throw(_("Enter the organisation's name."))
+		if frappe.db.exists(DOCTYPE, organisation):
+			frappe.throw(_("{0} is already on the list.").format(organisation))
+		state = values.get("state") or assigned_state(frappe.session.user)
+		doc = frappe.new_doc(DOCTYPE)
+		doc.update({"organisation_name": organisation, "state": state, "approval": "Approved", "added_by": frappe.session.user})
+	for f in PROFILE_FIELDS:
+		if f in values:
+			doc.set(f, values[f] or None)
+	if "socials" in values:
+		doc.set("socials", [])
+		for s in values["socials"]:
+			url = str(s.get("url") or "").strip()
+			if not url:
+				continue
+			if not url.startswith(("https://", "http://")):
+				frappe.throw(_("A link must start with https://"))
+			if s.get("platform") not in PLATFORMS:
+				frappe.throw(_("Choose where the link goes."))
+			doc.append("socials", {"platform": s["platform"], "url": url})
+	doc.save()
+	return doc.name
