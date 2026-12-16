@@ -11,6 +11,7 @@ import frappe
 from frappe import _
 from frappe.utils import now_datetime
 
+from fellowship_tool.nyaaya_fellowship import notify, push
 from fellowship_tool.nyaaya_fellowship.permissions import (
 	FLAGGED,
 	PENDING,
@@ -65,12 +66,22 @@ def _comment(doc, text):
 	return add_comment(doc.doctype, doc.name, text)
 
 
+def _not_own(doc):
+	"""A manager's own record is checked by another manager of the state. A state
+	with only one manager has no one else, so that manager may check their own."""
+	if doc.get("fellow") != frappe.session.user or is_unrestricted(frappe.session.user):
+		return
+	if notify.managers_of(doc.get("state")) - {frappe.session.user}:
+		frappe.throw(_("Another manager of your state checks your own records."), frappe.PermissionError)
+
+
 @frappe.whitelist()
 def decide(slug, name, decision, flags=None, feedback=None):
 	"""Validate the record, or send it back with `flags` = [{fieldname, note}]."""
 	if not can_validate():
 		frappe.throw(_("Only a State Manager or a Coordinator can check a record."), frappe.PermissionError)
 	doc = _doc(slug, name)
+	_not_own(doc)
 	flags = frappe.parse_json(flags) if isinstance(flags, str) else (flags or [])
 	feedback = (feedback or "").strip()
 	meta = frappe.get_meta(doc.doctype)
@@ -117,6 +128,12 @@ def decide(slug, name, decision, flags=None, feedback=None):
 			).insert(ignore_permissions=True)
 	if feedback:
 		_comment(doc, feedback)
+	push.notify(
+		[doc.fellow],
+		"Record sent back" if decision == FLAGGED else "Record checked",
+		"A manager sent a record back with fields to fix." if decision == FLAGGED else "A manager checked your record.",
+		f"/fellowship/records/{slug}/{doc.name}",
+	)
 	return {"name": doc.name, "validation_status": doc.validation_status}
 
 

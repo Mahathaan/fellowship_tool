@@ -18,6 +18,12 @@
   "column_break_contact",
   "contact_number",
   "contact_email",
+  "contact_designation",
+  "nyaaya_poc",
+  "place",
+  "partnership_since",
+  "social_section",
+  "socials",
   "contact_address",
   "focus_area"
  ],
@@ -99,6 +105,37 @@
    "fieldtype": "Data",
    "label": "Contact Email",
    "options": "Email"
+  },
+  {
+   "fieldname": "contact_designation",
+   "fieldtype": "Data",
+   "label": "Their role at the organisation"
+  },
+  {
+   "fieldname": "nyaaya_poc",
+   "fieldtype": "Data",
+   "label": "Nyaaya point of contact"
+  },
+  {
+   "fieldname": "place",
+   "fieldtype": "Data",
+   "label": "Place or area"
+  },
+  {
+   "fieldname": "partnership_since",
+   "fieldtype": "Date",
+   "label": "Working together since"
+  },
+  {
+   "fieldname": "social_section",
+   "fieldtype": "Section Break",
+   "label": "Website and social media"
+  },
+  {
+   "fieldname": "socials",
+   "fieldtype": "Table",
+   "label": "Links",
+   "options": "Partner Social Link"
   },
   {
    "fieldname": "contact_address",

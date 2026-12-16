@@ -24,12 +24,7 @@
     </RouterLink>
     <RouterLink to="/clients" class="clients-link">{{ t('My clients') }}<Icon name="chevron" :size="20" /></RouterLink>
 
-    <p v-if="outbox.pending" class="waiting" role="status">
-      {{ t(outbox.pending === 1 ? '1 record is waiting to send.' : '{0} records are waiting to send.', outbox.pending) }}
-      <button class="link" type="button" :disabled="outbox.sending" @click="flush">
-        {{ outbox.sending ? t('Sending…') : t('Send now') }}
-      </button>
-    </p>
+    <OutboxNotice />
 
     <p v-if="error" class="error" role="alert">
       {{ error }}
@@ -135,10 +130,10 @@
 <script setup>
 import { ref, computed, onMounted } from 'vue'
 import Icon from '../components/Icon.vue'
+import OutboxNotice from '../components/OutboxNotice.vue'
 import { dashboard } from '../api'
 import { attention, dismissApproval } from '../lib/alerts'
 import * as store from '../lib/store'
-import { outbox, flush as sendWaiting } from '../lib/outbox'
 import { session } from '../session'
 import { waitingLine, KIND_LABEL } from '../lib/records'
 import { t, fmt, day, tv } from '../i18n'
@@ -244,11 +239,6 @@ async function loadDrafts() {
   startedAction.value = waiting.filter((e) => e?.update && e.doctype === 'Pre Litigation Support').map((e) => e.name)
 }
 
-async function flush() {
-  await sendWaiting().catch(() => {})
-  load()
-}
-
 onMounted(() => {
   load()
   loadDrafts().catch(() => {})
@@ -340,7 +330,6 @@ section { display: flex; flex-direction: column; gap: 0.25rem; }
 .status.info { color: var(--primary); }
 
 .rows a.record { color: inherit; text-decoration: none; }
-.waiting { color: var(--foreground); }
 
 .notices { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0.5rem; }
 .notice {

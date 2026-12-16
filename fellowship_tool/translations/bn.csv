@@ -1449,3 +1449,54 @@ Your Samvidhaan Fellowship application is approved,আপনার সংবি�
 Your State Manager for {0} will check it. Once it is approved you can log in with {1}.,{0}-এর আপনার স্টেট ম্যানেজার এটি যাচাই করবেন। অনুমোদন হলে আপনি {1} দিয়ে লগ ইন করতে পারবেন।
 "Your application was sent on {0}. Your State Manager has not decided yet. Try again later. If you gave an email, we will write to you.",আপনার আবেদন {0} তারিখে পাঠানো হয়েছিল। আপনার স্টেট ম্যানেজার এখনো সিদ্ধান্ত নেননি। পরে আবার চেষ্টা করুন। ইমেল দিয়ে থাকলে আমরা আপনাকে লিখব।
 {0} fellow applications are waiting for you,{0}টি ফেলো আবেদন আপনার অপেক্ষায় আছে
+Record waiting for your check,যাচাইয়ের জন্য রেকর্ড আপনার অপেক্ষায়
+Approve or reject them under Fellows.,ফেলো পৃষ্ঠায় এগুলো অনুমোদন বা প্রত্যাখ্যান করুন।
+"Add them to the list, merge them or remove them.","এগুলো তালিকায় যোগ করুন, মিলিয়ে দিন বা সরিয়ে দিন।"
+1 person asked to join as a fellow,১ জন ফেলো হিসেবে যোগ দিতে আবেদন করেছেন
+{0} people asked to join as fellows,{0} জন ফেলো হিসেবে যোগ দিতে আবেদন করেছেন
+1 new partner name to review,পর্যালোচনার জন্য ১টি নতুন অংশীদারের নাম
+{0} new partner names to review,পর্যালোচনার জন্য {0}টি নতুন অংশীদারের নাম
+Notifications,বিজ্ঞপ্তি
+Notifications are blocked. Allow them for this app in your browser settings.,বিজ্ঞপ্তি বন্ধ আছে। আপনার ব্রাউজারের সেটিংসে এই অ্যাপের জন্য সেগুলো চালু করুন।
+"Get a message on this phone when a record, a comment or a hearing needs you.","কোনো রেকর্ড, মন্তব্য বা শুনানিতে আপনাকে দরকার হলে এই ফোনে বার্তা পান।"
+Turn off notifications,বিজ্ঞপ্তি বন্ধ করুন
+Turn on notifications,বিজ্ঞপ্তি চালু করুন
+Record to check again,আবার যাচাইয়ের জন্য রেকর্ড
+New record to check,যাচাইয়ের জন্য নতুন রেকর্ড
+A fellow fixed a flagged record.,একজন ফেলো চিহ্নিত রেকর্ড ঠিক করেছেন।
+A fellow sent a record for checking.,একজন ফেলো যাচাইয়ের জন্য রেকর্ড পাঠিয়েছেন।
+Record sent back,রেকর্ড ফেরত পাঠানো হয়েছে
+Record checked,রেকর্ড যাচাই হয়েছে
+A manager sent a record back with fields to fix.,একজন ম্যানেজার ঠিক করার ঘরসহ রেকর্ড ফেরত পাঠিয়েছেন।
+A manager checked your record.,একজন ম্যানেজার আপনার রেকর্ড যাচাই করেছেন।
+Someone commented on a record.,কেউ একটি রেকর্ডে মন্তব্য করেছেন।
+Request decided,অনুরোধের সিদ্ধান্ত হয়েছে
+A manager decided on your request.,একজন ম্যানেজার আপনার অনুরোধে সিদ্ধান্ত নিয়েছেন।
+New question for you,আপনার জন্য নতুন প্রশ্ন
+A question was assigned to you in Ask Nyaaya.,Ask Nyaaya-তে একটি প্রশ্ন আপনাকে দেওয়া হয়েছে।
+Open Ask Nyaaya to see it.,দেখতে Ask Nyaaya খুলুন।
+New fellow application,নতুন ফেলো আবেদন
+Someone asked to join as a fellow.,কেউ ফেলো হিসেবে যোগ দিতে আবেদন করেছেন।
+You have a hearing tomorrow. Open the calendar.,কাল আপনার একটি শুনানি আছে। ক্যালেন্ডার খুলুন।
+Follow-up due tomorrow,কাল ফলো-আপ বাকি
+Someone is waiting to hear from you tomorrow.,কেউ কাল আপনার কাছ থেকে খবরের অপেক্ষায় আছেন।
+Add a partner organisation,অংশীদার সংস্থা যোগ করুন
+The organisation,সংস্থা
+Place or area,স্থান বা এলাকা
+Working together since,একসঙ্গে কাজ শুরুর তারিখ
+Who to speak to,কার সঙ্গে কথা বলবেন
+Their role at the organisation,সংস্থায় তাঁর ভূমিকা
+Nyaaya point of contact,ন্যায়ার যোগাযোগকারী ব্যক্তি
+Website and social media,ওয়েবসাইট ও সোশ্যাল মিডিয়া
+Platform,প্ল্যাটফর্ম
+Add a link,লিংক যোগ করুন
+Enter the organisation’s name.,সংস্থার নাম লিখুন।
+Choose a state.,রাজ্য বেছে নিন।
+"Add one with the button above, or fellows can type them in a form.","উপরের বোতাম দিয়ে যোগ করুন, অথবা ফেলোরা ফর্মে টাইপ করতে পারেন।"
+Another manager of your state checks your own records.,আপনার নিজের রেকর্ড আপনার রাজ্যের অন্য একজন ম্যানেজার যাচাই করেন।
+Participant feedback,অংশগ্রহণকারীদের মতামত
+"Video, audio, photo or document. Videos up to 5 minutes each.","ভিডিও, অডিও, ছবি বা নথি। প্রতিটি ভিডিও ৫ মিনিট পর্যন্ত।"
+{0} file,{0}টি ফাইল
+{0} files,{0}টি ফাইল
+1 record could not be sent.,১টি রেকর্ড পাঠানো যায়নি।
+{0} records could not be sent.,{0}টি রেকর্ড পাঠানো যায়নি।

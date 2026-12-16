@@ -7,6 +7,7 @@
         <h1>{{ t('Partner organisations') }}</h1>
         <p class="sub">{{ t('Fellows pick from this list when they record a session or a client.') }}</p>
       </div>
+      <div class="actions"><RouterLink to="/office/partners/new" class="btn solid">+ {{ t('Add a partner organisation') }}</RouterLink></div>
     </div>
 
     <StateBlock v-if="error" kind="error" :message="error" @retry="load" />
@@ -48,7 +49,7 @@
           <thead><tr><th>{{ t('Organisation') }}</th><th>{{ t('Type') }}</th><th>{{ t('State') }}</th><th>{{ t('District') }}</th><th>{{ t('Records') }}</th></tr></thead>
           <tbody>
             <tr v-for="p in data.approved" :key="p.name">
-              <td class="strong">{{ p.name }}</td>
+              <td class="strong"><RouterLink :to="`/office/partners/${encodeURIComponent(p.name)}`">{{ p.name }}</RouterLink></td>
               <td>{{ t(p.organisation_type) }}</td>
               <td>{{ tv(p.state) }}</td>
               <td>{{ tv(p.district) || '—' }}</td>
@@ -56,7 +57,7 @@
             </tr>
           </tbody>
         </table></div>
-        <StateBlock v-else kind="empty" :title="t('No partners in your state yet')" :message="t('Add them in the Frappe desk, or fellows can type them in a form.')" />
+        <StateBlock v-else kind="empty" :title="t('No partners in your state yet')" :message="t('Add one with the button above, or fellows can type them in a form.')" />
       </section>
     </template>
   </div>

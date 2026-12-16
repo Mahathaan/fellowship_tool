@@ -1,5 +1,5 @@
 <template>
-  <Wizard kind="awareness" :eyebrow="t(manager ? 'Plan a session' : 'Awareness session')" :steps-for="stepsFor" :blank="blank" :check="check"
+  <Wizard kind="awareness" :eyebrow="t('Awareness session')" :steps-for="stepsFor" :blank="blank" :check="check"
     :to-entry="toEntry" :review="Review" :ctx="ctx" />
 </template>
 
@@ -29,7 +29,7 @@ const STEPS = [
 const manager = session.user.role === 'State Manager'
 const runners = ref([])
 const ctx = { partners: partnerList(), fellowName: session.user.full_name, manager, runners }
-const blank = () => ({ ...blankDraft(), held: manager ? 'no' : '' })
+const blank = () => blankDraft()
 onMounted(() => {
   loadFormOptions()
   if (manager) office('fellows').then((r) => (runners.value = r.fellows.map((f) => ({ value: f.user, label: f.full_name })))).catch(() => {})

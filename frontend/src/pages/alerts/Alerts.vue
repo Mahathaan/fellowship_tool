@@ -34,7 +34,7 @@ import { ref, computed, onMounted, onBeforeUnmount } from 'vue'
 import { RouterLink } from 'vue-router'
 import Icon from '../../components/Icon.vue'
 import { attention, loadAlerts, dismissApproval } from '../../lib/alerts'
-import { KIND_LABEL, DOCTYPE_SLUG, recordLink } from '../../lib/records'
+import { KIND_LABEL, DOCTYPE_SLUG, recordLink, waitingLine } from '../../lib/records'
 import { t, fmt, day } from '../../i18n'
 
 const SEEN = 'alerts:seen'
@@ -57,6 +57,8 @@ function when(s) {
   if (date === yesterday) return [t('Yesterday'), time].filter(Boolean).join(', ')
   return fmt(d, { day: 'numeric', month: 'short' })
 }
+// waitingLine looks labels up by the form's slug, and a session's slug there is 'awareness'.
+const KIND_LABEL_BY_SLUG = { ...KIND_LABEL, session: KIND_LABEL.awareness }
 const kindOf = (doctype) => t(KIND_LABEL[DOCTYPE_SLUG[doctype]] || doctype).toLowerCase()
 const quote = (s, n = 90) => (s.length > n ? `${s.slice(0, n - 1)}…` : s)
 
@@ -72,6 +74,28 @@ const items = computed(() => {
         (ok ? `. ${t('Add what you did.')}` : ''),
       to: ok ? { path: '/add/prelitigation-action', query: { request: a.name } } : recordLink('Pre Litigation Support', a.name),
       onOpen: () => dismissApproval(a.name),
+    })
+  }
+  for (const w of attention.waiting) {
+    out.push({
+      key: 'w' + w.doctype + w.name, fresh: true, at: w.waiting_since || w.creation, icon: 'alert', tone: 'info',
+      title: t('Record waiting for your check'),
+      body: waitingLine(w, t, KIND_LABEL_BY_SLUG),
+      to: `/validate/${DOCTYPE_SLUG[w.doctype]}/${encodeURIComponent(w.name)}`,
+    })
+  }
+  if (attention.applications) {
+    out.push({
+      key: 'apps', fresh: true, at: `${todayIso} 00:00:00`, icon: 'alert', tone: 'info',
+      title: t(attention.applications === 1 ? '1 person asked to join as a fellow' : '{0} people asked to join as fellows', attention.applications),
+      body: t('Approve or reject them under Fellows.'), to: '/office/fellows/applications',
+    })
+  }
+  if (attention.partners) {
+    out.push({
+      key: 'partners', fresh: true, at: `${todayIso} 00:00:00`, icon: 'alert', tone: 'info',
+      title: t(attention.partners === 1 ? '1 new partner name to review' : '{0} new partner names to review', attention.partners),
+      body: t('Add them to the list, merge them or remove them.'), to: '/office/partners',
     })
   }
   for (const f of attention.flagged) {
@@ -143,9 +167,17 @@ async function load() {
   }
 }
 
-onMounted(load)
+let timer
+const refresh = () => document.visibilityState === 'visible' && load()
+onMounted(() => {
+  load()
+  timer = setInterval(refresh, 120000)
+  document.addEventListener('visibilitychange', refresh)
+})
 // What was on screen has been seen; next time it moves to Earlier.
 onBeforeUnmount(() => {
+  clearInterval(timer)
+  document.removeEventListener('visibilitychange', refresh)
   try { localStorage.setItem(SEEN, openedAt) } catch {}
 })
 </script>

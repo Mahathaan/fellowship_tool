@@ -1449,3 +1449,54 @@ Your Samvidhaan Fellowship application is approved,మీ సంవిధాన�
 Your State Manager for {0} will check it. Once it is approved you can log in with {1}.,{0} లోని మీ స్టేట్ మేనేజర్ దీన్ని తనిఖీ చేస్తారు. ఆమోదం పొందాక మీరు {1} తో లాగిన్ అవ్వవచ్చు.
 "Your application was sent on {0}. Your State Manager has not decided yet. Try again later. If you gave an email, we will write to you.","మీ దరఖాస్తు {0} న పంపబడింది. మీ స్టేట్ మేనేజర్ ఇంకా నిర్ణయించలేదు. తర్వాత మళ్లీ ప్రయత్నించండి. మీరు ఇమెయిల్ ఇచ్చి ఉంటే, మేము మీకు రాస్తాం."
 {0} fellow applications are waiting for you,{0} ఫెలో దరఖాస్తులు మీ కోసం వేచి ఉన్నాయి
+Record waiting for your check,తనిఖీ కోసం రికార్డు మీ కోసం వేచి ఉంది
+Approve or reject them under Fellows.,ఫెలోల పేజీలో వీటిని ఆమోదించండి లేదా తిరస్కరించండి.
+"Add them to the list, merge them or remove them.","వీటిని జాబితాలో చేర్చండి, విలీనం చేయండి లేదా తొలగించండి."
+1 person asked to join as a fellow,1 వ్యక్తి ఫెలోగా చేరడానికి దరఖాస్తు చేశారు
+{0} people asked to join as fellows,{0} మంది ఫెలోగా చేరడానికి దరఖాస్తు చేశారు
+1 new partner name to review,సమీక్షించడానికి 1 కొత్త భాగస్వామి పేరు
+{0} new partner names to review,సమీక్షించడానికి {0} కొత్త భాగస్వామి పేర్లు
+Notifications,నోటిఫికేషన్లు
+Notifications are blocked. Allow them for this app in your browser settings.,నోటిఫికేషన్లు నిరోధించబడ్డాయి. మీ బ్రౌజర్ సెట్టింగ్స్‌లో ఈ యాప్‌కు వాటిని అనుమతించండి.
+"Get a message on this phone when a record, a comment or a hearing needs you.","రికార్డు, వ్యాఖ్య లేదా విచారణకు మీరు అవసరమైనప్పుడు ఈ ఫోన్‌లో సందేశం పొందండి."
+Turn off notifications,నోటిఫికేషన్లు ఆఫ్ చేయండి
+Turn on notifications,నోటిఫికేషన్లు ఆన్ చేయండి
+Record to check again,మళ్లీ తనిఖీ చేయాల్సిన రికార్డు
+New record to check,తనిఖీ చేయడానికి కొత్త రికార్డు
+A fellow fixed a flagged record.,ఒక ఫెలో గుర్తించిన రికార్డును సరిచేశారు.
+A fellow sent a record for checking.,ఒక ఫెలో తనిఖీ కోసం రికార్డు పంపారు.
+Record sent back,రికార్డు వెనక్కి పంపబడింది
+Record checked,రికార్డు తనిఖీ చేయబడింది
+A manager sent a record back with fields to fix.,సరిచేయాల్సిన ఫీల్డ్లతో ఒక మేనేజర్ రికార్డును వెనక్కి పంపారు.
+A manager checked your record.,ఒక మేనేజర్ మీ రికార్డును తనిఖీ చేశారు.
+Someone commented on a record.,ఎవరో ఒక రికార్డుపై వ్యాఖ్యానించారు.
+Request decided,అభ్యర్థనపై నిర్ణయం జరిగింది
+A manager decided on your request.,ఒక మేనేజర్ మీ అభ్యర్థనపై నిర్ణయం తీసుకున్నారు.
+New question for you,మీ కోసం కొత్త ప్రశ్న
+A question was assigned to you in Ask Nyaaya.,Ask Nyaaya లో ఒక ప్రశ్న మీకు కేటాయించబడింది.
+Open Ask Nyaaya to see it.,చూడటానికి Ask Nyaaya తెరవండి.
+New fellow application,కొత్త ఫెలో దరఖాస్తు
+Someone asked to join as a fellow.,ఎవరో ఫెలోగా చేరడానికి దరఖాస్తు చేశారు.
+You have a hearing tomorrow. Open the calendar.,రేపు మీకు ఒక విచారణ ఉంది. క్యాలెండర్ తెరవండి.
+Follow-up due tomorrow,రేపు ఫాలో-అప్ ఉంది
+Someone is waiting to hear from you tomorrow.,ఎవరో రేపు మీ నుండి సమాచారం కోసం ఎదురు చూస్తున్నారు.
+Add a partner organisation,భాగస్వామి సంస్థను చేర్చండి
+The organisation,సంస్థ
+Place or area,ప్రదేశం లేదా ప్రాంతం
+Working together since,కలిసి పని ప్రారంభించిన తేదీ
+Who to speak to,ఎవరితో మాట్లాడాలి
+Their role at the organisation,సంస్థలో వారి పాత్ర
+Nyaaya point of contact,న్యాయ సంప్రదింపు వ్యక్తి
+Website and social media,వెబ్‌సైట్ మరియు సోషల్ మీడియా
+Platform,ప్లాట్‌ఫారమ్
+Add a link,లింక్ చేర్చండి
+Enter the organisation’s name.,సంస్థ పేరు నమోదు చేయండి.
+Choose a state.,రాష్ట్రాన్ని ఎంచుకోండి.
+"Add one with the button above, or fellows can type them in a form.","పై బటన్‌తో చేర్చండి, లేదా ఫెలోలు ఫారమ్‌లో టైప్ చేయవచ్చు."
+Another manager of your state checks your own records.,మీ స్వంత రికార్డులను మీ రాష్ట్రంలోని మరొక మేనేజర్ తనిఖీ చేస్తారు.
+Participant feedback,పాల్గొన్నవారి అభిప్రాయం
+"Video, audio, photo or document. Videos up to 5 minutes each.","వీడియో, ఆడియో, ఫోటో లేదా పత్రం. ఒక్కో వీడియో 5 నిమిషాల వరకు."
+{0} file,{0} ఫైల్
+{0} files,{0} ఫైళ్లు
+1 record could not be sent.,1 రికార్డును పంపలేకపోయాం.
+{0} records could not be sent.,{0} రికార్డులను పంపలేకపోయాం.

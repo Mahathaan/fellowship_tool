@@ -22,6 +22,18 @@
         <p v-if="langError" class="error" role="alert">{{ langError }}</p>
       </div>
 
+      <div v-if="pushState" class="field">
+        <span class="label">{{ t('Notifications') }}</span>
+        <p v-if="pushState === 'blocked'" class="hint">{{ t('Notifications are blocked. Allow them for this app in your browser settings.') }}</p>
+        <template v-else>
+          <p class="hint">{{ t('Get a message on this phone when a record, a comment or a hearing needs you.') }}</p>
+          <button type="button" class="primary outline" :disabled="pushBusy" @click="togglePush">
+            {{ pushState === 'on' ? t('Turn off notifications') : t('Turn on notifications') }}
+          </button>
+        </template>
+        <p v-if="pushError" class="error" role="alert">{{ pushError }}</p>
+      </div>
+
       <ul v-if="me.is_fellow" class="links">
         <li><RouterLink to="/training">{{ t('Resources') }}<Icon name="chevron" :size="20" /></RouterLink></li>
         <li><RouterLink to="/videos">{{ t('My videos') }}<Icon name="chevron" :size="20" /></RouterLink></li>
@@ -53,6 +65,7 @@ import Icon from '../components/Icon.vue'
 import SelectBox from '../components/form/SelectBox.vue'
 import { logout, call, isOffline } from '../api'
 import * as store from '../lib/store'
+import * as push from '../lib/push'
 import { t, tv } from '../i18n'
 
 const ACCOUNT = 'fellowship_tool.nyaaya_fellowship.account'
@@ -65,6 +78,9 @@ const saving = ref(false)
 const langError = ref('')
 const calBusy = ref(false)
 const calError = ref('')
+const pushState = ref('') // '' = this browser cannot, else on / off / blocked
+const pushBusy = ref(false)
+const pushError = ref('')
 
 // Google sends the manager back here with ?google=connected or ?google=failed.
 const calendarNote = computed(() =>
@@ -85,6 +101,18 @@ const fields = computed(() => {
     ...(m.is_fellow ? [{ label: 'Bar Council ID', value: m.bar_council_id }] : []),
   ]
 })
+
+async function togglePush() {
+  pushBusy.value = true
+  pushError.value = ''
+  try {
+    pushState.value = pushState.value === 'on' ? await push.disable() : await push.enable()
+  } catch (e) {
+    pushError.value = e.message
+  } finally {
+    pushBusy.value = false
+  }
+}
 
 async function load() {
   error.value = ''
@@ -142,7 +170,10 @@ async function out() {
   window.location.replace('/fellowship/login')
 }
 
-onMounted(load)
+onMounted(() => {
+  load()
+  if (push.supported()) push.state().then((v) => (pushState.value = v)).catch(() => {})
+})
 </script>
 
 <style scoped>

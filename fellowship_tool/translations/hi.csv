@@ -1449,3 +1449,54 @@ Your Samvidhaan Fellowship application is approved,आपका संविध�
 Your State Manager for {0} will check it. Once it is approved you can log in with {1}.,{0} के आपके स्टेट मैनेजर इसे जाँचेंगे। स्वीकार होने के बाद आप {1} से लॉग इन कर सकते हैं।
 "Your application was sent on {0}. Your State Manager has not decided yet. Try again later. If you gave an email, we will write to you.","आपका आवेदन {0} को भेजा गया था। आपके स्टेट मैनेजर ने अभी फ़ैसला नहीं किया है। बाद में फिर कोशिश करें। अगर आपने ईमेल दिया है, तो हम आपको लिखेंगे।"
 {0} fellow applications are waiting for you,{0} फ़ेलो आवेदन आपकी प्रतीक्षा में हैं
+Record waiting for your check,जाँच के लिए रिकॉर्ड आपका इंतज़ार कर रहा है
+Approve or reject them under Fellows.,फ़ेलो पेज पर इन्हें स्वीकार या अस्वीकार करें।
+"Add them to the list, merge them or remove them.","इन्हें सूची में जोड़ें, मिलाएँ या हटाएँ।"
+1 person asked to join as a fellow,1 व्यक्ति ने फ़ेलो के रूप में जुड़ने के लिए आवेदन किया
+{0} people asked to join as fellows,{0} लोगों ने फ़ेलो के रूप में जुड़ने के लिए आवेदन किया
+1 new partner name to review,समीक्षा के लिए 1 नया साझेदार नाम
+{0} new partner names to review,समीक्षा के लिए {0} नए साझेदार नाम
+Notifications,सूचनाएँ
+Notifications are blocked. Allow them for this app in your browser settings.,सूचनाएँ बंद हैं। अपने ब्राउज़र की सेटिंग में इस ऐप के लिए उन्हें चालू करें।
+"Get a message on this phone when a record, a comment or a hearing needs you.","जब किसी रिकॉर्ड, टिप्पणी या सुनवाई को आपकी ज़रूरत हो, तो इस फ़ोन पर संदेश पाएँ।"
+Turn off notifications,सूचनाएँ बंद करें
+Turn on notifications,सूचनाएँ चालू करें
+Record to check again,फिर से जाँच के लिए रिकॉर्ड
+New record to check,जाँच के लिए नया रिकॉर्ड
+A fellow fixed a flagged record.,एक फ़ेलो ने चिह्नित रिकॉर्ड ठीक किया है।
+A fellow sent a record for checking.,एक फ़ेलो ने जाँच के लिए रिकॉर्ड भेजा है।
+Record sent back,रिकॉर्ड वापस भेजा गया
+Record checked,रिकॉर्ड की जाँच हो गई
+A manager sent a record back with fields to fix.,एक प्रबंधक ने ठीक करने वाले फ़ील्ड के साथ रिकॉर्ड वापस भेजा है।
+A manager checked your record.,एक प्रबंधक ने आपके रिकॉर्ड की जाँच कर ली है।
+Someone commented on a record.,किसी ने एक रिकॉर्ड पर टिप्पणी की है।
+Request decided,अनुरोध पर निर्णय हुआ
+A manager decided on your request.,एक प्रबंधक ने आपके अनुरोध पर निर्णय लिया है।
+New question for you,आपके लिए नया प्रश्न
+A question was assigned to you in Ask Nyaaya.,Ask Nyaaya में एक प्रश्न आपको सौंपा गया है।
+Open Ask Nyaaya to see it.,देखने के लिए Ask Nyaaya खोलें।
+New fellow application,नया फ़ेलो आवेदन
+Someone asked to join as a fellow.,किसी ने फ़ेलो के रूप में जुड़ने के लिए आवेदन किया है।
+You have a hearing tomorrow. Open the calendar.,कल आपकी एक सुनवाई है। कैलेंडर खोलें।
+Follow-up due tomorrow,कल फ़ॉलो-अप करना है
+Someone is waiting to hear from you tomorrow.,कोई कल आपसे सुनने का इंतज़ार कर रहा है।
+Add a partner organisation,साझेदार संगठन जोड़ें
+The organisation,संगठन
+Place or area,जगह या इलाका
+Working together since,साथ काम करना शुरू हुआ
+Who to speak to,किससे बात करें
+Their role at the organisation,संगठन में उनकी भूमिका
+Nyaaya point of contact,न्याया के संपर्क व्यक्ति
+Website and social media,वेबसाइट और सोशल मीडिया
+Platform,प्लैटफ़ॉर्म
+Add a link,लिंक जोड़ें
+Enter the organisation’s name.,संगठन का नाम लिखें।
+Choose a state.,राज्य चुनें।
+"Add one with the button above, or fellows can type them in a form.","ऊपर के बटन से जोड़ें, या फ़ेलो इसे फ़ॉर्म में टाइप कर सकते हैं।"
+Another manager of your state checks your own records.,आपके अपने रिकॉर्ड की जाँच आपके राज्य का कोई दूसरा प्रबंधक करता है।
+Participant feedback,प्रतिभागियों की प्रतिक्रिया
+"Video, audio, photo or document. Videos up to 5 minutes each.","वीडियो, ऑडियो, फ़ोटो या दस्तावेज़। वीडियो हर एक 5 मिनट तक।"
+{0} file,{0} फ़ाइल
+{0} files,{0} फ़ाइलें
+1 record could not be sent.,1 रिकॉर्ड भेजा नहीं जा सका।
+{0} records could not be sent.,{0} रिकॉर्ड भेजे नहीं जा सके।

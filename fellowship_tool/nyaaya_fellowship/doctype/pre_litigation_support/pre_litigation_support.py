@@ -81,5 +81,12 @@ class PreLitigationSupport(Document):
 			self.approval_decided_on = None
 			self.approval_seen = 0
 
+	def on_update(self):
+		before = self.get_doc_before_save()
+		if before and before.approval_status != self.approval_status and self.approval_status in DECIDED:
+			from fellowship_tool.nyaaya_fellowship import push
+
+			push.notify([self.fellow], "Request decided", "A manager decided on your request.", f"/fellowship/records/prelitigation/{self.name}")
+
 	def on_trash(self):
 		block_delete(self.doctype)
