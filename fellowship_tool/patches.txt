@@ -7,3 +7,4 @@
 fellowship_tool.nyaaya_fellowship.patches.seed_form_options
 fellowship_tool.nyaaya_fellowship.patches.seed_case_types
 fellowship_tool.nyaaya_fellowship.patches.seed_video_topics
+fellowship_tool.nyaaya_fellowship.patches.drop_user_google_calendar_connection
