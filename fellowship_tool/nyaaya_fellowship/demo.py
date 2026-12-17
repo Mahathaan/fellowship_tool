@@ -614,9 +614,9 @@ def purge_demo():
 	removed["Record Comment"] = len(names)
 
 	for email in demo_users:
-		if frappe.db.exists("Supervisor Calendar", email):
+		if frappe.db.exists("User Google Calendar Connection", email):
 			frappe.delete_doc(
-				"Supervisor Calendar", email, force=True, ignore_permissions=True
+				"User Google Calendar Connection", email, force=True, ignore_permissions=True
 			)
 
 	removed["Partner Organisation"] = 0

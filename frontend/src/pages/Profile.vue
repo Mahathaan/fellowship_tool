@@ -7,6 +7,7 @@
     <p v-if="error" class="error" role="alert">
       {{ error }} <button class="link" type="button" @click="load">{{ t('Try again') }}</button>
     </p>
+    <p v-if="calendarNote" class="callout" :class="calendarNote.tone" role="status">{{ calendarNote.text }}</p>
 
     <template v-if="me">
       <div v-for="f in fields" :key="f.label" class="field">
@@ -39,9 +40,16 @@
         <li><RouterLink to="/ask">{{ t('Ask Nyaaya') }}<Icon name="chevron" :size="20" /></RouterLink></li>
       </ul>
 
-      <div v-else-if="me.calendar?.shared_with" class="calendar">
-        <p class="connected"><Icon name="calendar" :size="20" />{{ t('Your Google Calendar') }}</p>
-        <p class="hint">{{ t('Hearings and sessions of your fellows are added to a calendar shared with {0}. The first time, accept the invitation Google emails you.', me.calendar.shared_with) }}</p>
+      <div v-else-if="me.calendar?.can_connect" class="calendar">
+        <template v-if="me.calendar.connected">
+          <p class="connected"><Icon name="calendar" :size="20" />{{ t('Google Calendar connected') }}</p>
+          <p class="hint">{{ t('Hearings and sessions of your fellows appear in {0}.', me.calendar.calendar || t('your calendar')) }}</p>
+          <button type="button" class="link" :disabled="calBusy" @click="disconnect">{{ t('Disconnect') }}</button>
+        </template>
+        <button v-else type="button" class="primary outline cal" :disabled="calBusy" @click="connect">
+          <Icon name="calendar" :size="20" /><span>{{ t('Connect Google Calendar') }}</span><Icon name="chevron" :size="18" />
+        </button>
+        <p v-if="calError" class="error" role="alert">{{ calError }}</p>
       </div>
     </template>
     <p v-else-if="!error" class="empty" aria-busy="true">{{ t('Loading…') }}</p>
@@ -52,6 +60,7 @@
 
 <script setup>
 import { ref, computed, onMounted } from 'vue'
+import { useRoute } from 'vue-router'
 import Icon from '../components/Icon.vue'
 import SelectBox from '../components/form/SelectBox.vue'
 import { logout, call, isOffline } from '../api'
@@ -60,14 +69,27 @@ import * as push from '../lib/push'
 import { t, tv } from '../i18n'
 
 const ACCOUNT = 'fellowship_tool.nyaaya_fellowship.account'
+const GCAL = 'fellowship_tool.nyaaya_fellowship.gcal'
+const route = useRoute()
 const me = ref(null)
 const error = ref('')
 const busy = ref(false)
 const saving = ref(false)
 const langError = ref('')
+const calBusy = ref(false)
+const calError = ref('')
 const pushState = ref('') // '' = this browser cannot, else on / off / blocked
 const pushBusy = ref(false)
 const pushError = ref('')
+
+// Google sends the manager back here with ?google=connected or ?google=failed.
+const calendarNote = computed(() =>
+  route.query.google === 'connected'
+    ? { tone: 'good', text: t('Google Calendar is connected.') }
+    : route.query.google === 'failed'
+      ? { tone: 'bad', text: t('Google Calendar could not be connected. Try again.') }
+      : null,
+)
 
 const fields = computed(() => {
   const m = me.value
@@ -118,6 +140,30 @@ async function setLanguage(lang) {
   }
 }
 
+async function connect() {
+  calBusy.value = true
+  calError.value = ''
+  try {
+    const { url } = await call(`${GCAL}.connect_google_calendar`)
+    window.location.assign(url)
+  } catch (e) {
+    calError.value = e.message
+    calBusy.value = false
+  }
+}
+async function disconnect() {
+  calBusy.value = true
+  calError.value = ''
+  try {
+    await call(`${GCAL}.disconnect_google_calendar`)
+    await load()
+  } catch (e) {
+    calError.value = e.message
+  } finally {
+    calBusy.value = false
+  }
+}
+
 async function out() {
   busy.value = true
   await logout().catch(() => {})
@@ -141,7 +187,11 @@ onMounted(() => {
 .links a { display: flex; align-items: center; justify-content: space-between; min-height: 3.25rem; color: var(--foreground); font-weight: 600; text-decoration: none; }
 .links svg { color: var(--primary); }
 .calendar { display: flex; flex-direction: column; gap: 0.5rem; align-items: flex-start; }
+.cal { display: flex; align-items: center; gap: 0.625rem; justify-content: flex-start; min-height: 3.5rem; padding: 0 1rem; }
+.cal span { flex: 1; text-align: left; }
 .connected { display: flex; align-items: center; gap: 0.5rem; font-weight: 600; color: var(--success); }
+.callout.good { color: var(--success); }
+.callout.bad { color: var(--danger); }
 .out { min-height: 3.5rem; }
 .empty { color: var(--muted-foreground); }
 </style>

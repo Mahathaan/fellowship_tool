@@ -171,8 +171,8 @@ has_permission = {
 	"Fellow Application": f"{_PERMISSIONS}.fellow_application_has_permission",
 }
 
-# Hearing dates become calendar Events, and Google Calendar entries once
-# `google_service_account` is set in site_config.
+# Hearing dates become calendar Events (and Google Calendar entries once OAuth
+# creds exist in site_config).
 # Every record with a validation queue records who signed it off, and refuses the
 # change to anyone who may not make it.
 _VALIDATED_DOCTYPES = (
@@ -194,12 +194,10 @@ doc_events.update({
 	"New Client Onboarding": {
 		"before_save": f"{_PERMISSIONS}.stamp_validation",
 		"on_update": "fellowship_tool.nyaaya_fellowship.gcal.sync_hearing_event",
-		"on_trash": "fellowship_tool.nyaaya_fellowship.gcal.remove_event",
 	},
 	"LLP Session": {
 		"before_save": f"{_PERMISSIONS}.stamp_validation",
 		"on_update": "fellowship_tool.nyaaya_fellowship.gcal.sync_llp_event",
-		"on_trash": "fellowship_tool.nyaaya_fellowship.gcal.remove_event",
 	},
 })
 
@@ -256,7 +254,6 @@ scheduler_events = {
 	"daily": [
 		"fellowship_tool.nyaaya_fellowship.hearings.refresh_hearings",
 		"fellowship_tool.nyaaya_fellowship.push.daily",
-		"fellowship_tool.nyaaya_fellowship.gcal.sync_upcoming",
 	],
 }
 
