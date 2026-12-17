@@ -12,6 +12,9 @@ export const outbox = reactive({ pending: 0, failed: 0, error: '', sending: fals
 // Sends this record now if there is signal. Resolves 'sent' or 'queued'; a server
 // refusal throws, and a record the server never accepted leaves the outbox.
 export async function queue(entry) {
+  // Submitting again after a failed send must carry on with the record the server already has.
+  const prior = await store.get(`outbox:${entry.id}`)
+  if (prior?.name && !entry.name) Object.assign(entry, { name: prior.name, applied: prior.applied })
   await store.set(`outbox:${entry.id}`, entry)
   await count()
   try {
@@ -22,8 +25,13 @@ export async function queue(entry) {
   } catch (e) {
     if (isOffline(e) || e instanceof Waiting) return 'queued'
     // Refused before the server kept anything: give it back to the form to fix.
-    if (!entry.name || (entry.update && !entry.applied)) await store.del(`outbox:${entry.id}`)
-    throw e
+    if (!entry.name || (entry.update && !entry.applied)) {
+      await store.del(`outbox:${entry.id}`)
+      throw e
+    }
+    // The server has the record and only its files are missing: keep them waiting, never ask for a resend.
+    await store.set(`outbox:${entry.id}`, { ...entry, error: e.message })
+    return 'queued'
   } finally {
     await count()
   }
