@@ -28,6 +28,17 @@ from fellowship_tool.nyaaya_fellowship.setup import (
 # still belongs to IT alone, so PM is not in `is_unrestricted`.
 NATIONAL_ROLES = (CENTRAL_ROLE, PM_ROLE)
 
+# The records a State Manager may delete, in their own state. Frappe keeps a copy
+# of every deleted document (Deleted Document), so IT can restore a mistake.
+MANAGER_DELETABLE = (
+	"LLP Session",
+	"Client",
+	"Client Counselling",
+	"New Client Onboarding",
+	"Case Status Update",
+	"Pre Litigation Support",
+)
+
 # A condition string, not False — Frappe joins these with " and ".
 DENY_ALL = "1 = 0"
 
@@ -69,10 +80,10 @@ def fellow_owned_has_permission(doc, ptype=None, user=None):
 	user = user or frappe.session.user
 	if is_unrestricted(user):
 		return True
-	if ptype == "delete":
-		return False
 
 	roles = frappe.get_roles(user)
+	if ptype == "delete":
+		return _manager_may_delete(doc, user, roles)
 	if set(NATIONAL_ROLES) & set(roles):
 		return True
 	if MANAGER_ROLE in roles:
@@ -82,6 +93,10 @@ def fellow_owned_has_permission(doc, ptype=None, user=None):
 	if FELLOW_ROLE in roles:
 		return _owner_of(doc) == user
 	return False
+
+
+def _manager_may_delete(doc, user, roles):
+	return MANAGER_ROLE in roles and doc.doctype in MANAGER_DELETABLE and _matches_assigned_state(doc, user)
 
 
 def _owner_of(doc):
@@ -148,13 +163,17 @@ def partner_organisation_has_permission(doc, ptype=None, user=None):
 	return False
 
 
-def block_delete(doctype):
+def block_delete(doctype, doc=None):
 	"""Last line of defence, called from `on_trash`.
 
-	DocPerm already sets delete=0 for both field roles, but permission config can
-	drift and these records are evidence. Deletion stays structurally unavailable.
+	DocPerm already sets delete=0 for fellows, but permission config can drift and
+	these records are evidence. Deletion stays structurally unavailable, except to
+	a State Manager removing a record in their own state (pass the doc for that).
 	"""
-	if is_unrestricted(frappe.session.user):
+	user = frappe.session.user
+	if is_unrestricted(user):
+		return
+	if doc and _manager_may_delete(doc, user, frappe.get_roles(user)):
 		return
 	frappe.throw(
 		_("{0} records cannot be deleted. Mark them corrected instead.").format(_(doctype)),

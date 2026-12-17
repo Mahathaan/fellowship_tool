@@ -94,4 +94,4 @@ class LLPSession(LinkAdopter, Document):
 			frappe.db.set_value("Client", row.client, values, update_modified=False)
 
 	def on_trash(self):
-		block_delete(self.doctype)
+		block_delete(self.doctype, self)

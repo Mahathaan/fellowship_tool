@@ -89,4 +89,4 @@ class PreLitigationSupport(Document):
 			push.notify([self.fellow], "Request decided", "A manager decided on your request.", f"/fellowship/records/prelitigation/{self.name}")
 
 	def on_trash(self):
-		block_delete(self.doctype)
+		block_delete(self.doctype, self)

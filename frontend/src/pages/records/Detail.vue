@@ -76,6 +76,19 @@
         </ul>
       </section>
 
+      <section v-if="rec.can_delete" class="remove">
+        <button v-if="!confirming" type="button" class="link danger" @click="confirming = true">{{ t('Delete this record') }}</button>
+        <div v-else class="callout" role="alertdialog" aria-labelledby="del-title">
+          <strong id="del-title">{{ t('Delete this record?') }}</strong>
+          <p>{{ t('It disappears from the app for everyone. Central Team IT can restore it.') }}</p>
+          <p v-if="removeError" class="error" role="alert">{{ removeError }}</p>
+          <div class="choices">
+            <button type="button" class="primary danger-fill" :disabled="removing" @click="remove">{{ removing ? t('Deleting…') : t('Yes, delete') }}</button>
+            <button type="button" class="outline" :disabled="removing" @click="confirming = false">{{ t('Keep it') }}</button>
+          </div>
+        </div>
+      </section>
+
       <section class="comments">
         <h2 class="section-title">{{ t('Comments') }}</h2>
         <p v-if="commentsError" class="error" role="alert">{{ commentsError }}</p>
@@ -111,7 +124,7 @@ import { useRoute, useRouter } from 'vue-router'
 import BackButton from '../../components/BackButton.vue'
 import Icon from '../../components/Icon.vue'
 import FixField from '../../components/form/FixField.vue'
-import { getRecord, getComments, addComment, resubmit, uploadFile } from '../../api'
+import { getRecord, getComments, addComment, resubmit, uploadFile, deleteRecord } from '../../api'
 import { KIND_LABEL, badge } from '../../lib/records'
 import { size } from '../../lib/image'
 import { t, fmt, day, tv } from '../../i18n'
@@ -130,6 +143,9 @@ const fixes = ref({})
 const files = ref({})
 const fixing = ref(false)
 const fixError = ref('')
+const confirming = ref(false)
+const removing = ref(false)
+const removeError = ref('')
 
 // While the fellow is fixing, the flagged fields are inputs above, not repeated below.
 const flaggedNames = computed(() => new Set((rec.value?.flags || []).map((f) => f.fieldname)))
@@ -249,6 +265,18 @@ async function send() {
   }
 }
 
+async function remove() {
+  removing.value = true
+  removeError.value = ''
+  try {
+    await deleteRecord(route.params.slug, route.params.name)
+    router.replace('/records')
+  } catch (e) {
+    removeError.value = e.message
+    removing.value = false
+  }
+}
+
 const back = () => (window.history.state?.back ? router.back() : router.replace('/records'))
 
 onMounted(load)
@@ -259,6 +287,10 @@ onMounted(load)
 .fixing { background: #faece9; color: var(--foreground); display: flex; flex-direction: column; gap: 0.25rem; }
 .fixing strong { color: var(--danger); }
 .fixes { gap: 1.5rem; }
+.remove .danger { color: var(--danger); font-weight: 600; padding: 0.75rem 0; min-height: 3rem; }
+.remove .choices { display: flex; gap: 0.75rem; margin-top: 0.75rem; }
+.remove .choices button { flex: 1; min-height: 3.25rem; }
+.danger-fill { background: var(--danger); color: #fff; }
 .jumps { display: flex; gap: 1.25rem; margin-top: -0.5rem; }
 .jumps a { color: var(--primary); font-weight: 600; text-underline-offset: 3px; padding: 0.25rem 0; }
 .card .flagged dt, .card .flagged dd { color: var(--danger); }

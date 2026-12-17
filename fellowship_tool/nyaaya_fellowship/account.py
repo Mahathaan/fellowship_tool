@@ -67,9 +67,9 @@ def me():
 		"languages": [{"value": code, "label": label} for code, label in LANGUAGES],
 	}
 	if not out["is_fellow"]:
-		from fellowship_tool.nyaaya_fellowship.gcal import google_calendar_status
+		from fellowship_tool.nyaaya_fellowship.gcal import calendar_status
 
-		out["calendar"] = google_calendar_status()
+		out["calendar"] = calendar_status()
 	return out
 
 

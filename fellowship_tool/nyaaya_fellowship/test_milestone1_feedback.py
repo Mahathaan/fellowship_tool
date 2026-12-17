@@ -15,6 +15,8 @@ from fellowship_tool.nyaaya_fellowship.setup import NOT_AN_ORGANISATION, _ensure
 ASHA = "test.asha.m1@example.com"
 RAVI = "test.ravi.m1@example.com"
 PRIYA = "test.priya.m1@example.com"
+MEERA = "test.meera.m1@example.com"
+SUNIL = "test.sunil.m1@example.com"
 
 
 def ensure_user(email, first_name, roles, mobile, state=None, coordinator=None):
@@ -48,6 +50,10 @@ class TestMilestoneOneFeedback(FrappeTestCase):
 		ensure_user(PRIYA, "Test Priya", ["Coordinator"], "919000000013", state="Karnataka")
 		ensure_user(ASHA, "Test Asha", ["Samvidhaan Fellow"], "919000000011", "Karnataka", PRIYA)
 		ensure_user(RAVI, "Test Ravi", ["Samvidhaan Fellow"], "919000000012", state="Karnataka")
+		if not frappe.db.exists("State", "Bihar"):
+			frappe.get_doc({"doctype": "State", "state_name": "Bihar"}).insert(ignore_permissions=True)
+		ensure_user(MEERA, "Test Meera", ["State Manager"], "919000000014", state="Karnataka")
+		ensure_user(SUNIL, "Test Sunil", ["State Manager"], "919000000015", state="Bihar")
 
 	def tearDown(self):
 		frappe.set_user("Administrator")
@@ -84,6 +90,17 @@ class TestMilestoneOneFeedback(FrappeTestCase):
 		doc = self.client().insert()
 		self.assertEqual(doc.current_layer, "Awareness")
 		self.assertRaises(frappe.PermissionError, doc.delete)
+
+	def test_a_state_manager_deletes_a_record_in_their_own_state_only(self):
+		frappe.set_user(ASHA)
+		mine = self.client(client_name="Asha's client to delete").insert()
+
+		frappe.set_user(SUNIL)
+		self.assertRaises(frappe.PermissionError, frappe.delete_doc, "Client", mine.name)
+
+		frappe.set_user(MEERA)
+		frappe.delete_doc("Client", mine.name)
+		self.assertFalse(frappe.db.exists("Client", mine.name))
 
 	def test_a_fellow_cannot_see_another_fellows_client(self):
 		frappe.set_user(ASHA)

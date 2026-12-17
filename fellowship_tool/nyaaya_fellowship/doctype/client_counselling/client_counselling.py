@@ -13,4 +13,4 @@ class ClientCounselling(LinkAdopter, Document):
 			self.state = frappe.db.get_value("User", self.fellow, "assigned_state")
 
 	def on_trash(self):
-		block_delete(self.doctype)
+		block_delete(self.doctype, self)

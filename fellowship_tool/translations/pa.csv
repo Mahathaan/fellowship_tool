@@ -1500,3 +1500,11 @@ Participant feedback,ਭਾਗੀਦਾਰਾਂ ਦੀ ਪ੍ਰਤੀਕਿਰ
 {0} files,{0} ਫ਼ਾਈਲਾਂ
 1 record could not be sent.,1 ਰਿਕਾਰਡ ਭੇਜਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ।
 {0} records could not be sent.,{0} ਰਿਕਾਰਡ ਭੇਜੇ ਨਹੀਂ ਜਾ ਸਕੇ।
+Delete this record,ਇਹ ਰਿਕਾਰਡ ਮਿਟਾਓ
+Delete this record?,ਇਹ ਰਿਕਾਰਡ ਮਿਟਾਉਣਾ ਹੈ?
+It disappears from the app for everyone. Central Team IT can restore it.,ਇਹ ਸਾਰਿਆਂ ਲਈ ਐਪ ਵਿੱਚੋਂ ਗਾਇਬ ਹੋ ਜਾਵੇਗਾ। ਸੈਂਟਰਲ ਟੀਮ ਆਈਟੀ ਇਸਨੂੰ ਵਾਪਸ ਲਿਆ ਸਕਦੀ ਹੈ।
+Deleting…,ਮਿਟਾਇਆ ਜਾ ਰਿਹਾ ਹੈ…
+"Yes, delete","ਹਾਂ, ਮਿਟਾਓ"
+Keep it,ਰਹਿਣ ਦਿਓ
+Your Google Calendar,ਤੁਹਾਡਾ Google ਕੈਲੰਡਰ
+"Hearings and sessions of your fellows are added to a calendar shared with {0}. The first time, accept the invitation Google emails you.","ਤੁਹਾਡੇ ਫੈਲੋਆਂ ਦੀਆਂ ਸੁਣਵਾਈਆਂ ਅਤੇ ਸੈਸ਼ਨ {0} ਨਾਲ ਸਾਂਝੇ ਕੀਤੇ ਕੈਲੰਡਰ ਵਿੱਚ ਜੋੜੇ ਜਾਂਦੇ ਹਨ। ਪਹਿਲੀ ਵਾਰ Google ਈਮੇਲ ਰਾਹੀਂ ਜੋ ਸੱਦਾ ਭੇਜੇ, ਉਹ ਸਵੀਕਾਰ ਕਰੋ।"

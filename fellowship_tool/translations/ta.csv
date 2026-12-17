@@ -1500,3 +1500,11 @@ Participant feedback,பங்கேற்பாளர் கருத்து
 {0} files,{0} கோப்புகள்
 1 record could not be sent.,1 பதிவை அனுப்ப முடியவில்லை.
 {0} records could not be sent.,{0} பதிவுகளை அனுப்ப முடியவில்லை.
+Delete this record,இந்தப் பதிவை நீக்கு
+Delete this record?,இந்தப் பதிவை நீக்கவா?
+It disappears from the app for everyone. Central Team IT can restore it.,இது அனைவருக்கும் செயலியிலிருந்து மறைந்துவிடும். மத்தியக் குழு ஐடி இதை மீட்டெடுக்க முடியும்.
+Deleting…,நீக்கப்படுகிறது…
+"Yes, delete","ஆம், நீக்கு"
+Keep it,வைத்திரு
+Your Google Calendar,உங்கள் Google நாட்காட்டி
+"Hearings and sessions of your fellows are added to a calendar shared with {0}. The first time, accept the invitation Google emails you.",உங்கள் ஃபெல்லோக்களின் விசாரணைகளும் அமர்வுகளும் {0} உடன் பகிரப்பட்ட நாட்காட்டியில் சேர்க்கப்படும். முதல் முறை Google மின்னஞ்சலில் அனுப்பும் அழைப்பை ஏற்கவும்.

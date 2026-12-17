@@ -179,7 +179,7 @@ After any Python edit: `bench --site samvidhaan.localhost clear-cache`, then res
 
 ## Config keys (site_config.json)
 
-`whatsapp_token` · `whatsapp_phone_number_id` · `whatsapp_template_name` (optional) · `whatsapp_template_lang` (optional, default `en`) · `msg91_auth_key` · `msg91_template_id` · `otp_channel` (optional: `whatsapp`, `msg91` or `dev`)
+`whatsapp_token` · `whatsapp_phone_number_id` · `whatsapp_template_name` (optional) · `whatsapp_template_lang` (optional, default `en`) · `msg91_auth_key` · `msg91_template_id` · `otp_channel` (optional: `whatsapp`, `msg91` or `dev`) · `google_service_account` (optional: the service-account JSON key; turns on the managers' Google calendars)
 
 Set with `bench --site samvidhaan.localhost set-config KEY "VALUE"`
 
