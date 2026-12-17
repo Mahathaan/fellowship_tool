@@ -229,8 +229,19 @@ def record(slug, name):
 		"client": doc.get("client") or None,
 		"outcome": doc.get("outcome") or None,
 		"submitted_on": str(doc.creation),
+		"can_delete": frappe.has_permission(doctype, "delete", doc),
 		**checks,
 	}
+
+
+@frappe.whitelist()
+def delete_record(slug, name):
+	"""A State Manager removes a record in their own state. Permission is checked server-side."""
+	doctype = DOCTYPE_OF_SLUG.get(slug)
+	if not doctype:
+		frappe.throw(_("Unknown kind of record."))
+	frappe.get_doc(doctype, name).check_permission("delete")
+	frappe.delete_doc(doctype, name)
 
 
 def _checks(doc, meta):
