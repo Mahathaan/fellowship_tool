@@ -1506,3 +1506,101 @@ It disappears from the app for everyone. Central Team IT can restore it.,यह 
 Deleting…,हटाया जा रहा है…
 "Yes, delete","हाँ, हटाएँ"
 Keep it,रखें
+Period,अवधि
+All districts,सभी ज़िले
+Nothing needs attention right now.,अभी किसी चीज़ पर ध्यान देने की ज़रूरत नहीं है।
+Numbers for {0},{0} के आँकड़े
+Click a number to open the records behind it.,"किसी संख्या पर क्लिक करें, उसके पीछे के रिकॉर्ड खुल जाएँगे।"
+Where clients are now,क्लाइंट अभी कहाँ हैं
+"{0} clients, each counted once at their current step","{0} क्लाइंट, हर एक अपने मौजूदा चरण में एक बार गिना गया"
+Who we reach,हम किन तक पहुँचते हैं
+SC / ST / EWS is not filled in for any client yet.,अभी किसी भी क्लाइंट के लिए SC / ST / EWS नहीं भरा गया है।
+SC / ST / EWS is missing for {0} of {1} clients.,{1} में से {0} क्लाइंट के लिए SC / ST / EWS नहीं भरा गया है।
+Month by month,महीने दर महीने
+{0} sessions,{0} सत्र
+{0} counselling,{0} परामर्श
+States side by side,राज्यों की तुलना
+Fellows active,सक्रिय फ़ेलो
+People reached,पहुँचे लोग
+Clients,क्लाइंट
+Waiting validation,सत्यापन बाकी
+Last record,आख़िरी रिकॉर्ड
+Fellows in {0},{0} के फ़ेलो
+No fellows here yet.,यहाँ अभी कोई फ़ेलो नहीं है।
+Systemic issues fellows raised,फ़ेलो द्वारा उठाई गई व्यवस्थागत समस्याएँ
+No systemic issues recorded in this period.,इस अवधि में कोई व्यवस्थागत समस्या दर्ज नहीं हुई।
+Ask Nyaaya and videos,Ask Nyaaya और वीडियो
+Questions waiting for an answer,जवाब का इंतज़ार कर रहे सवाल
+Answers past their due date,नियत तारीख़ बीत चुके जवाब
+Answers in legal review,कानूनी समीक्षा में जवाब
+Videos with the editor,एडिटर के पास वीडियो
+last month,पिछले महीने
+the period before,पिछली अवधि
+Same as {0},{0} जितना ही
+None in {0},{0} में कोई नहीं
+↑ {0}% on {1},{1} से ↑ {0}%
+↓ {0}% on {1},{1} से ↓ {0}%
+People reached in sessions,सत्रों में पहुँचे लोग
+Sessions held,हुए सत्र
+Clients helped,मदद पाए क्लाइंट
+{0} new in this period,इस अवधि में {0} नए
+Counselling sessions,परामर्श सत्र
+Pre-litigation requests,मुकदमा-पूर्व अनुरोध
+{0} waiting for approval,{0} मंज़ूरी के इंतज़ार में
+{0} hearings this week,इस हफ़्ते {0} सुनवाइयाँ
+A record in the last {0} days,पिछले {0} दिनों में एक रिकॉर्ड
+Records validated,सत्यापित रिकॉर्ड
+{0} of {1} records,{1} में से {0} रिकॉर्ड
+records waiting more than 7 days to be validated,रिकॉर्ड 7 दिन से ज़्यादा से सत्यापन के इंतज़ार में
+fellows with no record in 10 days,फ़ेलो जिनका 10 दिन में कोई रिकॉर्ड नहीं
+Ask Nyaaya answers past their due date,Ask Nyaaya जवाब जिनकी नियत तारीख़ बीत गई
+hearings in the next 7 days,अगले 7 दिनों में सुनवाइयाँ
+Women,महिलाएँ
+{0}% · {1} of {2} clients,{0}% · {2} में से {1} क्लाइंट
+Reached through a partner,किसी साझेदार के ज़रिए पहुँचे
+{0}% · {1} of {2} counselled,{0}% · {2} परामर्श में से {1}
+Last 3 months,पिछले 3 महीने
+This year,इस साल
+Pick dates,तारीख़ें चुनें
+Lists for {0},{0} की सूचियाँ
+Lists,सूचियाँ
+The choices fellows pick from in their forms. Changes reach their phones the next time they open the app.,फ़ेलो अपने फ़ॉर्म में इन्हीं विकल्पों में से चुनते हैं। बदलाव अगली बार ऐप खोलने पर उनके फ़ोन पर पहुँच जाते हैं।
+Choose a state,राज्य चुनें
+Add to this list,इस सूची में जोड़ें
+Add,जोड़ें
+Write it the way fellows say it. They see it exactly as you type it.,वैसे ही लिखें जैसे फ़ेलो बोलते हैं। उन्हें यह ठीक वैसा ही दिखेगा जैसा आप लिखेंगे।
+New name,नया नाम
+{0} only,केवल {0}
+Shared,साझा
+In 1 record,1 रिकॉर्ड में
+Not used yet,अभी इस्तेमाल नहीं हुआ
+Hidden in {0},{0} में छिपा
+Show to fellows,फ़ेलो को दिखाएँ
+Rename,नाम बदलें
+Nothing in this list yet.,इस सूची में अभी कुछ नहीं है।
+"Items marked Shared came with the app. Renaming one makes a copy for {0} and hides the original here, so other states are not affected.","साझा चिह्नित विकल्प ऐप के साथ आए थे। किसी का नाम बदलने पर {0} के लिए उसकी एक कॉपी बनती है और यहाँ मूल छिप जाता है, ताकि दूसरे राज्यों पर असर न पड़े।"
+"Anything already used in records can’t be removed, only turned off. Old records keep it; new forms stop offering it.","जो रिकॉर्ड में पहले से इस्तेमाल हुआ है उसे हटाया नहीं जा सकता, केवल बंद किया जा सकता है। पुराने रिकॉर्ड में वह रहेगा; नए फ़ॉर्म में वह नहीं दिखेगा।"
+In {0} records,{0} रिकॉर्ड में
+Fellows choose one when they add a session or activity.,सत्र या गतिविधि जोड़ते समय फ़ेलो इनमें से एक चुनते हैं।
+Fellows choose who attended when they add a session.,सत्र जोड़ते समय फ़ेलो चुनते हैं कि कौन आया था।
+"Sessions, clients and cases are placed in these districts.","सत्र, क्लाइंट और मामले इन ज़िलों में रखे जाते हैं।"
+Fellows choose one when they take on a case.,मामला लेते समय फ़ेलो इनमें से एक चुनते हैं।
+Fellows choose a topic when they plan a video.,वीडियो की योजना बनाते समय फ़ेलो एक विषय चुनते हैं।
+You have no state assigned yet. Ask the central team to set it.,आपको अभी कोई राज्य नहीं दिया गया है। केंद्रीय टीम से इसे सेट करने को कहें।
+Only State Managers can change these lists.,केवल राज्य प्रबंधक ही ये सूचियाँ बदल सकते हैं।
+Write a name first.,पहले एक नाम लिखें।
+Keep the name under 140 characters.,नाम 140 अक्षरों से छोटा रखें।
+That item no longer exists. Reload the page.,यह विकल्प अब मौजूद नहीं है। पेज फिर से लोड करें।
+That item is not in your state's list.,यह विकल्प आपके राज्य की सूची में नहीं है।
+{0} is already in the list.,{0} पहले से सूची में है।
+That district is not in your state.,यह ज़िला आपके राज्य में नहीं है।
+Other states use this one. Turn it off for your state instead.,दूसरे राज्य इसे इस्तेमाल करते हैं। इसके बजाय अपने राज्य के लिए इसे बंद करें।
+"Records already use this, so it can't be removed. Turn it off instead.","रिकॉर्ड इसे पहले से इस्तेमाल करते हैं, इसलिए इसे हटाया नहीं जा सकता। इसके बजाय इसे बंद करें।"
+The start date is after the end date.,शुरुआत की तारीख़ आख़िरी तारीख़ के बाद है।
+This dashboard is for the central team.,यह डैशबोर्ड केंद्रीय टीम के लिए है।
+Unknown state.,अज्ञात राज्य।
+Session types,सत्र के प्रकार
+Who attended,कौन आया था
+Case types,मामलों के प्रकार
+Video topics,वीडियो विषय
+Districts,ज़िले

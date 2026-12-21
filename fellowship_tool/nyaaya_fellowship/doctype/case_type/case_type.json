@@ -4,7 +4,7 @@
  "doctype": "DocType",
  "engine": "InnoDB",
  "links": [],
- "modified": "2026-11-03 18:10:00.000000",
+ "modified": "2026-12-21 17:30:00.000000",
  "modified_by": "Administrator",
  "module": "Nyaaya Fellowship",
  "owner": "Administrator",
@@ -20,7 +20,8 @@
   "enabled",
   "display_order",
   "section_states",
-  "states"
+  "states",
+  "hidden_in"
  ],
  "fields": [
   {
@@ -67,6 +68,13 @@
    "fieldtype": "Table MultiSelect",
    "label": "Only in these states",
    "options": "Option State"
+  },
+  {
+   "fieldname": "hidden_in",
+   "fieldtype": "Table MultiSelect",
+   "label": "Hidden in",
+   "options": "Option State",
+   "description": "States whose State Manager turned this off for their fellows."
   }
  ],
  "permissions": [

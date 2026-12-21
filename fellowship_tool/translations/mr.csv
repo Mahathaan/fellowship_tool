@@ -1506,3 +1506,101 @@ It disappears from the app for everyone. Central Team IT can restore it.,ती 
 Deleting…,हटवत आहे…
 "Yes, delete","होय, हटवा"
 Keep it,ठेवा
+Period,कालावधी
+All districts,सर्व जिल्हे
+Nothing needs attention right now.,सध्या कशाकडेही लक्ष देण्याची गरज नाही.
+Numbers for {0},{0} ची आकडेवारी
+Click a number to open the records behind it.,"एखाद्या आकड्यावर क्लिक करा, त्यामागचे रेकॉर्ड उघडतील."
+Where clients are now,क्लायंट सध्या कुठे आहेत
+"{0} clients, each counted once at their current step","{0} क्लायंट, प्रत्येक जण सध्याच्या टप्प्यावर एकदाच मोजला"
+Who we reach,आपण कोणापर्यंत पोहोचतो
+SC / ST / EWS is not filled in for any client yet.,अजून कोणत्याही क्लायंटसाठी SC / ST / EWS भरलेले नाही.
+SC / ST / EWS is missing for {0} of {1} clients.,{1} पैकी {0} क्लायंटसाठी SC / ST / EWS भरलेले नाही.
+Month by month,महिन्यागणिक
+{0} sessions,{0} सत्रे
+{0} counselling,{0} समुपदेशन
+States side by side,राज्यांची तुलना
+Fellows active,सक्रिय फेलो
+People reached,पोहोचलेले लोक
+Clients,क्लायंट
+Waiting validation,पडताळणी बाकी
+Last record,शेवटचा रेकॉर्ड
+Fellows in {0},{0} मधील फेलो
+No fellows here yet.,इथे अजून कोणी फेलो नाही.
+Systemic issues fellows raised,फेलोंनी मांडलेले व्यवस्थात्मक प्रश्न
+No systemic issues recorded in this period.,या कालावधीत कोणताही व्यवस्थात्मक प्रश्न नोंदवला नाही.
+Ask Nyaaya and videos,Ask Nyaaya आणि व्हिडिओ
+Questions waiting for an answer,उत्तराची वाट पाहणारे प्रश्न
+Answers past their due date,मुदत उलटलेली उत्तरे
+Answers in legal review,कायदेशीर तपासणीतील उत्तरे
+Videos with the editor,संपादकाकडे असलेले व्हिडिओ
+last month,मागील महिना
+the period before,मागील कालावधी
+Same as {0},{0} इतकेच
+None in {0},{0} मध्ये एकही नाही
+↑ {0}% on {1},{1} पेक्षा ↑ {0}%
+↓ {0}% on {1},{1} पेक्षा ↓ {0}%
+People reached in sessions,सत्रांमध्ये पोहोचलेले लोक
+Sessions held,झालेली सत्रे
+Clients helped,मदत मिळालेले क्लायंट
+{0} new in this period,या कालावधीत {0} नवीन
+Counselling sessions,समुपदेशन सत्रे
+Pre-litigation requests,खटलापूर्व विनंत्या
+{0} waiting for approval,{0} मंजुरीच्या प्रतीक्षेत
+{0} hearings this week,या आठवड्यात {0} सुनावण्या
+A record in the last {0} days,गेल्या {0} दिवसांत एक रेकॉर्ड
+Records validated,पडताळलेले रेकॉर्ड
+{0} of {1} records,{1} पैकी {0} रेकॉर्ड
+records waiting more than 7 days to be validated,रेकॉर्ड 7 दिवसांहून अधिक काळ पडताळणीच्या प्रतीक्षेत
+fellows with no record in 10 days,10 दिवसांत एकही रेकॉर्ड नसलेले फेलो
+Ask Nyaaya answers past their due date,मुदत उलटलेली Ask Nyaaya उत्तरे
+hearings in the next 7 days,पुढील 7 दिवसांतील सुनावण्या
+Women,महिला
+{0}% · {1} of {2} clients,{0}% · {2} पैकी {1} क्लायंट
+Reached through a partner,भागीदार संस्थेमार्फत पोहोचलेले
+{0}% · {1} of {2} counselled,{0}% · {2} समुपदेशनांपैकी {1}
+Last 3 months,मागील 3 महिने
+This year,हे वर्ष
+Pick dates,तारखा निवडा
+Lists for {0},{0} च्या याद्या
+Lists,याद्या
+The choices fellows pick from in their forms. Changes reach their phones the next time they open the app.,फेलो त्यांच्या फॉर्ममध्ये याच पर्यायांमधून निवडतात. बदल पुढच्या वेळी ॲप उघडल्यावर त्यांच्या फोनवर पोहोचतात.
+Choose a state,राज्य निवडा
+Add to this list,या यादीत जोडा
+Add,जोडा
+Write it the way fellows say it. They see it exactly as you type it.,फेलो जसे बोलतात तसे लिहा. तुम्ही लिहाल तसेच त्यांना दिसेल.
+New name,नवीन नाव
+{0} only,फक्त {0}
+Shared,सामायिक
+In 1 record,1 रेकॉर्डमध्ये
+Not used yet,अजून वापरलेले नाही
+Hidden in {0},{0} मध्ये लपवलेले
+Show to fellows,फेलोंना दाखवा
+Rename,नाव बदला
+Nothing in this list yet.,या यादीत अजून काहीही नाही.
+"Items marked Shared came with the app. Renaming one makes a copy for {0} and hides the original here, so other states are not affected.","सामायिक असे चिन्हांकित पर्याय ॲपसोबत आले होते. एखाद्याचे नाव बदलल्यास {0} साठी त्याची प्रत तयार होते आणि मूळ पर्याय इथे लपतो, त्यामुळे इतर राज्यांवर परिणाम होत नाही."
+"Anything already used in records can’t be removed, only turned off. Old records keep it; new forms stop offering it.","रेकॉर्डमध्ये आधीच वापरलेली गोष्ट काढता येत नाही, फक्त बंद करता येते. जुन्या रेकॉर्डमध्ये ती राहते; नवीन फॉर्ममध्ये ती दिसत नाही."
+In {0} records,{0} रेकॉर्डमध्ये
+Fellows choose one when they add a session or activity.,सत्र किंवा उपक्रम जोडताना फेलो यापैकी एक निवडतात.
+Fellows choose who attended when they add a session.,सत्र जोडताना कोण उपस्थित होते ते फेलो निवडतात.
+"Sessions, clients and cases are placed in these districts.","सत्रे, क्लायंट आणि खटले या जिल्ह्यांमध्ये ठेवले जातात."
+Fellows choose one when they take on a case.,खटला हाती घेताना फेलो यापैकी एक निवडतात.
+Fellows choose a topic when they plan a video.,व्हिडिओचे नियोजन करताना फेलो एक विषय निवडतात.
+You have no state assigned yet. Ask the central team to set it.,तुम्हाला अजून कोणतेही राज्य दिलेले नाही. केंद्रीय टीमला ते सेट करायला सांगा.
+Only State Managers can change these lists.,फक्त राज्य व्यवस्थापकच या याद्या बदलू शकतात.
+Write a name first.,आधी नाव लिहा.
+Keep the name under 140 characters.,नाव 140 अक्षरांपेक्षा कमी ठेवा.
+That item no longer exists. Reload the page.,हा पर्याय आता अस्तित्वात नाही. पेज पुन्हा लोड करा.
+That item is not in your state's list.,हा पर्याय तुमच्या राज्याच्या यादीत नाही.
+{0} is already in the list.,{0} आधीच यादीत आहे.
+That district is not in your state.,हा जिल्हा तुमच्या राज्यात नाही.
+Other states use this one. Turn it off for your state instead.,इतर राज्ये हा वापरतात. त्याऐवजी तुमच्या राज्यासाठी तो बंद करा.
+"Records already use this, so it can't be removed. Turn it off instead.","रेकॉर्डमध्ये हा आधीच वापरला आहे, त्यामुळे तो काढता येत नाही. त्याऐवजी तो बंद करा."
+The start date is after the end date.,सुरुवातीची तारीख शेवटच्या तारखेनंतर आहे.
+This dashboard is for the central team.,हा डॅशबोर्ड केंद्रीय टीमसाठी आहे.
+Unknown state.,अज्ञात राज्य.
+Session types,सत्रांचे प्रकार
+Who attended,कोण उपस्थित होते
+Case types,खटल्यांचे प्रकार
+Video topics,व्हिडिओ विषय
+Districts,जिल्हे

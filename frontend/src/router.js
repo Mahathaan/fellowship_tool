@@ -53,6 +53,7 @@ const routes = [
       { path: 'editor', component: () => import('./pages/office/EditorQueue.vue') },
       { path: 'editor/:name', component: () => import('./pages/office/EditorVideo.vue') },
       { path: 'account', component: () => import('./pages/Profile.vue') },
+      { path: 'lists', component: () => import('./pages/Lists.vue') },
     ],
   },
   { path: '/records/:slug/:name', component: () => import('./pages/records/Detail.vue'), meta: { auth: true } },
@@ -79,6 +80,7 @@ const routes = [
     props: (route) => ({ title: FORMS[route.params.kind] || 'Add new' }),
     meta: { auth: true, back: true },
   },
+  { path: '/lists', component: () => import('./pages/Lists.vue'), meta: { auth: true } },
   { path: '/training', component: () => import('./pages/Training.vue'), meta: { auth: true } },
   { path: '/training/share', component: () => import('./pages/ShareResource.vue'), meta: { auth: true } },
   { path: '/ask', component: () => import('./pages/ask/Inbox.vue'), meta: { auth: true } },
@@ -100,7 +102,7 @@ export const router = createRouter({
 // screens they share with fellows open inside it.
 const OFFICE_ROLES = ['State Manager', 'Coordinator', 'Central Team', 'Central Team IT', 'Project Manager']
 const wide = () => typeof window !== 'undefined' && window.matchMedia('(min-width: 1024px)').matches
-const MIRRORED = [/^\/records(\/|$)/, /^\/validate\/./, /^\/calendar$/, /^\/clients\/(?!new)[^/]+$/, /^\/cases\//, /^\/profile$/]
+const MIRRORED = [/^\/lists$/, /^\/records(\/|$)/, /^\/validate\/./, /^\/calendar$/, /^\/clients\/(?!new)[^/]+$/, /^\/cases\//, /^\/profile$/]
 
 router.beforeEach(async (to) => {
   const user = await loadUser()

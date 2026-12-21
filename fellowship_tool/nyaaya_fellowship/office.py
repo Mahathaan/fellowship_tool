@@ -8,7 +8,7 @@ after (pwa._team_fellows) and only then read those fellows' records.
 
 import frappe
 from frappe import _
-from frappe.utils import add_days, get_first_day, get_last_day, getdate, now_datetime, nowdate
+from frappe.utils import add_days, add_months, get_first_day, get_last_day, getdate, now_datetime, nowdate
 
 from fellowship_tool.nyaaya_fellowship.pwa import (
 	INACTIVE_DAYS,
@@ -17,6 +17,7 @@ from fellowship_tool.nyaaya_fellowship.pwa import (
 	_app_role,
 	_count,
 	_count_pending,
+	_hearing_rows,
 	_hearings_week,
 	_pending_validations,
 	_team_fellows,
@@ -476,3 +477,363 @@ def send_to_editor(name):
 	# field is written directly once the checks above have passed.
 	frappe.db.set_value("Video Documentation", name, "sent_to_editor_on", now_datetime())
 	return {"ok": True}
+
+
+# --- The central team's dashboard ---------------------------------------------------
+
+# Where each record keeps its district. Onboarding names the field differently.
+DISTRICT_FIELD = {
+	"LLP Session": "district",
+	"Client": "district",
+	"Client Counselling": "district",
+	"Pre Litigation Support": "district",
+	"New Client Onboarding": "district_block_location",
+	"Case Status Update": "district",
+}
+WAIT_DAYS = 7
+TREND_MONTHS = 6
+CLOSED_QUESTIONS = ("Approved", "Sent to Asker", "Closed")
+
+
+def _period(period, from_date, to_date):
+	"""(start, end, previous start, previous end). A month compares with the whole
+	of last month; any other span with the same number of days just before it."""
+	today = getdate(nowdate())
+	if period == "custom" and from_date and to_date:
+		start, end = getdate(from_date), getdate(to_date)
+		if start > end:
+			frappe.throw(_("The start date is after the end date."))
+	elif period == "quarter":
+		start, end = getdate(get_first_day(add_months(today, -2))), today
+	elif period == "year":
+		start, end = today.replace(month=1, day=1), today
+	else:
+		start = getdate(get_first_day(today))
+		prev_end = getdate(add_days(start, -1))
+		return start, today, getdate(get_first_day(prev_end)), prev_end
+	prev_end = getdate(add_days(start, -1))
+	return start, end, getdate(add_days(prev_end, -(end - start).days)), prev_end
+
+
+def _where(doctype, state, district, date_range=None):
+	f = []
+	if state:
+		f.append(["state", "=", state])
+	if district and doctype in DISTRICT_FIELD:
+		f.append([DISTRICT_FIELD[doctype], "=", district])
+	if date_range:
+		field = "creation" if doctype == "Client" else DATE_FIELD[doctype]
+		f += [
+			[field, ">=", str(date_range[0])],
+			[field, "<=", str(date_range[1]) + (" 23:59:59" if field == "creation" else "")],
+		]
+	return f
+
+
+def _sum(doctype, field, filters):
+	return frappe.get_list(doctype, filters=filters, fields=[f"sum({field}) as n"])[0].n or 0
+
+
+def _tally(doctype, field, filters):
+	rows = frappe.get_list(
+		doctype, filters=filters, fields=[f"{field} as k", "count(name) as n"], group_by=field
+	)
+	return {r.k or "": r.n for r in rows}
+
+
+def _done_sessions(state, district, rng):
+	return _where("LLP Session", state, district, rng) + [["status", "in", ("Conducted", "Reported")]]
+
+
+@frappe.whitelist()
+def national(state=None, district=None, period="month", from_date=None, to_date=None):
+	role = _role()
+	if role not in NATIONAL:
+		frappe.throw(_("This dashboard is for the central team."), frappe.PermissionError)
+	if state and not frappe.db.exists("State", state):
+		frappe.throw(_("Unknown state."))
+	district = district if state else None
+	start, end, pstart, pend = _period(period, from_date, to_date)
+	rng, prev = (start, end), (pstart, pend)
+	today = nowdate()
+
+	fellows = _fellows_by_state()
+	in_scope = [f for f in fellows if (not state or f.state == state)]
+	last = _last_record([f.name for f in in_scope])
+	now = now_datetime()
+	active = [f for f in in_scope if last.get(f.name) and (now - last[f.name]).days < INACTIVE_DAYS]
+
+	reached = _sum("LLP Session", "number_of_attendees", _done_sessions(state, district, rng))
+	sessions = _count("LLP Session", _done_sessions(state, district, rng))
+	counselling = _count("Client Counselling", _where("Client Counselling", state, district, rng))
+	validated, total_records = 0, 0
+	for dt in LAYER_DOCTYPES:
+		w = _where(dt, state, district, rng)
+		total_records += _count(dt, w)
+		validated += _count(dt, w + [["validation_status", "=", "Validated"]])
+
+	clients = _where("Client", state, district)
+	layers = _tally("Client", "current_layer", clients)
+	client_total = sum(layers.values())
+	hearings = [
+		h for h in _hearing_rows(today, add_days(today, 7), limit=200) if not state or h.get("state") == state
+	]
+
+	return {
+		"state": state or "",
+		"district": district or "",
+		"period": {
+			"start": str(start),
+			"end": str(end),
+			"previous_start": str(pstart),
+			"previous_end": str(pend),
+		},
+		"states": [
+			{"state": s, "fellows": sum(1 for f in fellows if f.state == s)}
+			for s in frappe.get_all("State", pluck="name", order_by="name asc")
+		],
+		"districts": frappe.get_all(
+			"District", filters={"state": state}, pluck="district_name", order_by="district_name asc"
+		)
+		if state
+		else [],
+		"attention": _attention(state, in_scope, last, hearings),
+		"kpis": {
+			"reached": {
+				"value": reached,
+				"previous": _sum("LLP Session", "number_of_attendees", _done_sessions(state, district, prev)),
+			},
+			"sessions": {
+				"value": sessions,
+				"previous": _count("LLP Session", _done_sessions(state, district, prev)),
+			},
+			"clients": {
+				"value": client_total,
+				"new": _count("Client", _where("Client", state, district, rng)),
+			},
+			"counselling": {
+				"value": counselling,
+				"previous": _count("Client Counselling", _where("Client Counselling", state, district, prev)),
+			},
+			"prelitigation": {
+				"value": _count(
+					"Pre Litigation Support", _where("Pre Litigation Support", state, district, rng)
+				),
+				"waiting": _count(
+					"Pre Litigation Support",
+					_where("Pre Litigation Support", state, district) + [["approval_status", "=", "Pending"]],
+				),
+			},
+			"cases": {
+				"value": _count("New Client Onboarding", _where("New Client Onboarding", state, district)),
+				"hearings": len(hearings),
+			},
+			"fellows": {"value": len(active), "total": len(in_scope)},
+			"validated": {"value": validated, "total": total_records},
+		},
+		"journey": [
+			{"layer": k, "count": layers.get(k, 0)}
+			for k in ("Awareness", "Counselling", "Pre-Litigation", "Litigation", "Closed")
+		],
+		"reach": _reach(state, district, rng, clients, client_total),
+		"trend": _trend(state, district),
+		"by_state": [] if state else _state_rows(fellows, last, rng),
+		"fellow_rows": _fellow_table(in_scope, last, state, district, rng) if state else [],
+		"issues": _issues(state, district, rng),
+		"ask": _ask_counts(state),
+		"videos": _video_counts(state, rng),
+	}
+
+
+def _fellows_by_state():
+	fellow_users = set(
+		frappe.get_all("Has Role", filters={"role": FELLOW_ROLE, "parenttype": "User"}, pluck="parent")
+	)
+	users = frappe.get_all(
+		"User", filters={"enabled": 1}, fields=["name", "full_name", "assigned_state as state"]
+	)
+	return [u for u in users if u.name in fellow_users]
+
+
+def _last_record(names):
+	last = {}
+	if not names:
+		return last
+	for doctype in LAYER_DOCTYPES:
+		for fellow, latest in frappe.db.sql(
+			f"select fellow, max(creation) from `tab{doctype}` where fellow in %(n)s group by fellow",
+			{"n": tuple(names)},
+		):
+			if latest and (fellow not in last or latest > last[fellow]):
+				last[fellow] = latest
+	return last
+
+
+def _attention(state, fellows, last, hearings):
+	cutoff = add_days(nowdate(), -WAIT_DAYS)
+	waiting = {}
+	for dt in LAYER_DOCTYPES:
+		f = [["validation_status", "=", "Pending"], ["creation", "<", cutoff]] + (
+			[["state", "=", state]] if state else []
+		)
+		for k, n in _tally(dt, "state", f).items():
+			waiting[k or "—"] = waiting.get(k or "—", 0) + n
+	now = now_datetime()
+	quiet = [f for f in fellows if not last.get(f.name) or (now - last[f.name]).days >= INACTIVE_DAYS]
+	overdue = frappe.get_list(
+		"Ask Nyaaya Question",
+		filters=[["status", "not in", CLOSED_QUESTIONS], ["due_date", "<", nowdate()]]
+		+ ([["state", "=", state]] if state else []),
+		fields=["name", "due_date"],
+		order_by="due_date asc",
+	)
+	return {
+		"waiting": {"total": sum(waiting.values()), "by_state": sorted(waiting.items(), key=lambda x: -x[1])},
+		"quiet": {"total": len(quiet), "names": [f.full_name or f.name for f in quiet][:5]},
+		"overdue": {"total": len(overdue), "oldest": str(overdue[0].due_date) if overdue else ""},
+		"hearings": {"total": len(hearings)},
+	}
+
+
+def _reach(state, district, rng, clients, client_total):
+	gender = _tally("Client", "gender", clients)
+	reached_by = _tally("Client", "how_they_reached_us", clients)
+	social = _tally("Client", "social_category", clients)
+	couns = _where("Client Counselling", state, district, rng)
+	return {
+		"clients": client_total,
+		"women": gender.get("Female", 0),
+		"partner": reached_by.get("Partner Referral", 0),
+		"social_missing": social.get("", 0) + social.get("Not disclosed", 0),
+		"counselled": _count("Client Counselling", couns),
+		"disability": _count("Client Counselling", couns + [["disability", "=", "Yes"]]),
+	}
+
+
+def _trend(state, district):
+	today = getdate(nowdate())
+	out = []
+	for i in range(TREND_MONTHS - 1, -1, -1):
+		start = getdate(get_first_day(add_months(today, -i)))
+		rng = (start, getdate(get_last_day(start)))
+		out.append(
+			{
+				"month": str(start),
+				"sessions": _count("LLP Session", _done_sessions(state, district, rng)),
+				"counselling": _count(
+					"Client Counselling", _where("Client Counselling", state, district, rng)
+				),
+			}
+		)
+	return out
+
+
+def _state_rows(fellows, last, rng):
+	managers = set(
+		frappe.get_all("Has Role", filters={"role": MANAGER_ROLE, "parenttype": "User"}, pluck="parent")
+	)
+	users = frappe.get_all("User", filters={"enabled": 1}, fields=["name", "full_name", "assigned_state"])
+	now = now_datetime()
+	rows = []
+	for s in frappe.get_all("State", pluck="name", order_by="name asc"):
+		mine = [f for f in fellows if f.state == s]
+		latest = max((last[f.name] for f in mine if last.get(f.name)), default=None)
+		rows.append(
+			{
+				"state": s,
+				"fellows": len(mine),
+				"active": sum(
+					1 for f in mine if last.get(f.name) and (now - last[f.name]).days < INACTIVE_DAYS
+				),
+				"reached": _sum("LLP Session", "number_of_attendees", _done_sessions(s, None, rng)),
+				"sessions": _count("LLP Session", _done_sessions(s, None, rng)),
+				"clients": _count("Client", [["state", "=", s]]),
+				"cases": _count("New Client Onboarding", [["state", "=", s]]),
+				"waiting": sum(
+					_count(dt, [["state", "=", s], ["validation_status", "=", "Pending"]])
+					for dt in LAYER_DOCTYPES
+				),
+				"last_record": str(latest) if latest else None,
+				"managers": [
+					u.full_name or u.name for u in users if u.assigned_state == s and u.name in managers
+				],
+			}
+		)
+	return rows
+
+
+def _fellow_table(fellows, last, state, district, rng):
+	now = now_datetime()
+	rows = []
+	for f in fellows:
+		home = frappe.defaults.get_user_default("district", f.name)
+		if district and home != district:
+			continue
+		mine = [["fellow", "=", f.name]]
+		latest = last.get(f.name)
+		rows.append(
+			{
+				"user": f.name,
+				"full_name": f.full_name or f.name,
+				"district": (frappe.db.get_value("District", home, "district_name") if home else "") or "",
+				"sessions": _count("LLP Session", _done_sessions(state, None, rng) + mine),
+				"reached": _sum(
+					"LLP Session", "number_of_attendees", _done_sessions(state, None, rng) + mine
+				),
+				"counselling": _count(
+					"Client Counselling", _where("Client Counselling", state, None, rng) + mine
+				),
+				"clients": _count("Client", [["first_fellow", "=", f.name]]),
+				"waiting": sum(
+					_count(dt, mine + [["validation_status", "=", "Pending"]]) for dt in LAYER_DOCTYPES
+				),
+				"days_quiet": (now - latest).days if latest else None,
+			}
+		)
+	rows.sort(key=lambda r: r["full_name"])
+	return rows
+
+
+def _issues(state, district, rng):
+	f = _where("LLP Session", state, district, rng) + [["systemic_issues", "is", "set"]]
+	rows = frappe.get_list(
+		"LLP Session",
+		filters=f,
+		fields=["name", "systemic_issues", "state", "district", "session_date"],
+		order_by="session_date desc",
+		limit=3,
+	)
+	for r in rows:
+		r["district"] = (
+			frappe.db.get_value("District", r.district, "district_name") if r.district else ""
+		) or ""
+		r["session_date"] = str(r.session_date or "")
+	return {"total": _count("LLP Session", f), "latest": rows}
+
+
+def _ask_counts(state):
+	scope = [["state", "=", state]] if state else []
+	return {
+		"open": _count("Ask Nyaaya Question", scope + [["status", "in", QUESTION_OPEN]]),
+		"overdue": _count(
+			"Ask Nyaaya Question",
+			scope + [["status", "not in", CLOSED_QUESTIONS], ["due_date", "<", nowdate()]],
+		),
+		"review": _count("Ask Nyaaya Question", scope + [["status", "=", "Under Review"]]),
+	}
+
+
+def _video_counts(state, rng):
+	scope = [["state", "=", state]] if state else []
+	return {
+		"with_editor": _count("Video Documentation", scope + _stage_filters("With editor")),
+		"published": _count(
+			"Video Documentation",
+			scope
+			+ [
+				["status", "=", "Published"],
+				["published_on", ">=", str(rng[0])],
+				["published_on", "<=", str(rng[1])],
+			],
+		),
+	}
