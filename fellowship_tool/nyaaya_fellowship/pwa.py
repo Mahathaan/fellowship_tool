@@ -105,13 +105,15 @@ def _options(doctype, state):
 		fields=["name", "label"],
 		order_by="display_order asc, name asc",
 	)
-	limited = {}
-	for r in frappe.get_all("Option State", filters={"parenttype": doctype}, fields=["parent", "state"]):
-		limited.setdefault(r.parent, set()).add(r.state)
+	limited, hidden = {}, {}
+	for r in frappe.get_all(
+		"Option State", filters={"parenttype": doctype}, fields=["parent", "parentfield", "state"]
+	):
+		(hidden if r.parentfield == "hidden_in" else limited).setdefault(r.parent, set()).add(r.state)
 	return [
 		{"value": r.name, "label": _(r.label or r.name)}
 		for r in rows
-		if r.name not in limited or state in limited[r.name]
+		if (r.name not in limited or state in limited[r.name]) and state not in hidden.get(r.name, ())
 	]
 
 

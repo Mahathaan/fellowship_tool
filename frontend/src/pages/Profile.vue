@@ -34,6 +34,10 @@
         <p v-if="pushError" class="error" role="alert">{{ pushError }}</p>
       </div>
 
+      <ul v-if="session.user?.role === 'State Manager'" class="links">
+        <li><RouterLink to="/lists">{{ t('Lists for {0}', tv(me.state)) }}<Icon name="chevron" :size="20" /></RouterLink></li>
+      </ul>
+
       <ul v-if="me.is_fellow" class="links">
         <li><RouterLink to="/training">{{ t('Resources') }}<Icon name="chevron" :size="20" /></RouterLink></li>
         <li><RouterLink to="/videos">{{ t('My videos') }}<Icon name="chevron" :size="20" /></RouterLink></li>
@@ -67,6 +71,7 @@ import { logout, call, isOffline } from '../api'
 import * as store from '../lib/store'
 import * as push from '../lib/push'
 import { t, tv } from '../i18n'
+import { session } from '../session'
 
 const ACCOUNT = 'fellowship_tool.nyaaya_fellowship.account'
 const GCAL = 'fellowship_tool.nyaaya_fellowship.gcal'

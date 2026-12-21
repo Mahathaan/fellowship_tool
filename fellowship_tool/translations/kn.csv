@@ -1506,3 +1506,101 @@ It disappears from the app for everyone. Central Team IT can restore it.,ಇದ�
 Deleting…,ಅಳಿಸಲಾಗುತ್ತಿದೆ…
 "Yes, delete","ಹೌದು, ಅಳಿಸಿ"
 Keep it,ಇರಲಿ
+Period,ಅವಧಿ
+All districts,ಎಲ್ಲಾ ಜಿಲ್ಲೆಗಳು
+Nothing needs attention right now.,ಈಗ ಯಾವುದಕ್ಕೂ ಗಮನ ಕೊಡಬೇಕಾಗಿಲ್ಲ.
+Numbers for {0},{0} ರ ಅಂಕಿಅಂಶಗಳು
+Click a number to open the records behind it.,"ಒಂದು ಸಂಖ್ಯೆಯನ್ನು ಕ್ಲಿಕ್ ಮಾಡಿ, ಅದರ ಹಿಂದಿನ ದಾಖಲೆಗಳು ತೆರೆಯುತ್ತವೆ."
+Where clients are now,ಕ್ಲೈಂಟ್‌ಗಳು ಈಗ ಎಲ್ಲಿದ್ದಾರೆ
+"{0} clients, each counted once at their current step","{0} ಕ್ಲೈಂಟ್‌ಗಳು, ಪ್ರತಿಯೊಬ್ಬರನ್ನೂ ಈಗಿನ ಹಂತದಲ್ಲಿ ಒಮ್ಮೆ ಎಣಿಸಲಾಗಿದೆ"
+Who we reach,ನಾವು ಯಾರನ್ನು ತಲುಪುತ್ತೇವೆ
+SC / ST / EWS is not filled in for any client yet.,ಯಾವುದೇ ಕ್ಲೈಂಟ್‌ಗೆ ಇನ್ನೂ SC / ST / EWS ತುಂಬಿಲ್ಲ.
+SC / ST / EWS is missing for {0} of {1} clients.,{1} ರಲ್ಲಿ {0} ಕ್ಲೈಂಟ್‌ಗಳಿಗೆ SC / ST / EWS ತುಂಬಿಲ್ಲ.
+Month by month,ತಿಂಗಳಿಂದ ತಿಂಗಳಿಗೆ
+{0} sessions,{0} ಸೆಷನ್‌ಗಳು
+{0} counselling,{0} ಸಮಾಲೋಚನೆ
+States side by side,ರಾಜ್ಯಗಳ ಹೋಲಿಕೆ
+Fellows active,ಸಕ್ರಿಯ ಫೆಲೋಗಳು
+People reached,ತಲುಪಿದ ಜನರು
+Clients,ಕ್ಲೈಂಟ್‌ಗಳು
+Waiting validation,ಪರಿಶೀಲನೆ ಬಾಕಿ
+Last record,ಕೊನೆಯ ದಾಖಲೆ
+Fellows in {0},{0} ರ ಫೆಲೋಗಳು
+No fellows here yet.,ಇಲ್ಲಿ ಇನ್ನೂ ಯಾವುದೇ ಫೆಲೋ ಇಲ್ಲ.
+Systemic issues fellows raised,ಫೆಲೋಗಳು ಎತ್ತಿದ ವ್ಯವಸ್ಥಿತ ಸಮಸ್ಯೆಗಳು
+No systemic issues recorded in this period.,ಈ ಅವಧಿಯಲ್ಲಿ ಯಾವುದೇ ವ್ಯವಸ್ಥಿತ ಸಮಸ್ಯೆ ದಾಖಲಾಗಿಲ್ಲ.
+Ask Nyaaya and videos,Ask Nyaaya ಮತ್ತು ವೀಡಿಯೊಗಳು
+Questions waiting for an answer,ಉತ್ತರಕ್ಕಾಗಿ ಕಾಯುತ್ತಿರುವ ಪ್ರಶ್ನೆಗಳು
+Answers past their due date,ಗಡುವು ಮೀರಿದ ಉತ್ತರಗಳು
+Answers in legal review,ಕಾನೂನು ಪರಿಶೀಲನೆಯಲ್ಲಿರುವ ಉತ್ತರಗಳು
+Videos with the editor,ಸಂಪಾದಕರ ಬಳಿ ಇರುವ ವೀಡಿಯೊಗಳು
+last month,ಕಳೆದ ತಿಂಗಳು
+the period before,ಹಿಂದಿನ ಅವಧಿ
+Same as {0},{0} ರಷ್ಟೇ
+None in {0},{0} ರಲ್ಲಿ ಯಾವುದೂ ಇಲ್ಲ
+↑ {0}% on {1},{1} ಕ್ಕಿಂತ ↑ {0}%
+↓ {0}% on {1},{1} ಕ್ಕಿಂತ ↓ {0}%
+People reached in sessions,ಸೆಷನ್‌ಗಳಲ್ಲಿ ತಲುಪಿದ ಜನರು
+Sessions held,ನಡೆದ ಸೆಷನ್‌ಗಳು
+Clients helped,ಸಹಾಯ ಪಡೆದ ಕ್ಲೈಂಟ್‌ಗಳು
+{0} new in this period,ಈ ಅವಧಿಯಲ್ಲಿ {0} ಹೊಸಬರು
+Counselling sessions,ಸಮಾಲೋಚನೆ ಸೆಷನ್‌ಗಳು
+Pre-litigation requests,ವ್ಯಾಜ್ಯಪೂರ್ವ ವಿನಂತಿಗಳು
+{0} waiting for approval,{0} ಅನುಮೋದನೆಗಾಗಿ ಕಾಯುತ್ತಿವೆ
+{0} hearings this week,ಈ ವಾರ {0} ವಿಚಾರಣೆಗಳು
+A record in the last {0} days,ಕಳೆದ {0} ದಿನಗಳಲ್ಲಿ ಒಂದು ದಾಖಲೆ
+Records validated,ಪರಿಶೀಲಿಸಿದ ದಾಖಲೆಗಳು
+{0} of {1} records,{1} ರಲ್ಲಿ {0} ದಾಖಲೆಗಳು
+records waiting more than 7 days to be validated,7 ದಿನಗಳಿಗಿಂತ ಹೆಚ್ಚು ಕಾಲ ಪರಿಶೀಲನೆಗಾಗಿ ಕಾಯುತ್ತಿರುವ ದಾಖಲೆಗಳು
+fellows with no record in 10 days,10 ದಿನಗಳಲ್ಲಿ ಯಾವುದೇ ದಾಖಲೆ ಇಲ್ಲದ ಫೆಲೋಗಳು
+Ask Nyaaya answers past their due date,ಗಡುವು ಮೀರಿದ Ask Nyaaya ಉತ್ತರಗಳು
+hearings in the next 7 days,ಮುಂದಿನ 7 ದಿನಗಳಲ್ಲಿ ವಿಚಾರಣೆಗಳು
+Women,ಮಹಿಳೆಯರು
+{0}% · {1} of {2} clients,{0}% · {2} ರಲ್ಲಿ {1} ಕ್ಲೈಂಟ್‌ಗಳು
+Reached through a partner,ಪಾಲುದಾರ ಸಂಸ್ಥೆಯ ಮೂಲಕ ತಲುಪಿದವರು
+{0}% · {1} of {2} counselled,{0}% · {2} ಸಮಾಲೋಚನೆಗಳಲ್ಲಿ {1}
+Last 3 months,ಕಳೆದ 3 ತಿಂಗಳು
+This year,ಈ ವರ್ಷ
+Pick dates,ದಿನಾಂಕಗಳನ್ನು ಆರಿಸಿ
+Lists for {0},{0} ರ ಪಟ್ಟಿಗಳು
+Lists,ಪಟ್ಟಿಗಳು
+The choices fellows pick from in their forms. Changes reach their phones the next time they open the app.,ಫೆಲೋಗಳು ತಮ್ಮ ಫಾರ್ಮ್‌ಗಳಲ್ಲಿ ಈ ಆಯ್ಕೆಗಳಿಂದಲೇ ಆರಿಸುತ್ತಾರೆ. ಮುಂದಿನ ಬಾರಿ ಆ್ಯಪ್ ತೆರೆದಾಗ ಬದಲಾವಣೆಗಳು ಅವರ ಫೋನ್ ತಲುಪುತ್ತವೆ.
+Choose a state,ರಾಜ್ಯವನ್ನು ಆರಿಸಿ
+Add to this list,ಈ ಪಟ್ಟಿಗೆ ಸೇರಿಸಿ
+Add,ಸೇರಿಸಿ
+Write it the way fellows say it. They see it exactly as you type it.,ಫೆಲೋಗಳು ಹೇಳುವಂತೆಯೇ ಬರೆಯಿರಿ. ನೀವು ಬರೆದಂತೆಯೇ ಅವರಿಗೆ ಕಾಣುತ್ತದೆ.
+New name,ಹೊಸ ಹೆಸರು
+{0} only,{0} ಮಾತ್ರ
+Shared,ಹಂಚಿಕೆಯದು
+In 1 record,1 ದಾಖಲೆಯಲ್ಲಿ
+Not used yet,ಇನ್ನೂ ಬಳಸಿಲ್ಲ
+Hidden in {0},{0} ನಲ್ಲಿ ಮರೆಮಾಡಲಾಗಿದೆ
+Show to fellows,ಫೆಲೋಗಳಿಗೆ ತೋರಿಸಿ
+Rename,ಹೆಸರು ಬದಲಿಸಿ
+Nothing in this list yet.,ಈ ಪಟ್ಟಿಯಲ್ಲಿ ಇನ್ನೂ ಏನೂ ಇಲ್ಲ.
+"Items marked Shared came with the app. Renaming one makes a copy for {0} and hides the original here, so other states are not affected.","ಹಂಚಿಕೆಯದು ಎಂದು ಗುರುತಿಸಿದವು ಆ್ಯಪ್‌ನೊಂದಿಗೆ ಬಂದವು. ಒಂದರ ಹೆಸರು ಬದಲಿಸಿದರೆ {0} ಗಾಗಿ ಅದರ ಪ್ರತಿ ಸಿದ್ಧವಾಗುತ್ತದೆ ಮತ್ತು ಮೂಲವು ಇಲ್ಲಿ ಮರೆಯಾಗುತ್ತದೆ, ಆದ್ದರಿಂದ ಇತರ ರಾಜ್ಯಗಳಿಗೆ ಪರಿಣಾಮವಿಲ್ಲ."
+"Anything already used in records can’t be removed, only turned off. Old records keep it; new forms stop offering it.","ದಾಖಲೆಗಳಲ್ಲಿ ಈಗಾಗಲೇ ಬಳಸಿದ್ದನ್ನು ತೆಗೆಯಲಾಗದು, ಆಫ್ ಮಾಡಬಹುದು ಅಷ್ಟೇ. ಹಳೆಯ ದಾಖಲೆಗಳಲ್ಲಿ ಅದು ಉಳಿಯುತ್ತದೆ; ಹೊಸ ಫಾರ್ಮ್‌ಗಳಲ್ಲಿ ಅದು ಕಾಣುವುದಿಲ್ಲ."
+In {0} records,{0} ದಾಖಲೆಗಳಲ್ಲಿ
+Fellows choose one when they add a session or activity.,ಸೆಷನ್ ಅಥವಾ ಚಟುವಟಿಕೆ ಸೇರಿಸುವಾಗ ಫೆಲೋಗಳು ಇವುಗಳಲ್ಲಿ ಒಂದನ್ನು ಆರಿಸುತ್ತಾರೆ.
+Fellows choose who attended when they add a session.,ಸೆಷನ್ ಸೇರಿಸುವಾಗ ಯಾರು ಭಾಗವಹಿಸಿದರು ಎಂದು ಫೆಲೋಗಳು ಆರಿಸುತ್ತಾರೆ.
+"Sessions, clients and cases are placed in these districts.","ಸೆಷನ್‌ಗಳು, ಕ್ಲೈಂಟ್‌ಗಳು ಮತ್ತು ಪ್ರಕರಣಗಳನ್ನು ಈ ಜಿಲ್ಲೆಗಳಲ್ಲಿ ಇರಿಸಲಾಗುತ್ತದೆ."
+Fellows choose one when they take on a case.,ಪ್ರಕರಣ ಕೈಗೆತ್ತಿಕೊಳ್ಳುವಾಗ ಫೆಲೋಗಳು ಇವುಗಳಲ್ಲಿ ಒಂದನ್ನು ಆರಿಸುತ್ತಾರೆ.
+Fellows choose a topic when they plan a video.,ವೀಡಿಯೊ ಯೋಜಿಸುವಾಗ ಫೆಲೋಗಳು ಒಂದು ವಿಷಯವನ್ನು ಆರಿಸುತ್ತಾರೆ.
+You have no state assigned yet. Ask the central team to set it.,ನಿಮಗೆ ಇನ್ನೂ ಯಾವುದೇ ರಾಜ್ಯ ನಿಗದಿಯಾಗಿಲ್ಲ. ಕೇಂದ್ರ ತಂಡಕ್ಕೆ ಅದನ್ನು ಹೊಂದಿಸಲು ಹೇಳಿ.
+Only State Managers can change these lists.,ರಾಜ್ಯ ವ್ಯವಸ್ಥಾಪಕರು ಮಾತ್ರ ಈ ಪಟ್ಟಿಗಳನ್ನು ಬದಲಿಸಬಹುದು.
+Write a name first.,ಮೊದಲು ಹೆಸರನ್ನು ಬರೆಯಿರಿ.
+Keep the name under 140 characters.,ಹೆಸರು 140 ಅಕ್ಷರಗಳಿಗಿಂತ ಕಡಿಮೆ ಇರಲಿ.
+That item no longer exists. Reload the page.,ಆ ಆಯ್ಕೆ ಈಗ ಇಲ್ಲ. ಪುಟವನ್ನು ಮತ್ತೆ ಲೋಡ್ ಮಾಡಿ.
+That item is not in your state's list.,ಆ ಆಯ್ಕೆ ನಿಮ್ಮ ರಾಜ್ಯದ ಪಟ್ಟಿಯಲ್ಲಿ ಇಲ್ಲ.
+{0} is already in the list.,{0} ಈಗಾಗಲೇ ಪಟ್ಟಿಯಲ್ಲಿದೆ.
+That district is not in your state.,ಆ ಜಿಲ್ಲೆ ನಿಮ್ಮ ರಾಜ್ಯದಲ್ಲಿಲ್ಲ.
+Other states use this one. Turn it off for your state instead.,ಇತರ ರಾಜ್ಯಗಳು ಇದನ್ನು ಬಳಸುತ್ತವೆ. ಬದಲಿಗೆ ನಿಮ್ಮ ರಾಜ್ಯಕ್ಕೆ ಇದನ್ನು ಆಫ್ ಮಾಡಿ.
+"Records already use this, so it can't be removed. Turn it off instead.","ದಾಖಲೆಗಳು ಈಗಾಗಲೇ ಇದನ್ನು ಬಳಸುತ್ತಿವೆ, ಆದ್ದರಿಂದ ತೆಗೆಯಲಾಗದು. ಬದಲಿಗೆ ಆಫ್ ಮಾಡಿ."
+The start date is after the end date.,ಆರಂಭದ ದಿನಾಂಕ ಕೊನೆಯ ದಿನಾಂಕದ ನಂತರ ಇದೆ.
+This dashboard is for the central team.,ಈ ಡ್ಯಾಶ್‌ಬೋರ್ಡ್ ಕೇಂದ್ರ ತಂಡಕ್ಕಾಗಿ.
+Unknown state.,ಗೊತ್ತಿಲ್ಲದ ರಾಜ್ಯ.
+Session types,ಸೆಷನ್ ಪ್ರಕಾರಗಳು
+Who attended,ಯಾರು ಭಾಗವಹಿಸಿದರು
+Case types,ಪ್ರಕರಣ ಪ್ರಕಾರಗಳು
+Video topics,ವೀಡಿಯೊ ವಿಷಯಗಳು
+Districts,ಜಿಲ್ಲೆಗಳು

@@ -49,6 +49,7 @@ const items = computed(() => editorOnly ? [{ to: '/office/editor', label: 'Video
   { to: '/office/reports', label: 'Reports' },
   { to: '/office/ask', label: 'Ask Nyaaya' },
   { to: '/office/videos', label: 'Videos' },
+  ...(['State Manager', 'Central Team IT', 'Project Manager'].includes(user.role) ? [{ to: '/office/lists', label: 'Lists' }] : []),
 ])
 const isOn = (item) =>
   item.exact ? route.path === item.to : route.path.startsWith(item.to) || (item.also && route.path.startsWith(item.also))
