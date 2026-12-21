@@ -199,6 +199,7 @@ const PERIODS = [
   { value: 'custom', label: 'Pick dates' },
 ]
 const QUIET_DAYS = 10
+const SMALL_BASE = 10
 
 const route = useRoute()
 const router = useRouter()
@@ -245,7 +246,10 @@ function change(k) {
   if (k.previous === k.value) return { note: t('Same as {0}', sinceLabel.value), tone: '' }
   if (!k.previous) return { note: t('None in {0}', sinceLabel.value), tone: '' }
   const up = k.value > k.previous
-  return { note: t(up ? '↑ {0}% on {1}' : '↓ {0}% on {1}', Math.abs(pct(k.value - k.previous, k.previous)), sinceLabel.value), tone: up ? 'good' : 'bad' }
+  const tone = up ? 'good' : 'bad'
+  // A percentage on a small base reads as noise ("↑ 1250%"); say the difference instead.
+  if (k.previous < SMALL_BASE) return { note: t(up ? '↑ {0} on {1}' : '↓ {0} on {1}', Math.abs(k.value - k.previous), sinceLabel.value), tone }
+  return { note: t(up ? '↑ {0}% on {1}' : '↓ {0}% on {1}', Math.abs(pct(k.value - k.previous, k.previous)), sinceLabel.value), tone }
 }
 
 const kpis = computed(() => {
