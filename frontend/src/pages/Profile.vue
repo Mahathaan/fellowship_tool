@@ -71,7 +71,7 @@ import { logout, call, isOffline } from '../api'
 import * as store from '../lib/store'
 import * as push from '../lib/push'
 import { t, tv } from '../i18n'
-import { session } from '../session'
+import { session, forgetUser } from '../session'
 
 const ACCOUNT = 'fellowship_tool.nyaaya_fellowship.account'
 const GCAL = 'fellowship_tool.nyaaya_fellowship.gcal'
@@ -172,6 +172,7 @@ async function disconnect() {
 async function out() {
   busy.value = true
   await logout().catch(() => {})
+  forgetUser()
   window.location.replace('/fellowship/login')
 }
 
