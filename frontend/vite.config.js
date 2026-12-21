@@ -1,6 +1,7 @@
 import { defineConfig } from 'vite'
 import vue from '@vitejs/plugin-vue'
-import { readFileSync, writeFileSync, rmSync, mkdirSync } from 'node:fs'
+import { readFileSync, writeFileSync, rmSync, mkdirSync, readdirSync } from 'node:fs'
+import { createHash } from 'node:crypto'
 import { resolve } from 'node:path'
 
 // The built app is served by Frappe:
@@ -21,6 +22,22 @@ const frappePage = {
     mkdirSync(resolve(app, 'fellowship_tool/www'), { recursive: true })
     writeFileSync(resolve(app, 'fellowship_tool/www/fellowship.html'), html)
     rmSync(index)
+
+    // Tell the service worker every file of this build, so it can store them all
+    // and work offline. woff is left out: every browser we support takes woff2.
+    const files = readdirSync(resolve(outDir, 'assets'))
+      .filter((f) => !f.endsWith('.woff'))
+      .map((f) => `assets/${f}`)
+      .concat(['manifest.webmanifest', 'icon-192.png'])
+      .sort()
+    const version = createHash('sha1').update(files.join('\n')).digest('hex').slice(0, 10)
+    const sw = resolve(app, 'fellowship_tool/www/fellowship-sw.js')
+    writeFileSync(
+      sw,
+      readFileSync(sw, 'utf8')
+        .replace(/^const VERSION = .*$/m, `const VERSION = 'fellowship-${version}'`)
+        .replace(/^const PRECACHE = .*$/m, `const PRECACHE = ${JSON.stringify(files)}`),
+    )
   },
 }
 
