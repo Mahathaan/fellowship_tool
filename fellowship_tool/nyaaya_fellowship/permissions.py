@@ -243,7 +243,17 @@ def _own_partner_condition(user):
 
 def _matches_assigned_state(doc, user):
 	state = assigned_state(user)
-	return bool(state) and doc.state == state
+	return bool(state) and _state_of(doc) == state
+
+
+def _state_of(doc):
+	"""The record's state. A new record has none yet: Frappe checks create
+	permission before the controller fills it in from the fellow, so read it
+	from the fellow here too, or a manager could never add a record."""
+	if doc.get("state"):
+		return doc.state
+	owner = _owner_of(doc)
+	return assigned_state(owner) if owner else None
 
 
 def assigned_state(user):

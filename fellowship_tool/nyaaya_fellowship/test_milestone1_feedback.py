@@ -102,6 +102,12 @@ class TestMilestoneOneFeedback(FrappeTestCase):
 		frappe.delete_doc("Client", mine.name)
 		self.assertFalse(frappe.db.exists("Client", mine.name))
 
+	def test_a_manager_may_start_a_record_before_its_state_is_filled_in(self):
+		# Create permission is checked before the controller sets the state.
+		new = frappe.get_doc({"doctype": "Client Counselling", "fellow": MEERA})
+		self.assertTrue(frappe.has_permission("Client Counselling", "create", doc=new, user=MEERA))
+		self.assertFalse(frappe.has_permission("Client Counselling", "create", doc=new, user=SUNIL))
+
 	def test_a_fellow_cannot_see_another_fellows_client(self):
 		frappe.set_user(ASHA)
 		mine = self.client(client_name="Asha's client").insert()
