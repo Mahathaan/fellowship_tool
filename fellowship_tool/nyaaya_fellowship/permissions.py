@@ -17,6 +17,7 @@ from fellowship_tool.nyaaya_fellowship.setup import (
 	CENTRAL_ROLE,
 	COORDINATOR_ROLE,
 	FELLOW_ROLE,
+	FINANCE_ROLE,
 	IT_ROLE,
 	MANAGER_ROLE,
 	PARTNER_ROLE,
@@ -209,6 +210,40 @@ def fellow_application_has_permission(doc, ptype=None, user=None):
 	return False
 
 
+def finance_claim_query_conditions(user=None, doctype=None):
+	"""Your own claims; plus, for a State Manager, the fellows of their state; for
+	the central team, everyone's; for the finance team, only what is approved."""
+	user = user or frappe.session.user
+	roles = set(frappe.get_roles(user))
+	if is_unrestricted(user) or roles & set(NATIONAL_ROLES):
+		return ""
+	if FINANCE_ROLE in roles:
+		return "`tabFinance Claim`.`status` in ('Approved', 'Paid')"
+	own = f"`tabFinance Claim`.`person` = {frappe.db.escape(user)}"
+	state = assigned_state(user) if MANAGER_ROLE in roles else None
+	if state:
+		return f"({own} or (`tabFinance Claim`.`from_manager` = 0 and `tabFinance Claim`.`state` = {frappe.db.escape(state)}))"
+	return own if roles & {FELLOW_ROLE, MANAGER_ROLE} else DENY_ALL
+
+
+def finance_claim_has_permission(doc, ptype=None, user=None):
+	"""Reading follows the list above. Only its owner changes a claim, and only
+	until it is approved; decisions go through finance.py."""
+	user = user or frappe.session.user
+	if is_unrestricted(user):
+		return True
+	roles = set(frappe.get_roles(user))
+	if ptype == "create":
+		return bool(roles & {FELLOW_ROLE, MANAGER_ROLE})
+	if ptype in ("write", "delete", "submit", "cancel"):
+		return ptype == "write" and doc.person == user and doc.status in ("Submitted", "Sent back")
+	if doc.person == user or roles & set(NATIONAL_ROLES):
+		return True
+	if FINANCE_ROLE in roles:
+		return doc.status in ("Approved", "Paid")
+	return MANAGER_ROLE in roles and not doc.from_manager and _matches_assigned_state(doc, user)
+
+
 def is_unrestricted(user):
 	roles = frappe.get_roles(user)
 	return user == "Administrator" or "System Manager" in roles or IT_ROLE in roles
@@ -354,6 +389,17 @@ def _is_resubmit(doc, user):
 	)
 
 
+def _is_own_edit(doc, user):
+	"""A fellow corrected their own checked record, so it waits for a check again."""
+	before = doc.get_doc_before_save()
+	return bool(
+		before
+		and before.validation_status == VALIDATED
+		and doc.validation_status == PENDING
+		and doc.get("fellow") == user
+	)
+
+
 def stamp_validation(doc, method=None):
 	"""`before_save` on every DocType carrying `validation_status`.
 
@@ -364,7 +410,7 @@ def stamp_validation(doc, method=None):
 		return
 
 	user = frappe.session.user
-	if not (_is_resubmit(doc, user) or is_unrestricted(user) or set(VALIDATOR_ROLES) & set(frappe.get_roles(user))):
+	if not (_is_resubmit(doc, user) or _is_own_edit(doc, user) or is_unrestricted(user) or set(VALIDATOR_ROLES) & set(frappe.get_roles(user))):
 		frappe.throw(
 			_("Only a State Manager or a Coordinator can validate a record."), frappe.PermissionError
 		)

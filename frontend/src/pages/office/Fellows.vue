@@ -29,7 +29,7 @@
     <StateBlock v-if="error" kind="error" :message="error" @retry="load" />
     <StateBlock v-else-if="!rows" kind="loading" />
     <div v-else class="scroll">
-      <table class="table">
+      <table v-cards class="table">
         <thead><tr><th>{{ t('Fellow') }}</th><th>{{ t('District') }}</th><th>{{ t('Partner organisations') }}</th><th>{{ t('This month') }}</th><th>{{ t('Needs attention') }}</th><th>{{ t('Last active') }}</th></tr></thead>
         <tbody>
           <tr v-for="f in shown" :key="f.user">

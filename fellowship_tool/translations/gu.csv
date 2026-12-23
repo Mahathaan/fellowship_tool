@@ -1606,3 +1606,147 @@ Video topics,વીડિયોના વિષય
 Districts,જિલ્લા
 ↑ {0} on {1},{1} કરતાં ↑ {0}
 ↓ {0} on {1},{1} કરતાં ↓ {0}
+Dated {0},તારીખ {0}
+1 file,1 ફાઇલ
+Which awareness session?,કયું જાગૃતિ સત્ર?
+Which counselling?,કયું પરામર્શ?
+Relocation,સ્થળાંતર
+Payments,ચુકવણી
+Finance,નાણાં
+Menu,મેનૂ
+Session report,સત્રનો અહેવાલ
+Reimbursement,ખર્ચ પરત
+It has to be approved before it is paid. You can follow it under Finance.,ચુકવણી પહેલાં આને મંજૂરી મળવી જોઈએ. તમે તેને નાણાંમાં જોઈ શકો છો.
+Go to Finance,નાણાં પર જાઓ
+Invoice submitted,ઇન્વૉઇસ મોકલાયું
+Claim submitted,દાવો મોકલાયો
+1 claim to approve,મંજૂરી માટે 1 દાવો
+{0} claims to approve,મંજૂરી માટે {0} દાવા
+Invoices and reimbursements waiting for you.,ઇન્વૉઇસ અને ખર્ચના દાવા તમારી રાહ જુએ છે.
+1 claim was sent back to you,1 દાવો તમને પાછો મોકલાયો
+{0} claims were sent back to you,{0} દાવા તમને પાછા મોકલાયા
+Fix it so it can be paid.,ચુકવણી થાય તે માટે તેને સુધારો.
+Report this session,આ સત્રનો અહેવાલ આપો
+Date it was held,જે દિવસે થયું
+Choose the day the session was held.,સત્ર થયું તે દિવસ પસંદ કરો.
+Did this session happen?,શું આ સત્ર થયું?
+"Add how many came, what they asked, and photos.","કેટલા લોકો આવ્યા, શું પૂછ્યું તે લખો અને ફોટા ઉમેરો."
+Change the plan,યોજના બદલો
+Edit this record,આ રેકોર્ડ સુધારો
+Edit record,રેકોર્ડ સુધારો
+Changes,ફેરફારો
+Already checked by your state manager,તમારા રાજ્ય મેનેજરે આ પહેલેથી તપાસ્યું છે
+Saving a change sends it for a check again.,ફેરફાર સાચવવાથી તેની ફરી તપાસ થશે.
+Save changes,ફેરફારો સાચવો
+Change bank account,બેંક ખાતું બદલો
+Where should we pay you?,અમે તમને ક્યાં ચૂકવીએ?
+Type the details again. Anything not paid yet will go to the new account.,વિગતો ફરી લખો. જે હજી ચૂકવાયું નથી તે નવા ખાતામાં જશે.
+Every invoice and claim uses this account unless you choose another.,તમે બીજું ન પસંદ કરો તો દરેક ઇન્વૉઇસ અને દાવામાં આ ખાતું વપરાશે.
+Name on the account,ખાતા પરનું નામ
+Account number,ખાતા નંબર
+Type the account number again,ખાતા નંબર ફરી લખો
+IFSC code,IFSC કોડ
+"On your cheque book or passbook, like ABCD0123456","તમારી ચેકબુક કે પાસબુક પર, જેમ કે ABCD0123456"
+Use this account unless I choose another,હું બીજું ન પસંદ કરું તો આ ખાતું વાપરો
+Only the finance team sees the full number. The people who approve your claims see the last four digits.,આખો નંબર ફક્ત નાણાં ટીમ જુએ છે. દાવા મંજૂર કરનારા છેલ્લા ચાર અંક જુએ છે.
+Save account,ખાતું સાચવો
+Enter the name on the account.,ખાતા પરનું નામ લખો.
+Check the account number. It has 9 to 18 digits.,ખાતા નંબર તપાસો. તેમાં 9 થી 18 અંક હોય છે.
+"Check the IFSC code. It has 11 letters and numbers, like ABCD0123456.","IFSC કોડ તપાસો. તેમાં 11 અક્ષરો અને અંકો હોય છે, જેમ કે ABCD0123456."
+The two numbers are not the same.,બંને નંબર સરખા નથી.
+Your invoice,તમારું ઇન્વૉઇસ
+This needs a fix,આને સુધારવાનું છે
+Pay into,આ ખાતામાં ચૂકવો
+The bank account was changed after this was approved. Check with them before you pay.,મંજૂરી પછી બેંક ખાતું બદલાયું છે. ચૂકવતાં પહેલાં તેમને પૂછો.
+Copied,કૉપિ થયું
+Copy account details,ખાતાની વિગતો કૉપિ કરો
+This browser did not allow copying. Select the number instead.,આ બ્રાઉઝરે કૉપિ કરવા દીધું નહીં. નંબર પસંદ કરીને કૉપિ કરો.
+Bills,બિલ
+The files are still being sent.,ફાઇલો હજી મોકલાઈ રહી છે.
+Download,ડાઉનલોડ કરો
+Open the record,રેકોર્ડ ખોલો
+Invoice date,ઇન્વૉઇસની તારીખ
+Add a new file,નવી ફાઇલ ઉમેરો
+Take a photo or choose a file,ફોટો લો કે ફાઇલ પસંદ કરો
+"PDF, JPG or PNG, up to 10 MB each","PDF, JPG કે PNG, દરેક 10 MB સુધી"
+The files already sent stay with it.,પહેલાં મોકલેલી ફાઇલો આની સાથે રહેશે.
+What needs fixing?,શું સુધારવાનું છે?
+They see this with the claim.,તેમને આ દાવા સાથે દેખાશે.
+Mark as paid,ચૂકવાયું તરીકે નોંધો
+Send again,ફરી મોકલો
+Paid,ચૂકવાયું
+Waiting for the finance team,નાણાં ટીમની રાહ જોવાય છે
+Waiting for the central team,કેન્દ્રીય ટીમની રાહ જોવાય છે
+Waiting for the state manager,રાજ્ય મેનેજરની રાહ જોવાય છે
+My invoices and claims,મારાં ઇન્વૉઇસ અને દાવા
+"First, tell us where to pay you",પહેલાં જણાવો કે ક્યાં ચૂકવવું
+You fill this once. Then you can send invoices and claims.,આ એક જ વાર ભરવાનું છે. પછી તમે ઇન્વૉઇસ અને દાવા મોકલી શકો છો.
+Add bank account,બેંક ખાતું ઉમેરો
+Add invoice,ઇન્વૉઇસ ઉમેરો
+Claim a reimbursement,ખર્ચ પરતનો દાવો કરો
+Your submissions,તમે મોકલેલું
+paid {0},{0} ચૂકવાયું
+sent {0},{0} મોકલ્યું
+approved {0},{0} મંજૂર
+Nothing with this status.,આ સ્થિતિમાં કંઈ નથી.
+Nothing sent yet.,હજી કંઈ મોકલ્યું નથી.
+Bank accounts,બેંક ખાતાં
+Used unless you choose another,બીજું ન પસંદ કરો તો આ વપરાય છે
+Add another account,બીજું ખાતું ઉમેરો
+"Your state manager approves it, then the finance team pays.","તમારા રાજ્ય મેનેજર મંજૂરી આપે છે, પછી નાણાં ટીમ ચૂકવે છે."
+"The central team approves it, then the finance team pays.","કેન્દ્રીય ટીમ મંજૂરી આપે છે, પછી નાણાં ટીમ ચૂકવે છે."
+What was it for?,આ શાના માટે હતું?
+"Your own records, newest first","તમારા પોતાના રેકોર્ડ, નવા પહેલાં"
+You have no records of this kind yet.,આ પ્રકારનો તમારો કોઈ રેકોર્ડ હજી નથી.
+Add as many as you need,જોઈએ તેટલાં ઉમેરો
+"Total of the bills, in rupees","બિલનો કુલ, રૂપિયામાં"
+Choose where to pay you.,ક્યાં ચૂકવવું તે પસંદ કરો.
+Enter the date on the invoice.,ઇન્વૉઇસ પરની તારીખ લખો.
+The invoice date cannot be in the future.,ઇન્વૉઇસની તારીખ ભવિષ્યની ન હોઈ શકે.
+Choose what the bills were for.,બિલ શાના માટે હતાં તે પસંદ કરો.
+Choose the record.,રેકોર્ડ પસંદ કરો.
+Enter the total of the bills.,બિલનો કુલ લખો.
+Add the invoice.,ઇન્વૉઇસ ઉમેરો.
+Add at least one bill.,ઓછામાં ઓછું એક બિલ ઉમેરો.
+Only what a state manager or the central team has approved,ફક્ત રાજ્ય મેનેજર કે કેન્દ્રીય ટીમે મંજૂર કરેલું
+Approve what state managers send. Follow everything else.,રાજ્ય મેનેજરો મોકલે તે મંજૂર કરો. બાકી બધું જુઓ.
+Invoices and reimbursements from fellows in {0},{0} ના ફેલોનાં ઇન્વૉઇસ અને ખર્ચના દાવા
+Add my own,મારું ઉમેરો
+Download all shown,દેખાતું બધું ડાઉનલોડ કરો
+State managers to approve,મંજૂરી માટે રાજ્ય મેનેજરો
+Type: All,પ્રકાર: બધા
+What it was for,શાના માટે હતું
+Category: All,શ્રેણી: બધી
+Status: All,સ્થિતિ: બધી
+Approved in,મંજૂરીનો મહિનો
+Sent in,મોકલ્યાનો મહિનો
+Clear,સાફ કરો
+{0} selected,{0} પસંદ કર્યાં
+Select all,બધાં પસંદ કરો
+Select {0},{0} પસંદ કરો
+See the file,ફાઇલ જુઓ
+Showing the newest {0} of {1}. Filter to see the rest.,{1} માંથી નવાં {0} દેખાય છે. બાકીનાં જોવા ફિલ્ટર કરો.
+A download has every file and a sheet listing them.,ડાઉનલોડમાં દરેક ફાઇલ અને તેની યાદીની શીટ હોય છે.
+Nothing matches,કંઈ મેળ ખાતું નથી
+Nothing to pay,ચૂકવવાનું કંઈ નથી
+Nothing to approve,મંજૂર કરવાનું કંઈ નથી
+To pay,ચૂકવવાનું
+Approve {0},{0} મંજૂર કરો
+Mark {0} as paid,{0} ચૂકવાયું તરીકે નોંધો
+Someone else changed this record while you were editing. Open it again to see the latest.,તમે સુધારતા હતા ત્યારે બીજા કોઈએ આ રેકોર્ડ બદલ્યો. નવું જોવા તેને ફરી ખોલો.
+{0} has no file yet. Its upload may still be on the way.,{0} ની હજી કોઈ ફાઇલ નથી. તે હજી આવી રહી હોઈ શકે.
+That is more than {0}. Filter by month or state first.,આ {0} કરતાં વધુ છે. પહેલાં મહિના કે રાજ્યથી ફિલ્ટર કરો.
+Approved for payment,ચુકવણી માટે મંજૂર
+Your claim is approved. The finance team will pay it.,તમારો દાવો મંજૂર થયો છે. નાણાં ટીમ ચૂકવશે.
+New payment to make,નવી ચુકવણી કરવાની છે
+A claim was approved for payment.,એક દાવો ચુકવણી માટે મંજૂર થયો છે.
+Claim sent back,દાવો પાછો મોકલાયો
+Your claim needs a fix before it can be paid.,ચુકવણી પહેલાં તમારો દાવો સુધારવાનો છે.
+Payment made,ચુકવણી થઈ
+The finance team marked your claim as paid.,નાણાં ટીમે તમારો દાવો ચૂકવાયો તરીકે નોંધ્યો છે.
+The finance team marked a claim as paid.,નાણાં ટીમે એક દાવો ચૂકવાયો તરીકે નોંધ્યો છે.
+New claim to approve,મંજૂરી માટે નવો દાવો
+An invoice or a reimbursement is waiting for you.,એક ઇન્વૉઇસ કે ખર્ચનો દાવો તમારી રાહ જુએ છે.
+Finance team,નાણાં ટીમ
+Invoice,ઇન્વૉઇસ
+To approve,મંજૂરી બાકી

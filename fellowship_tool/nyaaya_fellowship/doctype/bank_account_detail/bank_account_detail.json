@@ -1,0 +1,85 @@
+{
+ "actions": [],
+ "autoname": "hash",
+ "creation": "2026-12-23 12:00:00.000000",
+ "description": "Where a fellow or State Manager is paid. Read and written only through the app's Finance screens (finance.py).",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "user",
+  "account_name",
+  "account_number",
+  "last_four",
+  "ifsc",
+  "is_default",
+  "retired"
+ ],
+ "fields": [
+  {
+   "fieldname": "user",
+   "fieldtype": "Link",
+   "label": "Person",
+   "options": "User",
+   "reqd": 1,
+   "in_list_view": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "account_name",
+   "fieldtype": "Data",
+   "label": "Name on the account",
+   "reqd": 1
+  },
+  {
+   "fieldname": "account_number",
+   "fieldtype": "Password",
+   "label": "Account number",
+   "reqd": 1,
+   "description": "Kept encrypted. Lists show only the last four digits."
+  },
+  {
+   "fieldname": "last_four",
+   "fieldtype": "Data",
+   "label": "Last four digits",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "ifsc",
+   "fieldtype": "Data",
+   "label": "IFSC code",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "is_default",
+   "fieldtype": "Check",
+   "label": "Used unless another is chosen"
+  },
+  {
+   "fieldname": "retired",
+   "fieldtype": "Check",
+   "label": "No longer used",
+   "description": "Replaced by a corrected one. Kept because paid claims point to it."
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "links": [],
+ "modified": "2026-12-23 12:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Nyaaya Fellowship",
+ "name": "Bank Account Detail",
+ "naming_rule": "Random",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "delete": 1
+  }
+ ],
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

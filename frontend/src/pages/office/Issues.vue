@@ -20,7 +20,7 @@
     <StateBlock v-if="error" kind="error" :message="error" @retry="load" />
     <StateBlock v-else-if="!rows" kind="loading" />
     <template v-else>
-      <table v-if="shown.length" class="table">
+      <table v-if="shown.length" v-cards class="table">
         <thead><tr><th>{{ t('Issue') }}</th><th>{{ t('District') }}</th><th>{{ t('Raised by') }}</th><th>{{ t('Date') }}</th></tr></thead>
         <tbody>
           <tr v-for="r in shown" :key="r.name" class="clickable" @click="$router.push(`/office/records/session/${encodeURIComponent(r.name)}`)">

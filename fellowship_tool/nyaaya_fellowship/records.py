@@ -162,6 +162,8 @@ def record(slug, name):
 		frappe.throw(_("Unknown kind of record."))
 	doc = frappe.get_doc(doctype, name)
 	doc.check_permission("read")
+	from fellowship_tool.nyaaya_fellowship import editing
+
 	meta = frappe.get_meta(doctype)
 
 	sections, documents = [], []
@@ -207,6 +209,8 @@ def record(slug, name):
 	if doctype == "LLP Session":
 		kind = "awareness" if is_awareness(doc.kind_of_engagement) else "activity"
 	checks = _checks(doc, meta)
+	planned = doctype == "LLP Session" and doc.status == "Planned"
+	can_edit = editing.can_edit(doc)
 	return {
 		"doctype": doctype,
 		"slug": slug,
@@ -230,6 +234,10 @@ def record(slug, name):
 		"outcome": doc.get("outcome") or None,
 		"submitted_on": str(doc.creation),
 		"can_delete": frappe.has_permission(doctype, "delete", doc),
+		"can_edit": can_edit,
+		"can_report": planned and can_edit,
+		"scheduled": str(getdate(doc.scheduled_date)) if planned and doc.scheduled_date else None,
+		"changes": editing.changes(doc),
 		**checks,
 	}
 
@@ -275,6 +283,7 @@ def _checks(doc, meta):
 		"flags": flags,
 		"can_fix": flagged and doc.get("fellow") == frappe.session.user,
 		"can_validate": doc.get("validation_status") in ("Pending", "Flagged") and can_validate()
+		and doc.get("status") != "Planned"
 		and doc.get("fellow") != frappe.session.user,
 	}
 

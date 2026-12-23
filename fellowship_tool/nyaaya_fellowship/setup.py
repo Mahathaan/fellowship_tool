@@ -19,10 +19,12 @@ IT_ROLE = "Central Team IT"
 PM_ROLE = "Project Manager"
 VIDEO_EDITOR_ROLE = "Video Editor"
 PARTNER_ROLE = "Partner Organisation POC"
+FINANCE_ROLE = "Finance Team"
 
 # Roles a Project Manager may hand out through `onboarding.onboard_user`. The
 # admin roles are deliberately absent — those are granted in the desk by IT.
-ONBOARDABLE_ROLES = (FELLOW_ROLE, MANAGER_ROLE, COORDINATOR_ROLE, CENTRAL_ROLE, VIDEO_EDITOR_ROLE, PARTNER_ROLE)
+ONBOARDABLE_ROLES = (FELLOW_ROLE, MANAGER_ROLE, COORDINATOR_ROLE, CENTRAL_ROLE, VIDEO_EDITOR_ROLE, PARTNER_ROLE,
+	FINANCE_ROLE)
 
 # Who may onboard others and assign roles.
 ADMIN_ROLES = (PM_ROLE, IT_ROLE, "System Manager")
@@ -63,7 +65,7 @@ def setup_roles_and_fields():
 
 def _ensure_roles():
 	for role in (FELLOW_ROLE, MANAGER_ROLE, COORDINATOR_ROLE, CENTRAL_ROLE, IT_ROLE,
-		PM_ROLE, VIDEO_EDITOR_ROLE, PARTNER_ROLE):
+		PM_ROLE, VIDEO_EDITOR_ROLE, PARTNER_ROLE, FINANCE_ROLE):
 		if frappe.db.exists("Role", role):
 			continue
 		frappe.get_doc({"doctype": "Role", "role_name": role, "desk_access": 1}).insert(

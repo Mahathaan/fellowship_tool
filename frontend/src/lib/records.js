@@ -14,11 +14,14 @@ export const recordLink = (doctype, name) =>
 // The app's kinds of record. A draft's kind is the form it came from.
 export const KIND_LABEL = {
   awareness: 'Awareness session',
+  'awareness-report': 'Session report',
   activity: 'Additional activity',
   counselling: 'Client counselling',
   prelitigation: 'Pre-litigation support',
   'prelitigation-action': 'Pre-litigation · action taken',
   onboarding: 'New client onboarding',
+  invoice: 'Invoice',
+  reimbursement: 'Reimbursement',
   video: 'Video',
 }
 
@@ -31,7 +34,8 @@ const OUTBOX_KIND = {
   Client: 'client',
 }
 export function outboxKind(entry) {
-  if (entry.update) return 'prelitigation-action'
+  if (entry.doctype === 'Finance Claim') return entry.doc.claim_type.toLowerCase()
+  if (entry.update) return entry.doctype === 'LLP Session' ? 'awareness-report' : 'prelitigation-action'
   if (entry.doctype === 'LLP Session') return /awareness session/i.test(entry.doc?.kind_of_engagement || '') ? 'awareness' : 'activity'
   return OUTBOX_KIND[entry.doctype] || entry.doctype
 }
@@ -79,7 +83,7 @@ export function outboxSummary(e) {
     id: e.id,
     kind: outboxKind(e),
     error: e.error,
-    date: d.session_date || d.deadline || d.date_of_counselling || d.date_of_request || d.date_of_allotment || (d.scheduled_date || '').slice(0, 10),
+    date: d.session_date || d.invoice_date || d.deadline || d.date_of_counselling || d.date_of_request || d.date_of_allotment || (d.scheduled_date || '').slice(0, 10),
     title: d.venue || d.video_title || d.client_name || e.name || '',
   }
 }

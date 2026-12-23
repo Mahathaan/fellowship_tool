@@ -16,6 +16,7 @@ from fellowship_tool.nyaaya_fellowship.setup import (
 	CENTRAL_ROLE,
 	COORDINATOR_ROLE,
 	FELLOW_ROLE,
+	FINANCE_ROLE,
 	IT_ROLE,
 	MANAGER_ROLE,
 	PM_ROLE,
@@ -299,7 +300,7 @@ def _as_date(value):
 def _app_role(roles):
 	# Highest app role wins when a user carries several.
 	for role in (IT_ROLE, PM_ROLE, CENTRAL_ROLE, MANAGER_ROLE, COORDINATOR_ROLE,
-		VIDEO_EDITOR_ROLE, FELLOW_ROLE):
+		VIDEO_EDITOR_ROLE, FINANCE_ROLE, FELLOW_ROLE):
 		if role in roles:
 			return role
 	if "System Manager" in roles:
@@ -403,13 +404,20 @@ def _prelitigation_to_act(limit=20):
 	)
 
 
+def waiting_filters(doctype):
+	"""Records with something to check: a request once its action is in, a session once held."""
+	filters = [["validation_status", "=", "Pending"]]
+	if doctype == "Pre Litigation Support":
+		filters.append(["action_taken", "is", "set"])
+	if doctype == "LLP Session":
+		filters.append(["status", "!=", "Planned"])
+	return filters
+
+
 def _pending_validations(limit=20):
 	rows = []
 	for doctype in LAYER_DOCTYPES:
-		filters = [["validation_status", "=", "Pending"]]
-		# A pre-litigation request has nothing to validate until its action is in.
-		if doctype == "Pre Litigation Support":
-			filters.append(["action_taken", "is", "set"])
+		filters = waiting_filters(doctype)
 		for r in frappe.get_list(
 			doctype,
 			filters=filters,
@@ -437,10 +445,7 @@ def _count_pending():
 	"""How many records wait for a check — the true number, not the queue's page."""
 	total = 0
 	for doctype in LAYER_DOCTYPES:
-		filters = [["validation_status", "=", "Pending"]]
-		if doctype == "Pre Litigation Support":
-			filters.append(["action_taken", "is", "set"])
-		total += _count(doctype, filters)
+		total += _count(doctype, waiting_filters(doctype))
 	return total
 
 
@@ -984,6 +989,8 @@ def alerts():
 	user is the one who has to validate, and a hearing that is tomorrow. Scoping is
 	the usual row-level scoping, so a fellow's list is about their own work.
 	"""
+	from fellowship_tool.nyaaya_fellowship import finance
+
 	role = _app_role(frappe.get_roles())
 	comments = _unread_comment_alerts()
 	validations = _pending_validations(limit=50) if role in VALIDATOR_ROLES_UI else []
@@ -993,6 +1000,7 @@ def alerts():
 	validated = _recently_validated() if role == FELLOW_ROLE else []
 	flagged = _flagged_records() if role == FELLOW_ROLE else []
 	questions = _questions_waiting() if role == FELLOW_ROLE else []
+	money = finance.waiting()
 	return {
 		# Ask Nyaaya questions waiting on the fellow: new, or sent back with changes.
 		"questions": questions,
@@ -1011,7 +1019,9 @@ def alerts():
 		# What the tab badge shows. Hearings are not counted: a hearing tomorrow is
 		# not something you clear, and a badge that never goes to zero stops meaning
 		# anything.
-		"count": len(comments) + len(validations) + len(approvals) + len(flagged) + len(questions),
+		"count": len(comments) + len(validations) + len(approvals) + len(flagged) + len(questions)
+		+ sum(money.values()),
+		"finance": money,
 	}
 
 

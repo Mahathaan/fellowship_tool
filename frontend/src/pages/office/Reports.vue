@@ -24,7 +24,7 @@
     <template v-else>
       <section class="block">
         <h2 class="section-title">{{ t('{0} to {1}', long(r.from_date), long(r.to_date)) }}</h2>
-        <table class="table">
+        <table v-cards class="table">
           <thead><tr><th>{{ t('Measure') }}</th><th>{{ t('Done') }}</th><th>{{ t('Target') }}</th><th>{{ t('Progress') }}</th></tr></thead>
           <tbody>
             <tr v-for="m in r.measures" :key="m.key">

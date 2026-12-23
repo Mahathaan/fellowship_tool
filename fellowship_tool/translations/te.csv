@@ -1606,3 +1606,147 @@ Video topics,వీడియో అంశాలు
 Districts,జిల్లాలు
 ↑ {0} on {1},{1} కంటే ↑ {0}
 ↓ {0} on {1},{1} కంటే ↓ {0}
+Dated {0},తేదీ {0}
+1 file,1 ఫైల్
+Which awareness session?,ఏ అవగాహన సమావేశం?
+Which counselling?,ఏ కౌన్సెలింగ్?
+Relocation,స్థల మార్పు
+Payments,చెల్లింపులు
+Finance,ఫైనాన్స్
+Menu,మెనూ
+Session report,సమావేశ నివేదిక
+Reimbursement,ఖర్చుల వాపసు
+It has to be approved before it is paid. You can follow it under Finance.,చెల్లించే ముందు దీనికి ఆమోదం కావాలి. ఫైనాన్స్‌లో దీన్ని చూడవచ్చు.
+Go to Finance,ఫైనాన్స్‌కు వెళ్లండి
+Invoice submitted,ఇన్‌వాయిస్ పంపబడింది
+Claim submitted,క్లెయిమ్ పంపబడింది
+1 claim to approve,ఆమోదానికి 1 క్లెయిమ్
+{0} claims to approve,ఆమోదానికి {0} క్లెయిమ్‌లు
+Invoices and reimbursements waiting for you.,"ఇన్‌వాయిస్‌లు, ఖర్చుల క్లెయిమ్‌లు మీ కోసం వేచి ఉన్నాయి."
+1 claim was sent back to you,1 క్లెయిమ్ మీకు తిరిగి పంపబడింది
+{0} claims were sent back to you,{0} క్లెయిమ్‌లు మీకు తిరిగి పంపబడ్డాయి
+Fix it so it can be paid.,చెల్లింపు జరగడానికి దీన్ని సరిచేయండి.
+Report this session,ఈ సమావేశం గురించి నివేదించండి
+Date it was held,జరిగిన తేదీ
+Choose the day the session was held.,సమావేశం జరిగిన రోజును ఎంచుకోండి.
+Did this session happen?,ఈ సమావేశం జరిగిందా?
+"Add how many came, what they asked, and photos.","ఎంతమంది వచ్చారు, ఏమి అడిగారు రాసి, ఫోటోలు జోడించండి."
+Change the plan,ప్రణాళిక మార్చండి
+Edit this record,ఈ రికార్డును సవరించండి
+Edit record,రికార్డును సవరించండి
+Changes,మార్పులు
+Already checked by your state manager,మీ రాష్ట్ర మేనేజర్ దీన్ని ఇప్పటికే తనిఖీ చేశారు
+Saving a change sends it for a check again.,మార్పును సేవ్ చేస్తే ఇది మళ్లీ తనిఖీకి వెళ్తుంది.
+Save changes,మార్పులను సేవ్ చేయండి
+Change bank account,బ్యాంక్ ఖాతా మార్చండి
+Where should we pay you?,మీకు ఎక్కడ చెల్లించాలి?
+Type the details again. Anything not paid yet will go to the new account.,వివరాలు మళ్లీ రాయండి. ఇంకా చెల్లించనివి కొత్త ఖాతాకు వెళ్తాయి.
+Every invoice and claim uses this account unless you choose another.,"మీరు వేరే ఖాతా ఎంచుకోకపోతే ప్రతి ఇన్‌వాయిస్, క్లెయిమ్‌కు ఇదే ఖాతా వాడబడుతుంది."
+Name on the account,ఖాతాలో ఉన్న పేరు
+Account number,ఖాతా సంఖ్య
+Type the account number again,ఖాతా సంఖ్యను మళ్లీ రాయండి
+IFSC code,IFSC కోడ్
+"On your cheque book or passbook, like ABCD0123456","మీ చెక్‌బుక్ లేదా పాస్‌బుక్‌లో ఉంటుంది, ఉదా. ABCD0123456"
+Use this account unless I choose another,నేను వేరేది ఎంచుకోకపోతే ఈ ఖాతా వాడండి
+Only the finance team sees the full number. The people who approve your claims see the last four digits.,పూర్తి సంఖ్య ఫైనాన్స్ బృందానికి మాత్రమే కనిపిస్తుంది. ఆమోదించేవారికి చివరి నాలుగు అంకెలు కనిపిస్తాయి.
+Save account,ఖాతాను సేవ్ చేయండి
+Enter the name on the account.,ఖాతాలో ఉన్న పేరు రాయండి.
+Check the account number. It has 9 to 18 digits.,ఖాతా సంఖ్యను సరిచూడండి. ఇందులో 9 నుండి 18 అంకెలు ఉంటాయి.
+"Check the IFSC code. It has 11 letters and numbers, like ABCD0123456.","IFSC కోడ్ సరిచూడండి. ఇందులో 11 అక్షరాలు, అంకెలు ఉంటాయి, ఉదా. ABCD0123456."
+The two numbers are not the same.,రెండు సంఖ్యలు ఒకేలా లేవు.
+Your invoice,మీ ఇన్‌వాయిస్
+This needs a fix,దీన్ని సరిచేయాలి
+Pay into,ఈ ఖాతాకు చెల్లించండి
+The bank account was changed after this was approved. Check with them before you pay.,ఆమోదం తర్వాత బ్యాంక్ ఖాతా మార్చబడింది. చెల్లించే ముందు వారిని అడగండి.
+Copied,కాపీ అయింది
+Copy account details,ఖాతా వివరాలు కాపీ చేయండి
+This browser did not allow copying. Select the number instead.,ఈ బ్రౌజర్ కాపీ చేయనివ్వలేదు. సంఖ్యను ఎంచుకుని కాపీ చేయండి.
+Bills,బిల్లులు
+The files are still being sent.,ఫైళ్లు ఇంకా పంపబడుతున్నాయి.
+Download,డౌన్‌లోడ్ చేయండి
+Open the record,రికార్డును తెరవండి
+Invoice date,ఇన్‌వాయిస్ తేదీ
+Add a new file,కొత్త ఫైల్ జోడించండి
+Take a photo or choose a file,ఫోటో తీయండి లేదా ఫైల్ ఎంచుకోండి
+"PDF, JPG or PNG, up to 10 MB each","PDF, JPG లేదా PNG, ఒక్కొక్కటి 10 MB వరకు"
+The files already sent stay with it.,ఇప్పటికే పంపిన ఫైళ్లు దీనితోనే ఉంటాయి.
+What needs fixing?,ఏమి సరిచేయాలి?
+They see this with the claim.,వారికి ఇది క్లెయిమ్‌తో పాటు కనిపిస్తుంది.
+Mark as paid,చెల్లించినట్టు గుర్తించండి
+Send again,మళ్లీ పంపండి
+Paid,చెల్లించబడింది
+Waiting for the finance team,ఫైనాన్స్ బృందం కోసం వేచి ఉంది
+Waiting for the central team,కేంద్ర బృందం కోసం వేచి ఉంది
+Waiting for the state manager,రాష్ట్ర మేనేజర్ కోసం వేచి ఉంది
+My invoices and claims,"నా ఇన్‌వాయిస్‌లు, క్లెయిమ్‌లు"
+"First, tell us where to pay you","ముందుగా, ఎక్కడ చెల్లించాలో చెప్పండి"
+You fill this once. Then you can send invoices and claims.,"ఇది ఒక్కసారే నింపాలి. తర్వాత ఇన్‌వాయిస్‌లు, క్లెయిమ్‌లు పంపవచ్చు."
+Add bank account,బ్యాంక్ ఖాతా జోడించండి
+Add invoice,ఇన్‌వాయిస్ జోడించండి
+Claim a reimbursement,ఖర్చుల వాపసు కోరండి
+Your submissions,మీరు పంపినవి
+paid {0},{0} న చెల్లించబడింది
+sent {0},{0} న పంపబడింది
+approved {0},{0} న ఆమోదించబడింది
+Nothing with this status.,ఈ స్థితిలో ఏమీ లేదు.
+Nothing sent yet.,ఇంకా ఏమీ పంపలేదు.
+Bank accounts,బ్యాంక్ ఖాతాలు
+Used unless you choose another,వేరేది ఎంచుకోకపోతే ఇదే వాడబడుతుంది
+Add another account,మరో ఖాతా జోడించండి
+"Your state manager approves it, then the finance team pays.","మీ రాష్ట్ర మేనేజర్ ఆమోదిస్తారు, తర్వాత ఫైనాన్స్ బృందం చెల్లిస్తుంది."
+"The central team approves it, then the finance team pays.","కేంద్ర బృందం ఆమోదిస్తుంది, తర్వాత ఫైనాన్స్ బృందం చెల్లిస్తుంది."
+What was it for?,ఇది దేని కోసం?
+"Your own records, newest first","మీ సొంత రికార్డులు, కొత్తవి ముందు"
+You have no records of this kind yet.,ఈ రకం రికార్డులు మీకు ఇంకా లేవు.
+Add as many as you need,కావలసినన్ని జోడించండి
+"Total of the bills, in rupees","బిల్లుల మొత్తం, రూపాయల్లో"
+Choose where to pay you.,ఎక్కడ చెల్లించాలో ఎంచుకోండి.
+Enter the date on the invoice.,ఇన్‌వాయిస్‌పై ఉన్న తేదీ రాయండి.
+The invoice date cannot be in the future.,ఇన్‌వాయిస్ తేదీ భవిష్యత్తులో ఉండకూడదు.
+Choose what the bills were for.,బిల్లులు దేని కోసమో ఎంచుకోండి.
+Choose the record.,రికార్డును ఎంచుకోండి.
+Enter the total of the bills.,బిల్లుల మొత్తం రాయండి.
+Add the invoice.,ఇన్‌వాయిస్‌ను జోడించండి.
+Add at least one bill.,కనీసం ఒక బిల్లు జోడించండి.
+Only what a state manager or the central team has approved,రాష్ట్ర మేనేజర్ లేదా కేంద్ర బృందం ఆమోదించినవి మాత్రమే
+Approve what state managers send. Follow everything else.,రాష్ట్ర మేనేజర్లు పంపినవి ఆమోదించండి. మిగతావి చూడండి.
+Invoices and reimbursements from fellows in {0},"{0} ఫెలోల ఇన్‌వాయిస్‌లు, ఖర్చుల క్లెయిమ్‌లు"
+Add my own,నాది జోడించండి
+Download all shown,కనిపించేవన్నీ డౌన్‌లోడ్ చేయండి
+State managers to approve,ఆమోదానికి రాష్ట్ర మేనేజర్లు
+Type: All,రకం: అన్నీ
+What it was for,దేని కోసం
+Category: All,వర్గం: అన్నీ
+Status: All,స్థితి: అన్నీ
+Approved in,ఆమోదించిన నెల
+Sent in,పంపిన నెల
+Clear,తొలగించండి
+{0} selected,{0} ఎంచుకున్నారు
+Select all,అన్నీ ఎంచుకోండి
+Select {0},{0} ఎంచుకోండి
+See the file,ఫైల్ చూడండి
+Showing the newest {0} of {1}. Filter to see the rest.,{1} లో కొత్త {0} కనిపిస్తున్నాయి. మిగతావి చూడటానికి ఫిల్టర్ చేయండి.
+A download has every file and a sheet listing them.,"డౌన్‌లోడ్‌లో ప్రతి ఫైల్, వాటి జాబితా ఉన్న షీట్ ఉంటాయి."
+Nothing matches,ఏదీ సరిపోలలేదు
+Nothing to pay,చెల్లించడానికి ఏమీ లేదు
+Nothing to approve,ఆమోదించడానికి ఏమీ లేదు
+To pay,చెల్లించాల్సినవి
+Approve {0},{0} ఆమోదించండి
+Mark {0} as paid,{0} చెల్లించినట్టు గుర్తించండి
+Someone else changed this record while you were editing. Open it again to see the latest.,మీరు సవరిస్తుండగా వేరొకరు ఈ రికార్డును మార్చారు. కొత్తది చూడటానికి మళ్లీ తెరవండి.
+{0} has no file yet. Its upload may still be on the way.,{0} ఫైల్ ఇంకా లేదు. అది ఇంకా వస్తూ ఉండవచ్చు.
+That is more than {0}. Filter by month or state first.,ఇది {0} కంటే ఎక్కువ. ముందు నెల లేదా రాష్ట్రం ద్వారా ఫిల్టర్ చేయండి.
+Approved for payment,చెల్లింపుకు ఆమోదించబడింది
+Your claim is approved. The finance team will pay it.,మీ క్లెయిమ్ ఆమోదించబడింది. ఫైనాన్స్ బృందం చెల్లిస్తుంది.
+New payment to make,కొత్త చెల్లింపు చేయాలి
+A claim was approved for payment.,ఒక క్లెయిమ్ చెల్లింపుకు ఆమోదించబడింది.
+Claim sent back,క్లెయిమ్ తిరిగి పంపబడింది
+Your claim needs a fix before it can be paid.,చెల్లింపుకు ముందు మీ క్లెయిమ్‌ను సరిచేయాలి.
+Payment made,చెల్లింపు జరిగింది
+The finance team marked your claim as paid.,ఫైనాన్స్ బృందం మీ క్లెయిమ్ చెల్లించినట్టు గుర్తించింది.
+The finance team marked a claim as paid.,ఫైనాన్స్ బృందం ఒక క్లెయిమ్ చెల్లించినట్టు గుర్తించింది.
+New claim to approve,ఆమోదానికి కొత్త క్లెయిమ్
+An invoice or a reimbursement is waiting for you.,ఒక ఇన్‌వాయిస్ లేదా ఖర్చుల క్లెయిమ్ మీ కోసం వేచి ఉంది.
+Finance team,ఫైనాన్స్ బృందం
+Invoice,ఇన్‌వాయిస్
+To approve,ఆమోదించాల్సినవి

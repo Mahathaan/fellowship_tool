@@ -153,6 +153,7 @@ permission_query_conditions = {
 	"Record Comment": f"{_PERMISSIONS}.record_comment_query_conditions",
 	"Record Flag": f"{_PERMISSIONS}.record_flag_query_conditions",
 	"Fellow Application": f"{_PERMISSIONS}.fellow_application_query_conditions",
+	"Finance Claim": f"{_PERMISSIONS}.finance_claim_query_conditions",
 }
 
 # Guards a single document opened directly by name.
@@ -169,6 +170,7 @@ has_permission = {
 	"Record Comment": f"{_PERMISSIONS}.record_comment_has_permission",
 	"Record Flag": f"{_PERMISSIONS}.record_flag_has_permission",
 	"Fellow Application": f"{_PERMISSIONS}.fellow_application_has_permission",
+	"Finance Claim": f"{_PERMISSIONS}.finance_claim_has_permission",
 }
 
 # Hearing dates become calendar Events (and Google Calendar entries once OAuth
@@ -190,6 +192,9 @@ doc_events = {
 doc_events.update({
 	"User": {
 		"validate": "fellowship_tool.nyaaya_fellowship.onboarding.validate_user",
+	},
+	"Finance Claim": {
+		"after_insert": "fellowship_tool.nyaaya_fellowship.finance.tell_approvers",
 	},
 	"New Client Onboarding": {
 		"before_save": f"{_PERMISSIONS}.stamp_validation",

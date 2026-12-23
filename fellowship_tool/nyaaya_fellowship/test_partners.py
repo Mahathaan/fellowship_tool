@@ -35,6 +35,7 @@ class TestPartners(FrappeTestCase):
 		# Frappe checks Links before before_validate; the session must adopt first.
 		state = _state()
 		doc = _session("Test K.C. Law College", state)
+		doc._action = "save"
 		doc._validate_links()
 		self.assertEqual(frappe.db.get_value("Partner Organisation", "Test K.C. Law College", "approval"), "Pending")
 

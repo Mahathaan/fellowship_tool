@@ -18,7 +18,7 @@
     <StateBlock v-if="error" kind="error" :message="error" @retry="load" />
     <StateBlock v-else-if="!rows" kind="loading" />
     <template v-else>
-      <table v-if="shown.length" class="table">
+      <table v-if="shown.length" v-cards class="table">
         <thead><tr><th>{{ t('Record') }}</th><th>{{ t('Type') }}</th><th>{{ t('Fellow') }}</th><th>{{ t('District') }}</th><th>{{ t('Submitted') }}</th><th>{{ t('Waiting') }}</th><th></th></tr></thead>
         <tbody>
           <tr v-for="r in shown" :key="r.doctype + r.name">

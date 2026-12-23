@@ -19,7 +19,7 @@ const routes = [
     component: () => import('./layouts/Tabs.vue'),
     meta: { auth: true },
     children: [
-      { path: '', component: () => import('./pages/HomeSwitch.vue') },
+      { path: '', component: () => import('./pages/Home.vue') },
       { path: 'records', component: () => import('./pages/records/List.vue') },
       { path: 'calendar', component: () => import('./pages/calendar/Calendar.vue') },
       { path: 'alerts', component: () => import('./pages/alerts/Alerts.vue') },
@@ -27,7 +27,7 @@ const routes = [
     ],
   },
   {
-    // Desktop screens for managers and the central team.
+    // Managers, the central team and the finance team, on a computer or a phone.
     path: '/office',
     component: () => import('./layouts/Office.vue'),
     meta: { auth: true, office: true },
@@ -37,6 +37,7 @@ const routes = [
       { path: 'validate/:slug/:name', component: () => import('./pages/validate/Check.vue') },
       { path: 'records', component: () => import('./pages/records/List.vue') },
       { path: 'records/:slug/:name', component: () => import('./pages/records/Detail.vue') },
+      { path: 'records/:slug/:name/edit', component: () => import('./pages/records/Edit.vue') },
       { path: 'clients/:name', component: () => import('./pages/clients/Profile.vue') },
       { path: 'cases/:name', component: () => import('./pages/clients/Case.vue') },
       { path: 'fellows', component: () => import('./pages/office/Fellows.vue') },
@@ -53,20 +54,32 @@ const routes = [
       { path: 'editor', component: () => import('./pages/office/EditorQueue.vue') },
       { path: 'editor/:name', component: () => import('./pages/office/EditorVideo.vue') },
       { path: 'account', component: () => import('./pages/Profile.vue') },
+      { path: 'alerts', component: () => import('./pages/alerts/Alerts.vue') },
+      { path: 'menu', component: () => import('./pages/office/Menu.vue') },
+      { path: 'finance', component: () => import('./pages/office/Claims.vue') },
+      { path: 'finance/:name', component: () => import('./pages/finance/Claim.vue') },
+      { path: 'my-finance', component: () => import('./pages/finance/Finance.vue') },
+      { path: 'payments', component: () => import('./pages/office/Claims.vue') },
       { path: 'lists', component: () => import('./pages/Lists.vue') },
     ],
   },
   { path: '/records/:slug/:name', component: () => import('./pages/records/Detail.vue'), meta: { auth: true } },
-  { path: '/validate', component: () => import('./pages/validate/Queue.vue'), meta: { auth: true } },
+  { path: '/records/:slug/:name/edit', component: () => import('./pages/records/Edit.vue'), meta: { auth: true } },
   { path: '/validate/:slug/:name', component: () => import('./pages/validate/Check.vue'), meta: { auth: true } },
   { path: '/add', component: () => import('./pages/AddNew.vue'), meta: { auth: true } },
   { path: '/add/awareness', component: () => import('./pages/awareness/Form.vue'), meta: { auth: true } },
+  { path: '/add/awareness-report', component: () => import('./pages/awareness/ReportForm.vue'), meta: { auth: true } },
   { path: '/add/counselling', component: () => import('./pages/counselling/Form.vue'), meta: { auth: true } },
   { path: '/add/prelitigation', component: () => import('./pages/prelitigation/Form.vue'), meta: { auth: true } },
   { path: '/add/video', component: () => import('./pages/video/Form.vue'), meta: { auth: true } },
   { path: '/add/activity', component: () => import('./pages/activity/Form.vue'), meta: { auth: true } },
   { path: '/add/onboarding', component: () => import('./pages/onboarding/Form.vue'), meta: { auth: true } },
   { path: '/add/prelitigation-action', component: () => import('./pages/prelitigation/ActionForm.vue'), meta: { auth: true } },
+  { path: '/add/invoice', component: () => import('./pages/finance/InvoiceForm.vue'), meta: { auth: true } },
+  { path: '/add/reimbursement', component: () => import('./pages/finance/ReimbursementForm.vue'), meta: { auth: true } },
+  { path: '/finance', component: () => import('./pages/finance/Finance.vue'), meta: { auth: true } },
+  { path: '/finance/account', component: () => import('./pages/finance/AccountForm.vue'), meta: { auth: true } },
+  { path: '/finance/:name', component: () => import('./pages/finance/Claim.vue'), meta: { auth: true } },
   { path: '/add/:kind/done', component: () => import('./pages/Done.vue'), meta: { auth: true } },
   { path: '/clients/new', component: () => import('./pages/clients/NewClient.vue'), meta: { auth: true } },
   { path: '/clients', component: () => import('./pages/clients/List.vue'), meta: { auth: true } },
@@ -98,29 +111,31 @@ export const router = createRouter({
   scrollBehavior: (to, from, saved) => saved || { top: 0 },
 })
 
-// Managers and the central team on a wide screen work in /office; the phone
-// screens they share with fellows open inside it.
+// Everyone but fellows works in /office, at any width. Links written for the
+// phone screens they share with fellows open the same screen inside it.
 const OFFICE_ROLES = ['State Manager', 'Coordinator', 'Central Team', 'Central Team IT', 'Project Manager']
-const wide = () => typeof window !== 'undefined' && window.matchMedia('(min-width: 1024px)').matches
-const MIRRORED = [/^\/lists$/, /^\/records(\/|$)/, /^\/validate\/./, /^\/calendar$/, /^\/clients\/(?!new)[^/]+$/, /^\/cases\//, /^\/profile$/]
+const MIRRORED = [/^\/lists$/, /^\/alerts$/, /^\/records(\/|$)/, /^\/validate\/./, /^\/calendar$/, /^\/clients\/(?!new)[^/]+$/, /^\/cases\//, /^\/finance\/(?!account$)/]
+const MOVED = { '/': '/office', '/validate': '/office/validation', '/profile': '/office/account', '/finance': '/office/my-finance' }
+// These two have one job each and see nothing else.
+const ONE_JOB = {
+  'Video Editor': { home: '/office/editor', open: /^\/office\/(editor|account)(\/|$)/ },
+  'Finance Team': { home: '/office/payments', open: /^\/office\/(payments$|account$|finance\/.)/ },
+}
 
 router.beforeEach(async (to) => {
   const user = await loadUser()
   if (to.meta.auth && !user) return '/login'
   if (to.meta.guest && user) return '/'
   if (to.path === '/login/code' && !session.mobile) return '/login'
-  // The video editor has one job, on a computer: the videos sent for editing.
-  if (user?.role === 'Video Editor') {
+  const job = ONE_JOB[user?.role]
+  if (job) {
     if (to.path === '/profile') return '/office/account'
-    if (!/^\/office\/(editor|account)(\/|$)/.test(to.path)) return '/office/editor'
+    if (/^\/finance\/./.test(to.path)) return '/office' + to.path
+    if (!job.open.test(to.path)) return job.home
     return
   }
-  // The central team has no phone home of its own, so it always works here.
-  const national = ['Central Team', 'Central Team IT', 'Project Manager'].includes(user?.role)
-  if (user && OFFICE_ROLES.includes(user.role) && (wide() || national) && !to.path.startsWith('/office')) {
-    if (to.path === '/') return '/office'
-    if (to.path === '/validate') return { path: '/office/validation', query: to.query }
-    if (to.path === '/profile') return { path: '/office/account', query: to.query }
+  if (OFFICE_ROLES.includes(user?.role) && !to.path.startsWith('/office')) {
+    if (MOVED[to.path]) return { path: MOVED[to.path], query: to.query }
     if (MIRRORED.some((re) => re.test(to.path))) return { path: '/office' + to.path, query: to.query }
   }
 })

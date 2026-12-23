@@ -91,6 +91,20 @@ const items = computed(() => {
       body: t('Approve or reject them under Fellows.'), to: '/office/fellows/applications',
     })
   }
+  if (attention.finance.to_approve) {
+    out.push({
+      key: 'pay', fresh: true, at: `${todayIso} 00:00:00`, icon: 'alert', tone: 'info',
+      title: t(attention.finance.to_approve === 1 ? '1 claim to approve' : '{0} claims to approve', attention.finance.to_approve),
+      body: t('Invoices and reimbursements waiting for you.'), to: '/office/finance',
+    })
+  }
+  if (attention.finance.sent_back) {
+    out.push({
+      key: 'back', fresh: true, at: `${todayIso} 00:00:00`, icon: 'flag', tone: 'bad',
+      title: t(attention.finance.sent_back === 1 ? '1 claim was sent back to you' : '{0} claims were sent back to you', attention.finance.sent_back),
+      body: t('Fix it so it can be paid.'), to: '/finance',
+    })
+  }
   if (attention.partners) {
     out.push({
       key: 'partners', fresh: true, at: `${todayIso} 00:00:00`, icon: 'alert', tone: 'info',

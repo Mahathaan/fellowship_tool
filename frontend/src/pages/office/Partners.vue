@@ -17,7 +17,7 @@
 
       <section class="block">
         <h2 class="section-title">{{ t('Waiting for you') }}<span v-if="data.pending.length" class="n">{{ data.pending.length }}</span></h2>
-        <div v-if="data.pending.length" class="scroll"><table class="table">
+        <div v-if="data.pending.length" class="scroll"><table v-cards class="table">
           <thead><tr><th>{{ t('Name a fellow typed') }}</th><th>{{ t('Added by') }}</th><th>{{ t('State') }}</th><th>{{ t('Records') }}</th><th>{{ t('What to do') }}</th></tr></thead>
           <tbody>
             <tr v-for="p in data.pending" :key="p.name">
@@ -45,7 +45,7 @@
 
       <section class="block">
         <h2 class="section-title">{{ t('On the list') }}<span class="n">{{ data.approved.length }}</span></h2>
-        <div v-if="data.approved.length" class="scroll"><table class="table">
+        <div v-if="data.approved.length" class="scroll"><table v-cards class="table">
           <thead><tr><th>{{ t('Organisation') }}</th><th>{{ t('Type') }}</th><th>{{ t('State') }}</th><th>{{ t('District') }}</th><th>{{ t('Records') }}</th></tr></thead>
           <tbody>
             <tr v-for="p in data.approved" :key="p.name">

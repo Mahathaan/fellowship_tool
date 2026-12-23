@@ -184,6 +184,9 @@ function badge(r) {
 
 const DRAFT_KINDS = {
   awareness: 'Awareness session',
+  'awareness-report': 'Session report',
+  invoice: 'Invoice',
+  reimbursement: 'Reimbursement',
   counselling: 'Client counselling',
   prelitigation: 'Pre-litigation support',
   'prelitigation-action': 'Pre-litigation · action taken',

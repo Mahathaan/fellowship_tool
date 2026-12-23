@@ -82,6 +82,8 @@ def decide(slug, name, decision, flags=None, feedback=None):
 		frappe.throw(_("Only a State Manager or a Coordinator can check a record."), frappe.PermissionError)
 	doc = _doc(slug, name)
 	_not_own(doc)
+	if doc.get("status") == "Planned":
+		frappe.throw(_("This session has not been held yet, so there is nothing to check."))
 	flags = frappe.parse_json(flags) if isinstance(flags, str) else (flags or [])
 	feedback = (feedback or "").strip()
 	meta = frappe.get_meta(doc.doctype)

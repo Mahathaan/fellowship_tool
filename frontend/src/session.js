@@ -28,7 +28,12 @@ const keep = (user) => {
     else localStorage.removeItem(KEPT)
   } catch {}
 }
-export const forgetUser = () => keep(null)
+export const forgetUser = () => {
+  keep(null)
+  try {
+    localStorage.removeItem('finance')
+  } catch {}
+}
 
 export async function loadUser() {
   if (!session.checked) {

@@ -34,7 +34,7 @@
     <StateBlock v-else-if="!shown.length" kind="empty" icon="check" :title="t('No applications here')"
       :message="status === 'Waiting' ? t('New applications appear here.') : ''" />
     <div v-else class="scroll">
-      <table class="table">
+      <table v-cards class="table">
         <thead><tr>
           <th>{{ t('Applied') }}</th><th>{{ t('Name') }}</th><th>{{ t('WhatsApp') }}</th><th>{{ t('Bar Council ID') }}</th>
           <th v-if="!user.state">{{ t('State') }}</th><th>{{ t('District') }}</th><th></th>

@@ -14,6 +14,7 @@
       </div>
     </div>
 
+    <OutboxNotice v-if="isManager" />
     <StateBlock v-if="error" kind="error" :message="error" @retry="load" />
     <StateBlock v-else-if="!d" kind="loading" />
 
@@ -34,7 +35,7 @@
       <div class="split">
         <section class="block">
           <div class="block-head"><h2 class="section-title">{{ t('Waiting for validation') }}</h2><RouterLink to="/office/validation">{{ t('Open queue') }}</RouterLink></div>
-          <table v-if="d.queue.length" class="table">
+          <table v-if="d.queue.length" v-cards class="table">
             <thead><tr><th>{{ t('Record') }}</th><th>{{ t('Fellow') }}</th><th>{{ t('Waiting') }}</th></tr></thead>
             <tbody>
               <tr v-for="r in d.queue" :key="r.doctype + r.name" class="clickable" @click="$router.push(checkLink(r))">
@@ -48,7 +49,7 @@
         </section>
         <section class="block">
           <div class="block-head"><h2 class="section-title">{{ t('Hearings this week') }}</h2><RouterLink to="/office/calendar">{{ t('Calendar') }}</RouterLink></div>
-          <table v-if="d.hearings.length" class="table">
+          <table v-if="d.hearings.length" v-cards class="table">
             <thead><tr><th>{{ t('Date') }}</th><th>{{ t('Case') }}</th></tr></thead>
             <tbody>
               <tr v-for="h in d.hearings" :key="h.doctype + h.name + h.date">
@@ -64,7 +65,7 @@
       <section class="block">
         <div class="block-head"><h2 class="section-title">{{ t('Fellows this month') }}</h2><RouterLink to="/office/fellows">{{ t('All fellows') }}</RouterLink></div>
         <div class="scroll">
-          <table class="table">
+          <table v-cards class="table">
             <thead><tr><th>{{ t('Fellow') }}</th><th>{{ t('District') }}</th><th>{{ t('Sessions') }}</th><th>{{ t('Counselling') }}</th><th>{{ t('Pre-lit.') }}</th><th>{{ t('Cases') }}</th><th>{{ t('Videos') }}</th><th>{{ t('Last active') }}</th></tr></thead>
             <tbody>
               <tr v-for="f in d.fellow_rows" :key="f.user">
@@ -84,6 +85,7 @@
 <script setup>
 import { ref, computed, onMounted } from 'vue'
 import StateBlock from '../../components/StateBlock.vue'
+import OutboxNotice from '../../components/OutboxNotice.vue'
 import NationalHome from './NationalHome.vue'
 import { office } from '../../api'
 import { DOCTYPE_SLUG } from '../../lib/records'

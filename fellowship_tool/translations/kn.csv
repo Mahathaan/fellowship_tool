@@ -1606,3 +1606,147 @@ Video topics,ವೀಡಿಯೊ ವಿಷಯಗಳು
 Districts,ಜಿಲ್ಲೆಗಳು
 ↑ {0} on {1},{1} ಕ್ಕಿಂತ ↑ {0}
 ↓ {0} on {1},{1} ಕ್ಕಿಂತ ↓ {0}
+Dated {0},ದಿನಾಂಕ {0}
+1 file,1 ಫೈಲ್
+Which awareness session?,ಯಾವ ಜಾಗೃತಿ ಕಾರ್ಯಕ್ರಮ?
+Which counselling?,ಯಾವ ಸಮಾಲೋಚನೆ?
+Relocation,ಸ್ಥಳಾಂತರ
+Payments,ಪಾವತಿಗಳು
+Finance,ಹಣಕಾಸು
+Menu,ಮೆನು
+Session report,ಕಾರ್ಯಕ್ರಮದ ವರದಿ
+Reimbursement,ವೆಚ್ಚ ಮರುಪಾವತಿ
+It has to be approved before it is paid. You can follow it under Finance.,ಪಾವತಿಗೆ ಮೊದಲು ಇದಕ್ಕೆ ಅನುಮೋದನೆ ಬೇಕು. ಹಣಕಾಸು ವಿಭಾಗದಲ್ಲಿ ಇದನ್ನು ನೋಡಬಹುದು.
+Go to Finance,ಹಣಕಾಸಿಗೆ ಹೋಗಿ
+Invoice submitted,ಇನ್‌ವಾಯ್ಸ್ ಕಳುಹಿಸಲಾಗಿದೆ
+Claim submitted,ಕ್ಲೇಮ್ ಕಳುಹಿಸಲಾಗಿದೆ
+1 claim to approve,ಅನುಮೋದಿಸಲು 1 ಕ್ಲೇಮ್
+{0} claims to approve,ಅನುಮೋದಿಸಲು {0} ಕ್ಲೇಮ್‌ಗಳು
+Invoices and reimbursements waiting for you.,ಇನ್‌ವಾಯ್ಸ್ ಮತ್ತು ಮರುಪಾವತಿಗಳು ನಿಮಗಾಗಿ ಕಾಯುತ್ತಿವೆ.
+1 claim was sent back to you,1 ಕ್ಲೇಮ್ ನಿಮಗೆ ಹಿಂದೆ ಬಂದಿದೆ
+{0} claims were sent back to you,{0} ಕ್ಲೇಮ್‌ಗಳು ನಿಮಗೆ ಹಿಂದೆ ಬಂದಿವೆ
+Fix it so it can be paid.,ಪಾವತಿಯಾಗಲು ಇದನ್ನು ಸರಿಪಡಿಸಿ.
+Report this session,ಈ ಕಾರ್ಯಕ್ರಮದ ವರದಿ ನೀಡಿ
+Date it was held,ಕಾರ್ಯಕ್ರಮ ನಡೆದ ದಿನ
+Choose the day the session was held.,ಕಾರ್ಯಕ್ರಮ ನಡೆದ ದಿನವನ್ನು ಆಯ್ಕೆಮಾಡಿ.
+Did this session happen?,ಈ ಕಾರ್ಯಕ್ರಮ ನಡೆಯಿತೇ?
+"Add how many came, what they asked, and photos.","ಎಷ್ಟು ಜನ ಬಂದರು, ಏನು ಕೇಳಿದರು ಎಂದು ಬರೆದು ಫೋಟೋಗಳನ್ನು ಸೇರಿಸಿ."
+Change the plan,ಯೋಜನೆ ಬದಲಿಸಿ
+Edit this record,ಈ ದಾಖಲೆ ತಿದ್ದಿ
+Edit record,ದಾಖಲೆ ತಿದ್ದಿ
+Changes,ಬದಲಾವಣೆಗಳು
+Already checked by your state manager,ನಿಮ್ಮ ರಾಜ್ಯ ವ್ಯವಸ್ಥಾಪಕರು ಇದನ್ನು ಈಗಾಗಲೇ ಪರಿಶೀಲಿಸಿದ್ದಾರೆ
+Saving a change sends it for a check again.,ಬದಲಾವಣೆ ಉಳಿಸಿದರೆ ಇದು ಮತ್ತೆ ಪರಿಶೀಲನೆಗೆ ಹೋಗುತ್ತದೆ.
+Save changes,ಬದಲಾವಣೆ ಉಳಿಸಿ
+Change bank account,ಬ್ಯಾಂಕ್ ಖಾತೆ ಬದಲಿಸಿ
+Where should we pay you?,ನಿಮಗೆ ಎಲ್ಲಿ ಪಾವತಿಸಬೇಕು?
+Type the details again. Anything not paid yet will go to the new account.,ವಿವರಗಳನ್ನು ಮತ್ತೆ ಬರೆಯಿರಿ. ಇನ್ನೂ ಪಾವತಿಯಾಗದ ಮೊತ್ತ ಹೊಸ ಖಾತೆಗೆ ಹೋಗುತ್ತದೆ.
+Every invoice and claim uses this account unless you choose another.,ನೀವು ಬೇರೆ ಖಾತೆ ಆಯ್ಕೆಮಾಡದಿದ್ದರೆ ಪ್ರತಿ ಇನ್‌ವಾಯ್ಸ್ ಮತ್ತು ಕ್ಲೇಮ್‌ಗೆ ಇದೇ ಖಾತೆ ಬಳಕೆಯಾಗುತ್ತದೆ.
+Name on the account,ಖಾತೆಯಲ್ಲಿರುವ ಹೆಸರು
+Account number,ಖಾತೆ ಸಂಖ್ಯೆ
+Type the account number again,ಖಾತೆ ಸಂಖ್ಯೆಯನ್ನು ಮತ್ತೆ ಬರೆಯಿರಿ
+IFSC code,IFSC ಕೋಡ್
+"On your cheque book or passbook, like ABCD0123456","ನಿಮ್ಮ ಚೆಕ್‌ಬುಕ್ ಅಥವಾ ಪಾಸ್‌ಬುಕ್‌ನಲ್ಲಿದೆ, ಉದಾ. ABCD0123456"
+Use this account unless I choose another,ನಾನು ಬೇರೆ ಆಯ್ಕೆಮಾಡದಿದ್ದರೆ ಈ ಖಾತೆ ಬಳಸಿ
+Only the finance team sees the full number. The people who approve your claims see the last four digits.,ಪೂರ್ಣ ಸಂಖ್ಯೆ ಹಣಕಾಸು ತಂಡಕ್ಕೆ ಮಾತ್ರ ಕಾಣುತ್ತದೆ. ಅನುಮೋದಿಸುವವರಿಗೆ ಕೊನೆಯ ನಾಲ್ಕು ಅಂಕಿಗಳು ಮಾತ್ರ ಕಾಣುತ್ತವೆ.
+Save account,ಖಾತೆ ಉಳಿಸಿ
+Enter the name on the account.,ಖಾತೆಯಲ್ಲಿರುವ ಹೆಸರನ್ನು ಬರೆಯಿರಿ.
+Check the account number. It has 9 to 18 digits.,ಖಾತೆ ಸಂಖ್ಯೆ ಪರಿಶೀಲಿಸಿ. ಅದರಲ್ಲಿ 9 ರಿಂದ 18 ಅಂಕಿಗಳಿರುತ್ತವೆ.
+"Check the IFSC code. It has 11 letters and numbers, like ABCD0123456.","IFSC ಕೋಡ್ ಪರಿಶೀಲಿಸಿ. ಅದರಲ್ಲಿ 11 ಅಕ್ಷರ ಮತ್ತು ಅಂಕಿಗಳಿರುತ್ತವೆ, ಉದಾ. ABCD0123456."
+The two numbers are not the same.,ಎರಡು ಸಂಖ್ಯೆಗಳು ಒಂದೇ ಆಗಿಲ್ಲ.
+Your invoice,ನಿಮ್ಮ ಇನ್‌ವಾಯ್ಸ್
+This needs a fix,ಇದನ್ನು ಸರಿಪಡಿಸಬೇಕು
+Pay into,ಈ ಖಾತೆಗೆ ಪಾವತಿಸಿ
+The bank account was changed after this was approved. Check with them before you pay.,ಅನುಮೋದನೆಯ ನಂತರ ಬ್ಯಾಂಕ್ ಖಾತೆ ಬದಲಾಗಿದೆ. ಪಾವತಿಸುವ ಮೊದಲು ಅವರನ್ನು ಕೇಳಿ.
+Copied,ನಕಲಿಸಲಾಗಿದೆ
+Copy account details,ಖಾತೆ ವಿವರ ನಕಲಿಸಿ
+This browser did not allow copying. Select the number instead.,ಈ ಬ್ರೌಸರ್ ನಕಲಿಸಲು ಬಿಡಲಿಲ್ಲ. ಸಂಖ್ಯೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ ನಕಲಿಸಿ.
+Bills,ಬಿಲ್‌ಗಳು
+The files are still being sent.,ಫೈಲ್‌ಗಳನ್ನು ಇನ್ನೂ ಕಳುಹಿಸಲಾಗುತ್ತಿದೆ.
+Download,ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ
+Open the record,ದಾಖಲೆ ತೆರೆಯಿರಿ
+Invoice date,ಇನ್‌ವಾಯ್ಸ್ ದಿನಾಂಕ
+Add a new file,ಹೊಸ ಫೈಲ್ ಸೇರಿಸಿ
+Take a photo or choose a file,ಫೋಟೋ ತೆಗೆಯಿರಿ ಅಥವಾ ಫೈಲ್ ಆಯ್ಕೆಮಾಡಿ
+"PDF, JPG or PNG, up to 10 MB each","PDF, JPG ಅಥವಾ PNG, ಪ್ರತಿಯೊಂದೂ 10 MB ವರೆಗೆ"
+The files already sent stay with it.,ಈಗಾಗಲೇ ಕಳುಹಿಸಿದ ಫೈಲ್‌ಗಳು ಇದರ ಜೊತೆಗೇ ಇರುತ್ತವೆ.
+What needs fixing?,ಏನು ಸರಿಪಡಿಸಬೇಕು?
+They see this with the claim.,ಅವರಿಗೆ ಇದು ಕ್ಲೇಮ್ ಜೊತೆ ಕಾಣುತ್ತದೆ.
+Mark as paid,ಪಾವತಿಸಲಾಗಿದೆ ಎಂದು ಗುರುತಿಸಿ
+Send again,ಮತ್ತೆ ಕಳುಹಿಸಿ
+Paid,ಪಾವತಿಯಾಗಿದೆ
+Waiting for the finance team,ಹಣಕಾಸು ತಂಡಕ್ಕಾಗಿ ಕಾಯಲಾಗುತ್ತಿದೆ
+Waiting for the central team,ಕೇಂದ್ರ ತಂಡಕ್ಕಾಗಿ ಕಾಯಲಾಗುತ್ತಿದೆ
+Waiting for the state manager,ರಾಜ್ಯ ವ್ಯವಸ್ಥಾಪಕರಿಗಾಗಿ ಕಾಯಲಾಗುತ್ತಿದೆ
+My invoices and claims,ನನ್ನ ಇನ್‌ವಾಯ್ಸ್ ಮತ್ತು ಕ್ಲೇಮ್‌ಗಳು
+"First, tell us where to pay you","ಮೊದಲು, ಎಲ್ಲಿ ಪಾವತಿಸಬೇಕು ಎಂದು ತಿಳಿಸಿ"
+You fill this once. Then you can send invoices and claims.,ಇದನ್ನು ಒಮ್ಮೆ ಮಾತ್ರ ತುಂಬಬೇಕು. ನಂತರ ಇನ್‌ವಾಯ್ಸ್ ಮತ್ತು ಕ್ಲೇಮ್ ಕಳುಹಿಸಬಹುದು.
+Add bank account,ಬ್ಯಾಂಕ್ ಖಾತೆ ಸೇರಿಸಿ
+Add invoice,ಇನ್‌ವಾಯ್ಸ್ ಸೇರಿಸಿ
+Claim a reimbursement,ವೆಚ್ಚ ಮರುಪಾವತಿ ಕೇಳಿ
+Your submissions,ನೀವು ಕಳುಹಿಸಿದವು
+paid {0},{0} ರಂದು ಪಾವತಿಯಾಗಿದೆ
+sent {0},{0} ರಂದು ಕಳುಹಿಸಲಾಗಿದೆ
+approved {0},{0} ರಂದು ಅನುಮೋದಿಸಲಾಗಿದೆ
+Nothing with this status.,ಈ ಸ್ಥಿತಿಯಲ್ಲಿ ಏನೂ ಇಲ್ಲ.
+Nothing sent yet.,ಇನ್ನೂ ಏನೂ ಕಳುಹಿಸಿಲ್ಲ.
+Bank accounts,ಬ್ಯಾಂಕ್ ಖಾತೆಗಳು
+Used unless you choose another,ಬೇರೆ ಆಯ್ಕೆಮಾಡದಿದ್ದರೆ ಇದೇ ಬಳಕೆಯಾಗುತ್ತದೆ
+Add another account,ಇನ್ನೊಂದು ಖಾತೆ ಸೇರಿಸಿ
+"Your state manager approves it, then the finance team pays.","ನಿಮ್ಮ ರಾಜ್ಯ ವ್ಯವಸ್ಥಾಪಕರು ಅನುಮೋದಿಸುತ್ತಾರೆ, ನಂತರ ಹಣಕಾಸು ತಂಡ ಪಾವತಿಸುತ್ತದೆ."
+"The central team approves it, then the finance team pays.","ಕೇಂದ್ರ ತಂಡ ಅನುಮೋದಿಸುತ್ತದೆ, ನಂತರ ಹಣಕಾಸು ತಂಡ ಪಾವತಿಸುತ್ತದೆ."
+What was it for?,ಇದು ಯಾವುದಕ್ಕಾಗಿ?
+"Your own records, newest first","ನಿಮ್ಮ ಸ್ವಂತ ದಾಖಲೆಗಳು, ಹೊಸದು ಮೊದಲು"
+You have no records of this kind yet.,ಈ ರೀತಿಯ ದಾಖಲೆಗಳು ನಿಮ್ಮಲ್ಲಿ ಇನ್ನೂ ಇಲ್ಲ.
+Add as many as you need,ಬೇಕಾದಷ್ಟು ಸೇರಿಸಿ
+"Total of the bills, in rupees","ಬಿಲ್‌ಗಳ ಒಟ್ಟು ಮೊತ್ತ, ರೂಪಾಯಿಗಳಲ್ಲಿ"
+Choose where to pay you.,ಎಲ್ಲಿ ಪಾವತಿಸಬೇಕು ಎಂದು ಆಯ್ಕೆಮಾಡಿ.
+Enter the date on the invoice.,ಇನ್‌ವಾಯ್ಸ್‌ನಲ್ಲಿರುವ ದಿನಾಂಕ ನಮೂದಿಸಿ.
+The invoice date cannot be in the future.,ಇನ್‌ವಾಯ್ಸ್ ದಿನಾಂಕ ಮುಂದಿನದಾಗಿರಬಾರದು.
+Choose what the bills were for.,ಬಿಲ್‌ಗಳು ಯಾವುದಕ್ಕಾಗಿ ಎಂದು ಆಯ್ಕೆಮಾಡಿ.
+Choose the record.,ದಾಖಲೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ.
+Enter the total of the bills.,ಬಿಲ್‌ಗಳ ಒಟ್ಟು ಮೊತ್ತ ನಮೂದಿಸಿ.
+Add the invoice.,ಇನ್‌ವಾಯ್ಸ್ ಸೇರಿಸಿ.
+Add at least one bill.,ಕನಿಷ್ಠ ಒಂದು ಬಿಲ್ ಸೇರಿಸಿ.
+Only what a state manager or the central team has approved,ರಾಜ್ಯ ವ್ಯವಸ್ಥಾಪಕರು ಅಥವಾ ಕೇಂದ್ರ ತಂಡ ಅನುಮೋದಿಸಿದವು ಮಾತ್ರ
+Approve what state managers send. Follow everything else.,ರಾಜ್ಯ ವ್ಯವಸ್ಥಾಪಕರು ಕಳುಹಿಸಿದ್ದನ್ನು ಅನುಮೋದಿಸಿ. ಉಳಿದದ್ದನ್ನು ನೋಡಿ.
+Invoices and reimbursements from fellows in {0},{0} ಫೆಲೋಗಳ ಇನ್‌ವಾಯ್ಸ್ ಮತ್ತು ಮರುಪಾವತಿಗಳು
+Add my own,ನನ್ನದನ್ನು ಸೇರಿಸಿ
+Download all shown,ಕಾಣುವ ಎಲ್ಲವನ್ನೂ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ
+State managers to approve,ಅನುಮೋದಿಸಬೇಕಾದ ರಾಜ್ಯ ವ್ಯವಸ್ಥಾಪಕರು
+Type: All,ವಿಧ: ಎಲ್ಲಾ
+What it was for,ಯಾವುದಕ್ಕಾಗಿ
+Category: All,ವರ್ಗ: ಎಲ್ಲಾ
+Status: All,ಸ್ಥಿತಿ: ಎಲ್ಲಾ
+Approved in,ಅನುಮೋದಿಸಿದ ತಿಂಗಳು
+Sent in,ಕಳುಹಿಸಿದ ತಿಂಗಳು
+Clear,ತೆರವುಗೊಳಿಸಿ
+{0} selected,{0} ಆಯ್ಕೆಯಾಗಿದೆ
+Select all,ಎಲ್ಲವನ್ನೂ ಆಯ್ಕೆಮಾಡಿ
+Select {0},{0} ಆಯ್ಕೆಮಾಡಿ
+See the file,ಫೈಲ್ ನೋಡಿ
+Showing the newest {0} of {1}. Filter to see the rest.,{1} ರಲ್ಲಿ ಹೊಸ {0} ಕಾಣುತ್ತಿವೆ. ಉಳಿದವನ್ನು ನೋಡಲು ಫಿಲ್ಟರ್ ಮಾಡಿ.
+A download has every file and a sheet listing them.,ಡೌನ್‌ಲೋಡ್‌ನಲ್ಲಿ ಎಲ್ಲಾ ಫೈಲ್‌ಗಳು ಮತ್ತು ಅವುಗಳ ಪಟ್ಟಿಯ ಶೀಟ್ ಇರುತ್ತದೆ.
+Nothing matches,ಏನೂ ಹೊಂದಿಕೆಯಾಗುತ್ತಿಲ್ಲ
+Nothing to pay,ಪಾವತಿಸಲು ಏನೂ ಇಲ್ಲ
+Nothing to approve,ಅನುಮೋದಿಸಲು ಏನೂ ಇಲ್ಲ
+To pay,ಪಾವತಿಸಬೇಕು
+Approve {0},{0} ಅನುಮೋದಿಸಿ
+Mark {0} as paid,{0} ಪಾವತಿಸಲಾಗಿದೆ ಎಂದು ಗುರುತಿಸಿ
+Someone else changed this record while you were editing. Open it again to see the latest.,ನೀವು ತಿದ್ದುತ್ತಿದ್ದಾಗ ಬೇರೊಬ್ಬರು ಈ ದಾಖಲೆಯನ್ನು ಬದಲಿಸಿದ್ದಾರೆ. ಹೊಸದನ್ನು ನೋಡಲು ಮತ್ತೆ ತೆರೆಯಿರಿ.
+{0} has no file yet. Its upload may still be on the way.,{0} ಅವರ ಫೈಲ್ ಇನ್ನೂ ಇಲ್ಲ. ಅದು ಇನ್ನೂ ಬರುತ್ತಿರಬಹುದು.
+That is more than {0}. Filter by month or state first.,ಇದು {0} ಕ್ಕಿಂತ ಹೆಚ್ಚು. ಮೊದಲು ತಿಂಗಳು ಅಥವಾ ರಾಜ್ಯದಿಂದ ಫಿಲ್ಟರ್ ಮಾಡಿ.
+Approved for payment,ಪಾವತಿಗೆ ಅನುಮೋದಿಸಲಾಗಿದೆ
+Your claim is approved. The finance team will pay it.,ನಿಮ್ಮ ಕ್ಲೇಮ್ ಅನುಮೋದನೆಯಾಗಿದೆ. ಹಣಕಾಸು ತಂಡ ಪಾವತಿಸುತ್ತದೆ.
+New payment to make,ಹೊಸ ಪಾವತಿ ಮಾಡಬೇಕು
+A claim was approved for payment.,ಒಂದು ಕ್ಲೇಮ್ ಪಾವತಿಗೆ ಅನುಮೋದನೆಯಾಗಿದೆ.
+Claim sent back,ಕ್ಲೇಮ್ ಹಿಂದೆ ಕಳುಹಿಸಲಾಗಿದೆ
+Your claim needs a fix before it can be paid.,ಪಾವತಿಗೆ ಮೊದಲು ನಿಮ್ಮ ಕ್ಲೇಮ್ ಸರಿಪಡಿಸಬೇಕು.
+Payment made,ಪಾವತಿ ಮಾಡಲಾಗಿದೆ
+The finance team marked your claim as paid.,ಹಣಕಾಸು ತಂಡ ನಿಮ್ಮ ಕ್ಲೇಮ್ ಪಾವತಿಯಾಗಿದೆ ಎಂದು ಗುರುತಿಸಿದೆ.
+The finance team marked a claim as paid.,ಹಣಕಾಸು ತಂಡ ಒಂದು ಕ್ಲೇಮ್ ಪಾವತಿಯಾಗಿದೆ ಎಂದು ಗುರುತಿಸಿದೆ.
+New claim to approve,ಅನುಮೋದಿಸಲು ಹೊಸ ಕ್ಲೇಮ್
+An invoice or a reimbursement is waiting for you.,ಒಂದು ಇನ್‌ವಾಯ್ಸ್ ಅಥವಾ ಮರುಪಾವತಿ ನಿಮಗಾಗಿ ಕಾಯುತ್ತಿದೆ.
+Finance team,ಹಣಕಾಸು ತಂಡ
+Invoice,ಇನ್‌ವಾಯ್ಸ್
+To approve,ಅನುಮೋದಿಸಬೇಕು

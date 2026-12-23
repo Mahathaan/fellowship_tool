@@ -1606,3 +1606,147 @@ Video topics,வீடியோ தலைப்புகள்
 Districts,மாவட்டங்கள்
 ↑ {0} on {1},{1} ஐ விட ↑ {0}
 ↓ {0} on {1},{1} ஐ விட ↓ {0}
+Dated {0},தேதி {0}
+1 file,1 கோப்பு
+Which awareness session?,எந்த விழிப்புணர்வு அமர்வு?
+Which counselling?,எந்த ஆலோசனை?
+Relocation,இடமாற்றம்
+Payments,கட்டணங்கள்
+Finance,நிதி
+Menu,மெனு
+Session report,அமர்வு அறிக்கை
+Reimbursement,செலவு திரும்பப் பெறல்
+It has to be approved before it is paid. You can follow it under Finance.,பணம் தரும் முன் இதற்கு ஒப்புதல் தேவை. நிதி பகுதியில் இதைப் பார்க்கலாம்.
+Go to Finance,நிதிக்குச் செல்லவும்
+Invoice submitted,இன்வாய்ஸ் அனுப்பப்பட்டது
+Claim submitted,கோரிக்கை அனுப்பப்பட்டது
+1 claim to approve,ஒப்புதலுக்கு 1 கோரிக்கை
+{0} claims to approve,ஒப்புதலுக்கு {0} கோரிக்கைகள்
+Invoices and reimbursements waiting for you.,இன்வாய்ஸ்களும் செலவுக் கோரிக்கைகளும் உங்களுக்காகக் காத்திருக்கின்றன.
+1 claim was sent back to you,1 கோரிக்கை உங்களுக்குத் திருப்பி அனுப்பப்பட்டது
+{0} claims were sent back to you,{0} கோரிக்கைகள் உங்களுக்குத் திருப்பி அனுப்பப்பட்டன
+Fix it so it can be paid.,பணம் கிடைக்க இதைச் சரிசெய்யவும்.
+Report this session,இந்த அமர்வைப் பற்றி அறிக்கை தரவும்
+Date it was held,நடந்த தேதி
+Choose the day the session was held.,அமர்வு நடந்த நாளைத் தேர்ந்தெடுக்கவும்.
+Did this session happen?,இந்த அமர்வு நடந்ததா?
+"Add how many came, what they asked, and photos.","எத்தனை பேர் வந்தார்கள், என்ன கேட்டார்கள் என எழுதி, படங்களைச் சேர்க்கவும்."
+Change the plan,திட்டத்தை மாற்றவும்
+Edit this record,இந்தப் பதிவைத் திருத்தவும்
+Edit record,பதிவைத் திருத்தவும்
+Changes,மாற்றங்கள்
+Already checked by your state manager,உங்கள் மாநில மேலாளர் இதை ஏற்கனவே சரிபார்த்துள்ளார்
+Saving a change sends it for a check again.,மாற்றத்தைச் சேமித்தால் இது மீண்டும் சரிபார்ப்புக்குச் செல்லும்.
+Save changes,மாற்றங்களைச் சேமிக்கவும்
+Change bank account,வங்கிக் கணக்கை மாற்றவும்
+Where should we pay you?,உங்களுக்கு எங்கே பணம் அனுப்ப வேண்டும்?
+Type the details again. Anything not paid yet will go to the new account.,விவரங்களை மீண்டும் எழுதவும். இன்னும் தரப்படாத பணம் புதிய கணக்குக்குச் செல்லும்.
+Every invoice and claim uses this account unless you choose another.,"நீங்கள் வேறு கணக்கைத் தேர்ந்தெடுக்காவிட்டால், எல்லா இன்வாய்ஸ்களுக்கும் கோரிக்கைகளுக்கும் இதுவே பயன்படும்."
+Name on the account,கணக்கில் உள்ள பெயர்
+Account number,கணக்கு எண்
+Type the account number again,கணக்கு எண்ணை மீண்டும் எழுதவும்
+IFSC code,IFSC குறியீடு
+"On your cheque book or passbook, like ABCD0123456","உங்கள் காசோலை அல்லது பாஸ்புக்கில் இருக்கும், எ.கா. ABCD0123456"
+Use this account unless I choose another,நான் வேறு தேர்ந்தெடுக்காவிட்டால் இந்தக் கணக்கைப் பயன்படுத்தவும்
+Only the finance team sees the full number. The people who approve your claims see the last four digits.,முழு எண்ணை நிதிக் குழு மட்டுமே பார்க்கும். ஒப்புதல் தருபவர்கள் கடைசி நான்கு இலக்கங்களை மட்டுமே பார்ப்பார்கள்.
+Save account,கணக்கைச் சேமிக்கவும்
+Enter the name on the account.,கணக்கில் உள்ள பெயரை எழுதவும்.
+Check the account number. It has 9 to 18 digits.,கணக்கு எண்ணைச் சரிபார்க்கவும். அதில் 9 முதல் 18 இலக்கங்கள் இருக்கும்.
+"Check the IFSC code. It has 11 letters and numbers, like ABCD0123456.","IFSC குறியீட்டைச் சரிபார்க்கவும். அதில் 11 எழுத்துகளும் எண்களும் இருக்கும், எ.கா. ABCD0123456."
+The two numbers are not the same.,இரண்டு எண்களும் ஒன்றாக இல்லை.
+Your invoice,உங்கள் இன்வாய்ஸ்
+This needs a fix,இதைச் சரிசெய்ய வேண்டும்
+Pay into,இந்தக் கணக்கில் செலுத்தவும்
+The bank account was changed after this was approved. Check with them before you pay.,ஒப்புதலுக்குப் பிறகு வங்கிக் கணக்கு மாற்றப்பட்டது. பணம் அனுப்பும் முன் அவர்களிடம் உறுதி செய்யவும்.
+Copied,நகலெடுக்கப்பட்டது
+Copy account details,கணக்கு விவரங்களை நகலெடுக்கவும்
+This browser did not allow copying. Select the number instead.,இந்த உலாவி நகலெடுக்க அனுமதிக்கவில்லை. எண்ணைத் தேர்ந்தெடுத்து நகலெடுக்கவும்.
+Bills,பில்கள்
+The files are still being sent.,கோப்புகள் இன்னும் அனுப்பப்படுகின்றன.
+Download,பதிவிறக்கவும்
+Open the record,பதிவைத் திறக்கவும்
+Invoice date,இன்வாய்ஸ் தேதி
+Add a new file,புதிய கோப்பைச் சேர்க்கவும்
+Take a photo or choose a file,படம் எடுக்கவும் அல்லது கோப்பைத் தேர்ந்தெடுக்கவும்
+"PDF, JPG or PNG, up to 10 MB each","PDF, JPG அல்லது PNG, ஒவ்வொன்றும் 10 MB வரை"
+The files already sent stay with it.,ஏற்கனவே அனுப்பிய கோப்புகள் இதனுடன் இருக்கும்.
+What needs fixing?,எதைச் சரிசெய்ய வேண்டும்?
+They see this with the claim.,கோரிக்கையுடன் இது அவர்களுக்குத் தெரியும்.
+Mark as paid,பணம் செலுத்தியதாகக் குறிக்கவும்
+Send again,மீண்டும் அனுப்பவும்
+Paid,பணம் செலுத்தப்பட்டது
+Waiting for the finance team,நிதிக் குழுவுக்காகக் காத்திருக்கிறது
+Waiting for the central team,மையக் குழுவுக்காகக் காத்திருக்கிறது
+Waiting for the state manager,மாநில மேலாளருக்காகக் காத்திருக்கிறது
+My invoices and claims,என் இன்வாய்ஸ்களும் கோரிக்கைகளும்
+"First, tell us where to pay you","முதலில், எங்கே பணம் அனுப்ப வேண்டும் எனச் சொல்லவும்"
+You fill this once. Then you can send invoices and claims.,இதை ஒருமுறை மட்டும் நிரப்பினால் போதும். பிறகு இன்வாய்ஸ்களையும் கோரிக்கைகளையும் அனுப்பலாம்.
+Add bank account,வங்கிக் கணக்கைச் சேர்க்கவும்
+Add invoice,இன்வாய்ஸ் சேர்க்கவும்
+Claim a reimbursement,செலவைத் திரும்பக் கோரவும்
+Your submissions,நீங்கள் அனுப்பியவை
+paid {0},{0} அன்று செலுத்தப்பட்டது
+sent {0},{0} அன்று அனுப்பப்பட்டது
+approved {0},{0} அன்று ஒப்புதல்
+Nothing with this status.,இந்த நிலையில் எதுவும் இல்லை.
+Nothing sent yet.,இன்னும் எதுவும் அனுப்பவில்லை.
+Bank accounts,வங்கிக் கணக்குகள்
+Used unless you choose another,வேறு தேர்ந்தெடுக்காவிட்டால் இதுவே பயன்படும்
+Add another account,மற்றொரு கணக்கைச் சேர்க்கவும்
+"Your state manager approves it, then the finance team pays.","உங்கள் மாநில மேலாளர் ஒப்புதல் தருவார், பிறகு நிதிக் குழு பணம் செலுத்தும்."
+"The central team approves it, then the finance team pays.","மையக் குழு ஒப்புதல் தரும், பிறகு நிதிக் குழு பணம் செலுத்தும்."
+What was it for?,இது எதற்காக?
+"Your own records, newest first","உங்கள் சொந்தப் பதிவுகள், புதியவை முதலில்"
+You have no records of this kind yet.,இந்த வகைப் பதிவு உங்களிடம் இன்னும் இல்லை.
+Add as many as you need,தேவையான அளவு சேர்க்கவும்
+"Total of the bills, in rupees","பில்களின் மொத்தம், ரூபாயில்"
+Choose where to pay you.,எங்கே பணம் அனுப்ப வேண்டும் எனத் தேர்ந்தெடுக்கவும்.
+Enter the date on the invoice.,இன்வாய்ஸில் உள்ள தேதியை எழுதவும்.
+The invoice date cannot be in the future.,இன்வாய்ஸ் தேதி எதிர்காலத்தில் இருக்கக் கூடாது.
+Choose what the bills were for.,பில்கள் எதற்காக எனத் தேர்ந்தெடுக்கவும்.
+Choose the record.,பதிவைத் தேர்ந்தெடுக்கவும்.
+Enter the total of the bills.,பில்களின் மொத்தத்தை எழுதவும்.
+Add the invoice.,இன்வாய்ஸைச் சேர்க்கவும்.
+Add at least one bill.,குறைந்தது ஒரு பில்லைச் சேர்க்கவும்.
+Only what a state manager or the central team has approved,மாநில மேலாளர் அல்லது மையக் குழு ஒப்புதல் தந்தவை மட்டும்
+Approve what state managers send. Follow everything else.,மாநில மேலாளர்கள் அனுப்புவதற்கு ஒப்புதல் தரவும். மற்றவற்றைப் பார்க்கவும்.
+Invoices and reimbursements from fellows in {0},{0} ஃபெலோக்களின் இன்வாய்ஸ்களும் செலவுக் கோரிக்கைகளும்
+Add my own,என்னுடையதைச் சேர்க்கவும்
+Download all shown,காட்டப்படும் அனைத்தையும் பதிவிறக்கவும்
+State managers to approve,ஒப்புதலுக்குள்ள மாநில மேலாளர்கள்
+Type: All,வகை: அனைத்தும்
+What it was for,எதற்காக
+Category: All,பிரிவு: அனைத்தும்
+Status: All,நிலை: அனைத்தும்
+Approved in,ஒப்புதல் மாதம்
+Sent in,அனுப்பிய மாதம்
+Clear,அழிக்கவும்
+{0} selected,{0} தேர்ந்தெடுக்கப்பட்டன
+Select all,அனைத்தையும் தேர்ந்தெடுக்கவும்
+Select {0},{0} தேர்ந்தெடுக்கவும்
+See the file,கோப்பைப் பார்க்கவும்
+Showing the newest {0} of {1}. Filter to see the rest.,{1} இல் புதிய {0} காட்டப்படுகின்றன. மற்றவற்றைப் பார்க்க வடிகட்டவும்.
+A download has every file and a sheet listing them.,பதிவிறக்கத்தில் எல்லாக் கோப்புகளும் அவற்றின் பட்டியலும் இருக்கும்.
+Nothing matches,எதுவும் பொருந்தவில்லை
+Nothing to pay,செலுத்த எதுவும் இல்லை
+Nothing to approve,ஒப்புதலுக்கு எதுவும் இல்லை
+To pay,செலுத்த வேண்டியவை
+Approve {0},{0} ஒப்புதல் தரவும்
+Mark {0} as paid,{0} செலுத்தியதாகக் குறிக்கவும்
+Someone else changed this record while you were editing. Open it again to see the latest.,நீங்கள் திருத்தும்போது வேறொருவர் இந்தப் பதிவை மாற்றிவிட்டார். புதியதைப் பார்க்க மீண்டும் திறக்கவும்.
+{0} has no file yet. Its upload may still be on the way.,{0} இன் கோப்பு இன்னும் இல்லை. அது வந்துகொண்டிருக்கலாம்.
+That is more than {0}. Filter by month or state first.,இது {0} ஐ விட அதிகம். முதலில் மாதம் அல்லது மாநிலம் மூலம் வடிகட்டவும்.
+Approved for payment,பணம் தர ஒப்புதல் கிடைத்தது
+Your claim is approved. The finance team will pay it.,உங்கள் கோரிக்கைக்கு ஒப்புதல் கிடைத்தது. நிதிக் குழு பணம் செலுத்தும்.
+New payment to make,புதிய கட்டணம் செலுத்த வேண்டும்
+A claim was approved for payment.,ஒரு கோரிக்கைக்குப் பணம் தர ஒப்புதல் கிடைத்தது.
+Claim sent back,கோரிக்கை திருப்பி அனுப்பப்பட்டது
+Your claim needs a fix before it can be paid.,பணம் கிடைக்கும் முன் உங்கள் கோரிக்கையைச் சரிசெய்ய வேண்டும்.
+Payment made,பணம் செலுத்தப்பட்டுவிட்டது
+The finance team marked your claim as paid.,உங்கள் கோரிக்கைக்குப் பணம் செலுத்தியதாக நிதிக் குழு குறித்துள்ளது.
+The finance team marked a claim as paid.,ஒரு கோரிக்கைக்குப் பணம் செலுத்தியதாக நிதிக் குழு குறித்துள்ளது.
+New claim to approve,ஒப்புதலுக்குப் புதிய கோரிக்கை
+An invoice or a reimbursement is waiting for you.,ஒரு இன்வாய்ஸ் அல்லது செலவுக் கோரிக்கை உங்களுக்காகக் காத்திருக்கிறது.
+Finance team,நிதிக் குழு
+Invoice,இன்வாய்ஸ்
+To approve,ஒப்புதலுக்கு

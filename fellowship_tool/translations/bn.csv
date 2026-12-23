@@ -1606,3 +1606,147 @@ Video topics,ভিডিওর বিষয়
 Districts,জেলা
 ↑ {0} on {1},{1}-এর তুলনায় ↑ {0}
 ↓ {0} on {1},{1}-এর তুলনায় ↓ {0}
+Dated {0},তারিখ {0}
+1 file,1টি ফাইল
+Which awareness session?,কোন সচেতনতা সেশন?
+Which counselling?,কোন পরামর্শ?
+Relocation,স্থানান্তর
+Payments,পেমেন্ট
+Finance,অর্থ
+Menu,মেনু
+Session report,সেশনের রিপোর্ট
+Reimbursement,খরচ ফেরত
+It has to be approved before it is paid. You can follow it under Finance.,টাকা দেওয়ার আগে এটি অনুমোদিত হতে হবে। অর্থ বিভাগে এটি দেখতে পারবেন।
+Go to Finance,অর্থ বিভাগে যান
+Invoice submitted,ইনভয়েস পাঠানো হয়েছে
+Claim submitted,দাবি পাঠানো হয়েছে
+1 claim to approve,অনুমোদনের জন্য 1টি দাবি
+{0} claims to approve,অনুমোদনের জন্য {0}টি দাবি
+Invoices and reimbursements waiting for you.,ইনভয়েস ও খরচের দাবি আপনার অপেক্ষায় আছে।
+1 claim was sent back to you,1টি দাবি আপনাকে ফেরত পাঠানো হয়েছে
+{0} claims were sent back to you,{0}টি দাবি আপনাকে ফেরত পাঠানো হয়েছে
+Fix it so it can be paid.,টাকা পেতে এটি ঠিক করুন।
+Report this session,এই সেশনের রিপোর্ট দিন
+Date it was held,যে দিন হয়েছে
+Choose the day the session was held.,যে দিন সেশন হয়েছে তা বেছে নিন।
+Did this session happen?,এই সেশন কি হয়েছে?
+"Add how many came, what they asked, and photos.","কতজন এসেছিলেন, কী জিজ্ঞাসা করেছেন লিখুন এবং ছবি যোগ করুন।"
+Change the plan,পরিকল্পনা বদলান
+Edit this record,এই রেকর্ড সম্পাদনা করুন
+Edit record,রেকর্ড সম্পাদনা করুন
+Changes,পরিবর্তন
+Already checked by your state manager,আপনার রাজ্য ম্যানেজার এটি আগেই যাচাই করেছেন
+Saving a change sends it for a check again.,পরিবর্তন সংরক্ষণ করলে এটি আবার যাচাই হবে।
+Save changes,পরিবর্তন সংরক্ষণ করুন
+Change bank account,ব্যাংক অ্যাকাউন্ট বদলান
+Where should we pay you?,আপনাকে কোথায় টাকা দেব?
+Type the details again. Anything not paid yet will go to the new account.,বিবরণ আবার লিখুন। যা এখনও দেওয়া হয়নি তা নতুন অ্যাকাউন্টে যাবে।
+Every invoice and claim uses this account unless you choose another.,অন্যটি না বাছলে প্রতিটি ইনভয়েস ও দাবিতে এই অ্যাকাউন্টই ব্যবহার হবে।
+Name on the account,অ্যাকাউন্টের নাম
+Account number,অ্যাকাউন্ট নম্বর
+Type the account number again,অ্যাকাউন্ট নম্বর আবার লিখুন
+IFSC code,IFSC কোড
+"On your cheque book or passbook, like ABCD0123456","আপনার চেকবই বা পাসবইয়ে আছে, যেমন ABCD0123456"
+Use this account unless I choose another,আমি অন্যটি না বাছলে এই অ্যাকাউন্ট ব্যবহার করুন
+Only the finance team sees the full number. The people who approve your claims see the last four digits.,পুরো নম্বর শুধু অর্থ দল দেখে। যাঁরা দাবি অনুমোদন করেন তাঁরা শেষ চারটি সংখ্যা দেখেন।
+Save account,অ্যাকাউন্ট সংরক্ষণ করুন
+Enter the name on the account.,অ্যাকাউন্টের নাম লিখুন।
+Check the account number. It has 9 to 18 digits.,অ্যাকাউন্ট নম্বর দেখুন। এতে 9 থেকে 18টি সংখ্যা থাকে।
+"Check the IFSC code. It has 11 letters and numbers, like ABCD0123456.","IFSC কোড দেখুন। এতে 11টি অক্ষর ও সংখ্যা থাকে, যেমন ABCD0123456।"
+The two numbers are not the same.,দুটি নম্বর এক নয়।
+Your invoice,আপনার ইনভয়েস
+This needs a fix,এটি ঠিক করতে হবে
+Pay into,এই অ্যাকাউন্টে দিন
+The bank account was changed after this was approved. Check with them before you pay.,অনুমোদনের পরে ব্যাংক অ্যাকাউন্ট বদলানো হয়েছে। টাকা দেওয়ার আগে তাঁদের জিজ্ঞাসা করুন।
+Copied,কপি হয়েছে
+Copy account details,অ্যাকাউন্টের বিবরণ কপি করুন
+This browser did not allow copying. Select the number instead.,এই ব্রাউজার কপি করতে দেয়নি। নম্বরটি বেছে নিয়ে কপি করুন।
+Bills,বিল
+The files are still being sent.,ফাইল এখনও পাঠানো হচ্ছে।
+Download,ডাউনলোড করুন
+Open the record,রেকর্ড খুলুন
+Invoice date,ইনভয়েসের তারিখ
+Add a new file,নতুন ফাইল যোগ করুন
+Take a photo or choose a file,ছবি তুলুন বা ফাইল বেছে নিন
+"PDF, JPG or PNG, up to 10 MB each","PDF, JPG বা PNG, প্রতিটি 10 MB পর্যন্ত"
+The files already sent stay with it.,আগে পাঠানো ফাইল এর সঙ্গেই থাকবে।
+What needs fixing?,কী ঠিক করতে হবে?
+They see this with the claim.,তাঁরা দাবির সঙ্গে এটি দেখবেন।
+Mark as paid,টাকা দেওয়া হয়েছে চিহ্নিত করুন
+Send again,আবার পাঠান
+Paid,টাকা দেওয়া হয়েছে
+Waiting for the finance team,অর্থ দলের অপেক্ষায়
+Waiting for the central team,কেন্দ্রীয় দলের অপেক্ষায়
+Waiting for the state manager,রাজ্য ম্যানেজারের অপেক্ষায়
+My invoices and claims,আমার ইনভয়েস ও দাবি
+"First, tell us where to pay you",আগে বলুন কোথায় টাকা দেব
+You fill this once. Then you can send invoices and claims.,এটি একবারই পূরণ করবেন। তারপর ইনভয়েস ও দাবি পাঠাতে পারবেন।
+Add bank account,ব্যাংক অ্যাকাউন্ট যোগ করুন
+Add invoice,ইনভয়েস যোগ করুন
+Claim a reimbursement,খরচ ফেরত দাবি করুন
+Your submissions,আপনি যা পাঠিয়েছেন
+paid {0},{0} টাকা দেওয়া হয়েছে
+sent {0},{0} পাঠানো হয়েছে
+approved {0},{0} অনুমোদিত
+Nothing with this status.,এই অবস্থায় কিছু নেই।
+Nothing sent yet.,এখনও কিছু পাঠানো হয়নি।
+Bank accounts,ব্যাংক অ্যাকাউন্ট
+Used unless you choose another,অন্যটি না বাছলে এটিই ব্যবহার হয়
+Add another account,আরেকটি অ্যাকাউন্ট যোগ করুন
+"Your state manager approves it, then the finance team pays.","আপনার রাজ্য ম্যানেজার অনুমোদন করেন, তারপর অর্থ দল টাকা দেয়।"
+"The central team approves it, then the finance team pays.","কেন্দ্রীয় দল অনুমোদন করে, তারপর অর্থ দল টাকা দেয়।"
+What was it for?,এটি কীসের জন্য ছিল?
+"Your own records, newest first","আপনার নিজের রেকর্ড, নতুনগুলি আগে"
+You have no records of this kind yet.,এই ধরনের কোনও রেকর্ড আপনার এখনও নেই।
+Add as many as you need,যত দরকার তত যোগ করুন
+"Total of the bills, in rupees","বিলের মোট, টাকায়"
+Choose where to pay you.,কোথায় টাকা দেব তা বেছে নিন।
+Enter the date on the invoice.,ইনভয়েসের তারিখ লিখুন।
+The invoice date cannot be in the future.,ইনভয়েসের তারিখ ভবিষ্যতের হতে পারে না।
+Choose what the bills were for.,বিলগুলি কীসের জন্য তা বেছে নিন।
+Choose the record.,রেকর্ড বেছে নিন।
+Enter the total of the bills.,বিলের মোট লিখুন।
+Add the invoice.,ইনভয়েসটি যোগ করুন।
+Add at least one bill.,অন্তত একটি বিল যোগ করুন।
+Only what a state manager or the central team has approved,রাজ্য ম্যানেজার বা কেন্দ্রীয় দল যা অনুমোদন করেছে শুধু তাই
+Approve what state managers send. Follow everything else.,রাজ্য ম্যানেজাররা যা পাঠান তা অনুমোদন করুন। বাকি সব দেখুন।
+Invoices and reimbursements from fellows in {0},{0} এর ফেলোদের ইনভয়েস ও খরচের দাবি
+Add my own,আমারটি যোগ করুন
+Download all shown,যা দেখাচ্ছে সব ডাউনলোড করুন
+State managers to approve,অনুমোদনের জন্য রাজ্য ম্যানেজার
+Type: All,ধরন: সব
+What it was for,কীসের জন্য ছিল
+Category: All,শ্রেণি: সব
+Status: All,অবস্থা: সব
+Approved in,অনুমোদনের মাস
+Sent in,পাঠানোর মাস
+Clear,মুছুন
+{0} selected,{0}টি বাছা হয়েছে
+Select all,সব বেছে নিন
+Select {0},{0} বেছে নিন
+See the file,ফাইল দেখুন
+Showing the newest {0} of {1}. Filter to see the rest.,{1}টির মধ্যে নতুন {0}টি দেখাচ্ছে। বাকিগুলি দেখতে ফিল্টার করুন।
+A download has every file and a sheet listing them.,ডাউনলোডে প্রতিটি ফাইল ও তার তালিকার একটি শিট থাকে।
+Nothing matches,কিছু মেলেনি
+Nothing to pay,টাকা দেওয়ার কিছু নেই
+Nothing to approve,অনুমোদনের কিছু নেই
+To pay,টাকা দিতে হবে
+Approve {0},{0}টি অনুমোদন করুন
+Mark {0} as paid,{0}টির টাকা দেওয়া হয়েছে চিহ্নিত করুন
+Someone else changed this record while you were editing. Open it again to see the latest.,আপনি সম্পাদনার সময় অন্য কেউ এই রেকর্ড বদলেছেন। নতুনটি দেখতে আবার খুলুন।
+{0} has no file yet. Its upload may still be on the way.,{0} এর এখনও কোনও ফাইল নেই। হয়তো এখনও আসছে।
+That is more than {0}. Filter by month or state first.,এটি {0} এর বেশি। আগে মাস বা রাজ্য দিয়ে ফিল্টার করুন।
+Approved for payment,পেমেন্টের জন্য অনুমোদিত
+Your claim is approved. The finance team will pay it.,আপনার দাবি অনুমোদিত হয়েছে। অর্থ দল টাকা দেবে।
+New payment to make,নতুন পেমেন্ট করতে হবে
+A claim was approved for payment.,একটি দাবি পেমেন্টের জন্য অনুমোদিত হয়েছে।
+Claim sent back,দাবি ফেরত পাঠানো হয়েছে
+Your claim needs a fix before it can be paid.,টাকা দেওয়ার আগে আপনার দাবি ঠিক করতে হবে।
+Payment made,পেমেন্ট হয়েছে
+The finance team marked your claim as paid.,অর্থ দল আপনার দাবির টাকা দেওয়া হয়েছে বলে চিহ্নিত করেছে।
+The finance team marked a claim as paid.,অর্থ দল একটি দাবির টাকা দেওয়া হয়েছে বলে চিহ্নিত করেছে।
+New claim to approve,অনুমোদনের জন্য নতুন দাবি
+An invoice or a reimbursement is waiting for you.,একটি ইনভয়েস বা খরচের দাবি আপনার অপেক্ষায় আছে।
+Finance team,অর্থ দল
+Invoice,ইনভয়েস
+To approve,অনুমোদন বাকি

@@ -96,9 +96,12 @@ export function toDoc(d, user, state) {
     participants_profile_other: d.participants_profile === 'Other' ? d.participants_profile_other : '',
   }
   if (!held) return { ...doc, scheduled_date: `${d.date} 00:00:00` }
+  return { ...doc, ...outcome(d) }
+}
+
+function outcome(d) {
   const follow = d.follow_up_required === 'Yes'
   return {
-    ...doc,
     session_date: d.date,
     number_of_attendees: Number(d.number_of_attendees),
     participant_learnings: d.participant_learnings,
@@ -109,3 +112,19 @@ export function toDoc(d, user, state) {
     systemic_issues: d.systemic_issues,
   }
 }
+
+// Reporting a planned session: only what is new since the plan.
+export function blankReport(session, venue, date) {
+  const { number_of_attendees, participant_learnings, follow_up_required, follow_up_steps, follow_up_steps_other,
+    challenges_learnings, systemic_issues, photos, feedback_videos, attendance_sheet } = blankDraft()
+  return { session, venue, date, number_of_attendees, participant_learnings, follow_up_required, follow_up_steps,
+    follow_up_steps_other, challenges_learnings, systemic_issues, photos, feedback_videos, attendance_sheet }
+}
+
+export function checkReport(step, d, today) {
+  const e = check(step, d)
+  if (step === 'outcome' && (!d.date || d.date > today)) e.date = 'Choose the day the session was held.'
+  return e
+}
+
+export const toReportDoc = (d) => ({ status: 'Conducted', ...outcome(d) })

@@ -12,6 +12,7 @@ from contextlib import contextmanager
 
 import frappe
 from frappe import _
+from frappe.model.rename_doc import rename_doc
 
 from fellowship_tool.nyaaya_fellowship.permissions import assigned_state, is_unrestricted
 from fellowship_tool.nyaaya_fellowship.setup import IT_ROLE, MANAGER_ROLE, PM_ROLE
@@ -133,7 +134,7 @@ def merge(name, into):
 			"update `tabPre Litigation Support` set partner_organisation = %s where partner_organisation = %s",
 			(new.name, old.name),
 		)
-		frappe.rename_doc(DOCTYPE, old.name, new.name, merge=True, ignore_permissions=True, show_alert=False)
+		rename_doc(DOCTYPE, old.name, new.name, merge=True, ignore_permissions=True, show_alert=False)
 
 
 @frappe.whitelist(methods=["POST"])

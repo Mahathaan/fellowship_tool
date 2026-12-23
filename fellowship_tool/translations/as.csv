@@ -1606,3 +1606,147 @@ Video topics,ভিডিঅ'ৰ বিষয়
 Districts,জিলা
 ↑ {0} on {1},{1}ৰ তুলনাত ↑ {0}
 ↓ {0} on {1},{1}ৰ তুলনাত ↓ {0}
+Dated {0},তাৰিখ {0}
+1 file,1টা ফাইল
+Which awareness session?,কোনটো সজাগতা সভা?
+Which counselling?,কোনটো পৰামৰ্শ?
+Relocation,স্থানান্তৰ
+Payments,পৰিশোধ
+Finance,বিত্ত
+Menu,মেনু
+Session report,সভাৰ প্ৰতিবেদন
+Reimbursement,খৰচ ঘূৰাই লোৱা
+It has to be approved before it is paid. You can follow it under Finance.,টকা দিয়াৰ আগতে ইয়াক অনুমোদন কৰিব লাগিব। বিত্তত ইয়াক চাব পাৰে।
+Go to Finance,বিত্তলৈ যাওক
+Invoice submitted,ইনভইচ পঠোৱা হ'ল
+Claim submitted,দাবী পঠোৱা হ'ল
+1 claim to approve,অনুমোদনৰ বাবে 1টা দাবী
+{0} claims to approve,অনুমোদনৰ বাবে {0}টা দাবী
+Invoices and reimbursements waiting for you.,ইনভইচ আৰু খৰচৰ দাবীয়ে আপোনাৰ বাবে ৰৈ আছে।
+1 claim was sent back to you,1টা দাবী আপোনালৈ ঘূৰাই পঠোৱা হ'ল
+{0} claims were sent back to you,{0}টা দাবী আপোনালৈ ঘূৰাই পঠোৱা হ'ল
+Fix it so it can be paid.,টকা পাবলৈ ইয়াক ঠিক কৰক।
+Report this session,এই সভাৰ প্ৰতিবেদন দিয়ক
+Date it was held,যিদিনা হৈছিল
+Choose the day the session was held.,সভা হোৱা দিনটো বাছক।
+Did this session happen?,এই সভা হৈছিল নে?
+"Add how many came, what they asked, and photos.","কিমানজন আহিছিল, কি সুধিছিল লিখক আৰু ফটো যোগ কৰক।"
+Change the plan,পৰিকল্পনা সলনি কৰক
+Edit this record,এই ৰেকৰ্ড সম্পাদনা কৰক
+Edit record,ৰেকৰ্ড সম্পাদনা কৰক
+Changes,সলনিসমূহ
+Already checked by your state manager,আপোনাৰ ৰাজ্যিক মেনেজাৰে ইয়াক আগতেই পৰীক্ষা কৰিছে
+Saving a change sends it for a check again.,সলনি সাঁচিলে ইয়াক পুনৰ পৰীক্ষা কৰা হ'ব।
+Save changes,সলনি সাঁচক
+Change bank account,বেংক একাউণ্ট সলনি কৰক
+Where should we pay you?,আপোনাক ক'ত টকা দিম?
+Type the details again. Anything not paid yet will go to the new account.,বিৱৰণ পুনৰ লিখক। এতিয়াও নিদিয়া টকা নতুন একাউণ্টলৈ যাব।
+Every invoice and claim uses this account unless you choose another.,আপুনি আন এটা নাবাছিলে প্ৰতিটো ইনভইচ আৰু দাবীত এই একাউণ্টেই ব্যৱহাৰ হ'ব।
+Name on the account,একাউণ্টৰ নাম
+Account number,একাউণ্ট নম্বৰ
+Type the account number again,একাউণ্ট নম্বৰ পুনৰ লিখক
+IFSC code,IFSC ক'ড
+"On your cheque book or passbook, like ABCD0123456","আপোনাৰ চেকবুক বা পাছবুকত আছে, যেনে ABCD0123456"
+Use this account unless I choose another,মই আন এটা নাবাছিলে এই একাউণ্ট ব্যৱহাৰ কৰক
+Only the finance team sees the full number. The people who approve your claims see the last four digits.,সম্পূৰ্ণ নম্বৰ কেৱল বিত্ত দলে দেখে। দাবী অনুমোদন কৰাসকলে শেষৰ চাৰিটা অংক দেখে।
+Save account,একাউণ্ট সাঁচক
+Enter the name on the account.,একাউণ্টৰ নাম লিখক।
+Check the account number. It has 9 to 18 digits.,একাউণ্ট নম্বৰ চাওক। ইয়াত 9ৰ পৰা 18টা অংক থাকে।
+"Check the IFSC code. It has 11 letters and numbers, like ABCD0123456.","IFSC ক'ড চাওক। ইয়াত 11টা আখৰ আৰু অংক থাকে, যেনে ABCD0123456।"
+The two numbers are not the same.,দুয়োটা নম্বৰ একে নহয়।
+Your invoice,আপোনাৰ ইনভইচ
+This needs a fix,ইয়াক ঠিক কৰিব লাগিব
+Pay into,এই একাউণ্টত দিয়ক
+The bank account was changed after this was approved. Check with them before you pay.,অনুমোদনৰ পিছত বেংক একাউণ্ট সলনি কৰা হৈছে। টকা দিয়াৰ আগতে তেওঁলোকক সোধক।
+Copied,কপি হ'ল
+Copy account details,একাউণ্টৰ বিৱৰণ কপি কৰক
+This browser did not allow copying. Select the number instead.,এই ব্ৰাউজাৰে কপি কৰিবলৈ নিদিলে। নম্বৰটো বাছি কপি কৰক।
+Bills,বিল
+The files are still being sent.,ফাইলবোৰ এতিয়াও পঠোৱা হৈ আছে।
+Download,ডাউনল'ড কৰক
+Open the record,ৰেকৰ্ড খোলক
+Invoice date,ইনভইচৰ তাৰিখ
+Add a new file,নতুন ফাইল যোগ কৰক
+Take a photo or choose a file,ফটো তোলক বা ফাইল বাছক
+"PDF, JPG or PNG, up to 10 MB each","PDF, JPG বা PNG, প্ৰতিটো 10 MB লৈকে"
+The files already sent stay with it.,আগতে পঠোৱা ফাইল ইয়াৰ লগতে থাকিব।
+What needs fixing?,কি ঠিক কৰিব লাগিব?
+They see this with the claim.,তেওঁলোকে দাবীৰ লগত ইয়াক দেখিব।
+Mark as paid,টকা দিয়া হ'ল বুলি চিহ্নিত কৰক
+Send again,পুনৰ পঠাওক
+Paid,টকা দিয়া হ'ল
+Waiting for the finance team,বিত্ত দলৰ অপেক্ষাত
+Waiting for the central team,কেন্দ্ৰীয় দলৰ অপেক্ষাত
+Waiting for the state manager,ৰাজ্যিক মেনেজাৰৰ অপেক্ষাত
+My invoices and claims,মোৰ ইনভইচ আৰু দাবী
+"First, tell us where to pay you",প্ৰথমে কওক ক'ত টকা দিম
+You fill this once. Then you can send invoices and claims.,ইয়াক এবাৰেই ভৰাব লাগে। তাৰ পিছত ইনভইচ আৰু দাবী পঠাব পাৰিব।
+Add bank account,বেংক একাউণ্ট যোগ কৰক
+Add invoice,ইনভইচ যোগ কৰক
+Claim a reimbursement,খৰচ ঘূৰাই বিচাৰক
+Your submissions,আপুনি পঠোৱাসমূহ
+paid {0},{0} টকা দিয়া হ'ল
+sent {0},{0} পঠোৱা হ'ল
+approved {0},{0} অনুমোদিত
+Nothing with this status.,এই স্থিতিত একো নাই।
+Nothing sent yet.,এতিয়ালৈকে একো পঠোৱা হোৱা নাই।
+Bank accounts,বেংক একাউণ্টসমূহ
+Used unless you choose another,আন এটা নাবাছিলে ইয়াকেই ব্যৱহাৰ কৰা হয়
+Add another account,আন এটা একাউণ্ট যোগ কৰক
+"Your state manager approves it, then the finance team pays.","আপোনাৰ ৰাজ্যিক মেনেজাৰে অনুমোদন কৰে, তাৰ পিছত বিত্ত দলে টকা দিয়ে।"
+"The central team approves it, then the finance team pays.","কেন্দ্ৰীয় দলে অনুমোদন কৰে, তাৰ পিছত বিত্ত দলে টকা দিয়ে।"
+What was it for?,ই কিহৰ বাবে আছিল?
+"Your own records, newest first","আপোনাৰ নিজৰ ৰেকৰ্ড, নতুনবোৰ আগত"
+You have no records of this kind yet.,এনে ধৰণৰ ৰেকৰ্ড আপোনাৰ এতিয়াও নাই।
+Add as many as you need,যিমান লাগে সিমান যোগ কৰক
+"Total of the bills, in rupees","বিলৰ মুঠ, টকাত"
+Choose where to pay you.,ক'ত টকা দিম বাছক।
+Enter the date on the invoice.,ইনভইচৰ তাৰিখ লিখক।
+The invoice date cannot be in the future.,ইনভইচৰ তাৰিখ ভৱিষ্যতৰ হ'ব নোৱাৰে।
+Choose what the bills were for.,বিলবোৰ কিহৰ বাবে আছিল বাছক।
+Choose the record.,ৰেকৰ্ড বাছক।
+Enter the total of the bills.,বিলৰ মুঠ লিখক।
+Add the invoice.,ইনভইচটো যোগ কৰক।
+Add at least one bill.,অন্ততঃ এটা বিল যোগ কৰক।
+Only what a state manager or the central team has approved,ৰাজ্যিক মেনেজাৰ বা কেন্দ্ৰীয় দলে অনুমোদন কৰাবোৰহে
+Approve what state managers send. Follow everything else.,ৰাজ্যিক মেনেজাৰে পঠোৱাবোৰ অনুমোদন কৰক। বাকী সকলো চাওক।
+Invoices and reimbursements from fellows in {0},{0}ৰ ফেল'সকলৰ ইনভইচ আৰু খৰচৰ দাবী
+Add my own,মোৰটো যোগ কৰক
+Download all shown,দেখুওৱা সকলো ডাউনল'ড কৰক
+State managers to approve,অনুমোদনৰ বাবে ৰাজ্যিক মেনেজাৰ
+Type: All,প্ৰকাৰ: সকলো
+What it was for,কিহৰ বাবে আছিল
+Category: All,শ্ৰেণী: সকলো
+Status: All,স্থিতি: সকলো
+Approved in,অনুমোদনৰ মাহ
+Sent in,পঠোৱা মাহ
+Clear,মচক
+{0} selected,{0}টা বছা হ'ল
+Select all,সকলো বাছক
+Select {0},{0} বাছক
+See the file,ফাইল চাওক
+Showing the newest {0} of {1}. Filter to see the rest.,{1}টাৰ ভিতৰত নতুন {0}টা দেখুওৱা হৈছে। বাকীবোৰ চাবলৈ ফিল্টাৰ কৰক।
+A download has every file and a sheet listing them.,ডাউনল'ডত প্ৰতিটো ফাইল আৰু তাৰ তালিকাৰ এখন শ্বীট থাকে।
+Nothing matches,একো মিলা নাই
+Nothing to pay,টকা দিবলৈ একো নাই
+Nothing to approve,অনুমোদন কৰিবলৈ একো নাই
+To pay,টকা দিব লগা
+Approve {0},{0}টা অনুমোদন কৰক
+Mark {0} as paid,{0}টাৰ টকা দিয়া হ'ল বুলি চিহ্নিত কৰক
+Someone else changed this record while you were editing. Open it again to see the latest.,আপুনি সম্পাদনা কৰি থাকোঁতে আন কোনোবাই এই ৰেকৰ্ড সলনি কৰিলে। নতুনটো চাবলৈ পুনৰ খোলক।
+{0} has no file yet. Its upload may still be on the way.,{0}ৰ এতিয়াও কোনো ফাইল নাই। হয়তো এতিয়াও আহি আছে।
+That is more than {0}. Filter by month or state first.,ই {0}তকৈ বেছি। আগতে মাহ বা ৰাজ্যৰে ফিল্টাৰ কৰক।
+Approved for payment,পৰিশোধৰ বাবে অনুমোদিত
+Your claim is approved. The finance team will pay it.,আপোনাৰ দাবী অনুমোদিত হ'ল। বিত্ত দলে টকা দিব।
+New payment to make,নতুন পৰিশোধ কৰিব লাগে
+A claim was approved for payment.,এটা দাবী পৰিশোধৰ বাবে অনুমোদিত হ'ল।
+Claim sent back,দাবী ঘূৰাই পঠোৱা হ'ল
+Your claim needs a fix before it can be paid.,টকা দিয়াৰ আগতে আপোনাৰ দাবী ঠিক কৰিব লাগিব।
+Payment made,পৰিশোধ হ'ল
+The finance team marked your claim as paid.,বিত্ত দলে আপোনাৰ দাবীৰ টকা দিয়া হ'ল বুলি চিহ্নিত কৰিছে।
+The finance team marked a claim as paid.,বিত্ত দলে এটা দাবীৰ টকা দিয়া হ'ল বুলি চিহ্নিত কৰিছে।
+New claim to approve,অনুমোদনৰ বাবে নতুন দাবী
+An invoice or a reimbursement is waiting for you.,এটা ইনভইচ বা খৰচৰ দাবীয়ে আপোনাৰ বাবে ৰৈ আছে।
+Finance team,বিত্ত দল
+Invoice,ইনভইচ
+To approve,অনুমোদন বাকী
