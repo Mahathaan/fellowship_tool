@@ -9,6 +9,7 @@ import frappe
 from frappe import _
 from frappe.utils import getdate, nowdate
 
+from fellowship_tool.nyaaya_fellowship import client_names
 from fellowship_tool.nyaaya_fellowship.setup import LAYER_DEPTH
 
 LAYER_OF = {
@@ -45,7 +46,7 @@ def clients(search=None, start=0, limit=30):
 	or_filters = None
 	if search:
 		digits = "".join(c for c in search if c.isdigit())
-		or_filters = [["client_name", "like", f"%{search}%"]]
+		or_filters = [["client_name", "like", f"%{search}%"], ["name", "in", client_names.matching(search) or ["-"]]]
 		if len(digits) >= 4:
 			or_filters.append(["contact_number", "like", f"%{digits}%"])
 	total = frappe.get_list("Client", or_filters=or_filters, fields=["count(name) as n"])[0].n
@@ -139,6 +140,9 @@ def client(name):
 	return {
 		"name": doc.name,
 		"client_name": doc.client_name,
+		"name_hidden": client_names.is_hidden(name),
+		# A client aged 18 or below is always shown by initials; for others it is a choice.
+		"can_hide_name": not client_names.is_minor(doc) and doc.has_permission("write"),
 		"about": [str(doc.age) if doc.age else "", _(doc.gender) if doc.gender else "", doc.occupation or ""],
 		"contact_number": doc.contact_number or "",
 		"location": ", ".join(
@@ -150,6 +154,18 @@ def client(name):
 		"next": _next(steps),
 		"cases": [s for s in steps if s["doctype"] == "New Client Onboarding"],
 	}
+
+
+@frappe.whitelist(methods=["POST"])
+def hide_name(name, hide):
+	"""Show a sensitive client by initials everywhere, or by name again."""
+	doc = frappe.get_doc("Client", name)
+	doc.check_permission("write")
+	doc.hide_name = frappe.utils.cint(hide)
+	# Imported clients may miss what a new one must have.
+	doc.flags.ignore_mandatory = True
+	doc.save()
+	return {"client_name": doc.client_name}
 
 
 def _status(doctype, r):
@@ -191,20 +207,25 @@ def _next(steps):
 def case(name):
 	doc = frappe.get_doc("New Client Onboarding", name)
 	doc.check_permission("read")
-	title = " vs ".join(x for x in (doc.petitioner, doc.respondent) if x) or doc.client_name or doc.name
+	hidden = client_names.is_hidden(doc.client)
+	parties = "" if hidden else " vs ".join(x for x in (doc.petitioner, doc.respondent) if x)
+	title = parties or doc.client_name or doc.name
 
-	updates = frappe.get_list(
+	# Whoever may read the case may read all of its history, whoever filed it.
+	updates = frappe.get_all(
 		"Case Status Update",
 		filters={"onboarding": name},
-		fields=["name", "update_comment", "next_date", "reported_on", "creation"],
+		fields=["name", "update_comment", "hearing_date", "next_date", "document", "fellow", "reported_on", "creation"],
 		order_by="creation desc",
 		limit=50,
 	)
 	history = [
 		{
-			"date": str(getdate(u.reported_on or u.creation)),
+			"date": str(getdate(u.hearing_date or u.reported_on or u.creation)),
 			"text": u.update_comment or "",
 			"next_date": str(u.next_date or ""),
+			"document": u.document or "",
+			"by": frappe.utils.get_fullname(u.fellow) if u.fellow else "",
 		}
 		for u in updates
 	]
@@ -240,4 +261,5 @@ def case(name):
 		"documents": documents,
 		"documents_collected": doc.documents_collected or "",
 		"validation_status": doc.validation_status,
+		"can_update": bool(frappe.has_permission("Case Status Update", "create")),
 	}

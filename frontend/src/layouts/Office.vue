@@ -1,5 +1,5 @@
-<!-- The desktop frame for managers and the central team: a sidebar of their work
-     and a wide page beside it. On a narrow window the sidebar becomes a top bar. -->
+<!-- The frame for everyone but fellows: a sidebar of their work and a wide page
+     beside it. On a phone the sidebar gives way to tabs, the rest under Menu. -->
 <template>
   <div class="office">
     <nav class="side" :aria-label="t('Main')">
@@ -20,6 +20,7 @@
     <main class="page">
       <RouterView />
     </main>
+    <TabBar :tabs="phoneTabs(user)" class="phone" />
   </div>
 </template>
 
@@ -28,40 +29,27 @@ import { computed, onMounted } from 'vue'
 import { useRoute } from 'vue-router'
 import logo from '../assets/nyaaya-logo.svg'
 import { session } from '../session'
-import { attention, loadAlerts } from '../lib/alerts'
+import TabBar from '../components/TabBar.vue'
+import { loadAlerts } from '../lib/alerts'
+import { navItems, phoneTabs, ROLE } from '../lib/nav'
 import { t, tv } from '../i18n'
 
 const route = useRoute()
 const user = session.user
 const firstName = (user.full_name || '').split(' ')[0]
-const ROLE = { 'State Manager': 'State manager', Coordinator: 'Coordinator', 'Central Team': 'Central team', 'Central Team IT': 'Central team IT', 'Project Manager': 'Programme manager', 'Video Editor': 'Video editor' }
-const editorOnly = user.role === 'Video Editor'
-const national = ['Central Team', 'Central Team IT', 'Project Manager'].includes(user.role)
-
-const items = computed(() => editorOnly ? [{ to: '/office/editor', label: 'Videos to edit' }] : [
-  { to: '/office', label: 'Home', exact: true },
-  ...(national && user.role !== 'Central Team IT' ? [] : [{ to: '/office/validation', label: 'Validation', badge: attention.validations || null, also: '/office/validate' }]),
-  { to: '/office/records', label: 'Records' },
-  { to: '/office/fellows', label: 'Fellows', badge: attention.applications || null },
-  ...(user.role === 'State Manager' || user.role === 'Central Team IT' || user.role === 'Project Manager' ? [{ to: '/office/partners', label: 'Partner organisations', badge: attention.partners || null }] : []),
-  { to: '/office/calendar', label: 'Calendar' },
-  { to: '/office/issues', label: 'Systemic issues' },
-  { to: '/office/reports', label: 'Reports' },
-  { to: '/office/ask', label: 'Ask Nyaaya' },
-  { to: '/office/videos', label: 'Videos' },
-  ...(['State Manager', 'Central Team IT', 'Project Manager'].includes(user.role) ? [{ to: '/office/lists', label: 'Lists' }] : []),
-])
+const oneJob = ['Video Editor', 'Finance Team'].includes(user.role)
+const items = computed(() => navItems(user))
 const isOn = (item) =>
   item.exact ? route.path === item.to : route.path.startsWith(item.to) || (item.also && route.path.startsWith(item.also))
 
-onMounted(() => editorOnly || loadAlerts().catch(() => {}))
+onMounted(() => oneJob || loadAlerts().catch(() => {}))
 </script>
 
 <style scoped>
 .office { display: grid; grid-template-columns: 15.5rem 1fr; min-height: 100dvh; }
-.side { position: sticky; top: 0; height: 100dvh; display: flex; flex-direction: column; gap: 2rem; padding: 2.5rem 1rem 1.75rem; background: #f6f6f6; }
+.side { position: sticky; top: 0; height: 100dvh; overflow-y: auto; display: flex; flex-direction: column; gap: 2rem; padding: 2.5rem 1rem 1.75rem; background: #f6f6f6; }
 .logo { width: 58px; height: auto; margin-left: 0.5rem; }
-.side ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0.25rem; flex: 1; }
+.side ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0.25rem; flex: 1 0 auto; }
 .side a { display: flex; align-items: center; justify-content: space-between; min-height: 2.75rem; padding: 0 0.75rem; border-radius: 0.5rem; color: var(--foreground); font-weight: 600; text-decoration: none; }
 .side a:hover { background: #ececec; }
 .side a.on { background: #e7f1f2; color: var(--primary); }
@@ -71,13 +59,14 @@ onMounted(() => editorOnly || loadAlerts().catch(() => {}))
 .page { min-width: 0; padding: 2.5rem 3rem 3rem; }
 /* The phone screens reused here (records, calendar, a record) get room to breathe. */
 .page :deep(.screen) { max-width: 60rem; margin: 0; padding: 0; min-height: 0; }
-.page :deep(.tabs) { display: none; }
+.phone { display: none; }
 @media (max-width: 1023px) {
-  .office { grid-template-columns: 1fr; }
-  .side { position: static; height: auto; flex-direction: row; align-items: center; gap: 1rem; padding: 0.75rem 1rem; overflow-x: auto; }
-  .side ul { flex-direction: row; flex: none; }
-  .side a { white-space: nowrap; }
-  .me { display: none !important; }
-  .page { padding: 1.5rem 1rem 2rem; }
+  .office { grid-template-columns: minmax(0, 1fr); }
+  .side { display: none; }
+  .phone { display: flex; max-width: none; z-index: 2; }
+  .page { padding: 1.75rem 1.25rem calc(6.5rem + env(safe-area-inset-bottom)); }
+  /* A page's own bottom buttons sit above the tabs. */
+  .page :deep(footer.actions) { bottom: calc(4.5rem + env(safe-area-inset-bottom)); max-width: none; padding: 0.875rem 0; }
 }
+@media print { .phone { display: none; } }
 </style>

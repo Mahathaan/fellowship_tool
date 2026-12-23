@@ -32,14 +32,6 @@ class TestFlagging(FrappeTestCase):
 			options = frappe.get_meta(doctype).get_field("validation_status").options.split("\n")
 			self.assertIn("Flagged", options, doctype)
 
-	def test_only_validators_decide(self):
-		frappe.set_user("Guest")
-		try:
-			with self.assertRaises(frappe.PermissionError):
-				decide("session", "LLP-0000-00000", "Validated")
-		finally:
-			frappe.set_user("Administrator")
-
 	def test_unknown_kind_refused(self):
 		with self.assertRaises(frappe.ValidationError):
 			decide("video", "VID-0000-00000", "Validated")

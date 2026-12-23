@@ -12,10 +12,12 @@ import frappe
 from frappe import _
 from frappe.utils import add_days, get_first_day, get_last_day, nowdate
 
+from fellowship_tool.nyaaya_fellowship.permissions import is_unrestricted
 from fellowship_tool.nyaaya_fellowship.setup import (
 	CENTRAL_ROLE,
 	COORDINATOR_ROLE,
 	FELLOW_ROLE,
+	FINANCE_ROLE,
 	IT_ROLE,
 	MANAGER_ROLE,
 	PM_ROLE,
@@ -299,7 +301,7 @@ def _as_date(value):
 def _app_role(roles):
 	# Highest app role wins when a user carries several.
 	for role in (IT_ROLE, PM_ROLE, CENTRAL_ROLE, MANAGER_ROLE, COORDINATOR_ROLE,
-		VIDEO_EDITOR_ROLE, FELLOW_ROLE):
+		VIDEO_EDITOR_ROLE, FINANCE_ROLE, FELLOW_ROLE):
 		if role in roles:
 			return role
 	if "System Manager" in roles:
@@ -403,13 +405,31 @@ def _prelitigation_to_act(limit=20):
 	)
 
 
+def waiting_filters(doctype):
+	"""Records with something to check: a request once its action is in, a session once held."""
+	filters = [["validation_status", "=", "Pending"]]
+	if doctype == "Pre Litigation Support":
+		filters.append(["action_taken", "is", "set"])
+	if doctype == "LLP Session":
+		filters.append(["status", "!=", "Planned"])
+	return filters
+
+
+def _to_check(doctype):
+	"""The waiting records this person is the one to check: the Central Team's are
+	those State Managers filed themselves, everyone else's are the fellows'."""
+	filters = waiting_filters(doctype)
+	if is_unrestricted(frappe.session.user):
+		return filters
+	managers = frappe.get_all("Has Role", filters={"role": MANAGER_ROLE, "parenttype": "User"}, pluck="parent")
+	central = CENTRAL_ROLE in frappe.get_roles()
+	return [*filters, ["fellow", "in" if central else "not in", managers or ["-"]]]
+
+
 def _pending_validations(limit=20):
 	rows = []
 	for doctype in LAYER_DOCTYPES:
-		filters = [["validation_status", "=", "Pending"]]
-		# A pre-litigation request has nothing to validate until its action is in.
-		if doctype == "Pre Litigation Support":
-			filters.append(["action_taken", "is", "set"])
+		filters = _to_check(doctype)
 		for r in frappe.get_list(
 			doctype,
 			filters=filters,
@@ -433,15 +453,10 @@ def _pending_validations(limit=20):
 	return rows[:limit]
 
 
-def _count_pending():
-	"""How many records wait for a check — the true number, not the queue's page."""
-	total = 0
-	for doctype in LAYER_DOCTYPES:
-		filters = [["validation_status", "=", "Pending"]]
-		if doctype == "Pre Litigation Support":
-			filters.append(["action_taken", "is", "set"])
-		total += _count(doctype, filters)
-	return total
+def _count_pending(anyone=False):
+	"""How many records wait for this person's check — the true number, not the
+	queue's page. `anyone`: all that wait, whoever checks them."""
+	return sum(_count(d, waiting_filters(d) if anyone else _to_check(d)) for d in LAYER_DOCTYPES)
 
 
 def _hearings_week():
@@ -796,6 +811,11 @@ def _hearing_rows(start, end, limit=200):
 		limit=limit,
 	):
 		if r.onboarding:
+			# A colleague may have filed the update; the hearing belongs to the case's fellow.
+			owner = frappe.db.get_value("New Client Onboarding", r.onboarding, "fellow")
+			if owner != r.fellow and not frappe.has_permission("New Client Onboarding", doc=r.onboarding):
+				continue
+			r.fellow = owner
 			covered.add(r.onboarding)
 		# Open the case itself where the update names one; the update is only a note
 		# about a case, and the case is what the fellow needs in court.
@@ -984,16 +1004,23 @@ def alerts():
 	user is the one who has to validate, and a hearing that is tomorrow. Scoping is
 	the usual row-level scoping, so a fellow's list is about their own work.
 	"""
+	from fellowship_tool.nyaaya_fellowship import case_updates, finance
+
 	role = _app_role(frappe.get_roles())
 	comments = _unread_comment_alerts()
-	validations = _pending_validations(limit=50) if role in VALIDATOR_ROLES_UI else []
+	validations = _pending_validations(limit=50) if role in (*VALIDATOR_ROLES_UI, CENTRAL_ROLE) else []
 	today = nowdate()
 	hearings = _hearing_events(today, add_days(today, 1))
 	approvals = _approval_decisions() if role == FELLOW_ROLE else []
 	validated = _recently_validated() if role == FELLOW_ROLE else []
 	flagged = _flagged_records() if role == FELLOW_ROLE else []
 	questions = _questions_waiting() if role == FELLOW_ROLE else []
+	money = finance.waiting()
+	overdue = case_updates.overdue()
 	return {
+		# Cases whose hearing passed with no update: the fellow's to file, the office's to see.
+		"overdue": overdue[:20],
+		"overdue_total": len(overdue),
 		# Ask Nyaaya questions waiting on the fellow: new, or sent back with changes.
 		"questions": questions,
 		# Sent back for fixing: the fellow's job, so it counts in the badge.
@@ -1011,7 +1038,10 @@ def alerts():
 		# What the tab badge shows. Hearings are not counted: a hearing tomorrow is
 		# not something you clear, and a badge that never goes to zero stops meaning
 		# anything.
-		"count": len(comments) + len(validations) + len(approvals) + len(flagged) + len(questions),
+		"count": len(comments) + len(validations) + len(approvals) + len(flagged) + len(questions)
+		+ (len(overdue) if role == FELLOW_ROLE else 0)
+		+ sum(money.values()),
+		"finance": money,
 	}
 
 

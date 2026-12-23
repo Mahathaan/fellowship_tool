@@ -44,6 +44,9 @@ def refresh_hearings(pause=PAUSE_SECONDS, today=None):
 
 		changed = {f: found[f] for f in FIELDS if found.get(f) and str(found[f]) != str(case.get(f) or "")}
 		if changed:
+			# Courts move the date on; keep the one that passed, so a missing update still shows.
+			if "next_hearing_date" in changed and case.next_hearing_date and getdate(case.next_hearing_date) <= today:
+				changed["last_hearing_date"] = case.next_hearing_date
 			# Direct write: older imported records can miss fields that are mandatory
 			# today, and a full save would refuse them for reasons unrelated to the date.
 			frappe.db.set_value(DOCTYPE, case.name, changed)

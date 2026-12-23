@@ -49,7 +49,7 @@
     <StateBlock v-if="error" kind="error" :message="error" @retry="load" />
     <StateBlock v-else-if="!rows" kind="loading" />
     <div v-else-if="rows.length" class="split ask">
-      <table class="table">
+      <table v-cards class="table">
         <thead><tr><th>{{ t('Question') }}</th><th>{{ t('Assigned to') }}</th><th>{{ t('Status') }}</th></tr></thead>
         <tbody>
           <tr v-for="q in rows" :key="q.name" class="clickable" :class="{ picked: q.name === picked?.name }" @click="pick(q)">

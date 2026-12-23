@@ -21,6 +21,7 @@ from fellowship_tool.nyaaya_fellowship.pwa import (
 	_hearings_week,
 	_pending_validations,
 	_team_fellows,
+	waiting_filters,
 )
 from fellowship_tool.nyaaya_fellowship.setup import (
 	CENTRAL_ROLE,
@@ -81,7 +82,7 @@ def _month_stats(month_start):
 		"counselling": _count("Client Counselling", [["date_of_counselling", ">=", month_start]]),
 		"prelitigation": _count("Pre Litigation Support", [["date_of_request", ">=", month_start]]),
 		"cases": _count("New Client Onboarding", []),
-		"waiting": _count_pending(),
+		"waiting": _count_pending(anyone=_role() in NATIONAL),
 	}
 
 
@@ -224,7 +225,7 @@ def _by_state(month_start):
 			"prelitigation": _count("Pre Litigation Support", in_state + [["date_of_request", ">=", month_start]]),
 			"cases": _count("New Client Onboarding", in_state),
 			"waiting": sum(
-				_count(dt, in_state + [["validation_status", "=", "Pending"]]) for dt in LAYER_DOCTYPES
+				_count(dt, in_state + waiting_filters(dt)) for dt in LAYER_DOCTYPES
 			),
 			"managers": [u.full_name or u.name for u in users if u.assigned_state == state and u.name in managers],
 		}
@@ -673,7 +674,7 @@ def _attention(state, fellows, last, hearings):
 	cutoff = add_days(nowdate(), -WAIT_DAYS)
 	waiting = {}
 	for dt in LAYER_DOCTYPES:
-		f = [["validation_status", "=", "Pending"], ["creation", "<", cutoff]] + (
+		f = [*waiting_filters(dt), ["creation", "<", cutoff]] + (
 			[["state", "=", state]] if state else []
 		)
 		for k, n in _tally(dt, "state", f).items():
@@ -750,7 +751,7 @@ def _state_rows(fellows, last, rng):
 				"clients": _count("Client", [["state", "=", s]]),
 				"cases": _count("New Client Onboarding", [["state", "=", s]]),
 				"waiting": sum(
-					_count(dt, [["state", "=", s], ["validation_status", "=", "Pending"]])
+					_count(dt, [["state", "=", s], *waiting_filters(dt)])
 					for dt in LAYER_DOCTYPES
 				),
 				"last_record": str(latest) if latest else None,
@@ -785,7 +786,7 @@ def _fellow_table(fellows, last, state, district, rng):
 				),
 				"clients": _count("Client", [["first_fellow", "=", f.name]]),
 				"waiting": sum(
-					_count(dt, mine + [["validation_status", "=", "Pending"]]) for dt in LAYER_DOCTYPES
+					_count(dt, mine + waiting_filters(dt)) for dt in LAYER_DOCTYPES
 				),
 				"days_quiet": (now - latest).days if latest else None,
 			}

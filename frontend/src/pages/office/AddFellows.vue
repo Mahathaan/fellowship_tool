@@ -66,7 +66,7 @@
         <button v-for="f in filters" :key="f.key" type="button" class="chip" :aria-pressed="filter === f.key" @click="filter = f.key">{{ f.label }}</button>
       </div>
       <div class="scroll">
-        <table class="table">
+        <table v-cards class="table">
           <thead><tr><th>{{ t('Row') }}</th><th>{{ t('Full name') }}</th><th>{{ t('Mobile') }}</th><th>{{ t('Bar Council ID') }}</th><th>{{ t('District') }}</th><th>{{ t('Check') }}</th></tr></thead>
           <tbody>
             <tr v-for="r in shown" :key="r.row" :class="{ bad: r.errors.length }">

@@ -20,7 +20,7 @@
         <p v-if="!rec.can_validate" class="callout">{{ t('This record is not waiting for a check.') }}</p>
 
         <template v-else>
-          <p>{{ t('Tick any field that needs fixing.') }}</p>
+          <p>{{ t('If all is well, tap Validate. To send it back, tick what needs fixing or write feedback.') }}</p>
           <ul class="fields">
             <li v-for="row in rows" :key="row.fieldname" :class="{ on: picked[row.fieldname] !== undefined }">
               <label class="pick">
@@ -51,10 +51,10 @@
     </main>
 
     <footer v-if="rec?.can_validate" class="actions">
-      <button type="button" class="primary" :class="{ outline: count }" :disabled="busy || !!count" @click="send('Validated')">
+      <button type="button" class="primary" :class="{ outline: fixing }" :disabled="busy" @click="send('Validated')">
         {{ t('Validate') }}
       </button>
-      <button type="button" class="primary danger" :class="{ outline: !count }" :disabled="busy || !count" @click="send('Flagged')">
+      <button type="button" class="primary danger" :class="{ outline: !fixing }" :disabled="busy" @click="send('Flagged')">
         {{ count ? t('Send back · {0} flagged', count) : t('Send back') }}
       </button>
     </footer>
@@ -98,6 +98,7 @@ const rows = computed(() => {
 })
 const links = computed(() => (rec.value?.documents || []))
 const count = computed(() => Object.keys(picked).length)
+const fixing = computed(() => !!(count.value || feedback.value.trim()))
 
 function show(row) {
   if (row.type === 'Date') return fmt(day(row.value), long)
@@ -124,8 +125,8 @@ async function load() {
 
 async function send(decision) {
   failure.value = ''
-  if (decision === 'Flagged' && !feedback.value.trim() && Object.values(picked).every((n) => !n.trim())) {
-    failure.value = t('Say what needs fixing: add a note on a field or write feedback.')
+  if (decision === 'Flagged' && !fixing.value) {
+    failure.value = t('Tick a field or write what needs fixing.')
     return
   }
   busy.value = true

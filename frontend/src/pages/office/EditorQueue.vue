@@ -16,7 +16,7 @@
 
     <StateBlock v-if="error" kind="error" :message="error" @retry="load" />
     <StateBlock v-else-if="!rows" kind="loading" />
-    <div v-else-if="rows.length" class="scroll"><table class="table">
+    <div v-else-if="rows.length" class="scroll"><table v-cards class="table">
       <thead>
         <tr>
           <th>{{ t('Video') }}</th><th>{{ t('Fellow') }}</th><th>{{ t('State') }}</th><th>{{ t('Target date') }}</th>

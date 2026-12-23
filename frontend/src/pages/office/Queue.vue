@@ -18,7 +18,7 @@
     <StateBlock v-if="error" kind="error" :message="error" @retry="load" />
     <StateBlock v-else-if="!rows" kind="loading" />
     <template v-else>
-      <table v-if="shown.length" class="table">
+      <table v-if="shown.length" v-cards class="table">
         <thead><tr><th>{{ t('Record') }}</th><th>{{ t('Type') }}</th><th>{{ t('Fellow') }}</th><th>{{ t('District') }}</th><th>{{ t('Submitted') }}</th><th>{{ t('Waiting') }}</th><th></th></tr></thead>
         <tbody>
           <tr v-for="r in shown" :key="r.doctype + r.name">
@@ -32,7 +32,7 @@
           </tr>
         </tbody>
       </table>
-      <StateBlock v-else kind="empty" icon="check" :title="t('Nothing is waiting for you')" :message="t('Records your fellows submit appear here.')" />
+      <StateBlock v-else kind="empty" icon="check" :title="t('Nothing is waiting for you')" :message="central ? t('Records State Managers file themselves appear here.') : t('Records your fellows submit appear here.')" />
     </template>
     <p class="foot">{{ t('Records you send back move to the fellow until they fix and resubmit them.') }}</p>
   </div>
@@ -44,9 +44,11 @@ import { useRoute } from 'vue-router'
 import StateBlock from '../../components/StateBlock.vue'
 import { office } from '../../api'
 import { DOCTYPE_SLUG } from '../../lib/records'
+import { session } from '../../session'
 import { t, fmt } from '../../i18n'
 
 const route = useRoute()
+const central = session.user.role === 'Central Team'
 const done = route.query.done
 const title = route.query.title
 const KINDS = [

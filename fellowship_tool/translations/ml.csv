@@ -1606,3 +1606,237 @@ Video topics,വീഡിയോ വിഷയങ്ങൾ
 Districts,ജില്ലകൾ
 ↑ {0} on {1},{1} നെക്കാൾ ↑ {0}
 ↓ {0} on {1},{1} നെക്കാൾ ↓ {0}
+Dated {0},തീയതി {0}
+1 file,1 ഫയൽ
+Which awareness session?,ഏത് ബോധവൽക്കരണ സെഷൻ?
+Which counselling?,ഏത് കൗൺസിലിംഗ്?
+Relocation,സ്ഥലംമാറ്റം
+Payments,പേയ്‌മെന്റുകൾ
+Finance,ധനകാര്യം
+Menu,മെനു
+Session report,സെഷൻ റിപ്പോർട്ട്
+Reimbursement,ചെലവ് തിരികെ നൽകൽ
+It has to be approved before it is paid. You can follow it under Finance.,പണം നൽകുന്നതിന് മുമ്പ് ഇതിന് അംഗീകാരം വേണം. ധനകാര്യത്തിൽ ഇത് കാണാം.
+Go to Finance,ധനകാര്യത്തിലേക്ക് പോകുക
+Invoice submitted,ഇൻവോയ്‌സ് അയച്ചു
+Claim submitted,ക്ലെയിം അയച്ചു
+1 claim to approve,അംഗീകരിക്കാൻ 1 ക്ലെയിം
+{0} claims to approve,അംഗീകരിക്കാൻ {0} ക്ലെയിമുകൾ
+Invoices and reimbursements waiting for you.,ഇൻവോയ്‌സുകളും ചെലവ് ക്ലെയിമുകളും നിങ്ങളെ കാത്തിരിക്കുന്നു.
+1 claim was sent back to you,1 ക്ലെയിം നിങ്ങൾക്ക് തിരിച്ചയച്ചു
+{0} claims were sent back to you,{0} ക്ലെയിമുകൾ നിങ്ങൾക്ക് തിരിച്ചയച്ചു
+Fix it so it can be paid.,പണം ലഭിക്കാൻ ഇത് ശരിയാക്കുക.
+Report this session,ഈ സെഷൻ റിപ്പോർട്ട് ചെയ്യുക
+Date it was held,നടന്ന തീയതി
+Choose the day the session was held.,സെഷൻ നടന്ന ദിവസം തിരഞ്ഞെടുക്കുക.
+Did this session happen?,ഈ സെഷൻ നടന്നോ?
+"Add how many came, what they asked, and photos.","എത്ര പേർ വന്നു, എന്ത് ചോദിച്ചു എന്ന് എഴുതി ഫോട്ടോകൾ ചേർക്കുക."
+Change the plan,പദ്ധതി മാറ്റുക
+Edit this record,ഈ രേഖ തിരുത്തുക
+Edit record,രേഖ തിരുത്തുക
+Changes,മാറ്റങ്ങൾ
+Already checked by your state manager,നിങ്ങളുടെ സംസ്ഥാന മാനേജർ ഇത് നേരത്തെ പരിശോധിച്ചു
+Saving a change sends it for a check again.,മാറ്റം സേവ് ചെയ്താൽ ഇത് വീണ്ടും പരിശോധനയ്ക്ക് പോകും.
+Save changes,മാറ്റങ്ങൾ സേവ് ചെയ്യുക
+Change bank account,ബാങ്ക് അക്കൗണ്ട് മാറ്റുക
+Where should we pay you?,നിങ്ങൾക്ക് എവിടെ പണം നൽകണം?
+Type the details again. Anything not paid yet will go to the new account.,വിവരങ്ങൾ വീണ്ടും എഴുതുക. ഇതുവരെ നൽകാത്ത പണം പുതിയ അക്കൗണ്ടിലേക്ക് പോകും.
+Every invoice and claim uses this account unless you choose another.,നിങ്ങൾ മറ്റൊന്ന് തിരഞ്ഞെടുത്തില്ലെങ്കിൽ എല്ലാ ഇൻവോയ്‌സിനും ക്ലെയിമിനും ഈ അക്കൗണ്ട് ഉപയോഗിക്കും.
+Name on the account,അക്കൗണ്ടിലെ പേര്
+Account number,അക്കൗണ്ട് നമ്പർ
+Type the account number again,അക്കൗണ്ട് നമ്പർ വീണ്ടും എഴുതുക
+IFSC code,IFSC കോഡ്
+"On your cheque book or passbook, like ABCD0123456","നിങ്ങളുടെ ചെക്ക്ബുക്കിലോ പാസ്ബുക്കിലോ ഉണ്ട്, ഉദാ. ABCD0123456"
+Use this account unless I choose another,ഞാൻ മറ്റൊന്ന് തിരഞ്ഞെടുത്തില്ലെങ്കിൽ ഈ അക്കൗണ്ട് ഉപയോഗിക്കുക
+Only the finance team sees the full number. The people who approve your claims see the last four digits.,മുഴുവൻ നമ്പർ ധനകാര്യ ടീം മാത്രം കാണും. അംഗീകരിക്കുന്നവർ അവസാന നാല് അക്കങ്ങൾ മാത്രം കാണും.
+Save account,അക്കൗണ്ട് സേവ് ചെയ്യുക
+Enter the name on the account.,അക്കൗണ്ടിലെ പേര് എഴുതുക.
+Check the account number. It has 9 to 18 digits.,അക്കൗണ്ട് നമ്പർ പരിശോധിക്കുക. അതിൽ 9 മുതൽ 18 വരെ അക്കങ്ങളുണ്ട്.
+"Check the IFSC code. It has 11 letters and numbers, like ABCD0123456.","IFSC കോഡ് പരിശോധിക്കുക. അതിൽ 11 അക്ഷരങ്ങളും അക്കങ്ങളുമുണ്ട്, ഉദാ. ABCD0123456."
+The two numbers are not the same.,രണ്ട് നമ്പറുകളും ഒന്നല്ല.
+Your invoice,നിങ്ങളുടെ ഇൻവോയ്‌സ്
+This needs a fix,ഇത് ശരിയാക്കണം
+Pay into,ഈ അക്കൗണ്ടിലേക്ക് നൽകുക
+The bank account was changed after this was approved. Check with them before you pay.,അംഗീകരിച്ചതിന് ശേഷം ബാങ്ക് അക്കൗണ്ട് മാറ്റി. പണം നൽകുന്നതിന് മുമ്പ് അവരോട് ചോദിക്കുക.
+Copied,പകർത്തി
+Copy account details,അക്കൗണ്ട് വിവരങ്ങൾ പകർത്തുക
+This browser did not allow copying. Select the number instead.,ഈ ബ്രൗസർ പകർത്താൻ അനുവദിച്ചില്ല. നമ്പർ തിരഞ്ഞെടുത്ത് പകർത്തുക.
+Bills,ബില്ലുകൾ
+The files are still being sent.,ഫയലുകൾ ഇപ്പോഴും അയച്ചുകൊണ്ടിരിക്കുന്നു.
+Download,ഡൗൺലോഡ് ചെയ്യുക
+Open the record,രേഖ തുറക്കുക
+Invoice date,ഇൻവോയ്‌സ് തീയതി
+Add a new file,പുതിയ ഫയൽ ചേർക്കുക
+Take a photo or choose a file,ഫോട്ടോ എടുക്കുക അല്ലെങ്കിൽ ഫയൽ തിരഞ്ഞെടുക്കുക
+"PDF, JPG or PNG, up to 10 MB each","PDF, JPG അല്ലെങ്കിൽ PNG, ഓരോന്നും 10 MB വരെ"
+The files already sent stay with it.,നേരത്തെ അയച്ച ഫയലുകൾ ഇതിനൊപ്പം ഉണ്ടാകും.
+What needs fixing?,എന്താണ് ശരിയാക്കേണ്ടത്?
+They see this with the claim.,ക്ലെയിമിനൊപ്പം അവർ ഇത് കാണും.
+Mark as paid,പണം നൽകിയതായി രേഖപ്പെടുത്തുക
+Send again,വീണ്ടും അയയ്ക്കുക
+Paid,പണം നൽകി
+Waiting for the finance team,ധനകാര്യ ടീമിനായി കാത്തിരിക്കുന്നു
+Waiting for the central team,കേന്ദ്ര ടീമിനായി കാത്തിരിക്കുന്നു
+Waiting for the state manager,സംസ്ഥാന മാനേജർക്കായി കാത്തിരിക്കുന്നു
+My invoices and claims,എന്റെ ഇൻവോയ്‌സുകളും ക്ലെയിമുകളും
+"First, tell us where to pay you","ആദ്യം, എവിടെ പണം നൽകണമെന്ന് പറയുക"
+You fill this once. Then you can send invoices and claims.,ഇത് ഒരിക്കൽ മാത്രം പൂരിപ്പിച്ചാൽ മതി. പിന്നെ ഇൻവോയ്‌സുകളും ക്ലെയിമുകളും അയയ്ക്കാം.
+Add bank account,ബാങ്ക് അക്കൗണ്ട് ചേർക്കുക
+Add invoice,ഇൻവോയ്‌സ് ചേർക്കുക
+Claim a reimbursement,ചെലവ് തിരികെ ആവശ്യപ്പെടുക
+Your submissions,നിങ്ങൾ അയച്ചവ
+paid {0},{0} ന് പണം നൽകി
+sent {0},{0} ന് അയച്ചു
+approved {0},{0} ന് അംഗീകരിച്ചു
+Nothing with this status.,ഈ നിലയിൽ ഒന്നുമില്ല.
+Nothing sent yet.,ഇതുവരെ ഒന്നും അയച്ചിട്ടില്ല.
+Bank accounts,ബാങ്ക് അക്കൗണ്ടുകൾ
+Used unless you choose another,മറ്റൊന്ന് തിരഞ്ഞെടുത്തില്ലെങ്കിൽ ഇത് ഉപയോഗിക്കും
+Add another account,മറ്റൊരു അക്കൗണ്ട് ചേർക്കുക
+"Your state manager approves it, then the finance team pays.","നിങ്ങളുടെ സംസ്ഥാന മാനേജർ അംഗീകരിക്കും, പിന്നെ ധനകാര്യ ടീം പണം നൽകും."
+"The central team approves it, then the finance team pays.","കേന്ദ്ര ടീം അംഗീകരിക്കും, പിന്നെ ധനകാര്യ ടീം പണം നൽകും."
+What was it for?,ഇത് എന്തിനായിരുന്നു?
+"Your own records, newest first","നിങ്ങളുടെ സ്വന്തം രേഖകൾ, പുതിയവ ആദ്യം"
+You have no records of this kind yet.,ഇത്തരം രേഖകൾ നിങ്ങൾക്ക് ഇതുവരെ ഇല്ല.
+Add as many as you need,ആവശ്യമുള്ളത്ര ചേർക്കുക
+"Total of the bills, in rupees","ബില്ലുകളുടെ ആകെ തുക, രൂപയിൽ"
+Choose where to pay you.,എവിടെ പണം നൽകണമെന്ന് തിരഞ്ഞെടുക്കുക.
+Enter the date on the invoice.,ഇൻവോയ്‌സിലെ തീയതി എഴുതുക.
+The invoice date cannot be in the future.,ഇൻവോയ്‌സ് തീയതി ഭാവിയിലാകരുത്.
+Choose what the bills were for.,ബില്ലുകൾ എന്തിനായിരുന്നു എന്ന് തിരഞ്ഞെടുക്കുക.
+Choose the record.,രേഖ തിരഞ്ഞെടുക്കുക.
+Enter the total of the bills.,ബില്ലുകളുടെ ആകെ തുക എഴുതുക.
+Add the invoice.,ഇൻവോയ്‌സ് ചേർക്കുക.
+Add at least one bill.,കുറഞ്ഞത് ഒരു ബിൽ ചേർക്കുക.
+Only what a state manager or the central team has approved,സംസ്ഥാന മാനേജരോ കേന്ദ്ര ടീമോ അംഗീകരിച്ചവ മാത്രം
+Approve what state managers send. Follow everything else.,സംസ്ഥാന മാനേജർമാർ അയയ്ക്കുന്നത് അംഗീകരിക്കുക. ബാക്കിയെല്ലാം കാണുക.
+Invoices and reimbursements from fellows in {0},{0} ഫെലോകളുടെ ഇൻവോയ്‌സുകളും ചെലവ് ക്ലെയിമുകളും
+Add my own,എന്റേത് ചേർക്കുക
+Download all shown,കാണുന്നതെല്ലാം ഡൗൺലോഡ് ചെയ്യുക
+State managers to approve,അംഗീകരിക്കാനുള്ള സംസ്ഥാന മാനേജർമാർ
+Type: All,തരം: എല്ലാം
+What it was for,എന്തിനായിരുന്നു
+Category: All,വിഭാഗം: എല്ലാം
+Status: All,നില: എല്ലാം
+Approved in,അംഗീകരിച്ച മാസം
+Sent in,അയച്ച മാസം
+Clear,മായ്ക്കുക
+{0} selected,{0} തിരഞ്ഞെടുത്തു
+Select all,എല്ലാം തിരഞ്ഞെടുക്കുക
+Select {0},{0} തിരഞ്ഞെടുക്കുക
+See the file,ഫയൽ കാണുക
+Showing the newest {0} of {1}. Filter to see the rest.,{1} ൽ പുതിയ {0} കാണിക്കുന്നു. ബാക്കി കാണാൻ ഫിൽട്ടർ ചെയ്യുക.
+A download has every file and a sheet listing them.,ഡൗൺലോഡിൽ എല്ലാ ഫയലുകളും അവയുടെ പട്ടികയും ഉണ്ടാകും.
+Nothing matches,ഒന്നും പൊരുത്തപ്പെടുന്നില്ല
+Nothing to pay,പണം നൽകാൻ ഒന്നുമില്ല
+Nothing to approve,അംഗീകരിക്കാൻ ഒന്നുമില്ല
+To pay,നൽകാനുള്ളവ
+Approve {0},{0} അംഗീകരിക്കുക
+Mark {0} as paid,{0} പണം നൽകിയതായി രേഖപ്പെടുത്തുക
+Someone else changed this record while you were editing. Open it again to see the latest.,നിങ്ങൾ തിരുത്തുന്നതിനിടെ മറ്റൊരാൾ ഈ രേഖ മാറ്റി. പുതിയത് കാണാൻ വീണ്ടും തുറക്കുക.
+{0} has no file yet. Its upload may still be on the way.,{0} യുടെ ഫയൽ ഇതുവരെ ഇല്ല. അത് വന്നുകൊണ്ടിരിക്കുകയാകാം.
+That is more than {0}. Filter by month or state first.,ഇത് {0} ൽ കൂടുതലാണ്. ആദ്യം മാസമോ സംസ്ഥാനമോ വഴി ഫിൽട്ടർ ചെയ്യുക.
+Approved for payment,പണം നൽകാൻ അംഗീകരിച്ചു
+Your claim is approved. The finance team will pay it.,നിങ്ങളുടെ ക്ലെയിം അംഗീകരിച്ചു. ധനകാര്യ ടീം പണം നൽകും.
+New payment to make,പുതിയ പേയ്‌മെന്റ് നൽകാനുണ്ട്
+A claim was approved for payment.,ഒരു ക്ലെയിം പണം നൽകാൻ അംഗീകരിച്ചു.
+Claim sent back,ക്ലെയിം തിരിച്ചയച്ചു
+Your claim needs a fix before it can be paid.,പണം നൽകുന്നതിന് മുമ്പ് നിങ്ങളുടെ ക്ലെയിം ശരിയാക്കണം.
+Payment made,പേയ്‌മെന്റ് നടത്തി
+The finance team marked your claim as paid.,നിങ്ങളുടെ ക്ലെയിമിന് പണം നൽകിയതായി ധനകാര്യ ടീം രേഖപ്പെടുത്തി.
+The finance team marked a claim as paid.,ഒരു ക്ലെയിമിന് പണം നൽകിയതായി ധനകാര്യ ടീം രേഖപ്പെടുത്തി.
+New claim to approve,അംഗീകരിക്കാൻ പുതിയ ക്ലെയിം
+An invoice or a reimbursement is waiting for you.,ഒരു ഇൻവോയ്‌സോ ചെലവ് ക്ലെയിമോ നിങ്ങളെ കാത്തിരിക്കുന്നു.
+Finance team,ധനകാര്യ ടീം
+Invoice,ഇൻവോയ്‌സ്
+To approve,അംഗീകരിക്കാനുള്ളവ
+Search by client or case number,ക്ലയന്റ് അല്ലെങ്കിൽ കേസ് നമ്പർ ഉപയോഗിച്ച് തിരയുക
+No case matches.,ഒരു കേസും കണ്ടെത്തിയില്ല.
+"Search for a colleague’s case, if you stood in for them.","സഹപ്രവർത്തകന് പകരം നിങ്ങൾ പോയതാണെങ്കിൽ, അവരുടെ കേസ് തിരയുക."
+Case update,കേസിന്റെ പുതിയ വിവരം
+"What happened at a hearing, and the next date","വിചാരണയിൽ എന്ത് നടന്നു, അടുത്ത തീയതി എന്ത്"
+Case updated,കേസ് വിവരം ചേർത്തു
+The case and its calendar entry now follow the next date you gave.,കേസും അതിന്റെ കലണ്ടർ രേഖയും ഇപ്പോൾ നിങ്ങൾ നൽകിയ അടുത്ത തീയതിയിലാണ്.
+The next date moves the case and its calendar entry.,അടുത്ത തീയതി അനുസരിച്ച് കേസും അതിന്റെ കലണ്ടർ രേഖയും മാറും.
+Hearing Date,വിചാരണ തീയതി
+Last Hearing Date,കഴിഞ്ഞ വിചാരണ തീയതി
+What happened in court?,കോടതിയിൽ എന്ത് നടന്നു?
+Next date,അടുത്ത തീയതി
+Leave empty if the court gave none.,കോടതി തീയതി നൽകിയില്ലെങ്കിൽ ഒഴിച്ചിടുക.
+Have you told the client?,നിങ്ങൾ ക്ലയന്റിനെ അറിയിച്ചോ?
+For example: the order sheet,ഉദാഹരണത്തിന്: ഉത്തരവിന്റെ പകർപ്പ്
+Add a case update,കേസിന്റെ പുതിയ വിവരം ചേർക്കുക
+Choose the case.,കേസ് തിരഞ്ഞെടുക്കുക.
+Choose the date of the hearing.,വിചാരണ തീയതി തിരഞ്ഞെടുക്കുക.
+Describe what happened in court.,കോടതിയിൽ എന്ത് നടന്നു എന്ന് എഴുതുക.
+The next date must be after this hearing.,അടുത്ത തീയതി ഈ വിചാരണയ്ക്ക് ശേഷമായിരിക്കണം.
+Add your case update,നിങ്ങളുടെ കേസിന്റെ പുതിയ വിവരം ചേർക്കുക
+hearing on {0},{0}-ന് വിചാരണ
+1 hearing without an update,1 വിചാരണയുടെ വിവരം വന്നിട്ടില്ല
+{0} hearings without an update,{0} വിചാരണകളുടെ വിവരം വന്നിട്ടില്ല
+hearings passed with no case update,"വിചാരണകൾ കഴിഞ്ഞു, കേസ് വിവരം വന്നിട്ടില്ല"
+Hearings without an update,വിവരം വരാത്ത വിചാരണകൾ
+The hearing date has passed and nobody has said what happened.,"വിചാരണ തീയതി കഴിഞ്ഞു, എന്ത് നടന്നു എന്ന് ആരും പറഞ്ഞിട്ടില്ല."
+Every case is up to date,എല്ലാ കേസുകളുടെയും വിവരം ഉണ്ട്
+Sensitive case: show initials instead of the name,സൂക്ഷ്മമായ കേസ്: പേരിന് പകരം ആദ്യാക്ഷരങ്ങൾ മാത്രം കാണിക്കുക
+"Clients aged 18 or younger are shown by initials, never by name.","18 വയസ്സോ അതിൽ താഴെയോ ഉള്ള ക്ലയന്റുകളുടെ പേര് കാണില്ല, ആദ്യാക്ഷരങ്ങൾ മാത്രം കാണും."
+"Shown by initials, because the client is 18 or younger or the case is sensitive.","ആദ്യാക്ഷരങ്ങൾ മാത്രം കാണും, കാരണം ക്ലയന്റിന് 18 വയസ്സോ അതിൽ താഴെയോ ആണ്, അല്ലെങ്കിൽ കേസ് സൂക്ഷ്മമാണ്."
+{0} can log in now. Is another fellow leaving? You can give them that work.,{0} ഇനി ലോഗിൻ ചെയ്യാം. മറ്റൊരു ഫെലോ പോകുന്നുണ്ടോ? അവരുടെ ജോലി ഇവർക്ക് നൽകാം.
+Move work,ജോലി കൈമാറുക
+Give a leaving fellow’s open work to another fellow. Finished work stays with the fellow who did it.,പോകുന്ന ഫെലോയുടെ ബാക്കി ജോലി മറ്റൊരു ഫെലോയ്ക്ക് നൽകുക. പൂർത്തിയായ ജോലി അത് ചെയ്ത ഫെലോയുടെ പക്കൽ തന്നെ നിൽക്കും.
+1 record moved to {1}.,1 റെക്കോർഡ് {1}-ന് കൈമാറി.
+{0} records moved to {1}.,{0} റെക്കോർഡുകൾ {1}-ന് കൈമാറി.
+This fellow has no open work.,ഈ ഫെലോയ്ക്ക് ബാക്കി ജോലിയില്ല.
+Moving…,കൈമാറുന്നു…
+Move 1 record to {1},1 റെക്കോർഡ് {1}-ന് കൈമാറുക
+Move {0} records to {1},{0} റെക്കോർഡുകൾ {1}-ന് കൈമാറുക
+Choose who takes over,ആര് ഏറ്റെടുക്കും എന്ന് തിരഞ്ഞെടുക്കുക
+Planned sessions,ആസൂത്രണം ചെയ്ത സെഷനുകൾ
+Records State Managers file themselves appear here.,സംസ്ഥാന മാനേജർമാരുടെ സ്വന്തം റെക്കോർഡുകൾ ഇവിടെ കാണാം.
+Sent back for a correction. The comments below say what to change.,തിരുത്താനായി തിരിച്ചയച്ചു. എന്ത് മാറ്റണമെന്ന് താഴെയുള്ള അഭിപ്രായങ്ങളിലുണ്ട്.
+"If all is well, tap Validate. To send it back, tick what needs fixing or write feedback.","എല്ലാം ശരിയാണെങ്കിൽ “സ്ഥിരീകരിക്കുക” അമർത്തുക. തിരിച്ചയയ്ക്കാൻ, തിരുത്തേണ്ടത് അടയാളപ്പെടുത്തുക അല്ലെങ്കിൽ അഭിപ്രായം എഴുതുക."
+Tick a field or write what needs fixing.,ഒരു വിവരം അടയാളപ്പെടുത്തുക അല്ലെങ്കിൽ എന്ത് തിരുത്തണമെന്ന് എഴുതുക.
+A flagged record was fixed.,തിരിച്ചയച്ച ഒരു റെക്കോർഡ് തിരുത്തി.
+A record was sent for checking.,പരിശോധനയ്ക്കായി ഒരു റെക്കോർഡ് വന്നു.
+The Central Team checks records filed by a State Manager.,സംസ്ഥാന മാനേജർമാരുടെ സ്വന്തം റെക്കോർഡുകൾ കേന്ദ്ര ടീം പരിശോധിക്കും.
+"This session has not been held yet, so there is nothing to check.","ഈ സെഷൻ ഇതുവരെ നടന്നിട്ടില്ല, അതിനാൽ പരിശോധിക്കാൻ ഒന്നുമില്ല."
+You cannot change this record.,നിങ്ങൾക്ക് ഈ റെക്കോർഡ് മാറ്റാനാവില്ല.
+Only a State Manager can move a fellow's work.,സംസ്ഥാന മാനേജർക്ക് മാത്രമേ ഫെലോയുടെ ജോലി കൈമാറാനാവൂ.
+Choose two different fellows.,രണ്ട് വ്യത്യസ്ത ഫെലോകളെ തിരഞ്ഞെടുക്കുക.
+Work can only move to a fellow in the same state.,അതേ സംസ്ഥാനത്തെ ഫെലോയ്ക്ക് മാത്രമേ ജോലി കൈമാറാനാവൂ.
+Choose what to move.,എന്ത് കൈമാറണമെന്ന് തിരഞ്ഞെടുക്കുക.
+Some of this work has changed since you opened the page. Open it again.,നിങ്ങൾ പേജ് തുറന്നതിന് ശേഷം ചില ജോലികൾ മാറി. വീണ്ടും തുറക്കുക.
+Choose a fellow of your state.,നിങ്ങളുടെ സംസ്ഥാനത്തെ ഫെലോയെ തിരഞ്ഞെടുക്കുക.
+Work moved to you,നിങ്ങൾക്ക് ജോലി കൈമാറി
+Your State Manager gave you work from another fellow.,നിങ്ങളുടെ സംസ്ഥാന മാനേജർ മറ്റൊരു ഫെലോയുടെ ജോലി നിങ്ങൾക്ക് നൽകി.
+You cannot add a case update.,നിങ്ങൾക്ക് കേസിന്റെ പുതിയ വിവരം ചേർക്കാനാവില്ല.
+A hearing date has passed. Say what happened in court.,വിചാരണ തീയതി കഴിഞ്ഞു. കോടതിയിൽ എന്ത് നടന്നു എന്ന് പറയുക.
+Cases without an update,വിവരം വരാത്ത കേസുകൾ
+Some hearings have passed with no update from the fellow.,ചില വിചാരണകൾ കഴിഞ്ഞിട്ടും ഫെലോ വിവരം നൽകിയിട്ടില്ല.
+A colleague added an update to one of your cases.,ഒരു സഹപ്രവർത്തകൻ നിങ്ങളുടെ ഒരു കേസിൽ പുതിയ വിവരം ചേർത്തു.
+This case is in another state.,ഈ കേസ് മറ്റൊരു സംസ്ഥാനത്തേതാണ്.
+Finance Team,ധനകാര്യ ടീം
+Only fellows and State Managers are paid through the app.,ആപ്പ് വഴി ഫെലോകൾക്കും സംസ്ഥാന മാനേജർമാർക്കും മാത്രമാണ് പണം നൽകുന്നത്.
+This is not your account.,ഇത് നിങ്ങളുടെ അക്കൗണ്ടല്ല.
+Only the person who sent this can change it.,ഇത് അയച്ച ആൾക്ക് മാത്രമേ മാറ്റാനാവൂ.
+This was not sent back to you.,ഇത് നിങ്ങൾക്ക് തിരിച്ചയച്ചതല്ല.
+You cannot open this list.,നിങ്ങൾക്ക് ഈ പട്ടിക തുറക്കാനാവില്ല.
+Choose a month.,മാസം തിരഞ്ഞെടുക്കുക.
+You cannot approve this one.,നിങ്ങൾക്ക് ഇത് അംഗീകരിക്കാനാവില്ല.
+Only something waiting for approval can be approved.,അംഗീകാരത്തിനായി കാത്തിരിക്കുന്നത് മാത്രമേ അംഗീകരിക്കാനാവൂ.
+Say what needs fixing.,എന്ത് തിരുത്തണമെന്ന് എഴുതുക.
+You cannot send this one back.,നിങ്ങൾക്ക് ഇത് തിരിച്ചയയ്ക്കാനാവില്ല.
+Only something waiting for approval can be sent back.,അംഗീകാരത്തിനായി കാത്തിരിക്കുന്നത് മാത്രമേ തിരിച്ചയയ്ക്കാനാവൂ.
+Only the finance team marks payments.,പണം നൽകിയത് ധനകാര്യ ടീം മാത്രം അടയാളപ്പെടുത്തും.
+Only an approved claim can be marked as paid.,അംഗീകരിച്ച ക്ലെയിം മാത്രമേ പണം നൽകിയതായി അടയാളപ്പെടുത്താനാവൂ.
+Choose at least one.,കുറഞ്ഞത് ഒന്ന് തിരഞ്ഞെടുക്കുക.
+Nothing to download.,ഡൗൺലോഡ് ചെയ്യാൻ ഒന്നുമില്ല.
+Amount,തുക
+Submitted on,അയച്ച തീയതി
+Approved by,അംഗീകരിച്ചത്
+Paid on,പണം നൽകിയ തീയതി
+Upload the file to this claim.,ഫയൽ ഈ ക്ലെയിമിലേക്ക് അപ്‌ലോഡ് ചെയ്യുക.
+Choose one of your own bank accounts.,നിങ്ങളുടെ സ്വന്തം ബാങ്ക് അക്കൗണ്ട് തിരഞ്ഞെടുക്കുക.
+Choose one of your own records.,നിങ്ങളുടെ സ്വന്തം റെക്കോർഡ് തിരഞ്ഞെടുക്കുക.
+Fellow who is leaving,പോകുന്ന ഫെലോ
+Fellow who takes over,ഏറ്റെടുക്കുന്ന ഫെലോ

@@ -27,10 +27,23 @@
         {{ t('Sent back to {0} to fix {1}.', rec.fellow_name || t('the fellow'), rec.flags.map((f) => f.label).join(', ')) }}
       </div>
 
+      <div v-else-if="rec.validation_status === 'Flagged'" class="callout">
+        {{ t('Sent back for a correction. The comments below say what to change.') }}
+      </div>
+
       <section v-if="rec.can_fix" class="fixes">
         <FixField v-for="f in rec.flags" :id="'fix-' + f.fieldname" :key="f.fieldname" v-model="fixes[f.fieldname]"
           :flag="f" @update:file="files[f.fieldname] = $event" />
       </section>
+
+      <div v-if="rec.can_report" class="callout act">
+        <strong>{{ t('Did this session happen?') }}</strong>
+        <p>{{ t('Add how many came, what they asked, and photos.') }}</p>
+        <RouterLink :to="reportLink" class="button primary">{{ t('Report this session') }}</RouterLink>
+      </div>
+      <RouterLink v-if="rec.can_edit" :to="`/records/${rec.slug}/${encodeURIComponent(rec.name)}/edit`" class="button outline">
+        {{ rec.can_report ? t('Change the plan') : t('Edit this record') }}
+      </RouterLink>
 
       <RouterLink v-if="rec.can_validate" :to="`/validate/${rec.slug}/${encodeURIComponent(rec.name)}`" class="button primary">
         {{ t('Check this record') }}
@@ -72,6 +85,17 @@
               <span class="small">{{ f.link ? host(f.url) : [f.label, f.size && size(f.size)].filter(Boolean).join(' · ') }}</span>
             </span>
             <a :href="f.url" target="_blank" rel="noopener" class="view">{{ f.link ? t('Open') : t('View') }}</a>
+          </li>
+        </ul>
+      </section>
+
+      <section v-if="rec.changes.length">
+        <h2 class="section-title">{{ t('Changes') }}</h2>
+        <ul class="card changes">
+          <li v-for="(c, i) in rec.changes" :key="i">
+            <strong>{{ c.label }}</strong>
+            <span v-if="c.old || c.new">{{ t('{0} → {1}', tv(c.old) || '—', tv(c.new) || '—') }}</span>
+            <span class="small">{{ c.by }} · {{ when(c.on) }}</span>
           </li>
         </ul>
       </section>
@@ -187,6 +211,12 @@ async function sendFixes() {
     fixing.value = false
   }
 }
+
+// The report form works without signal, so it carries what it needs with it.
+const reportLink = computed(() => ({
+  path: '/add/awareness-report',
+  query: { session: rec.value.name, venue: rec.value.title, date: rec.value.scheduled },
+}))
 
 const status = computed(() => rec.value && badge(rec.value))
 const long = { day: 'numeric', month: 'short', year: 'numeric' }
@@ -312,6 +342,9 @@ section { display: flex; flex-direction: column; gap: 0.75rem; }
 
 .act { display: flex; flex-direction: column; gap: 0.75rem; color: var(--foreground); }
 .button { display: flex; align-items: center; justify-content: center; min-height: 3.25rem; border-radius: 0.625rem; font-weight: 700; text-decoration: none; }
+.button.outline { background: var(--background); color: var(--primary); border: 1px solid var(--primary); }
+.changes { list-style: none; }
+.changes li { display: flex; flex-direction: column; gap: 2px; overflow-wrap: anywhere; }
 .button.primary { color: var(--primary-foreground); background: var(--primary); }
 
 .files { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0.625rem; }

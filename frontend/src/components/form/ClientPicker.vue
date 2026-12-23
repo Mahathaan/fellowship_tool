@@ -46,7 +46,7 @@ const chosen = computed(() =>
 const matches = computed(() => {
   const q = query.value.trim().toLowerCase()
   const digits = q.replace(/\D/g, '')
-  const hit = (c) => c.client_name?.toLowerCase().includes(q) || (digits && (c.contact_number || '').replace(/\D/g, '').includes(digits))
+  const hit = (c) => [c.client_name, c.full_name].some((n) => n?.toLowerCase().includes(q)) || (digits && (c.contact_number || '').replace(/\D/g, '').includes(digits))
   const list = q ? all.value.filter(hit) : all.value
   return list.slice(0, 6)
 })
@@ -54,31 +54,4 @@ const matches = computed(() => {
 defineExpose({ chosen })
 </script>
 
-<style scoped>
-.chosen { display: flex; align-items: center; gap: 0.75rem; padding: 0.875rem 1.125rem; border: 1px solid var(--primary); border-radius: 5px; }
-.text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; line-height: 1.4; }
-.text strong { font-size: 1.125rem; font-weight: 600; }
-.text span, .matches span { font-size: 0.875rem; color: var(--muted-foreground); }
-.chosen .link { min-height: 0; padding: 0.5rem 0; }
-.pick { display: flex; flex-direction: column; gap: 0.625rem; }
-.matches { list-style: none; margin: 0; padding: 0; border: 1px solid var(--border); border-radius: 5px; }
-.matches li + li { border-top: 1px solid var(--border); }
-.matches button {
-  width: 100%;
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 2px;
-  padding: 0.75rem 1rem;
-  border: 0;
-  background: none;
-  color: var(--foreground);
-  font-size: 1rem;
-  text-align: left;
-  line-height: 1.4;
-}
-.matches button:hover { background: var(--secondary); }
-.matches strong { font-weight: 600; }
-.none { color: var(--muted-foreground); }
-.add { display: flex; align-items: center; gap: 0.5rem; min-height: 3rem; color: var(--primary); font-weight: 700; text-decoration: none; }
-</style>
+<style scoped src="./picker.css"></style>

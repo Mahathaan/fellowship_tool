@@ -126,8 +126,9 @@ const stale = ref(false)
 const drafts = ref([])
 const waiting = ref([])
 
-// A draft of a pre-litigation action belongs with pre-litigation.
-const sameKind = (k) => !kind.value || k === kind.value || (kind.value === 'prelitigation' && k === 'prelitigation-action')
+// A draft that adds to a record belongs with that kind of record.
+const PART_OF = { 'prelitigation-action': 'prelitigation', 'awareness-report': 'awareness' }
+const sameKind = (k) => !kind.value || (PART_OF[k] || k) === kind.value
 const matches = (r) => !search.value.trim() || (r.title || '').toLowerCase().includes(search.value.trim().toLowerCase())
 const myDrafts = computed(() => drafts.value.filter((r) => sameKind(r.kind) && matches(r)))
 const myWaiting = computed(() => waiting.value.filter((r) => sameKind(r.kind) && matches(r)))

@@ -7,6 +7,7 @@
       </div>
       <div class="actions">
         <button type="button" class="btn outline" :disabled="!rows" @click="exportCsv">{{ t('Export') }}</button>
+        <router-link v-if="canMove" to="/office/fellows/handover" class="btn outline">{{ t('Move work') }}</router-link>
         <router-link v-if="canAdd" to="/office/fellows/add" class="btn solid">{{ t('Add fellows') }}</router-link>
       </div>
     </div>
@@ -29,7 +30,7 @@
     <StateBlock v-if="error" kind="error" :message="error" @retry="load" />
     <StateBlock v-else-if="!rows" kind="loading" />
     <div v-else class="scroll">
-      <table class="table">
+      <table v-cards class="table">
         <thead><tr><th>{{ t('Fellow') }}</th><th>{{ t('District') }}</th><th>{{ t('Partner organisations') }}</th><th>{{ t('This month') }}</th><th>{{ t('Needs attention') }}</th><th>{{ t('Last active') }}</th></tr></thead>
         <tbody>
           <tr v-for="f in shown" :key="f.user">
@@ -63,6 +64,7 @@ import { t, fmt, tv } from '../../i18n'
 
 const user = session.user
 const canAdd = ['Project Manager', 'Central Team IT', 'State Manager'].includes(user.role)
+const canMove = ['Central Team IT', 'State Manager'].includes(user.role)
 const seesApplications = ['State Manager', 'Central Team', 'Central Team IT', 'Project Manager'].includes(user.role)
 const rows = ref(null)
 const districts = ref([])

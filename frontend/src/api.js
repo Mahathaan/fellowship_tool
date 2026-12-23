@@ -95,17 +95,23 @@ export function uploadFile(blob, filename, doctype, docname, fieldname, onProgre
 const RECORDS = 'fellowship_tool.nyaaya_fellowship.records'
 export const listRecords = (args) => call(`${RECORDS}.records`, args)
 export const getRecord = (slug, name) => call(`${RECORDS}.record`, { slug, name })
+const EDITING = 'fellowship_tool.nyaaya_fellowship.editing'
+export const recordForm = (slug, name) => call(`${EDITING}.form`, { slug, name })
+export const saveRecord = (slug, name, values, modified) => call(`${EDITING}.save`, { slug, name, values, modified })
 export const deleteRecord = (slug, name) => call(`${RECORDS}.delete_record`, { slug, name })
 export const getComments = (parent_doctype, parent_name) => call(`${PWA}.get_comments`, { parent_doctype, parent_name })
 export const addComment = (parent_doctype, parent_name, comment_text, parent_comment) =>
   call(`${PWA}.add_comment`, { parent_doctype, parent_name, comment_text, parent_comment })
 export const calendar = (from_date, to_date) => call(`${PWA}.calendar`, { from_date, to_date })
 const VALIDATION = 'fellowship_tool.nyaaya_fellowship.validation'
-export const decide = (slug, name, decision, flags, feedback) => call(`${VALIDATION}.decide`, { slug, name, decision, flags, feedback })
+export const decide = (slug, name, decision, fields, feedback) => call(`${VALIDATION}.decide`, { slug, name, decision, fields, feedback })
 export const resubmit = (slug, name, values) => call(`${VALIDATION}.resubmit`, { slug, name, values })
 const CLIENTS = 'fellowship_tool.nyaaya_fellowship.clients'
 export const listClients = (args) => call(`${CLIENTS}.clients`, args)
 export const getClient = (name) => call(`${CLIENTS}.client`, { name })
+export const hideClientName = (name, hide) => call(`${CLIENTS}.hide_name`, { name, hide: hide ? 1 : 0 })
+export const caseUpdates = (method) => call(`fellowship_tool.nyaaya_fellowship.case_updates.${method}`)
+export const handover = (method, args) => call(`fellowship_tool.nyaaya_fellowship.handover.${method}`, args)
 export const getCase = (name) => call(`${CLIENTS}.case`, { name })
 const VIDEOS = 'fellowship_tool.nyaaya_fellowship.videos'
 export const myVideos = () => call(`${VIDEOS}.my_videos`)
@@ -113,6 +119,15 @@ export const submitVideoLink = (name, url) => call(`${VIDEOS}.submit_link`, { na
 const OFFICE = 'fellowship_tool.nyaaya_fellowship.office'
 export const office = (method, args) => call(`${OFFICE}.${method}`, args)
 export const editor = (method, args) => call(`fellowship_tool.nyaaya_fellowship.editor.${method}`, args)
+const FINANCE = 'fellowship_tool.nyaaya_fellowship.finance'
+export const finance = (method, args) => call(`${FINANCE}.${method}`, args)
+export async function financeZip(args) {
+  const res = await fetch(`/api/method/${FINANCE}.download?${new URLSearchParams(args)}`).catch(() => {
+    throw new ApiError(NO_SIGNAL, { offline: true })
+  })
+  if (!res.ok) throw new ApiError(message(await res.json().catch(() => ({}))) || 'Something went wrong. Try again.')
+  return res.blob()
+}
 const APPLY = 'fellowship_tool.nyaaya_fellowship.applications'
 export const applyOptions = () => call(`${APPLY}.options`, null, { get: true })
 export const applySendCode = (mobile) => call(`${APPLY}.send_code`, { mobile })

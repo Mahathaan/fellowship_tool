@@ -8,6 +8,8 @@
  "field_order": [
   "person_section",
   "client_name",
+  "full_name",
+  "hide_name",
   "contact_number",
   "age",
   "gender",
@@ -43,6 +45,21 @@
    "in_list_view": 1,
    "label": "Name",
    "reqd": 1
+  },
+  {
+   "fieldname": "full_name",
+   "fieldtype": "Data",
+   "label": "Full name",
+   "permlevel": 1,
+   "read_only": 1,
+   "description": "The name as given. The rest of the app shows “Name”, which is initials when the name is hidden."
+  },
+  {
+   "default": "0",
+   "fieldname": "hide_name",
+   "fieldtype": "Check",
+   "label": "Show initials only",
+   "description": "For a sensitive case. Always so for a client aged 18 or below."
   },
   {
    "description": "Country code and number, no spaces.",
@@ -175,20 +192,114 @@
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-09-08 06:00:00.000000",
+ "modified": "2026-12-23 14:30:00.000000",
  "modified_by": "Administrator",
  "module": "Nyaaya Fellowship",
  "name": "Client",
  "naming_rule": "Expression (Old Style)",
  "owner": "Administrator",
  "permissions": [
-  {"create": 1, "delete": 1, "email": 1, "export": 1, "print": 1, "read": 1, "report": 1, "role": "System Manager", "share": 1, "write": 1},
-  {"create": 1, "delete": 1, "email": 1, "export": 1, "print": 1, "read": 1, "report": 1, "role": "State Manager", "share": 1, "write": 1},
-  {"create": 1, "delete": 0, "email": 1, "export": 1, "print": 1, "read": 1, "report": 1, "role": "Samvidhaan Fellow", "share": 1, "write": 1},
-  {"delete": 0, "email": 1, "export": 1, "print": 1, "read": 1, "report": 1, "role": "Coordinator", "share": 1, "write": 1},
-  {"delete": 0, "email": 1, "export": 1, "print": 1, "read": 1, "report": 1, "role": "Central Team", "share": 1},
-  {"create": 1, "delete": 1, "email": 1, "export": 1, "print": 1, "read": 1, "report": 1, "role": "Central Team IT", "share": 1, "write": 1},
-  {"create": 1, "delete": 0, "email": 1, "export": 1, "print": 1, "read": 1, "report": 1, "role": "Project Manager", "share": 1, "write": 1}
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "State Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Samvidhaan Fellow",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Coordinator",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Central Team",
+   "share": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Central Team IT",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Project Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "permlevel": 1,
+   "read": 1,
+   "role": "System Manager"
+  },
+  {
+   "permlevel": 1,
+   "read": 1,
+   "role": "Central Team IT"
+  },
+  {
+   "permlevel": 1,
+   "read": 1,
+   "role": "State Manager"
+  },
+  {
+   "permlevel": 1,
+   "read": 1,
+   "role": "Samvidhaan Fellow"
+  }
  ],
  "row_format": "Dynamic",
  "rows_threshold_for_grid_search": 20,

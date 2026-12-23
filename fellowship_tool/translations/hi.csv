@@ -1606,3 +1606,237 @@ Video topics,वीडियो विषय
 Districts,ज़िले
 ↑ {0} on {1},{1} से ↑ {0}
 ↓ {0} on {1},{1} से ↓ {0}
+Dated {0},दिनांक {0}
+1 file,1 फ़ाइल
+Which awareness session?,कौन सा जागरूकता सत्र?
+Which counselling?,कौन सा परामर्श?
+Relocation,स्थानांतरण
+Payments,भुगतान
+Finance,वित्त
+Menu,मेनू
+Session report,सत्र की रिपोर्ट
+Reimbursement,खर्च की वापसी
+It has to be approved before it is paid. You can follow it under Finance.,भुगतान से पहले इसे मंज़ूरी मिलनी चाहिए। आप इसे वित्त में देख सकते हैं।
+Go to Finance,वित्त पर जाएँ
+Invoice submitted,इनवॉइस भेजा गया
+Claim submitted,दावा भेजा गया
+1 claim to approve,मंज़ूरी के लिए 1 दावा
+{0} claims to approve,मंज़ूरी के लिए {0} दावे
+Invoices and reimbursements waiting for you.,इनवॉइस और खर्च के दावे आपका इंतज़ार कर रहे हैं।
+1 claim was sent back to you,1 दावा आपको वापस भेजा गया
+{0} claims were sent back to you,{0} दावे आपको वापस भेजे गए
+Fix it so it can be paid.,इसे ठीक करें ताकि भुगतान हो सके।
+Report this session,इस सत्र की रिपोर्ट दें
+Date it was held,सत्र किस दिन हुआ
+Choose the day the session was held.,वह दिन चुनें जब सत्र हुआ।
+Did this session happen?,क्या यह सत्र हुआ?
+"Add how many came, what they asked, and photos.","बताएँ कितने लोग आए, उन्होंने क्या पूछा, और फ़ोटो जोड़ें।"
+Change the plan,योजना बदलें
+Edit this record,यह रिकॉर्ड बदलें
+Edit record,रिकॉर्ड बदलें
+Changes,बदलाव
+Already checked by your state manager,आपके राज्य प्रबंधक इसे जाँच चुके हैं
+Saving a change sends it for a check again.,बदलाव सहेजने पर इसकी फिर से जाँच होगी।
+Save changes,बदलाव सहेजें
+Change bank account,बैंक खाता बदलें
+Where should we pay you?,हम आपको भुगतान कहाँ करें?
+Type the details again. Anything not paid yet will go to the new account.,"विवरण फिर से लिखें। जिसका भुगतान अभी नहीं हुआ, वह नए खाते में जाएगा।"
+Every invoice and claim uses this account unless you choose another.,"जब तक आप दूसरा खाता न चुनें, हर इनवॉइस और दावे में यही खाता इस्तेमाल होगा।"
+Name on the account,खाते पर नाम
+Account number,खाता संख्या
+Type the account number again,खाता संख्या फिर से लिखें
+IFSC code,IFSC कोड
+"On your cheque book or passbook, like ABCD0123456","आपकी चेकबुक या पासबुक पर, जैसे ABCD0123456"
+Use this account unless I choose another,"जब तक मैं दूसरा न चुनूँ, यही खाता इस्तेमाल करें"
+Only the finance team sees the full number. The people who approve your claims see the last four digits.,पूरी संख्या केवल वित्त टीम देखती है। दावे मंज़ूर करने वाले केवल आखिरी चार अंक देखते हैं।
+Save account,खाता सहेजें
+Enter the name on the account.,खाते पर लिखा नाम भरें।
+Check the account number. It has 9 to 18 digits.,खाता संख्या जाँचें। इसमें 9 से 18 अंक होते हैं।
+"Check the IFSC code. It has 11 letters and numbers, like ABCD0123456.","IFSC कोड जाँचें। इसमें 11 अक्षर और अंक होते हैं, जैसे ABCD0123456।"
+The two numbers are not the same.,दोनों संख्याएँ एक जैसी नहीं हैं।
+Your invoice,आपका इनवॉइस
+This needs a fix,इसे ठीक करना है
+Pay into,इस खाते में भुगतान
+The bank account was changed after this was approved. Check with them before you pay.,मंज़ूरी के बाद बैंक खाता बदला गया है। भुगतान से पहले उनसे पूछ लें।
+Copied,कॉपी हो गया
+Copy account details,खाते का विवरण कॉपी करें
+This browser did not allow copying. Select the number instead.,इस ब्राउज़र ने कॉपी करने नहीं दिया। संख्या को चुनकर कॉपी करें।
+Bills,बिल
+The files are still being sent.,फ़ाइलें अभी भेजी जा रही हैं।
+Download,डाउनलोड करें
+Open the record,रिकॉर्ड खोलें
+Invoice date,इनवॉइस की तारीख
+Add a new file,नई फ़ाइल जोड़ें
+Take a photo or choose a file,फ़ोटो लें या फ़ाइल चुनें
+"PDF, JPG or PNG, up to 10 MB each","PDF, JPG या PNG, हर एक 10 MB तक"
+The files already sent stay with it.,पहले भेजी गई फ़ाइलें इसके साथ रहेंगी।
+What needs fixing?,क्या ठीक करना है?
+They see this with the claim.,उन्हें यह दावे के साथ दिखेगा।
+Mark as paid,भुगतान हुआ दर्ज करें
+Send again,फिर से भेजें
+Paid,भुगतान हुआ
+Waiting for the finance team,वित्त टीम का इंतज़ार है
+Waiting for the central team,केंद्रीय टीम का इंतज़ार है
+Waiting for the state manager,राज्य प्रबंधक का इंतज़ार है
+My invoices and claims,मेरे इनवॉइस और दावे
+"First, tell us where to pay you",पहले बताएँ कि भुगतान कहाँ करना है
+You fill this once. Then you can send invoices and claims.,यह एक ही बार भरना है। फिर आप इनवॉइस और दावे भेज सकते हैं।
+Add bank account,बैंक खाता जोड़ें
+Add invoice,इनवॉइस जोड़ें
+Claim a reimbursement,खर्च वापसी का दावा करें
+Your submissions,आपने जो भेजा
+paid {0},{0} को भुगतान हुआ
+sent {0},{0} को भेजा
+approved {0},{0} को मंज़ूर
+Nothing with this status.,इस स्थिति में कुछ नहीं है।
+Nothing sent yet.,अभी कुछ नहीं भेजा।
+Bank accounts,बैंक खाते
+Used unless you choose another,दूसरा न चुनने पर यही इस्तेमाल होगा
+Add another account,दूसरा खाता जोड़ें
+"Your state manager approves it, then the finance team pays.","आपके राज्य प्रबंधक मंज़ूरी देते हैं, फिर वित्त टीम भुगतान करती है।"
+"The central team approves it, then the finance team pays.","केंद्रीय टीम मंज़ूरी देती है, फिर वित्त टीम भुगतान करती है।"
+What was it for?,यह किसके लिए था?
+"Your own records, newest first","आपके अपने रिकॉर्ड, नए पहले"
+You have no records of this kind yet.,इस तरह का आपका कोई रिकॉर्ड अभी नहीं है।
+Add as many as you need,जितने चाहें उतने जोड़ें
+"Total of the bills, in rupees","बिलों का कुल, रुपयों में"
+Choose where to pay you.,चुनें कि भुगतान कहाँ करना है।
+Enter the date on the invoice.,इनवॉइस की तारीख भरें।
+The invoice date cannot be in the future.,इनवॉइस की तारीख आगे की नहीं हो सकती।
+Choose what the bills were for.,चुनें कि बिल किसके लिए थे।
+Choose the record.,रिकॉर्ड चुनें।
+Enter the total of the bills.,बिलों का कुल भरें।
+Add the invoice.,इनवॉइस जोड़ें।
+Add at least one bill.,कम से कम एक बिल जोड़ें।
+Only what a state manager or the central team has approved,केवल वही जिसे राज्य प्रबंधक या केंद्रीय टीम ने मंज़ूर किया है
+Approve what state managers send. Follow everything else.,राज्य प्रबंधकों के दावे मंज़ूर करें। बाकी सब देखें।
+Invoices and reimbursements from fellows in {0},{0} के फ़ेलो के इनवॉइस और खर्च के दावे
+Add my own,अपना जोड़ें
+Download all shown,दिख रहे सभी डाउनलोड करें
+State managers to approve,मंज़ूरी के लिए राज्य प्रबंधक
+Type: All,प्रकार: सभी
+What it was for,किसके लिए था
+Category: All,श्रेणी: सभी
+Status: All,स्थिति: सभी
+Approved in,मंज़ूरी का महीना
+Sent in,भेजने का महीना
+Clear,हटाएँ
+{0} selected,{0} चुने गए
+Select all,सभी चुनें
+Select {0},{0} चुनें
+See the file,फ़ाइल देखें
+Showing the newest {0} of {1}. Filter to see the rest.,{1} में से सबसे नए {0} दिख रहे हैं। बाकी देखने के लिए फ़िल्टर करें।
+A download has every file and a sheet listing them.,डाउनलोड में हर फ़ाइल और उनकी सूची वाली शीट होती है।
+Nothing matches,कुछ मेल नहीं खाता
+Nothing to pay,भुगतान के लिए कुछ नहीं
+Nothing to approve,मंज़ूरी के लिए कुछ नहीं
+To pay,भुगतान बाकी
+Approve {0},{0} मंज़ूर करें
+Mark {0} as paid,{0} का भुगतान हुआ दर्ज करें
+Someone else changed this record while you were editing. Open it again to see the latest.,आपके बदलाव करते समय किसी और ने यह रिकॉर्ड बदल दिया। नया रूप देखने के लिए इसे फिर से खोलें।
+{0} has no file yet. Its upload may still be on the way.,{0} की अभी कोई फ़ाइल नहीं है। हो सकता है वह अभी आ रही हो।
+That is more than {0}. Filter by month or state first.,यह {0} से ज़्यादा है। पहले महीने या राज्य से फ़िल्टर करें।
+Approved for payment,भुगतान के लिए मंज़ूर
+Your claim is approved. The finance team will pay it.,आपका दावा मंज़ूर हो गया है। वित्त टीम भुगतान करेगी।
+New payment to make,नया भुगतान करना है
+A claim was approved for payment.,एक दावा भुगतान के लिए मंज़ूर हुआ है।
+Claim sent back,दावा वापस भेजा गया
+Your claim needs a fix before it can be paid.,भुगतान से पहले आपके दावे को ठीक करना है।
+Payment made,भुगतान हो गया
+The finance team marked your claim as paid.,वित्त टीम ने आपके दावे का भुगतान दर्ज किया है।
+The finance team marked a claim as paid.,वित्त टीम ने एक दावे का भुगतान दर्ज किया है।
+New claim to approve,मंज़ूरी के लिए नया दावा
+An invoice or a reimbursement is waiting for you.,एक इनवॉइस या खर्च का दावा आपका इंतज़ार कर रहा है।
+Finance team,वित्त टीम
+Invoice,इनवॉइस
+To approve,मंज़ूरी बाकी
+Search by client or case number,क्लाइंट या मामला संख्या से खोजें
+No case matches.,कोई मामला नहीं मिला।
+"Search for a colleague’s case, if you stood in for them.","अगर आप किसी साथी की जगह गए थे, तो उनका मामला खोजें।"
+Case update,मामले का अपडेट
+"What happened at a hearing, and the next date","सुनवाई में क्या हुआ, और अगली तारीख"
+Case updated,मामला अपडेट हुआ
+The case and its calendar entry now follow the next date you gave.,मामला और उसकी कैलेंडर प्रविष्टि अब आपकी दी हुई अगली तारीख पर हैं।
+The next date moves the case and its calendar entry.,अगली तारीख से मामला और उसकी कैलेंडर प्रविष्टि आगे बढ़ती है।
+Hearing Date,सुनवाई की तारीख
+Last Hearing Date,पिछली सुनवाई की तारीख
+What happened in court?,अदालत में क्या हुआ?
+Next date,अगली तारीख
+Leave empty if the court gave none.,"अगर अदालत ने तारीख नहीं दी, तो खाली छोड़ें।"
+Have you told the client?,क्या आपने क्लाइंट को बता दिया?
+For example: the order sheet,जैसे: आदेश पत्र
+Add a case update,मामले का अपडेट जोड़ें
+Choose the case.,मामला चुनें।
+Choose the date of the hearing.,सुनवाई की तारीख चुनें।
+Describe what happened in court.,"अदालत में क्या हुआ, लिखें।"
+The next date must be after this hearing.,अगली तारीख इस सुनवाई के बाद की होनी चाहिए।
+Add your case update,अपने मामले का अपडेट जोड़ें
+hearing on {0},{0} को सुनवाई
+1 hearing without an update,1 सुनवाई का अपडेट नहीं आया
+{0} hearings without an update,{0} सुनवाइयों का अपडेट नहीं आया
+hearings passed with no case update,"सुनवाई हो चुकीं, मामले का अपडेट नहीं आया"
+Hearings without an update,बिना अपडेट वाली सुनवाइयाँ
+The hearing date has passed and nobody has said what happened.,सुनवाई की तारीख निकल गई और किसी ने नहीं बताया कि क्या हुआ।
+Every case is up to date,हर मामला अपडेट है
+Sensitive case: show initials instead of the name,संवेदनशील मामला: नाम की जगह केवल आद्याक्षर दिखाएँ
+"Clients aged 18 or younger are shown by initials, never by name.","18 साल या उससे कम उम्र के क्लाइंट का नाम नहीं, केवल आद्याक्षर दिखते हैं।"
+"Shown by initials, because the client is 18 or younger or the case is sensitive.","केवल आद्याक्षर दिखते हैं, क्योंकि क्लाइंट 18 साल या उससे कम उम्र के हैं या मामला संवेदनशील है।"
+{0} can log in now. Is another fellow leaving? You can give them that work.,{0} अब लॉग इन कर सकते हैं। क्या कोई और फ़ेलो जा रहे हैं? आप उनका काम इन्हें दे सकते हैं।
+Move work,काम सौंपें
+Give a leaving fellow’s open work to another fellow. Finished work stays with the fellow who did it.,जाने वाले फ़ेलो का बाकी काम दूसरे फ़ेलो को दें। पूरा हो चुका काम उसी फ़ेलो के पास रहता है जिसने किया।
+1 record moved to {1}.,1 रिकॉर्ड {1} को सौंपा गया।
+{0} records moved to {1}.,{0} रिकॉर्ड {1} को सौंपे गए।
+This fellow has no open work.,इस फ़ेलो का कोई काम बाकी नहीं है।
+Moving…,सौंपा जा रहा है…
+Move 1 record to {1},1 रिकॉर्ड {1} को सौंपें
+Move {0} records to {1},{0} रिकॉर्ड {1} को सौंपें
+Choose who takes over,चुनें कि काम कौन संभालेगा
+Planned sessions,योजना वाले सत्र
+Records State Managers file themselves appear here.,राज्य प्रबंधकों के अपने रिकॉर्ड यहाँ दिखते हैं।
+Sent back for a correction. The comments below say what to change.,"सुधार के लिए वापस भेजा गया। क्या बदलना है, यह नीचे की टिप्पणियों में है।"
+"If all is well, tap Validate. To send it back, tick what needs fixing or write feedback.","सब ठीक है तो “सत्यापित करें” दबाएँ। वापस भेजने के लिए, जो ठीक करना है उस पर निशान लगाएँ या प्रतिक्रिया लिखें।"
+Tick a field or write what needs fixing.,किसी जानकारी पर निशान लगाएँ या लिखें कि क्या ठीक करना है।
+A flagged record was fixed.,वापस भेजा गया एक रिकॉर्ड ठीक कर दिया गया।
+A record was sent for checking.,जाँच के लिए एक रिकॉर्ड आया है।
+The Central Team checks records filed by a State Manager.,राज्य प्रबंधक के अपने रिकॉर्ड केंद्रीय टीम जाँचती है।
+"This session has not been held yet, so there is nothing to check.","यह सत्र अभी हुआ नहीं है, इसलिए जाँचने के लिए कुछ नहीं है।"
+You cannot change this record.,आप यह रिकॉर्ड नहीं बदल सकते।
+Only a State Manager can move a fellow's work.,केवल राज्य प्रबंधक किसी फ़ेलो का काम सौंप सकते हैं।
+Choose two different fellows.,दो अलग फ़ेलो चुनें।
+Work can only move to a fellow in the same state.,काम केवल उसी राज्य के फ़ेलो को सौंपा जा सकता है।
+Choose what to move.,चुनें कि क्या सौंपना है।
+Some of this work has changed since you opened the page. Open it again.,पेज खोलने के बाद इसमें कुछ काम बदल गया है। इसे फिर से खोलें।
+Choose a fellow of your state.,अपने राज्य के फ़ेलो चुनें।
+Work moved to you,आपको काम सौंपा गया
+Your State Manager gave you work from another fellow.,आपके राज्य प्रबंधक ने आपको दूसरे फ़ेलो का काम दिया है।
+You cannot add a case update.,आप मामले का अपडेट नहीं जोड़ सकते।
+A hearing date has passed. Say what happened in court.,सुनवाई की तारीख निकल गई है। बताएँ कि अदालत में क्या हुआ।
+Cases without an update,बिना अपडेट वाले मामले
+Some hearings have passed with no update from the fellow.,कुछ सुनवाइयाँ हो चुकी हैं और फ़ेलो ने अपडेट नहीं दिया है।
+A colleague added an update to one of your cases.,एक साथी ने आपके एक मामले में अपडेट जोड़ा है।
+This case is in another state.,यह मामला दूसरे राज्य का है।
+Finance Team,वित्त टीम
+Only fellows and State Managers are paid through the app.,ऐप से केवल फ़ेलो और राज्य प्रबंधकों को भुगतान होता है।
+This is not your account.,यह आपका खाता नहीं है।
+Only the person who sent this can change it.,इसे केवल भेजने वाला व्यक्ति बदल सकता है।
+This was not sent back to you.,यह आपको वापस नहीं भेजा गया था।
+You cannot open this list.,आप यह सूची नहीं खोल सकते।
+Choose a month.,महीना चुनें।
+You cannot approve this one.,आप इसे मंज़ूर नहीं कर सकते।
+Only something waiting for approval can be approved.,केवल वही मंज़ूर हो सकता है जो मंज़ूरी का इंतज़ार कर रहा है।
+Say what needs fixing.,लिखें कि क्या ठीक करना है।
+You cannot send this one back.,आप इसे वापस नहीं भेज सकते।
+Only something waiting for approval can be sent back.,केवल वही वापस भेजा जा सकता है जो मंज़ूरी का इंतज़ार कर रहा है।
+Only the finance team marks payments.,भुगतान पर निशान केवल वित्त टीम लगाती है।
+Only an approved claim can be marked as paid.,केवल मंज़ूर दावे को ही भुगतान हुआ माना जा सकता है।
+Choose at least one.,कम से कम एक चुनें।
+Nothing to download.,डाउनलोड करने के लिए कुछ नहीं है।
+Amount,राशि
+Submitted on,भेजने की तारीख
+Approved by,मंज़ूरी किसने दी
+Paid on,भुगतान की तारीख
+Upload the file to this claim.,फ़ाइल इसी दावे पर अपलोड करें।
+Choose one of your own bank accounts.,अपना ही कोई बैंक खाता चुनें।
+Choose one of your own records.,अपना ही कोई रिकॉर्ड चुनें।
+Fellow who is leaving,जाने वाले फ़ेलो
+Fellow who takes over,काम संभालने वाले फ़ेलो

@@ -7,6 +7,10 @@ export function downloadCsv(filename, header, rows) {
   const text = [header, ...rows].map((r) => r.map(cell).join(',')).join('\r\n')
   // A byte-order mark so Excel reads Hindi names correctly.
   const blob = new Blob(['﻿' + text], { type: 'text/csv;charset=utf-8' })
+  saveBlob(filename, blob)
+}
+
+export function saveBlob(filename, blob) {
   const a = document.createElement('a')
   a.href = URL.createObjectURL(blob)
   a.download = filename

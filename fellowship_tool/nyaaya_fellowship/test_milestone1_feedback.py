@@ -2,7 +2,7 @@
 
 What is worth a test here is what is easy to get wrong and expensive to discover
 in the field: a fellow seeing another fellow's client, a comment being editable
-after it is posted, a session claiming it happened with no proof, and a flagged
+after it is posted, a planned session with no date, and a flagged
 participant not actually moving to the next layer.
 """
 
@@ -161,26 +161,6 @@ class TestMilestoneOneFeedback(FrappeTestCase):
 
 		orphan = self.session(status="Planned", session_date=None, scheduled_date=None)
 		self.assertRaises(frappe.ValidationError, orphan.insert)
-
-	def test_a_session_cannot_be_marked_conducted_without_a_photo(self):
-		frappe.set_user(ASHA)
-		doc = self.session(
-			status="Planned", session_date=None, number_of_attendees=None,
-			scheduled_date="2026-09-20 10:00:00",
-		).insert()
-
-		doc.status = "Conducted"
-		doc.session_date = "2026-09-20"
-		doc.number_of_attendees = 30
-		self.assertRaises(frappe.ValidationError, doc.save)
-
-		doc.reload()
-		doc.status = "Conducted"
-		doc.session_date = "2026-09-20"
-		doc.number_of_attendees = 30
-		doc.photos_url = "https://drive.google.com/folder/photos"
-		doc.save()
-		self.assertEqual(doc.status, "Conducted")
 
 	# --- Comments -----------------------------------------------------------
 

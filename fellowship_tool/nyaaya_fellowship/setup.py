@@ -19,10 +19,12 @@ IT_ROLE = "Central Team IT"
 PM_ROLE = "Project Manager"
 VIDEO_EDITOR_ROLE = "Video Editor"
 PARTNER_ROLE = "Partner Organisation POC"
+FINANCE_ROLE = "Finance Team"
 
 # Roles a Project Manager may hand out through `onboarding.onboard_user`. The
 # admin roles are deliberately absent — those are granted in the desk by IT.
-ONBOARDABLE_ROLES = (FELLOW_ROLE, MANAGER_ROLE, COORDINATOR_ROLE, CENTRAL_ROLE, VIDEO_EDITOR_ROLE, PARTNER_ROLE)
+ONBOARDABLE_ROLES = (FELLOW_ROLE, MANAGER_ROLE, COORDINATOR_ROLE, CENTRAL_ROLE, VIDEO_EDITOR_ROLE, PARTNER_ROLE,
+	FINANCE_ROLE)
 
 # Who may onboard others and assign roles.
 ADMIN_ROLES = (PM_ROLE, IT_ROLE, "System Manager")
@@ -63,7 +65,7 @@ def setup_roles_and_fields():
 
 def _ensure_roles():
 	for role in (FELLOW_ROLE, MANAGER_ROLE, COORDINATOR_ROLE, CENTRAL_ROLE, IT_ROLE,
-		PM_ROLE, VIDEO_EDITOR_ROLE, PARTNER_ROLE):
+		PM_ROLE, VIDEO_EDITOR_ROLE, PARTNER_ROLE, FINANCE_ROLE):
 		if frappe.db.exists("Role", role):
 			continue
 		frappe.get_doc({"doctype": "Role", "role_name": role, "desk_access": 1}).insert(
@@ -312,6 +314,8 @@ def _client_for(doc, spec):
 		# created at all — the row is reported instead of being quietly half-made.
 		return None
 
+	from fellowship_tool.nyaaya_fellowship.client_names import initials
+
 	name = (doc.get("client_name") or "").strip()
 	phone = (doc.get("client_phone") or "").strip()
 	# Two records naming the same person, with the same phone, in the same state are
@@ -319,7 +323,7 @@ def _client_for(doc, spec):
 	# Without a phone the name alone is not enough: "Sunita Devi" is many people.
 	if name and phone:
 		existing = frappe.db.get_value(
-			"Client", {"client_name": name, "contact_number": phone, "state": state}, "name"
+			"Client", {"client_name": ("in", (name, initials(name))), "contact_number": phone, "state": state}, "name"
 		)
 		if existing:
 			_deepen_layer(existing, spec["layer"])

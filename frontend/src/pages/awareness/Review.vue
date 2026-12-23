@@ -31,6 +31,7 @@ const all = computed(() => {
       { label: t(`Participants' profile`), value: other(d.participants_profile, formOptions.participants_profile, d.participants_profile_other) },
     ],
     outcome: [
+      ...(d.session ? [{ label: t('Date it was held'), value: d.date && fmt(day(d.date), { day: 'numeric', month: 'short', year: 'numeric' }) }] : []),
       { label: t('Attendees'), value: d.number_of_attendees },
       { label: t('Follow-up'), value: d.follow_up_required === 'Yes'
         ? t('Yes: {0}', other(d.follow_up_steps, FOLLOW_UP, d.follow_up_steps_other).toLowerCase())

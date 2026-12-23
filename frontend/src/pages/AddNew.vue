@@ -32,6 +32,7 @@ const groups = [
       { kind: 'counselling', label: 'Client counselling', hint: 'One-to-one legal advice for a client' },
       { kind: 'prelitigation', label: 'Pre-litigation support', hint: 'Help before court: an FIR, a legal notice or mediation' },
       { kind: 'onboarding', label: 'New client onboarding', hint: "Take up a client's case in court" },
+      { kind: 'case-update', label: 'Case update', hint: 'What happened at a hearing, and the next date' },
     ],
   },
   {

@@ -13,8 +13,9 @@ from frappe import _
 from frappe.utils import get_url
 
 from fellowship_tool.nyaaya_fellowship import push
+from fellowship_tool.nyaaya_fellowship.permissions import checked_by_central
 from fellowship_tool.nyaaya_fellowship.records import SLUG
-from fellowship_tool.nyaaya_fellowship.setup import MANAGER_ROLE
+from fellowship_tool.nyaaya_fellowship.setup import CENTRAL_ROLE, MANAGER_ROLE
 
 LABEL = {
 	"LLP Session": "Awareness session",
@@ -41,8 +42,16 @@ def managers_of(state):
 	)
 
 
+def central_team():
+	users = frappe.get_all("Has Role", filters={"role": CENTRAL_ROLE, "parenttype": "User"}, pluck="parent")
+	return set(frappe.get_all("User", filters={"enabled": 1, "name": ["in", users or ["-"]]}, pluck="name"))
+
+
 def recipients(doc):
-	"""State Managers of the record's state, and the fellow's Coordinator."""
+	"""State Managers of the record's state, and the fellow's Coordinator. For a
+	State Manager's own record, the Central Team."""
+	if checked_by_central(doc.get("fellow")):
+		return sorted(u for u in central_team() - {doc.fellow} if "@" in u)
 	out = set()
 	if doc.get("state"):
 		out |= managers_of(doc.state)
@@ -75,7 +84,7 @@ def record_waiting(doc, method=None):
 	push.notify(
 		to,
 		"Record to check again" if fixed else "New record to check",
-		"A fellow fixed a flagged record." if fixed else "A fellow sent a record for checking.",
+		"A flagged record was fixed." if fixed else "A record was sent for checking.",
 		f"/fellowship/validate/{SLUG[doc.doctype]}/{doc.name}",
 	)
 	for user in to:

@@ -35,10 +35,12 @@
       </div>
 
       <ul v-if="session.user?.role === 'State Manager'" class="links">
+        <li><RouterLink to="/finance">{{ t('Finance') }}<Icon name="chevron" :size="20" /></RouterLink></li>
         <li><RouterLink to="/lists">{{ t('Lists for {0}', tv(me.state)) }}<Icon name="chevron" :size="20" /></RouterLink></li>
       </ul>
 
       <ul v-if="me.is_fellow" class="links">
+        <li><RouterLink to="/finance">{{ t('Finance') }}<Icon name="chevron" :size="20" /></RouterLink></li>
         <li><RouterLink to="/training">{{ t('Resources') }}<Icon name="chevron" :size="20" /></RouterLink></li>
         <li><RouterLink to="/videos">{{ t('My videos') }}<Icon name="chevron" :size="20" /></RouterLink></li>
         <li><RouterLink to="/ask">{{ t('Ask Nyaaya') }}<Icon name="chevron" :size="20" /></RouterLink></li>

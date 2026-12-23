@@ -146,13 +146,14 @@ permission_query_conditions = {
 	"Client Counselling": f"{_PERMISSIONS}.fellow_owned_query_conditions",
 	"New Client Onboarding": f"{_PERMISSIONS}.fellow_owned_query_conditions",
 	"Pre Litigation Support": f"{_PERMISSIONS}.fellow_owned_query_conditions",
-	"Case Status Update": f"{_PERMISSIONS}.fellow_owned_query_conditions",
+	"Case Status Update": f"{_PERMISSIONS}.case_update_query_conditions",
 	"Video Documentation": f"{_PERMISSIONS}.video_query_conditions",
 	"Ask Nyaaya Question": f"{_PERMISSIONS}.fellow_owned_query_conditions",
 	"Client": f"{_PERMISSIONS}.fellow_owned_query_conditions",
 	"Record Comment": f"{_PERMISSIONS}.record_comment_query_conditions",
 	"Record Flag": f"{_PERMISSIONS}.record_flag_query_conditions",
 	"Fellow Application": f"{_PERMISSIONS}.fellow_application_query_conditions",
+	"Finance Claim": f"{_PERMISSIONS}.finance_claim_query_conditions",
 }
 
 # Guards a single document opened directly by name.
@@ -162,13 +163,14 @@ has_permission = {
 	"Client Counselling": f"{_PERMISSIONS}.fellow_owned_has_permission",
 	"New Client Onboarding": f"{_PERMISSIONS}.fellow_owned_has_permission",
 	"Pre Litigation Support": f"{_PERMISSIONS}.fellow_owned_has_permission",
-	"Case Status Update": f"{_PERMISSIONS}.fellow_owned_has_permission",
+	"Case Status Update": f"{_PERMISSIONS}.case_update_has_permission",
 	"Video Documentation": f"{_PERMISSIONS}.video_has_permission",
 	"Ask Nyaaya Question": f"{_PERMISSIONS}.fellow_owned_has_permission",
 	"Client": f"{_PERMISSIONS}.fellow_owned_has_permission",
 	"Record Comment": f"{_PERMISSIONS}.record_comment_has_permission",
 	"Record Flag": f"{_PERMISSIONS}.record_flag_has_permission",
 	"Fellow Application": f"{_PERMISSIONS}.fellow_application_has_permission",
+	"Finance Claim": f"{_PERMISSIONS}.finance_claim_has_permission",
 }
 
 # Hearing dates become calendar Events (and Google Calendar entries once OAuth
@@ -190,6 +192,9 @@ doc_events = {
 doc_events.update({
 	"User": {
 		"validate": "fellowship_tool.nyaaya_fellowship.onboarding.validate_user",
+	},
+	"Finance Claim": {
+		"after_insert": "fellowship_tool.nyaaya_fellowship.finance.tell_approvers",
 	},
 	"New Client Onboarding": {
 		"before_save": f"{_PERMISSIONS}.stamp_validation",
@@ -218,7 +223,14 @@ for _doctype in ("LLP Session", "Client Counselling", "Pre Litigation Support", 
 # A partner a fellow typed that is not in the list yet is saved as a pending partner.
 # Pre Litigation Support holds the name as Data; the Link doctypes adopt in their
 # controllers (partners.LinkAdopter), because Frappe checks Links before this hook.
-doc_events.setdefault("Pre Litigation Support", {})["before_validate"] = "fellowship_tool.nyaaya_fellowship.partners.adopt"
+doc_events["Pre Litigation Support"]["before_validate"] = ["fellowship_tool.nyaaya_fellowship.partners.adopt"]
+# A client shown by initials is never named on a record about them.
+for _doctype in ("Client Counselling", "Pre Litigation Support", "New Client Onboarding"):
+	doc_events[_doctype].setdefault("before_validate", []).append(
+		"fellowship_tool.nyaaya_fellowship.client_names.copy_shown_name"
+	)
+# The next date a fellow reports moves the case and its calendar entry.
+doc_events["Case Status Update"]["after_insert"] = "fellowship_tool.nyaaya_fellowship.case_updates.carry_next_date"
 del _doctype, _events, _existing  # not hooks themselves
 
 # The Vue app lives at /fellowship; client-side routes fall through to it.

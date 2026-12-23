@@ -9,6 +9,10 @@
       <p class="intro">
         {{ planned
           ? t('It is on your calendar. Fill in the outcome after the session.')
+          : money
+            ? t('It has to be approved before it is paid. You can follow it under Finance.')
+          : kind === 'case-update'
+            ? t('The case and its calendar entry now follow the next date you gave.')
           : kind === 'video'
             ? t("Nyaaya's team will review it and send it to the editor.")
           : kind === 'prelitigation'
@@ -18,9 +22,10 @@
       <p v-if="queued" class="small">{{ t("No signal right now. It's saved on this phone and will send when you're back online.") }}</p>
     </div>
     <div class="bottom">
-      <RouterLink v-if="kind === 'awareness' && !planned" to="/clients/new" class="button primary">
+      <RouterLink v-if="(kind === 'awareness' || kind === 'awareness-report') && !planned" to="/clients/new" class="button primary">
         {{ t('Add a participant as a client') }}
       </RouterLink>
+      <RouterLink v-if="money" to="/finance" class="button primary">{{ t('Go to Finance') }}</RouterLink>
       <RouterLink to="/" class="button primary outline">{{ t('Go to home') }}</RouterLink>
     </div>
   </main>
@@ -33,16 +38,21 @@ import { t } from '../i18n'
 
 const TITLES = {
   awareness: 'Session submitted',
+  'awareness-report': 'Session submitted',
   counselling: 'Counselling submitted',
   prelitigation: 'Request sent for approval',
   'prelitigation-action': 'Action taken saved',
   onboarding: 'Client onboarded',
+  'case-update': 'Case updated',
   activity: 'Activity logged',
   video: 'Video submitted',
+  invoice: 'Invoice submitted',
+  reimbursement: 'Claim submitted',
 }
 
 const route = useRoute()
 const kind = route.params.kind
+const money = kind === 'invoice' || kind === 'reimbursement'
 const queued = !!route.query.queued
 const planned = !!route.query.planned
 const title = planned ? t('Session planned') : t(TITLES[kind] || 'Submitted')

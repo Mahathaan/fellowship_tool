@@ -11,9 +11,10 @@ import '@knadh/oat/css/form.css'
 import './theme.css'
 import App from './App.vue'
 import { router } from './router'
+import { cards } from './lib/cards'
 import { setupPwa, registerServiceWorker } from './lib/pwa'
 
 setupPwa()
 registerServiceWorker()
 
-createApp(App).use(router).mount('#app')
+createApp(App).use(router).directive('cards', cards).mount('#app')

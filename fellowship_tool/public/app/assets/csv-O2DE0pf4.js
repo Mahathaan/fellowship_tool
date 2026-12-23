@@ -1,0 +1,2 @@
+function d(n,o,e){const s=t=>{const c=t==null?"":String(t);return/[",\n]/.test(c)?`"${c.replace(/"/g,'""')}"`:c},a=[o,...e].map(t=>t.map(s).join(",")).join(`\r
+`),l=new Blob(["\uFEFF"+a],{type:"text/csv;charset=utf-8"});r(n,l)}function r(n,o){const e=document.createElement("a");e.href=URL.createObjectURL(o),e.download=n,document.body.appendChild(e),e.click(),e.remove(),setTimeout(()=>URL.revokeObjectURL(e.href),1e3)}export{d,r as s};

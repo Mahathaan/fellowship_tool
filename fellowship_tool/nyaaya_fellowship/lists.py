@@ -12,6 +12,7 @@ ignore_permissions: fellows and managers have no direct write on these DocTypes.
 
 import frappe
 from frappe import _
+from frappe.model.rename_doc import rename_doc
 
 from fellowship_tool.nyaaya_fellowship.pwa import _app_role
 from fellowship_tool.nyaaya_fellowship.setup import IT_ROLE, MANAGER_ROLE, PM_ROLE
@@ -210,7 +211,7 @@ def rename_item(list_key, name, label, state=None):
 			if frappe.db.exists("District", new):
 				frappe.throw(_("{0} is already in the list.").format(label))
 			# rename_doc rewrites every record that links to it.
-			frappe.rename_doc("District", name, new, ignore_permissions=True)
+			rename_doc("District", name, new, ignore_permissions=True)
 		frappe.db.set_value("District", new, "district_name", label)
 		return lists(state)
 
@@ -222,7 +223,7 @@ def rename_item(list_key, name, label, state=None):
 		frappe.throw(_("{0} is already in the list.").format(label))
 	if own:
 		# Only this state uses it, so its records can follow the new name.
-		frappe.rename_doc(doctype, name, label, ignore_permissions=True)
+		rename_doc(doctype, name, label, ignore_permissions=True)
 		frappe.db.set_value(doctype, label, {"option": label, "label": label})
 		return lists(state)
 	# Shared: a copy for this state; the original stays as it is everywhere else.

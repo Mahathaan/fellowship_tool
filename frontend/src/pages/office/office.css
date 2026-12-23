@@ -38,4 +38,24 @@
 .empty { color: var(--muted-foreground); padding: 1rem 0; }
 .scroll { overflow-x: auto; }
 @media (max-width: 1023px) { .split { grid-template-columns: 1fr; } }
+/* On a phone each row is a card: its first cell the heading, the rest "label: value". */
+@media (max-width: 700px) {
+  .office-page { gap: 1.5rem; }
+  .head .actions { width: 100%; flex-wrap: wrap; }
+  .head .actions .btn { flex: 1 1 8rem; min-width: 0; padding: 0.5rem 0.75rem; white-space: normal; text-align: center; overflow-wrap: anywhere; }
+  .cards { grid-template-columns: 1fr 1fr; gap: 0.75rem; }
+  .cards li.lead { grid-column: 1 / -1; order: -1; }
+  .filters > * { flex: 1 1 9rem; min-width: 0; }
+  .filters input, .filters select { width: 100%; min-width: 0; }
+  .filters label { display: flex; align-items: center; gap: 0.5rem; }
+  .filters input[type='search'] { flex-basis: 100%; }
+  .table[data-cards], .table[data-cards] tbody { display: flex; flex-direction: column; width: 100%; }
+  .table[data-cards] thead { display: none; }
+  .table[data-cards] tr { display: flex; flex-direction: column; gap: 0.25rem; padding: 0.875rem 1rem; }
+  .table[data-cards] tr + tr { border-top: 1px solid var(--border); }
+  .table[data-cards] td { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; padding: 0; border: 0; overflow-wrap: anywhere; }
+  .table[data-cards] td::before { content: attr(data-label); flex: none; color: var(--muted-foreground); font-weight: 400; font-size: 0.875rem; }
+  .table[data-cards] td:first-child { display: block; font-weight: 600; }
+  .table[data-cards] td:first-child::before, .table[data-cards] td[data-label='']::before { content: none; }
+}
 @media print { .office > nav, .head .actions, .filters { display: none !important; } .office { display: block; } }

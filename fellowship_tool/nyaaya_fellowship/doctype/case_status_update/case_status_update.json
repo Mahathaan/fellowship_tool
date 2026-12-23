@@ -16,11 +16,13 @@
   "case_number",
   "onboarding",
   "progress_section",
+  "hearing_date",
   "update_comment",
   "client_informed",
   "column_break_progress",
   "next_date",
   "documentation",
+  "document",
   "record_section",
   "state",
   "district",
@@ -49,8 +51,7 @@
   {
    "fieldname": "case_title",
    "fieldtype": "Small Text",
-   "label": "Case Title",
-   "reqd": 1
+   "label": "Case Title"
   },
   {
    "fieldname": "client_name",
@@ -65,14 +66,12 @@
    "description": "High Court, or the district court hearing the matter.",
    "fieldname": "forum",
    "fieldtype": "Data",
-   "label": "Forum",
-   "reqd": 1
+   "label": "Forum"
   },
   {
    "fieldname": "case_number",
    "fieldtype": "Data",
-   "label": "Case Number",
-   "reqd": 1
+   "label": "Case Number"
   },
   {
    "description": "The onboarding record this update belongs to, where the case number matched one.",
@@ -85,6 +84,11 @@
    "fieldname": "progress_section",
    "fieldtype": "Section Break",
    "label": "Update"
+  },
+  {
+   "fieldname": "hearing_date",
+   "fieldtype": "Date",
+   "label": "Hearing Date"
   },
   {
    "fieldname": "update_comment",
@@ -111,6 +115,11 @@
    "fieldname": "documentation",
    "fieldtype": "Small Text",
    "label": "Relevant Documentation"
+  },
+  {
+   "fieldname": "document",
+   "fieldtype": "Attach",
+   "label": "Document"
   },
   {
    "fieldname": "record_section",
@@ -180,7 +189,7 @@
  ],
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-11-03 22:00:00.000000",
+ "modified": "2026-12-23 14:30:00.000000",
  "modified_by": "Administrator",
  "module": "Nyaaya Fellowship",
  "name": "Case Status Update",

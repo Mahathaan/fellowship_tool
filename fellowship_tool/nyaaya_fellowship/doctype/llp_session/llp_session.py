@@ -24,7 +24,8 @@ def is_awareness(kind):
 class LLPSession(LinkAdopter, Document):
 	def validate(self):
 		self._check_participants()
-		self._check_status_evidence()
+		self._check_date()
+		self._reopen_when_held()
 		# The fellow's form has no state field, but every permission query filters on
 		# one. Take it from the fellow. Left blank it stays mandatory and fails loudly,
 		# which is the right outcome: a session nobody's manager can see is worse.
@@ -41,37 +42,24 @@ class LLPSession(LinkAdopter, Document):
 		Panel discussions, stakeholder meetings and other events are logged on the
 		app's "Additional activity" form, which has no such question. The rule lives
 		here rather than as mandatory_depends_on so the desk and the API agree.
+		A record imported without the answer can still be corrected elsewhere.
 		"""
+		if not any(self.has_value_changed(f) for f in ("participants_profile", "kind_of_engagement", "status")):
+			return
 		if is_awareness(self.kind_of_engagement) and not self.participants_profile:
 			frappe.throw(_("Choose who took part in the session."), frappe.MandatoryError)
 
-	def _check_status_evidence(self):
-		"""A session cannot claim to have happened without the proof of it.
+	def _check_date(self):
+		"""`mandatory_depends_on` covers the date and head count of a held session.
+		Photos stay optional: Nyaaya asked for that in the December review."""
+		if self.status == "Planned" and not self.scheduled_date and not self.session_date:
+			frappe.throw(_("A planned session needs a date. Set when it is scheduled for."))
 
-		`mandatory_depends_on` on the DocType covers the date and the head count.
-		The photo is the one piece the architecture calls proof of session, and it
-		can arrive as an uploaded file or as a Drive link — either satisfies it, so
-		neither field can carry the rule on its own.
-		"""
-		if self.status == "Planned":
-			if not self.scheduled_date and not self.session_date:
-				frappe.throw(_("A planned session needs a date. Set when it is scheduled for."))
-			return
-		# Checked when the status moves, and only then.
-		#   - Not on insert: an uploaded photo is a second request that cannot happen
-		#     until this record has a name, so demanding one here would make the
-		#     attachment path impossible and leave only the Drive-link path.
-		#   - Not on an ordinary edit: the 197 sessions imported from the reporting
-		#     forms arrived Conducted and mostly without a photo, and a fellow must
-		#     still be able to fix a typo in their own record.
-		if self.is_new() or not self.has_value_changed("status"):
-			return
-		if not (self.photos or self.photos_url):
-			frappe.throw(
-				_("A session marked {0} needs a photo of it — upload one or paste the folder link.").format(
-					_(self.status)
-				)
-			)
+	def _reopen_when_held(self):
+		"""A plan someone validated early still needs a check once there is a session to check."""
+		before = self.get_doc_before_save()
+		if before and before.status == "Planned" and self.status != "Planned" and self.validation_status == "Validated":
+			self.validation_status = "Pending"
 
 	def on_update(self):
 		self._stamp_flagged_participants()
