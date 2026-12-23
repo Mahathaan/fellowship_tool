@@ -42,6 +42,8 @@ const routes = [
       { path: 'cases/:name', component: () => import('./pages/clients/Case.vue') },
       { path: 'fellows', component: () => import('./pages/office/Fellows.vue') },
       { path: 'fellows/add', component: () => import('./pages/office/AddFellows.vue') },
+      { path: 'fellows/handover', component: () => import('./pages/office/Handover.vue') },
+      { path: 'hearings-due', component: () => import('./pages/office/HearingsDue.vue') },
       { path: 'fellows/applications', component: () => import('./pages/office/Applications.vue') },
       { path: 'partners', component: () => import('./pages/office/Partners.vue') },
       { path: 'partners/new', component: () => import('./pages/office/PartnerEdit.vue') },
@@ -65,6 +67,7 @@ const routes = [
   },
   { path: '/records/:slug/:name', component: () => import('./pages/records/Detail.vue'), meta: { auth: true } },
   { path: '/records/:slug/:name/edit', component: () => import('./pages/records/Edit.vue'), meta: { auth: true } },
+  { path: '/validate', redirect: '/office/validation' },
   { path: '/validate/:slug/:name', component: () => import('./pages/validate/Check.vue'), meta: { auth: true } },
   { path: '/add', component: () => import('./pages/AddNew.vue'), meta: { auth: true } },
   { path: '/add/awareness', component: () => import('./pages/awareness/Form.vue'), meta: { auth: true } },
@@ -74,6 +77,7 @@ const routes = [
   { path: '/add/video', component: () => import('./pages/video/Form.vue'), meta: { auth: true } },
   { path: '/add/activity', component: () => import('./pages/activity/Form.vue'), meta: { auth: true } },
   { path: '/add/onboarding', component: () => import('./pages/onboarding/Form.vue'), meta: { auth: true } },
+  { path: '/add/case-update', component: () => import('./pages/caseupdate/Form.vue'), meta: { auth: true } },
   { path: '/add/prelitigation-action', component: () => import('./pages/prelitigation/ActionForm.vue'), meta: { auth: true } },
   { path: '/add/invoice', component: () => import('./pages/finance/InvoiceForm.vue'), meta: { auth: true } },
   { path: '/add/reimbursement', component: () => import('./pages/finance/ReimbursementForm.vue'), meta: { auth: true } },
@@ -115,7 +119,7 @@ export const router = createRouter({
 // phone screens they share with fellows open the same screen inside it.
 const OFFICE_ROLES = ['State Manager', 'Coordinator', 'Central Team', 'Central Team IT', 'Project Manager']
 const MIRRORED = [/^\/lists$/, /^\/alerts$/, /^\/records(\/|$)/, /^\/validate\/./, /^\/calendar$/, /^\/clients\/(?!new)[^/]+$/, /^\/cases\//, /^\/finance\/(?!account$)/]
-const MOVED = { '/': '/office', '/validate': '/office/validation', '/profile': '/office/account', '/finance': '/office/my-finance' }
+const MOVED = { '/': '/office', '/profile': '/office/account', '/finance': '/office/my-finance' }
 // These two have one job each and see nothing else.
 const ONE_JOB = {
   'Video Editor': { home: '/office/editor', open: /^\/office\/(editor|account)(\/|$)/ },

@@ -20,6 +20,7 @@ export const KIND_LABEL = {
   prelitigation: 'Pre-litigation support',
   'prelitigation-action': 'Pre-litigation · action taken',
   onboarding: 'New client onboarding',
+  'case-update': 'Case update',
   invoice: 'Invoice',
   reimbursement: 'Reimbursement',
   video: 'Video',
@@ -31,6 +32,7 @@ const OUTBOX_KIND = {
   'Pre Litigation Support': 'prelitigation',
   'New Client Onboarding': 'onboarding',
   'Video Documentation': 'video',
+  'Case Status Update': 'case-update',
   Client: 'client',
 }
 export function outboxKind(entry) {
@@ -72,7 +74,7 @@ export function draftSummary(x) {
     kind: x.kind,
     request: d.request,
     updated: x.updated,
-    date: d.date || d.deadline || d.date_of_counselling || d.date_of_request || d.date_of_allotment || '',
+    date: d.date || d.hearing_date || d.deadline || d.date_of_counselling || d.date_of_request || d.date_of_allotment || '',
     title: d.venue || d.video_title || d.topic || d.client_name || '',
   }
 }
@@ -83,7 +85,7 @@ export function outboxSummary(e) {
     id: e.id,
     kind: outboxKind(e),
     error: e.error,
-    date: d.session_date || d.invoice_date || d.deadline || d.date_of_counselling || d.date_of_request || d.date_of_allotment || (d.scheduled_date || '').slice(0, 10),
+    date: d.session_date || d.hearing_date || d.invoice_date || d.deadline || d.date_of_counselling || d.date_of_request || d.date_of_allotment || (d.scheduled_date || '').slice(0, 10),
     title: d.venue || d.video_title || d.client_name || e.name || '',
   }
 }

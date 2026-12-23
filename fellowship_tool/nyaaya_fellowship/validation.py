@@ -1,7 +1,7 @@
 """Checking a fellow's record: validate it, or send it back with the fields to fix.
 
 A State Manager or Coordinator ticks the fields that are wrong (each with an
-optional note) and writes feedback; the record goes to Flagged, one Record Flag
+optional note) or writes feedback, or both; the record goes to Flagged, one Record Flag
 per field, and the feedback is posted as a comment so it sits in the record's
 thread. The fellow changes only those fields and resubmits; the record goes back
 to Pending and the flags close. Validating closes any flags still open.
@@ -11,13 +11,14 @@ import frappe
 from frappe import _
 from frappe.utils import now_datetime
 
-from fellowship_tool.nyaaya_fellowship import notify, push
+from fellowship_tool.nyaaya_fellowship import push
 from fellowship_tool.nyaaya_fellowship.permissions import (
 	FLAGGED,
 	PENDING,
 	VALIDATED,
-	VALIDATOR_ROLES,
-	is_unrestricted,
+	checked_by_central,
+	may_check,
+	stamp_validation,
 )
 from fellowship_tool.nyaaya_fellowship.records import DOCTYPE_OF_SLUG
 
@@ -29,11 +30,6 @@ EDITABLE = {
 	"Data", "Small Text", "Text", "Long Text", "Text Editor", "Int", "Float", "Currency",
 	"Date", "Datetime", "Select", "Link", "Phone", "Attach", "Attach Image",
 }
-
-
-def can_validate(user=None):
-	user = user or frappe.session.user
-	return is_unrestricted(user) or bool(set(VALIDATOR_ROLES) & set(frappe.get_roles(user)))
 
 
 def _doc(slug, name):
@@ -66,51 +62,58 @@ def _comment(doc, text):
 	return add_comment(doc.doctype, doc.name, text)
 
 
-def _not_own(doc):
-	"""A manager's own record is checked by another manager of the state. A state
-	with only one manager has no one else, so that manager may check their own."""
-	if doc.get("fellow") != frappe.session.user or is_unrestricted(frappe.session.user):
-		return
-	if notify.managers_of(doc.get("state")) - {frappe.session.user}:
-		frappe.throw(_("Another manager of your state checks your own records."), frappe.PermissionError)
+def write_only(doc, values):
+	"""Save `values` and nothing else, with a history entry. A full save judges every
+	other answer by today's rules, and imported records do not meet them all."""
+	doc.load_doc_before_save()
+	doc.update(values)
+	stamp_validation(doc)
+	changed = {f: doc.get(f) for f in values}
+	if "validation_status" in values:
+		changed.update(validated_by=doc.validated_by, validated_on=doc.validated_on)
+	doc.db_set(changed)
+	doc.save_version()
 
 
 @frappe.whitelist()
-def decide(slug, name, decision, flags=None, feedback=None):
-	"""Validate the record, or send it back with `flags` = [{fieldname, note}]."""
-	if not can_validate():
-		frappe.throw(_("Only a State Manager or a Coordinator can check a record."), frappe.PermissionError)
+def decide(slug, name, decision, fields=None, feedback=None):
+	"""Validate the record, or send it back with `fields` = [{fieldname, note}].
+
+	Not called `flags`: Frappe drops an argument of that name from every web request."""
 	doc = _doc(slug, name)
-	_not_own(doc)
+	if not may_check(doc):
+		frappe.throw(
+			_("The Central Team checks records filed by a State Manager.")
+			if checked_by_central(doc.fellow)
+			else _("Only a State Manager or a Coordinator can check a record."),
+			frappe.PermissionError,
+		)
 	if doc.get("status") == "Planned":
 		frappe.throw(_("This session has not been held yet, so there is nothing to check."))
-	flags = frappe.parse_json(flags) if isinstance(flags, str) else (flags or [])
+	flags = frappe.parse_json(fields) if isinstance(fields, str) else (fields or [])
 	feedback = (feedback or "").strip()
 	meta = frappe.get_meta(doc.doctype)
 
 	if decision == VALIDATED:
 		if flags:
 			frappe.throw(_("Untick the flagged fields to validate, or send the record back."))
-		doc.validation_status = VALIDATED
 	elif decision == FLAGGED:
-		if not flags:
-			frappe.throw(_("Tick at least one field that needs fixing."))
+		if not flags and not feedback:
+			frappe.throw(_("Tick a field or write what needs fixing."))
 		for f in flags:
 			df = meta.get_field(f.get("fieldname"))
 			if not df or df.hidden:
 				frappe.throw(_("{0} is not a field on this record.").format(f.get("fieldname")))
-		doc.validation_status = FLAGGED
 	else:
 		frappe.throw(_("Choose to validate the record or send it back."))
 
-	if doc.doctype == "Pre Litigation Support" and decision == VALIDATED and not doc.action_taken:
-		frappe.throw(_("The fellow has not added the action taken yet."))
+	if doc.doctype == "Pre Litigation Support" and decision == VALIDATED:
+		if doc.approval_status == "Rejected":
+			frappe.throw(_("A rejected request cannot be validated."))
+		if not doc.action_taken:
+			frappe.throw(_("The fellow has not added the action taken yet."))
 
-	# A status change is not the place to enforce fields the fellow left empty
-	# years ago; imported records must still be checkable.
-	doc.flags.ignore_mandatory = True
-	doc.save()
-
+	write_only(doc, {"validation_status": decision})
 	_close_flags(doc.doctype, doc.name)
 	if decision == FLAGGED:
 		now = now_datetime()

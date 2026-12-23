@@ -26,12 +26,15 @@
         <div v-if="k.date_of_filing"><dt>{{ t('Filed on') }}</dt><dd>{{ long(k.date_of_filing) }}</dd></div>
       </dl>
 
+      <RouterLink v-if="k.can_update" :to="{ path: '/add/case-update', query: { case: k.name } }" class="button">{{ t('Add a case update') }}</RouterLink>
+
       <section>
         <h2 class="section-title">{{ t('Hearing history') }}</h2>
         <ul v-if="k.history.length" class="rows">
           <li v-for="(h, i) in k.history" :key="i">
             <strong>{{ long(h.date) }}</strong>
             <p>{{ [h.text, h.next_date && t('Next date {0}.', long(h.next_date))].filter(Boolean).join(' ') }}</p>
+            <p v-if="h.by" class="by">{{ h.by }}<template v-if="h.document"> · <a :href="h.document" target="_blank" rel="noopener">{{ t('Document') }}</a></template></p>
           </li>
         </ul>
         <p v-else class="empty">{{ t('No case updates yet.') }}</p>
@@ -107,5 +110,8 @@ section { display: flex; flex-direction: column; gap: 0.5rem; }
 .rows { list-style: none; margin: 0; padding: 0; }
 .rows li { padding: 0.75rem 0; display: flex; flex-direction: column; gap: 2px; }
 .rows li + li { border-top: 1px solid var(--border); }
+.by { color: var(--muted-foreground); font-size: 0.875rem; }
+.by a { color: var(--primary); font-weight: 600; }
+.button { display: flex; align-items: center; justify-content: center; min-height: 3.25rem; border-radius: 0.625rem; background: var(--primary); color: var(--primary-foreground); font-weight: 700; text-decoration: none; }
 .empty { color: var(--muted-foreground); }
 </style>

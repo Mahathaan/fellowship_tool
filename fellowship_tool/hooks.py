@@ -146,7 +146,7 @@ permission_query_conditions = {
 	"Client Counselling": f"{_PERMISSIONS}.fellow_owned_query_conditions",
 	"New Client Onboarding": f"{_PERMISSIONS}.fellow_owned_query_conditions",
 	"Pre Litigation Support": f"{_PERMISSIONS}.fellow_owned_query_conditions",
-	"Case Status Update": f"{_PERMISSIONS}.fellow_owned_query_conditions",
+	"Case Status Update": f"{_PERMISSIONS}.case_update_query_conditions",
 	"Video Documentation": f"{_PERMISSIONS}.video_query_conditions",
 	"Ask Nyaaya Question": f"{_PERMISSIONS}.fellow_owned_query_conditions",
 	"Client": f"{_PERMISSIONS}.fellow_owned_query_conditions",
@@ -163,7 +163,7 @@ has_permission = {
 	"Client Counselling": f"{_PERMISSIONS}.fellow_owned_has_permission",
 	"New Client Onboarding": f"{_PERMISSIONS}.fellow_owned_has_permission",
 	"Pre Litigation Support": f"{_PERMISSIONS}.fellow_owned_has_permission",
-	"Case Status Update": f"{_PERMISSIONS}.fellow_owned_has_permission",
+	"Case Status Update": f"{_PERMISSIONS}.case_update_has_permission",
 	"Video Documentation": f"{_PERMISSIONS}.video_has_permission",
 	"Ask Nyaaya Question": f"{_PERMISSIONS}.fellow_owned_has_permission",
 	"Client": f"{_PERMISSIONS}.fellow_owned_has_permission",
@@ -223,7 +223,14 @@ for _doctype in ("LLP Session", "Client Counselling", "Pre Litigation Support", 
 # A partner a fellow typed that is not in the list yet is saved as a pending partner.
 # Pre Litigation Support holds the name as Data; the Link doctypes adopt in their
 # controllers (partners.LinkAdopter), because Frappe checks Links before this hook.
-doc_events.setdefault("Pre Litigation Support", {})["before_validate"] = "fellowship_tool.nyaaya_fellowship.partners.adopt"
+doc_events["Pre Litigation Support"]["before_validate"] = ["fellowship_tool.nyaaya_fellowship.partners.adopt"]
+# A client shown by initials is never named on a record about them.
+for _doctype in ("Client Counselling", "Pre Litigation Support", "New Client Onboarding"):
+	doc_events[_doctype].setdefault("before_validate", []).append(
+		"fellowship_tool.nyaaya_fellowship.client_names.copy_shown_name"
+	)
+# The next date a fellow reports moves the case and its calendar entry.
+doc_events["Case Status Update"]["after_insert"] = "fellowship_tool.nyaaya_fellowship.case_updates.carry_next_date"
 del _doctype, _events, _existing  # not hooks themselves
 
 # The Vue app lives at /fellowship; client-side routes fall through to it.

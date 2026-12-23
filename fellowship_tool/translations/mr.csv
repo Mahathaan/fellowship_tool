@@ -1750,3 +1750,93 @@ An invoice or a reimbursement is waiting for you.,एक इनव्हॉइ�
 Finance team,वित्त टीम
 Invoice,इनव्हॉइस
 To approve,मंजुरी बाकी
+Search by client or case number,क्लायंट किंवा खटला क्रमांकाने शोधा
+No case matches.,कोणताही खटला सापडला नाही.
+"Search for a colleague’s case, if you stood in for them.","तुम्ही सहकाऱ्याच्या जागी गेला असाल, तर त्यांचा खटला शोधा."
+Case update,खटल्याची नवी माहिती
+"What happened at a hearing, and the next date","सुनावणीत काय झाले, आणि पुढील तारीख"
+Case updated,खटल्याची माहिती नोंदवली
+The case and its calendar entry now follow the next date you gave.,खटला आणि त्याची कॅलेंडर नोंद आता तुम्ही दिलेल्या पुढील तारखेवर आहे.
+The next date moves the case and its calendar entry.,पुढील तारखेमुळे खटला आणि त्याची कॅलेंडर नोंद पुढे जाते.
+Hearing Date,सुनावणीची तारीख
+Last Hearing Date,मागील सुनावणीची तारीख
+What happened in court?,न्यायालयात काय झाले?
+Next date,पुढील तारीख
+Leave empty if the court gave none.,"न्यायालयाने तारीख दिली नसेल, तर रिकामे ठेवा."
+Have you told the client?,तुम्ही क्लायंटला सांगितले का?
+For example: the order sheet,उदा.: आदेश पत्र
+Add a case update,खटल्याची नवी माहिती जोडा
+Choose the case.,खटला निवडा.
+Choose the date of the hearing.,सुनावणीची तारीख निवडा.
+Describe what happened in court.,न्यायालयात काय झाले ते लिहा.
+The next date must be after this hearing.,पुढील तारीख या सुनावणीनंतरची असावी.
+Add your case update,तुमच्या खटल्याची नवी माहिती जोडा
+hearing on {0},{0} रोजी सुनावणी
+1 hearing without an update,1 सुनावणीची माहिती आलेली नाही
+{0} hearings without an update,{0} सुनावण्यांची माहिती आलेली नाही
+hearings passed with no case update,"सुनावण्या झाल्या, पण खटल्याची माहिती आलेली नाही"
+Hearings without an update,माहिती न आलेल्या सुनावण्या
+The hearing date has passed and nobody has said what happened.,सुनावणीची तारीख उलटली आणि काय झाले ते कोणी सांगितलेले नाही.
+Every case is up to date,प्रत्येक खटल्याची माहिती अद्ययावत आहे
+Sensitive case: show initials instead of the name,संवेदनशील खटला: नावाऐवजी फक्त आद्याक्षरे दाखवा
+"Clients aged 18 or younger are shown by initials, never by name.","18 वर्षे किंवा त्याहून कमी वयाच्या क्लायंटचे नाव नाही, फक्त आद्याक्षरे दिसतात."
+"Shown by initials, because the client is 18 or younger or the case is sensitive.","फक्त आद्याक्षरे दिसतात, कारण क्लायंट 18 वर्षे किंवा त्याहून कमी वयाचे आहेत किंवा खटला संवेदनशील आहे."
+{0} can log in now. Is another fellow leaving? You can give them that work.,{0} आता लॉग इन करू शकतात. दुसरे कोणी फेलो जात आहेत का? त्यांचे काम तुम्ही यांना देऊ शकता.
+Move work,काम सोपवा
+Give a leaving fellow’s open work to another fellow. Finished work stays with the fellow who did it.,जाणाऱ्या फेलोचे उरलेले काम दुसऱ्या फेलोला द्या. पूर्ण झालेले काम ते करणाऱ्या फेलोकडेच राहते.
+1 record moved to {1}.,1 रेकॉर्ड {1} यांना सोपवला.
+{0} records moved to {1}.,{0} रेकॉर्ड {1} यांना सोपवले.
+This fellow has no open work.,या फेलोचे कोणतेही काम उरलेले नाही.
+Moving…,सोपवत आहे…
+Move 1 record to {1},1 रेकॉर्ड {1} यांना सोपवा
+Move {0} records to {1},{0} रेकॉर्ड {1} यांना सोपवा
+Choose who takes over,काम कोण सांभाळेल ते निवडा
+Planned sessions,नियोजित सत्रे
+Records State Managers file themselves appear here.,राज्य व्यवस्थापकांचे स्वतःचे रेकॉर्ड येथे दिसतात.
+Sent back for a correction. The comments below say what to change.,दुरुस्तीसाठी परत पाठवले. काय बदलायचे ते खालील टिप्पण्यांमध्ये आहे.
+"If all is well, tap Validate. To send it back, tick what needs fixing or write feedback.","सर्व ठीक असेल तर “पडताळणी करा” दाबा. परत पाठवण्यासाठी, जे दुरुस्त करायचे त्यावर खूण करा किंवा अभिप्राय लिहा."
+Tick a field or write what needs fixing.,एखाद्या माहितीवर खूण करा किंवा काय दुरुस्त करायचे ते लिहा.
+A flagged record was fixed.,परत पाठवलेला एक रेकॉर्ड दुरुस्त झाला.
+A record was sent for checking.,तपासणीसाठी एक रेकॉर्ड आला आहे.
+The Central Team checks records filed by a State Manager.,राज्य व्यवस्थापकांचे स्वतःचे रेकॉर्ड केंद्रीय टीम तपासते.
+"This session has not been held yet, so there is nothing to check.","हे सत्र अजून झालेले नाही, त्यामुळे तपासण्यासारखे काही नाही."
+You cannot change this record.,तुम्ही हा रेकॉर्ड बदलू शकत नाही.
+Only a State Manager can move a fellow's work.,फेलोचे काम फक्त राज्य व्यवस्थापक सोपवू शकतात.
+Choose two different fellows.,दोन वेगळे फेलो निवडा.
+Work can only move to a fellow in the same state.,काम फक्त त्याच राज्यातील फेलोला सोपवता येते.
+Choose what to move.,काय सोपवायचे ते निवडा.
+Some of this work has changed since you opened the page. Open it again.,पान उघडल्यानंतर यातील काही काम बदलले आहे. ते पुन्हा उघडा.
+Choose a fellow of your state.,तुमच्या राज्यातील फेलो निवडा.
+Work moved to you,तुम्हाला काम सोपवले
+Your State Manager gave you work from another fellow.,तुमच्या राज्य व्यवस्थापकांनी तुम्हाला दुसऱ्या फेलोचे काम दिले आहे.
+You cannot add a case update.,तुम्ही खटल्याची नवी माहिती जोडू शकत नाही.
+A hearing date has passed. Say what happened in court.,सुनावणीची तारीख उलटली आहे. न्यायालयात काय झाले ते सांगा.
+Cases without an update,माहिती न आलेले खटले
+Some hearings have passed with no update from the fellow.,काही सुनावण्या झाल्या आहेत आणि फेलोने माहिती दिलेली नाही.
+A colleague added an update to one of your cases.,एका सहकाऱ्याने तुमच्या एका खटल्यात नवी माहिती जोडली आहे.
+This case is in another state.,हा खटला दुसऱ्या राज्यातील आहे.
+Finance Team,वित्त टीम
+Only fellows and State Managers are paid through the app.,ॲपमधून फक्त फेलो आणि राज्य व्यवस्थापकांना पैसे दिले जातात.
+This is not your account.,हे तुमचे खाते नाही.
+Only the person who sent this can change it.,हे फक्त पाठवणारी व्यक्ती बदलू शकते.
+This was not sent back to you.,हे तुम्हाला परत पाठवलेले नव्हते.
+You cannot open this list.,तुम्ही ही यादी उघडू शकत नाही.
+Choose a month.,महिना निवडा.
+You cannot approve this one.,तुम्ही याला मंजुरी देऊ शकत नाही.
+Only something waiting for approval can be approved.,मंजुरीची वाट पाहणाऱ्यालाच मंजुरी देता येते.
+Say what needs fixing.,काय दुरुस्त करायचे ते लिहा.
+You cannot send this one back.,तुम्ही हे परत पाठवू शकत नाही.
+Only something waiting for approval can be sent back.,मंजुरीची वाट पाहणारेच परत पाठवता येते.
+Only the finance team marks payments.,पैसे दिल्याची खूण फक्त वित्त टीम करते.
+Only an approved claim can be marked as paid.,मंजूर झालेल्या दाव्यावरच पैसे दिल्याची खूण करता येते.
+Choose at least one.,किमान एक निवडा.
+Nothing to download.,डाउनलोड करण्यासारखे काही नाही.
+Amount,रक्कम
+Submitted on,पाठवल्याची तारीख
+Approved by,मंजुरी कोणी दिली
+Paid on,पैसे दिल्याची तारीख
+Upload the file to this claim.,फाइल याच दाव्यावर अपलोड करा.
+Choose one of your own bank accounts.,तुमचेच एखादे बँक खाते निवडा.
+Choose one of your own records.,तुमचाच एखादा रेकॉर्ड निवडा.
+Fellow who is leaving,जाणारे फेलो
+Fellow who takes over,काम सांभाळणारे फेलो

@@ -47,9 +47,9 @@ onMounted(() => oneJob || loadAlerts().catch(() => {}))
 
 <style scoped>
 .office { display: grid; grid-template-columns: 15.5rem 1fr; min-height: 100dvh; }
-.side { position: sticky; top: 0; height: 100dvh; display: flex; flex-direction: column; gap: 2rem; padding: 2.5rem 1rem 1.75rem; background: #f6f6f6; }
+.side { position: sticky; top: 0; height: 100dvh; overflow-y: auto; display: flex; flex-direction: column; gap: 2rem; padding: 2.5rem 1rem 1.75rem; background: #f6f6f6; }
 .logo { width: 58px; height: auto; margin-left: 0.5rem; }
-.side ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0.25rem; flex: 1; }
+.side ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0.25rem; flex: 1 0 auto; }
 .side a { display: flex; align-items: center; justify-content: space-between; min-height: 2.75rem; padding: 0 0.75rem; border-radius: 0.5rem; color: var(--foreground); font-weight: 600; text-decoration: none; }
 .side a:hover { background: #ececec; }
 .side a.on { background: #e7f1f2; color: var(--primary); }

@@ -29,6 +29,10 @@
     </p>
     <p v-if="failure" class="error" role="alert">{{ failure }}</p>
 
+    <div v-if="approved" class="callout joined" role="status">
+      <span>{{ t('{0} can log in now. Is another fellow leaving? You can give them that work.', approved.full_name) }}</span>
+      <RouterLink :to="{ path: '/office/fellows/handover', query: { to: approved.user } }" class="btn outline small">{{ t('Move work') }}</RouterLink>
+    </div>
     <StateBlock v-if="error" kind="error" :message="error" @retry="load" />
     <StateBlock v-else-if="!data" kind="loading" />
     <StateBlock v-else-if="!shown.length" kind="empty" icon="check" :title="t('No applications here')"
@@ -92,6 +96,7 @@ const error = ref('')
 const failure = ref('')
 const busy = ref(false)
 const rejecting = ref(null)
+const approved = ref(null)
 const reason = ref('')
 
 const stateList = computed(() => [...new Set((data.value?.rows || []).map((r) => r.state))].sort())
@@ -111,17 +116,21 @@ async function act(method, args) {
   busy.value = true
   failure.value = ''
   try {
-    await applications(method, args)
+    const done = await applications(method, args)
     rejecting.value = null
     await load()
     loadAlerts().catch(() => {})
+    return done
   } catch (e) {
     failure.value = e.message
   } finally {
     busy.value = false
   }
 }
-const approve = (a) => act('approve', { name: a.name })
+async function approve(a) {
+  const done = await act('approve', { name: a.name })
+  if (done) approved.value = { full_name: a.full_name, user: done.user }
+}
 const reject = () => act('reject', { name: rejecting.value.name, reason: reason.value })
 
 onMounted(load)
@@ -138,6 +147,7 @@ onMounted(load)
 .muted { color: var(--muted-foreground); font-weight: 400; font-size: 0.875rem; }
 .nowrap { white-space: nowrap; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.joined { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem; }
 .ok { color: var(--primary); font-weight: 700; }
 .scrim { position: fixed; inset: 0; background: rgba(0, 0, 0, 0.35); display: grid; place-items: center; padding: 1rem; z-index: 10; }
 .dialog { width: min(32rem, 100%); background: var(--background); border-radius: 0.75rem; padding: 1.75rem; display: flex; flex-direction: column; gap: 1rem; }

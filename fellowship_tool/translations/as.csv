@@ -1750,3 +1750,93 @@ An invoice or a reimbursement is waiting for you.,এটা ইনভইচ ব�
 Finance team,বিত্ত দল
 Invoice,ইনভইচ
 To approve,অনুমোদন বাকী
+Search by client or case number,ক্লায়েণ্ট বা গোচৰ নম্বৰেৰে বিচাৰক
+No case matches.,কোনো গোচৰ পোৱা নগ'ল।
+"Search for a colleague’s case, if you stood in for them.","সহকৰ্মীৰ ঠাইত আপুনি গৈছিল যদি, তেওঁৰ গোচৰটো বিচাৰক।"
+Case update,গোচৰৰ নতুন তথ্য
+"What happened at a hearing, and the next date","শুনানিত কি হ'ল, আৰু পৰৱৰ্তী তাৰিখ"
+Case updated,গোচৰৰ তথ্য যোগ হ'ল
+The case and its calendar entry now follow the next date you gave.,গোচৰ আৰু ইয়াৰ কেলেণ্ডাৰৰ তাৰিখ এতিয়া আপুনি দিয়া পৰৱৰ্তী তাৰিখত আছে।
+The next date moves the case and its calendar entry.,পৰৱৰ্তী তাৰিখ অনুসৰি গোচৰ আৰু ইয়াৰ কেলেণ্ডাৰৰ তাৰিখ সলনি হয়।
+Hearing Date,শুনানিৰ তাৰিখ
+Last Hearing Date,আগৰ শুনানিৰ তাৰিখ
+What happened in court?,আদালতত কি হ'ল?
+Next date,পৰৱৰ্তী তাৰিখ
+Leave empty if the court gave none.,আদালতে তাৰিখ নিদিলে খালী ৰাখক।
+Have you told the client?,আপুনি ক্লায়েণ্টক জনালেনে?
+For example: the order sheet,যেনে: আদেশৰ নকল
+Add a case update,গোচৰৰ নতুন তথ্য যোগ কৰক
+Choose the case.,গোচৰ বাছক।
+Choose the date of the hearing.,শুনানিৰ তাৰিখ বাছক।
+Describe what happened in court.,আদালতত কি হ'ল লিখক।
+The next date must be after this hearing.,পৰৱৰ্তী তাৰিখ এই শুনানিৰ পিছৰ হ'ব লাগিব।
+Add your case update,আপোনাৰ গোচৰৰ নতুন তথ্য যোগ কৰক
+hearing on {0},{0} তাৰিখে শুনানি
+1 hearing without an update,1টা শুনানিৰ তথ্য অহা নাই
+{0} hearings without an update,{0}টা শুনানিৰ তথ্য অহা নাই
+hearings passed with no case update,"শুনানি হৈ গ'ল, গোচৰৰ তথ্য অহা নাই"
+Hearings without an update,তথ্য নহা শুনানি
+The hearing date has passed and nobody has said what happened.,"শুনানিৰ তাৰিখ পাৰ হৈ গ'ল, কি হ'ল কোনেও জনোৱা নাই।"
+Every case is up to date,সকলো গোচৰৰ তথ্য আছে
+Sensitive case: show initials instead of the name,সংবেদনশীল গোচৰ: নামৰ সলনি কেৱল আদ্যাক্ষৰ দেখুৱাওক
+"Clients aged 18 or younger are shown by initials, never by name.","18 বছৰ বা তাতকৈ কম বয়সৰ ক্লায়েণ্টৰ নাম নহয়, কেৱল আদ্যাক্ষৰ দেখা যায়।"
+"Shown by initials, because the client is 18 or younger or the case is sensitive.","কেৱল আদ্যাক্ষৰ দেখা যায়, কাৰণ ক্লায়েণ্টৰ বয়স 18 বা তাতকৈ কম নাইবা গোচৰটো সংবেদনশীল।"
+{0} can log in now. Is another fellow leaving? You can give them that work.,{0}এ এতিয়া লগ ইন কৰিব পাৰে। আন কোনো ফেল' গৈ আছে নেকি? তেওঁৰ কাম এওঁক দিব পাৰে।
+Move work,কাম হস্তান্তৰ কৰক
+Give a leaving fellow’s open work to another fellow. Finished work stays with the fellow who did it.,যাবলগীয়া ফেল'ৰ বাকী কাম আন ফেল'ক দিয়ক। শেষ হোৱা কাম যিয়ে কৰিছে তেওঁৰ ওচৰতে থাকে।
+1 record moved to {1}.,1টা ৰেকৰ্ড {1}ক দিয়া হ'ল।
+{0} records moved to {1}.,{0}টা ৰেকৰ্ড {1}ক দিয়া হ'ল।
+This fellow has no open work.,এই ফেল'ৰ কোনো কাম বাকী নাই।
+Moving…,হস্তান্তৰ হৈ আছে…
+Move 1 record to {1},1টা ৰেকৰ্ড {1}ক দিয়ক
+Move {0} records to {1},{0}টা ৰেকৰ্ড {1}ক দিয়ক
+Choose who takes over,কোনে দায়িত্ব ল'ব বাছক
+Planned sessions,পৰিকল্পিত অধিৱেশন
+Records State Managers file themselves appear here.,ৰাজ্যিক পৰিচালকসকলৰ নিজৰ ৰেকৰ্ড ইয়াত দেখা যায়।
+Sent back for a correction. The comments below say what to change.,শুধৰণিৰ বাবে ঘূৰাই পঠিওৱা হৈছে। কি সলাব লাগে তলৰ মন্তব্যত আছে।
+"If all is well, tap Validate. To send it back, tick what needs fixing or write feedback.","সকলো ঠিক থাকিলে “সত্যাপন কৰক” টিপক। ঘূৰাই পঠিয়াবলৈ, যি শুধৰাব লাগে তাত চিন দিয়ক বা মতামত লিখক।"
+Tick a field or write what needs fixing.,কোনো তথ্যত চিন দিয়ক বা কি শুধৰাব লাগে লিখক।
+A flagged record was fixed.,ঘূৰাই পঠিওৱা এটা ৰেকৰ্ড শুধৰোৱা হ'ল।
+A record was sent for checking.,পৰীক্ষাৰ বাবে এটা ৰেকৰ্ড আহিছে।
+The Central Team checks records filed by a State Manager.,ৰাজ্যিক পৰিচালকৰ নিজৰ ৰেকৰ্ড কেন্দ্ৰীয় দলে পৰীক্ষা কৰে।
+"This session has not been held yet, so there is nothing to check.","এই অধিৱেশন এতিয়াও হোৱা নাই, সেয়ে পৰীক্ষা কৰিবলৈ একো নাই।"
+You cannot change this record.,আপুনি এই ৰেকৰ্ড সলাব নোৱাৰে।
+Only a State Manager can move a fellow's work.,কেৱল ৰাজ্যিক পৰিচালকে ফেল'ৰ কাম হস্তান্তৰ কৰিব পাৰে।
+Choose two different fellows.,দুজন বেলেগ ফেল' বাছক।
+Work can only move to a fellow in the same state.,কাম কেৱল একে ৰাজ্যৰ ফেল'ক দিব পাৰি।
+Choose what to move.,কি হস্তান্তৰ কৰিব বাছক।
+Some of this work has changed since you opened the page. Open it again.,আপুনি পৃষ্ঠাটো খোলাৰ পিছত কিছু কাম সলনি হৈছে। পুনৰ খোলক।
+Choose a fellow of your state.,আপোনাৰ ৰাজ্যৰ ফেল' বাছক।
+Work moved to you,আপোনাক কাম দিয়া হ'ল
+Your State Manager gave you work from another fellow.,আপোনাৰ ৰাজ্যিক পৰিচালকে আন ফেল'ৰ কাম আপোনাক দিছে।
+You cannot add a case update.,আপুনি গোচৰৰ নতুন তথ্য যোগ কৰিব নোৱাৰে।
+A hearing date has passed. Say what happened in court.,শুনানিৰ তাৰিখ পাৰ হৈ গ'ল। আদালতত কি হ'ল জনাওক।
+Cases without an update,তথ্য নহা গোচৰ
+Some hearings have passed with no update from the fellow.,"কিছু শুনানি হৈ গ'ল, ফেল'য়ে তথ্য দিয়া নাই।"
+A colleague added an update to one of your cases.,এজন সহকৰ্মীয়ে আপোনাৰ এটা গোচৰত নতুন তথ্য যোগ কৰিছে।
+This case is in another state.,এই গোচৰ আন ৰাজ্যৰ।
+Finance Team,বিত্ত দল
+Only fellows and State Managers are paid through the app.,এপৰ জৰিয়তে কেৱল ফেল' আৰু ৰাজ্যিক পৰিচালকক টকা দিয়া হয়।
+This is not your account.,এইটো আপোনাৰ একাউণ্ট নহয়।
+Only the person who sent this can change it.,যিয়ে পঠিয়াইছে কেৱল তেওঁহে ইয়াক সলাব পাৰে।
+This was not sent back to you.,এইটো আপোনালৈ ঘূৰাই পঠিওৱা হোৱা নাছিল।
+You cannot open this list.,আপুনি এই তালিকা খুলিব নোৱাৰে।
+Choose a month.,মাহ বাছক।
+You cannot approve this one.,আপুনি ইয়াক অনুমোদন কৰিব নোৱাৰে।
+Only something waiting for approval can be approved.,যি অনুমোদনৰ অপেক্ষাত আছে কেৱল তাকেহে অনুমোদন কৰিব পাৰি।
+Say what needs fixing.,কি শুধৰাব লাগে লিখক।
+You cannot send this one back.,আপুনি ইয়াক ঘূৰাই পঠিয়াব নোৱাৰে।
+Only something waiting for approval can be sent back.,যি অনুমোদনৰ অপেক্ষাত আছে কেৱল তাকেহে ঘূৰাই পঠিয়াব পাৰি।
+Only the finance team marks payments.,টকা দিয়াৰ চিন কেৱল বিত্ত দলে দিয়ে।
+Only an approved claim can be marked as paid.,কেৱল অনুমোদিত দাবীতহে টকা দিয়াৰ চিন দিব পাৰি।
+Choose at least one.,অতি কমেও এটা বাছক।
+Nothing to download.,ডাউনলোড কৰিবলৈ একো নাই।
+Amount,টকাৰ পৰিমাণ
+Submitted on,পঠিওৱাৰ তাৰিখ
+Approved by,কোনে অনুমোদন কৰিলে
+Paid on,টকা দিয়াৰ তাৰিখ
+Upload the file to this claim.,ফাইলটো এই দাবীতে আপল'ড কৰক।
+Choose one of your own bank accounts.,আপোনাৰ নিজৰ এটা বেংক একাউণ্ট বাছক।
+Choose one of your own records.,আপোনাৰ নিজৰ এটা ৰেকৰ্ড বাছক।
+Fellow who is leaving,যাবলগীয়া ফেল'
+Fellow who takes over,দায়িত্ব লোৱা ফেল'

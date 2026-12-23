@@ -16,7 +16,7 @@ from fellowship_tool.nyaaya_fellowship.permissions import FLAGGED, PENDING, VALI
 from fellowship_tool.nyaaya_fellowship.pwa import _options
 from fellowship_tool.nyaaya_fellowship.records import FILE_TYPES, HIDDEN, LABELLED, LAYOUT
 from fellowship_tool.nyaaya_fellowship.setup import MANAGER_ROLE
-from fellowship_tool.nyaaya_fellowship.validation import CHECKED, EDITABLE, _doc
+from fellowship_tool.nyaaya_fellowship.validation import CHECKED, EDITABLE, _close_flags, _doc, open_flags
 
 # What the app's own forms ask. Other fields appear only if they already hold an
 # answer, so old imported records can be corrected without padding every form.
@@ -54,13 +54,16 @@ DEPENDS = re.compile(r"""^eval:\s*doc\.(\w+)\s*==\s*["'](.+)["']\s*$""")
 
 
 def can_edit(doc, user=None):
-	"""A flagged record has its own way back: the fellow fixes the flagged fields."""
+	"""Flagged fields have their own way back: the fellow fixes just those. Sent back
+	with only written feedback, the record is edited here."""
 	user = user or frappe.session.user
 	if doc.doctype not in CHECKED or not frappe.has_permission(doc.doctype, "write", doc, user=user):
 		return False
 	if is_unrestricted(user) or MANAGER_ROLE in frappe.get_roles(user):
 		return True
-	return doc.get("fellow") == user and doc.get("validation_status") != FLAGGED
+	if doc.get("fellow") != user:
+		return False
+	return doc.get("validation_status") != FLAGGED or not open_flags(doc.doctype, doc.name)
 
 
 def _fields(doc):
@@ -145,11 +148,13 @@ def save(slug, name, values, modified=None):
 		if _required(df, doc) and value in (None, ""):
 			frappe.throw(_("Fill in {0}.").format(_(df.label)))
 		doc.set(fieldname, value if value != "" or df.fieldtype not in ("Date", "Datetime", "Int", "Link") else None)
-	if doc.validation_status == VALIDATED and doc.get("fellow") == frappe.session.user:
+	if doc.validation_status in (VALIDATED, FLAGGED) and doc.get("fellow") == frappe.session.user:
 		doc.validation_status = PENDING
 	# Imported records miss answers the forms now require; fixing one must not demand the rest.
 	doc.flags.ignore_mandatory = True
 	doc.save()
+	if doc.validation_status == PENDING:
+		_close_flags(doc.doctype, doc.name)
 	return {"name": doc.name, "validation_status": doc.validation_status}
 
 

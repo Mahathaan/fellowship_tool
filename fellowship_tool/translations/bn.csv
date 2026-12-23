@@ -1750,3 +1750,93 @@ An invoice or a reimbursement is waiting for you.,একটি ইনভয়�
 Finance team,অর্থ দল
 Invoice,ইনভয়েস
 To approve,অনুমোদন বাকি
+Search by client or case number,ক্লায়েন্ট বা মামলা নম্বর দিয়ে খুঁজুন
+No case matches.,কোনো মামলা পাওয়া যায়নি।
+"Search for a colleague’s case, if you stood in for them.","সহকর্মীর বদলে আপনি গিয়ে থাকলে, তাঁর মামলাটি খুঁজুন।"
+Case update,মামলার আপডেট
+"What happened at a hearing, and the next date","শুনানিতে কী হলো, আর পরের তারিখ"
+Case updated,মামলা আপডেট হয়েছে
+The case and its calendar entry now follow the next date you gave.,মামলা ও তার ক্যালেন্ডারের তারিখ এখন আপনার দেওয়া পরের তারিখে আছে।
+The next date moves the case and its calendar entry.,পরের তারিখ অনুযায়ী মামলা ও তার ক্যালেন্ডারের তারিখ বদলে যায়।
+Hearing Date,শুনানির তারিখ
+Last Hearing Date,আগের শুনানির তারিখ
+What happened in court?,আদালতে কী হলো?
+Next date,পরের তারিখ
+Leave empty if the court gave none.,আদালত তারিখ না দিলে খালি রাখুন।
+Have you told the client?,আপনি কি ক্লায়েন্টকে জানিয়েছেন?
+For example: the order sheet,যেমন: আদেশের কপি
+Add a case update,মামলার আপডেট যোগ করুন
+Choose the case.,মামলা বেছে নিন।
+Choose the date of the hearing.,শুনানির তারিখ বেছে নিন।
+Describe what happened in court.,আদালতে কী হলো লিখুন।
+The next date must be after this hearing.,পরের তারিখ এই শুনানির পরে হতে হবে।
+Add your case update,আপনার মামলার আপডেট যোগ করুন
+hearing on {0},{0} তারিখে শুনানি
+1 hearing without an update,1টি শুনানির আপডেট আসেনি
+{0} hearings without an update,{0}টি শুনানির আপডেট আসেনি
+hearings passed with no case update,"শুনানি হয়ে গেছে, মামলার আপডেট আসেনি"
+Hearings without an update,আপডেট না আসা শুনানি
+The hearing date has passed and nobody has said what happened.,"শুনানির তারিখ পেরিয়ে গেছে, কী হলো কেউ জানাননি।"
+Every case is up to date,সব মামলার আপডেট আছে
+Sensitive case: show initials instead of the name,সংবেদনশীল মামলা: নামের বদলে শুধু আদ্যক্ষর দেখান
+"Clients aged 18 or younger are shown by initials, never by name.","18 বছর বা তার কম বয়সী ক্লায়েন্টের নাম নয়, শুধু আদ্যক্ষর দেখা যায়।"
+"Shown by initials, because the client is 18 or younger or the case is sensitive.","শুধু আদ্যক্ষর দেখা যায়, কারণ ক্লায়েন্টের বয়স 18 বা তার কম অথবা মামলাটি সংবেদনশীল।"
+{0} can log in now. Is another fellow leaving? You can give them that work.,{0} এখন লগ ইন করতে পারেন। অন্য কোনো ফেলো কি চলে যাচ্ছেন? তাঁর কাজ এঁকে দিতে পারেন।
+Move work,কাজ হস্তান্তর করুন
+Give a leaving fellow’s open work to another fellow. Finished work stays with the fellow who did it.,যে ফেলো চলে যাচ্ছেন তাঁর বাকি কাজ অন্য ফেলোকে দিন। শেষ হওয়া কাজ যিনি করেছেন তাঁর কাছেই থাকে।
+1 record moved to {1}.,1টি রেকর্ড {1}-কে দেওয়া হয়েছে।
+{0} records moved to {1}.,{0}টি রেকর্ড {1}-কে দেওয়া হয়েছে।
+This fellow has no open work.,এই ফেলোর কোনো কাজ বাকি নেই।
+Moving…,হস্তান্তর হচ্ছে…
+Move 1 record to {1},1টি রেকর্ড {1}-কে দিন
+Move {0} records to {1},{0}টি রেকর্ড {1}-কে দিন
+Choose who takes over,কে দায়িত্ব নেবেন বেছে নিন
+Planned sessions,পরিকল্পিত সেশন
+Records State Managers file themselves appear here.,রাজ্য ম্যানেজারদের নিজেদের রেকর্ড এখানে দেখা যায়।
+Sent back for a correction. The comments below say what to change.,সংশোধনের জন্য ফেরত পাঠানো হয়েছে। কী বদলাতে হবে তা নিচের মন্তব্যে আছে।
+"If all is well, tap Validate. To send it back, tick what needs fixing or write feedback.","সব ঠিক থাকলে “যাচাই করুন” চাপুন। ফেরত পাঠাতে, যা ঠিক করতে হবে তাতে টিক দিন বা মতামত লিখুন।"
+Tick a field or write what needs fixing.,কোনো তথ্যে টিক দিন বা কী ঠিক করতে হবে লিখুন।
+A flagged record was fixed.,ফেরত পাঠানো একটি রেকর্ড ঠিক করা হয়েছে।
+A record was sent for checking.,যাচাইয়ের জন্য একটি রেকর্ড এসেছে।
+The Central Team checks records filed by a State Manager.,রাজ্য ম্যানেজারদের নিজেদের রেকর্ড কেন্দ্রীয় টিম যাচাই করে।
+"This session has not been held yet, so there is nothing to check.","এই সেশন এখনও হয়নি, তাই যাচাই করার কিছু নেই।"
+You cannot change this record.,আপনি এই রেকর্ড বদলাতে পারবেন না।
+Only a State Manager can move a fellow's work.,শুধু রাজ্য ম্যানেজার ফেলোর কাজ হস্তান্তর করতে পারেন।
+Choose two different fellows.,দুজন আলাদা ফেলো বেছে নিন।
+Work can only move to a fellow in the same state.,কাজ শুধু একই রাজ্যের ফেলোকে দেওয়া যায়।
+Choose what to move.,কী হস্তান্তর করবেন বেছে নিন।
+Some of this work has changed since you opened the page. Open it again.,আপনি পেজ খোলার পরে কিছু কাজ বদলে গেছে। আবার খুলুন।
+Choose a fellow of your state.,আপনার রাজ্যের ফেলো বেছে নিন।
+Work moved to you,আপনাকে কাজ দেওয়া হয়েছে
+Your State Manager gave you work from another fellow.,আপনার রাজ্য ম্যানেজার অন্য ফেলোর কাজ আপনাকে দিয়েছেন।
+You cannot add a case update.,আপনি মামলার আপডেট যোগ করতে পারবেন না।
+A hearing date has passed. Say what happened in court.,শুনানির তারিখ পেরিয়ে গেছে। আদালতে কী হলো জানান।
+Cases without an update,আপডেট না আসা মামলা
+Some hearings have passed with no update from the fellow.,"কিছু শুনানি হয়ে গেছে, ফেলো আপডেট দেননি।"
+A colleague added an update to one of your cases.,একজন সহকর্মী আপনার একটি মামলায় আপডেট যোগ করেছেন।
+This case is in another state.,এই মামলা অন্য রাজ্যের।
+Finance Team,অর্থ দল
+Only fellows and State Managers are paid through the app.,অ্যাপ থেকে শুধু ফেলো ও রাজ্য ম্যানেজারদের টাকা দেওয়া হয়।
+This is not your account.,এটি আপনার অ্যাকাউন্ট নয়।
+Only the person who sent this can change it.,যিনি পাঠিয়েছেন শুধু তিনিই এটি বদলাতে পারেন।
+This was not sent back to you.,এটি আপনাকে ফেরত পাঠানো হয়নি।
+You cannot open this list.,আপনি এই তালিকা খুলতে পারবেন না।
+Choose a month.,মাস বেছে নিন।
+You cannot approve this one.,আপনি এটি অনুমোদন করতে পারবেন না।
+Only something waiting for approval can be approved.,যা অনুমোদনের অপেক্ষায় আছে শুধু সেটাই অনুমোদন করা যায়।
+Say what needs fixing.,কী ঠিক করতে হবে লিখুন।
+You cannot send this one back.,আপনি এটি ফেরত পাঠাতে পারবেন না।
+Only something waiting for approval can be sent back.,যা অনুমোদনের অপেক্ষায় আছে শুধু সেটাই ফেরত পাঠানো যায়।
+Only the finance team marks payments.,টাকা দেওয়ার চিহ্ন শুধু অর্থ দল দেয়।
+Only an approved claim can be marked as paid.,শুধু অনুমোদিত দাবিতেই টাকা দেওয়ার চিহ্ন দেওয়া যায়।
+Choose at least one.,অন্তত একটি বেছে নিন।
+Nothing to download.,ডাউনলোড করার কিছু নেই।
+Amount,টাকার পরিমাণ
+Submitted on,পাঠানোর তারিখ
+Approved by,কে অনুমোদন করেছেন
+Paid on,টাকা দেওয়ার তারিখ
+Upload the file to this claim.,ফাইলটি এই দাবিতেই আপলোড করুন।
+Choose one of your own bank accounts.,আপনার নিজের একটি ব্যাঙ্ক অ্যাকাউন্ট বেছে নিন।
+Choose one of your own records.,আপনার নিজের একটি রেকর্ড বেছে নিন।
+Fellow who is leaving,যে ফেলো চলে যাচ্ছেন
+Fellow who takes over,যে ফেলো দায়িত্ব নেবেন

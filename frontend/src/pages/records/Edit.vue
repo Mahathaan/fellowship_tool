@@ -78,7 +78,8 @@ watch(values, () => {
 
 async function save() {
   failure.value = ''
-  missing.value = shown.value.find((f) => f.required && !isFile(f) && !String(values[f.fieldname] ?? '').trim())?.fieldname || ''
+  // Only what this person emptied: an old record may lack answers they do not have.
+  missing.value = shown.value.find((f) => f.required && f.fieldname in edits.value && !String(values[f.fieldname] ?? '').trim())?.fieldname || ''
   if (missing.value) {
     await nextTick()
     document.getElementById(`edit-${missing.value}`)?.focus()

@@ -1750,3 +1750,93 @@ An invoice or a reimbursement is waiting for you.,એક ઇન્વૉઇસ �
 Finance team,નાણાં ટીમ
 Invoice,ઇન્વૉઇસ
 To approve,મંજૂરી બાકી
+Search by client or case number,ક્લાયન્ટ અથવા કેસ નંબરથી શોધો
+No case matches.,કોઈ કેસ મળ્યો નહીં.
+"Search for a colleague’s case, if you stood in for them.","તમે સાથીદારની જગ્યાએ ગયા હો, તો તેમનો કેસ શોધો."
+Case update,કેસની નવી માહિતી
+"What happened at a hearing, and the next date","સુનાવણીમાં શું થયું, અને આગલી તારીખ"
+Case updated,કેસની માહિતી ઉમેરાઈ
+The case and its calendar entry now follow the next date you gave.,કેસ અને તેની કેલેન્ડર નોંધ હવે તમે આપેલી આગલી તારીખે છે.
+The next date moves the case and its calendar entry.,આગલી તારીખ પ્રમાણે કેસ અને તેની કેલેન્ડર નોંધ બદલાય છે.
+Hearing Date,સુનાવણીની તારીખ
+Last Hearing Date,પાછલી સુનાવણીની તારીખ
+What happened in court?,અદાલતમાં શું થયું?
+Next date,આગલી તારીખ
+Leave empty if the court gave none.,અદાલતે તારીખ ન આપી હોય તો ખાલી રાખો.
+Have you told the client?,તમે ક્લાયન્ટને જણાવ્યું?
+For example: the order sheet,જેમ કે: હુકમની નકલ
+Add a case update,કેસની નવી માહિતી ઉમેરો
+Choose the case.,કેસ પસંદ કરો.
+Choose the date of the hearing.,સુનાવણીની તારીખ પસંદ કરો.
+Describe what happened in court.,અદાલતમાં શું થયું તે લખો.
+The next date must be after this hearing.,આગલી તારીખ આ સુનાવણી પછીની હોવી જોઈએ.
+Add your case update,તમારા કેસની નવી માહિતી ઉમેરો
+hearing on {0},{0}ના રોજ સુનાવણી
+1 hearing without an update,1 સુનાવણીની માહિતી આવી નથી
+{0} hearings without an update,{0} સુનાવણીની માહિતી આવી નથી
+hearings passed with no case update,"સુનાવણી થઈ ગઈ, કેસની માહિતી આવી નથી"
+Hearings without an update,માહિતી ન આવેલી સુનાવણીઓ
+The hearing date has passed and nobody has said what happened.,સુનાવણીની તારીખ વીતી ગઈ છે અને શું થયું તે કોઈએ જણાવ્યું નથી.
+Every case is up to date,દરેક કેસની માહિતી છે
+Sensitive case: show initials instead of the name,સંવેદનશીલ કેસ: નામને બદલે ફક્ત આદ્યાક્ષર બતાવો
+"Clients aged 18 or younger are shown by initials, never by name.","18 વર્ષ કે તેથી ઓછી ઉંમરના ક્લાયન્ટનું નામ નહીં, ફક્ત આદ્યાક્ષર દેખાય છે."
+"Shown by initials, because the client is 18 or younger or the case is sensitive.","ફક્ત આદ્યાક્ષર દેખાય છે, કારણ કે ક્લાયન્ટની ઉંમર 18 કે તેથી ઓછી છે અથવા કેસ સંવેદનશીલ છે."
+{0} can log in now. Is another fellow leaving? You can give them that work.,{0} હવે લૉગ ઇન કરી શકે છે. બીજા કોઈ ફેલો જઈ રહ્યા છે? તેમનું કામ તમે આમને આપી શકો છો.
+Move work,કામ સોંપો
+Give a leaving fellow’s open work to another fellow. Finished work stays with the fellow who did it.,જતા ફેલોનું બાકી કામ બીજા ફેલોને આપો. પૂરું થયેલું કામ જેમણે કર્યું તે ફેલો પાસે જ રહે છે.
+1 record moved to {1}.,1 રેકોર્ડ {1}ને સોંપાયો.
+{0} records moved to {1}.,{0} રેકોર્ડ {1}ને સોંપાયા.
+This fellow has no open work.,આ ફેલોનું કોઈ કામ બાકી નથી.
+Moving…,સોંપાઈ રહ્યું છે…
+Move 1 record to {1},1 રેકોર્ડ {1}ને સોંપો
+Move {0} records to {1},{0} રેકોર્ડ {1}ને સોંપો
+Choose who takes over,કામ કોણ સંભાળશે તે પસંદ કરો
+Planned sessions,આયોજિત સત્રો
+Records State Managers file themselves appear here.,રાજ્ય મેનેજરોના પોતાના રેકોર્ડ અહીં દેખાય છે.
+Sent back for a correction. The comments below say what to change.,સુધારા માટે પાછું મોકલાયું. શું બદલવું તે નીચેની ટિપ્પણીઓમાં છે.
+"If all is well, tap Validate. To send it back, tick what needs fixing or write feedback.","બધું બરાબર હોય તો “ચકાસો” દબાવો. પાછું મોકલવા, જે સુધારવાનું હોય તેના પર ટિક કરો અથવા પ્રતિભાવ લખો."
+Tick a field or write what needs fixing.,કોઈ માહિતી પર ટિક કરો અથવા શું સુધારવું તે લખો.
+A flagged record was fixed.,પાછો મોકલેલો એક રેકોર્ડ સુધારાયો.
+A record was sent for checking.,તપાસ માટે એક રેકોર્ડ આવ્યો છે.
+The Central Team checks records filed by a State Manager.,રાજ્ય મેનેજરોના પોતાના રેકોર્ડ કેન્દ્રીય ટીમ તપાસે છે.
+"This session has not been held yet, so there is nothing to check.","આ સત્ર હજુ થયું નથી, તેથી તપાસવા માટે કંઈ નથી."
+You cannot change this record.,તમે આ રેકોર્ડ બદલી શકતા નથી.
+Only a State Manager can move a fellow's work.,ફક્ત રાજ્ય મેનેજર ફેલોનું કામ સોંપી શકે છે.
+Choose two different fellows.,બે અલગ ફેલો પસંદ કરો.
+Work can only move to a fellow in the same state.,કામ ફક્ત એ જ રાજ્યના ફેલોને સોંપી શકાય છે.
+Choose what to move.,શું સોંપવું તે પસંદ કરો.
+Some of this work has changed since you opened the page. Open it again.,તમે પેજ ખોલ્યા પછી કેટલુંક કામ બદલાયું છે. ફરી ખોલો.
+Choose a fellow of your state.,તમારા રાજ્યના ફેલો પસંદ કરો.
+Work moved to you,તમને કામ સોંપાયું
+Your State Manager gave you work from another fellow.,તમારા રાજ્ય મેનેજરે બીજા ફેલોનું કામ તમને આપ્યું છે.
+You cannot add a case update.,તમે કેસની નવી માહિતી ઉમેરી શકતા નથી.
+A hearing date has passed. Say what happened in court.,સુનાવણીની તારીખ વીતી ગઈ છે. અદાલતમાં શું થયું તે જણાવો.
+Cases without an update,માહિતી ન આવેલા કેસ
+Some hearings have passed with no update from the fellow.,કેટલીક સુનાવણી થઈ ગઈ છે અને ફેલોએ માહિતી આપી નથી.
+A colleague added an update to one of your cases.,એક સાથીદારે તમારા એક કેસમાં નવી માહિતી ઉમેરી છે.
+This case is in another state.,આ કેસ બીજા રાજ્યનો છે.
+Finance Team,નાણાં ટીમ
+Only fellows and State Managers are paid through the app.,એપ દ્વારા ફક્ત ફેલો અને રાજ્ય મેનેજરોને ચૂકવણી થાય છે.
+This is not your account.,આ તમારું ખાતું નથી.
+Only the person who sent this can change it.,આને ફક્ત મોકલનાર વ્યક્તિ બદલી શકે છે.
+This was not sent back to you.,આ તમને પાછું મોકલાયું ન હતું.
+You cannot open this list.,તમે આ યાદી ખોલી શકતા નથી.
+Choose a month.,મહિનો પસંદ કરો.
+You cannot approve this one.,તમે આને મંજૂર કરી શકતા નથી.
+Only something waiting for approval can be approved.,જે મંજૂરીની રાહ જુએ છે તે જ મંજૂર થઈ શકે છે.
+Say what needs fixing.,શું સુધારવું તે લખો.
+You cannot send this one back.,તમે આને પાછું મોકલી શકતા નથી.
+Only something waiting for approval can be sent back.,જે મંજૂરીની રાહ જુએ છે તે જ પાછું મોકલી શકાય છે.
+Only the finance team marks payments.,ચૂકવણીની નોંધ ફક્ત નાણાં ટીમ કરે છે.
+Only an approved claim can be marked as paid.,ફક્ત મંજૂર થયેલા દાવાને જ ચૂકવાયેલો ગણી શકાય છે.
+Choose at least one.,ઓછામાં ઓછું એક પસંદ કરો.
+Nothing to download.,ડાઉનલોડ કરવા માટે કંઈ નથી.
+Amount,રકમ
+Submitted on,મોકલ્યાની તારીખ
+Approved by,મંજૂરી કોણે આપી
+Paid on,ચૂકવ્યાની તારીખ
+Upload the file to this claim.,ફાઇલ આ જ દાવા પર અપલોડ કરો.
+Choose one of your own bank accounts.,તમારું પોતાનું બેંક ખાતું પસંદ કરો.
+Choose one of your own records.,તમારો પોતાનો રેકોર્ડ પસંદ કરો.
+Fellow who is leaving,જતા ફેલો
+Fellow who takes over,કામ સંભાળનાર ફેલો

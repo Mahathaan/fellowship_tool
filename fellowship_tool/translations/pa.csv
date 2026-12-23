@@ -1750,3 +1750,93 @@ An invoice or a reimbursement is waiting for you.,ਇੱਕ ਇਨਵੌਇਸ �
 Finance team,ਵਿੱਤ ਟੀਮ
 Invoice,ਇਨਵੌਇਸ
 To approve,ਮਨਜ਼ੂਰੀ ਬਾਕੀ
+Search by client or case number,ਕਲਾਇੰਟ ਜਾਂ ਕੇਸ ਨੰਬਰ ਨਾਲ ਲੱਭੋ
+No case matches.,ਕੋਈ ਕੇਸ ਨਹੀਂ ਮਿਲਿਆ।
+"Search for a colleague’s case, if you stood in for them.","ਜੇ ਤੁਸੀਂ ਕਿਸੇ ਸਾਥੀ ਦੀ ਥਾਂ ਗਏ ਸੀ, ਤਾਂ ਉਨ੍ਹਾਂ ਦਾ ਕੇਸ ਲੱਭੋ।"
+Case update,ਕੇਸ ਦੀ ਨਵੀਂ ਜਾਣਕਾਰੀ
+"What happened at a hearing, and the next date","ਸੁਣਵਾਈ ਵਿੱਚ ਕੀ ਹੋਇਆ, ਅਤੇ ਅਗਲੀ ਤਾਰੀਖ਼"
+Case updated,ਕੇਸ ਦੀ ਜਾਣਕਾਰੀ ਜੋੜੀ ਗਈ
+The case and its calendar entry now follow the next date you gave.,ਕੇਸ ਅਤੇ ਉਸਦੀ ਕੈਲੰਡਰ ਐਂਟਰੀ ਹੁਣ ਤੁਹਾਡੀ ਦਿੱਤੀ ਅਗਲੀ ਤਾਰੀਖ਼ 'ਤੇ ਹਨ।
+The next date moves the case and its calendar entry.,ਅਗਲੀ ਤਾਰੀਖ਼ ਮੁਤਾਬਕ ਕੇਸ ਅਤੇ ਉਸਦੀ ਕੈਲੰਡਰ ਐਂਟਰੀ ਬਦਲਦੀ ਹੈ।
+Hearing Date,ਸੁਣਵਾਈ ਦੀ ਤਾਰੀਖ਼
+Last Hearing Date,ਪਿਛਲੀ ਸੁਣਵਾਈ ਦੀ ਤਾਰੀਖ਼
+What happened in court?,ਅਦਾਲਤ ਵਿੱਚ ਕੀ ਹੋਇਆ?
+Next date,ਅਗਲੀ ਤਾਰੀਖ਼
+Leave empty if the court gave none.,"ਜੇ ਅਦਾਲਤ ਨੇ ਤਾਰੀਖ਼ ਨਹੀਂ ਦਿੱਤੀ, ਤਾਂ ਖਾਲੀ ਛੱਡੋ।"
+Have you told the client?,ਕੀ ਤੁਸੀਂ ਕਲਾਇੰਟ ਨੂੰ ਦੱਸ ਦਿੱਤਾ?
+For example: the order sheet,ਜਿਵੇਂ: ਹੁਕਮ ਦੀ ਕਾਪੀ
+Add a case update,ਕੇਸ ਦੀ ਨਵੀਂ ਜਾਣਕਾਰੀ ਜੋੜੋ
+Choose the case.,ਕੇਸ ਚੁਣੋ।
+Choose the date of the hearing.,ਸੁਣਵਾਈ ਦੀ ਤਾਰੀਖ਼ ਚੁਣੋ।
+Describe what happened in court.,ਲਿਖੋ ਕਿ ਅਦਾਲਤ ਵਿੱਚ ਕੀ ਹੋਇਆ।
+The next date must be after this hearing.,ਅਗਲੀ ਤਾਰੀਖ਼ ਇਸ ਸੁਣਵਾਈ ਤੋਂ ਬਾਅਦ ਦੀ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ।
+Add your case update,ਆਪਣੇ ਕੇਸ ਦੀ ਨਵੀਂ ਜਾਣਕਾਰੀ ਜੋੜੋ
+hearing on {0},{0} ਨੂੰ ਸੁਣਵਾਈ
+1 hearing without an update,1 ਸੁਣਵਾਈ ਦੀ ਜਾਣਕਾਰੀ ਨਹੀਂ ਆਈ
+{0} hearings without an update,{0} ਸੁਣਵਾਈਆਂ ਦੀ ਜਾਣਕਾਰੀ ਨਹੀਂ ਆਈ
+hearings passed with no case update,"ਸੁਣਵਾਈਆਂ ਹੋ ਗਈਆਂ, ਕੇਸ ਦੀ ਜਾਣਕਾਰੀ ਨਹੀਂ ਆਈ"
+Hearings without an update,ਬਿਨਾਂ ਜਾਣਕਾਰੀ ਵਾਲੀਆਂ ਸੁਣਵਾਈਆਂ
+The hearing date has passed and nobody has said what happened.,ਸੁਣਵਾਈ ਦੀ ਤਾਰੀਖ਼ ਲੰਘ ਗਈ ਹੈ ਅਤੇ ਕਿਸੇ ਨੇ ਨਹੀਂ ਦੱਸਿਆ ਕਿ ਕੀ ਹੋਇਆ।
+Every case is up to date,ਹਰ ਕੇਸ ਦੀ ਜਾਣਕਾਰੀ ਹੈ
+Sensitive case: show initials instead of the name,ਸੰਵੇਦਨਸ਼ੀਲ ਕੇਸ: ਨਾਂ ਦੀ ਥਾਂ ਸਿਰਫ਼ ਪਹਿਲੇ ਅੱਖਰ ਦਿਖਾਓ
+"Clients aged 18 or younger are shown by initials, never by name.","18 ਸਾਲ ਜਾਂ ਘੱਟ ਉਮਰ ਦੇ ਕਲਾਇੰਟ ਦਾ ਨਾਂ ਨਹੀਂ, ਸਿਰਫ਼ ਪਹਿਲੇ ਅੱਖਰ ਦਿਖਦੇ ਹਨ।"
+"Shown by initials, because the client is 18 or younger or the case is sensitive.","ਸਿਰਫ਼ ਪਹਿਲੇ ਅੱਖਰ ਦਿਖਦੇ ਹਨ, ਕਿਉਂਕਿ ਕਲਾਇੰਟ ਦੀ ਉਮਰ 18 ਸਾਲ ਜਾਂ ਘੱਟ ਹੈ ਜਾਂ ਕੇਸ ਸੰਵੇਦਨਸ਼ੀਲ ਹੈ।"
+{0} can log in now. Is another fellow leaving? You can give them that work.,{0} ਹੁਣ ਲੌਗ ਇਨ ਕਰ ਸਕਦੇ ਹਨ। ਕੀ ਕੋਈ ਹੋਰ ਫ਼ੈਲੋ ਜਾ ਰਹੇ ਹਨ? ਤੁਸੀਂ ਉਨ੍ਹਾਂ ਦਾ ਕੰਮ ਇਨ੍ਹਾਂ ਨੂੰ ਦੇ ਸਕਦੇ ਹੋ।
+Move work,ਕੰਮ ਸੌਂਪੋ
+Give a leaving fellow’s open work to another fellow. Finished work stays with the fellow who did it.,ਜਾਣ ਵਾਲੇ ਫ਼ੈਲੋ ਦਾ ਬਾਕੀ ਕੰਮ ਦੂਜੇ ਫ਼ੈਲੋ ਨੂੰ ਦਿਓ। ਪੂਰਾ ਹੋਇਆ ਕੰਮ ਉਸੇ ਫ਼ੈਲੋ ਕੋਲ ਰਹਿੰਦਾ ਹੈ ਜਿਸਨੇ ਕੀਤਾ।
+1 record moved to {1}.,1 ਰਿਕਾਰਡ {1} ਨੂੰ ਸੌਂਪਿਆ ਗਿਆ।
+{0} records moved to {1}.,{0} ਰਿਕਾਰਡ {1} ਨੂੰ ਸੌਂਪੇ ਗਏ।
+This fellow has no open work.,ਇਸ ਫ਼ੈਲੋ ਦਾ ਕੋਈ ਕੰਮ ਬਾਕੀ ਨਹੀਂ ਹੈ।
+Moving…,ਸੌਂਪਿਆ ਜਾ ਰਿਹਾ ਹੈ…
+Move 1 record to {1},1 ਰਿਕਾਰਡ {1} ਨੂੰ ਸੌਂਪੋ
+Move {0} records to {1},{0} ਰਿਕਾਰਡ {1} ਨੂੰ ਸੌਂਪੋ
+Choose who takes over,ਚੁਣੋ ਕਿ ਕੰਮ ਕੌਣ ਸੰਭਾਲੇਗਾ
+Planned sessions,ਯੋਜਨਾ ਵਾਲੇ ਸੈਸ਼ਨ
+Records State Managers file themselves appear here.,ਰਾਜ ਪ੍ਰਬੰਧਕਾਂ ਦੇ ਆਪਣੇ ਰਿਕਾਰਡ ਇੱਥੇ ਦਿਖਦੇ ਹਨ।
+Sent back for a correction. The comments below say what to change.,"ਸੁਧਾਰ ਲਈ ਵਾਪਸ ਭੇਜਿਆ ਗਿਆ। ਕੀ ਬਦਲਣਾ ਹੈ, ਇਹ ਹੇਠਾਂ ਟਿੱਪਣੀਆਂ ਵਿੱਚ ਹੈ।"
+"If all is well, tap Validate. To send it back, tick what needs fixing or write feedback.","ਸਭ ਠੀਕ ਹੈ ਤਾਂ “ਤਸਦੀਕ ਕਰੋ” ਦਬਾਓ। ਵਾਪਸ ਭੇਜਣ ਲਈ, ਜੋ ਠੀਕ ਕਰਨਾ ਹੈ ਉਸ 'ਤੇ ਨਿਸ਼ਾਨ ਲਾਓ ਜਾਂ ਸੁਝਾਅ ਲਿਖੋ।"
+Tick a field or write what needs fixing.,ਕਿਸੇ ਜਾਣਕਾਰੀ 'ਤੇ ਨਿਸ਼ਾਨ ਲਾਓ ਜਾਂ ਲਿਖੋ ਕਿ ਕੀ ਠੀਕ ਕਰਨਾ ਹੈ।
+A flagged record was fixed.,ਵਾਪਸ ਭੇਜਿਆ ਇੱਕ ਰਿਕਾਰਡ ਠੀਕ ਕਰ ਦਿੱਤਾ ਗਿਆ।
+A record was sent for checking.,ਜਾਂਚ ਲਈ ਇੱਕ ਰਿਕਾਰਡ ਆਇਆ ਹੈ।
+The Central Team checks records filed by a State Manager.,ਰਾਜ ਪ੍ਰਬੰਧਕਾਂ ਦੇ ਆਪਣੇ ਰਿਕਾਰਡ ਕੇਂਦਰੀ ਟੀਮ ਜਾਂਚਦੀ ਹੈ।
+"This session has not been held yet, so there is nothing to check.","ਇਹ ਸੈਸ਼ਨ ਅਜੇ ਹੋਇਆ ਨਹੀਂ, ਇਸ ਲਈ ਜਾਂਚਣ ਲਈ ਕੁਝ ਨਹੀਂ ਹੈ।"
+You cannot change this record.,ਤੁਸੀਂ ਇਹ ਰਿਕਾਰਡ ਨਹੀਂ ਬਦਲ ਸਕਦੇ।
+Only a State Manager can move a fellow's work.,ਸਿਰਫ਼ ਰਾਜ ਪ੍ਰਬੰਧਕ ਫ਼ੈਲੋ ਦਾ ਕੰਮ ਸੌਂਪ ਸਕਦੇ ਹਨ।
+Choose two different fellows.,ਦੋ ਵੱਖਰੇ ਫ਼ੈਲੋ ਚੁਣੋ।
+Work can only move to a fellow in the same state.,ਕੰਮ ਸਿਰਫ਼ ਉਸੇ ਰਾਜ ਦੇ ਫ਼ੈਲੋ ਨੂੰ ਸੌਂਪਿਆ ਜਾ ਸਕਦਾ ਹੈ।
+Choose what to move.,ਚੁਣੋ ਕਿ ਕੀ ਸੌਂਪਣਾ ਹੈ।
+Some of this work has changed since you opened the page. Open it again.,ਤੁਹਾਡੇ ਪੰਨਾ ਖੋਲ੍ਹਣ ਤੋਂ ਬਾਅਦ ਕੁਝ ਕੰਮ ਬਦਲ ਗਿਆ ਹੈ। ਦੁਬਾਰਾ ਖੋਲ੍ਹੋ।
+Choose a fellow of your state.,ਆਪਣੇ ਰਾਜ ਦੇ ਫ਼ੈਲੋ ਚੁਣੋ।
+Work moved to you,ਤੁਹਾਨੂੰ ਕੰਮ ਸੌਂਪਿਆ ਗਿਆ
+Your State Manager gave you work from another fellow.,ਤੁਹਾਡੇ ਰਾਜ ਪ੍ਰਬੰਧਕ ਨੇ ਦੂਜੇ ਫ਼ੈਲੋ ਦਾ ਕੰਮ ਤੁਹਾਨੂੰ ਦਿੱਤਾ ਹੈ।
+You cannot add a case update.,ਤੁਸੀਂ ਕੇਸ ਦੀ ਨਵੀਂ ਜਾਣਕਾਰੀ ਨਹੀਂ ਜੋੜ ਸਕਦੇ।
+A hearing date has passed. Say what happened in court.,ਸੁਣਵਾਈ ਦੀ ਤਾਰੀਖ਼ ਲੰਘ ਗਈ ਹੈ। ਦੱਸੋ ਕਿ ਅਦਾਲਤ ਵਿੱਚ ਕੀ ਹੋਇਆ।
+Cases without an update,ਬਿਨਾਂ ਜਾਣਕਾਰੀ ਵਾਲੇ ਕੇਸ
+Some hearings have passed with no update from the fellow.,ਕੁਝ ਸੁਣਵਾਈਆਂ ਹੋ ਗਈਆਂ ਹਨ ਅਤੇ ਫ਼ੈਲੋ ਨੇ ਜਾਣਕਾਰੀ ਨਹੀਂ ਦਿੱਤੀ।
+A colleague added an update to one of your cases.,ਇੱਕ ਸਾਥੀ ਨੇ ਤੁਹਾਡੇ ਇੱਕ ਕੇਸ ਵਿੱਚ ਨਵੀਂ ਜਾਣਕਾਰੀ ਜੋੜੀ ਹੈ।
+This case is in another state.,ਇਹ ਕੇਸ ਦੂਜੇ ਰਾਜ ਦਾ ਹੈ।
+Finance Team,ਵਿੱਤ ਟੀਮ
+Only fellows and State Managers are paid through the app.,ਐਪ ਰਾਹੀਂ ਸਿਰਫ਼ ਫ਼ੈਲੋ ਅਤੇ ਰਾਜ ਪ੍ਰਬੰਧਕਾਂ ਨੂੰ ਭੁਗਤਾਨ ਹੁੰਦਾ ਹੈ।
+This is not your account.,ਇਹ ਤੁਹਾਡਾ ਖਾਤਾ ਨਹੀਂ ਹੈ।
+Only the person who sent this can change it.,ਇਸਨੂੰ ਸਿਰਫ਼ ਭੇਜਣ ਵਾਲਾ ਵਿਅਕਤੀ ਬਦਲ ਸਕਦਾ ਹੈ।
+This was not sent back to you.,ਇਹ ਤੁਹਾਨੂੰ ਵਾਪਸ ਨਹੀਂ ਭੇਜਿਆ ਗਿਆ ਸੀ।
+You cannot open this list.,ਤੁਸੀਂ ਇਹ ਸੂਚੀ ਨਹੀਂ ਖੋਲ੍ਹ ਸਕਦੇ।
+Choose a month.,ਮਹੀਨਾ ਚੁਣੋ।
+You cannot approve this one.,ਤੁਸੀਂ ਇਸਨੂੰ ਮਨਜ਼ੂਰ ਨਹੀਂ ਕਰ ਸਕਦੇ।
+Only something waiting for approval can be approved.,ਸਿਰਫ਼ ਉਹੀ ਮਨਜ਼ੂਰ ਹੋ ਸਕਦਾ ਹੈ ਜੋ ਮਨਜ਼ੂਰੀ ਦੀ ਉਡੀਕ ਵਿੱਚ ਹੈ।
+Say what needs fixing.,ਲਿਖੋ ਕਿ ਕੀ ਠੀਕ ਕਰਨਾ ਹੈ।
+You cannot send this one back.,ਤੁਸੀਂ ਇਸਨੂੰ ਵਾਪਸ ਨਹੀਂ ਭੇਜ ਸਕਦੇ।
+Only something waiting for approval can be sent back.,ਸਿਰਫ਼ ਉਹੀ ਵਾਪਸ ਭੇਜਿਆ ਜਾ ਸਕਦਾ ਹੈ ਜੋ ਮਨਜ਼ੂਰੀ ਦੀ ਉਡੀਕ ਵਿੱਚ ਹੈ।
+Only the finance team marks payments.,ਭੁਗਤਾਨ 'ਤੇ ਨਿਸ਼ਾਨ ਸਿਰਫ਼ ਵਿੱਤ ਟੀਮ ਲਾਉਂਦੀ ਹੈ।
+Only an approved claim can be marked as paid.,ਸਿਰਫ਼ ਮਨਜ਼ੂਰ ਹੋਏ ਦਾਅਵੇ 'ਤੇ ਹੀ ਭੁਗਤਾਨ ਦਾ ਨਿਸ਼ਾਨ ਲੱਗ ਸਕਦਾ ਹੈ।
+Choose at least one.,ਘੱਟੋ-ਘੱਟ ਇੱਕ ਚੁਣੋ।
+Nothing to download.,ਡਾਊਨਲੋਡ ਕਰਨ ਲਈ ਕੁਝ ਨਹੀਂ ਹੈ।
+Amount,ਰਕਮ
+Submitted on,ਭੇਜਣ ਦੀ ਤਾਰੀਖ਼
+Approved by,ਮਨਜ਼ੂਰੀ ਕਿਸਨੇ ਦਿੱਤੀ
+Paid on,ਭੁਗਤਾਨ ਦੀ ਤਾਰੀਖ਼
+Upload the file to this claim.,ਫ਼ਾਈਲ ਇਸੇ ਦਾਅਵੇ 'ਤੇ ਅੱਪਲੋਡ ਕਰੋ।
+Choose one of your own bank accounts.,ਆਪਣਾ ਹੀ ਕੋਈ ਬੈਂਕ ਖਾਤਾ ਚੁਣੋ।
+Choose one of your own records.,ਆਪਣਾ ਹੀ ਕੋਈ ਰਿਕਾਰਡ ਚੁਣੋ।
+Fellow who is leaving,ਜਾਣ ਵਾਲੇ ਫ਼ੈਲੋ
+Fellow who takes over,ਕੰਮ ਸੰਭਾਲਣ ਵਾਲੇ ਫ਼ੈਲੋ

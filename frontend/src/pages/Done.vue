@@ -11,6 +11,8 @@
           ? t('It is on your calendar. Fill in the outcome after the session.')
           : money
             ? t('It has to be approved before it is paid. You can follow it under Finance.')
+          : kind === 'case-update'
+            ? t('The case and its calendar entry now follow the next date you gave.')
           : kind === 'video'
             ? t("Nyaaya's team will review it and send it to the editor.")
           : kind === 'prelitigation'
@@ -41,6 +43,7 @@ const TITLES = {
   prelitigation: 'Request sent for approval',
   'prelitigation-action': 'Action taken saved',
   onboarding: 'Client onboarded',
+  'case-update': 'Case updated',
   activity: 'Activity logged',
   video: 'Video submitted',
   invoice: 'Invoice submitted',

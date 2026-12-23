@@ -4,7 +4,7 @@ import { ref } from 'vue'
 import * as store from './store'
 import { cachedList } from './lists'
 
-const FIELDS = ['name', 'client_name', 'age', 'occupation', 'district', 'contact_number']
+const FIELDS = ['name', 'client_name', 'full_name', 'age', 'occupation', 'district', 'contact_number']
 
 export function useClients() {
   const saved = cachedList('clients', 'Client', FIELDS, null)

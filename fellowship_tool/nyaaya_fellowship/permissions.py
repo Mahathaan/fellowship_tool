@@ -49,6 +49,29 @@ DENY_ALL = "1 = 0"
 FELLOW_FIELD = {"Client": "first_fellow"}
 
 
+def case_update_query_conditions(user=None, doctype=None):
+	"""A fellow also sees what a colleague wrote about one of their cases."""
+	user = user or frappe.session.user
+	condition = fellow_owned_query_conditions(user, "Case Status Update")
+	if not condition.startswith("`tabCase Status Update`.`fellow` ="):
+		return condition
+	return (
+		f"({condition} or `tabCase Status Update`.`onboarding` in "
+		f"(select `name` from `tabNew Client Onboarding` where `fellow` = {frappe.db.escape(user)}))"
+	)
+
+
+def case_update_has_permission(doc, ptype=None, user=None):
+	user = user or frappe.session.user
+	if fellow_owned_has_permission(doc, ptype, user):
+		return True
+	return (
+		ptype not in ("create", "write", "delete")
+		and bool(doc.get("onboarding"))
+		and frappe.db.get_value("New Client Onboarding", doc.onboarding, "fellow") == user
+	)
+
+
 def llp_session_query_conditions(user=None, doctype=None):
 	return fellow_owned_query_conditions(user, "LLP Session")
 
@@ -363,9 +386,9 @@ def record_comment_has_permission(doc, ptype=None, user=None):
 
 # --- Who may validate ------------------------------------------------------
 #
-# From the 4 September review: validation belongs to State Managers, and the
-# central team is explicitly out of it — they read the data, they do not sign it
-# off. Coordinators are left in because they were already validating and the
+# From the 4 September review: validation of fellows' records belongs to State
+# Managers and the central team is out of it. From the 22 December review: a
+# State Manager's own records are checked by the Central Team. Coordinators are left in because they were already validating and the
 # review did not name them either way; see the open question in BUILD_LOG.
 #
 # This is a server-side rule, not a hidden button. Central Team has no `write`
@@ -376,6 +399,19 @@ VALIDATOR_ROLES = (MANAGER_ROLE, COORDINATOR_ROLE)
 VALIDATED = "Validated"
 FLAGGED = "Flagged"
 PENDING = "Pending"
+
+
+def checked_by_central(fellow):
+	"""A State Manager's own work is checked by the Central Team, never by a manager."""
+	return bool(fellow) and fellow != "Administrator" and MANAGER_ROLE in frappe.get_roles(fellow)
+
+
+def may_check(doc, user=None):
+	user = user or frappe.session.user
+	if is_unrestricted(user):
+		return True
+	checkers = (CENTRAL_ROLE,) if checked_by_central(doc.get("fellow")) else VALIDATOR_ROLES
+	return bool(set(checkers) & set(frappe.get_roles(user)))
 
 
 def _is_resubmit(doc, user):
@@ -410,7 +446,7 @@ def stamp_validation(doc, method=None):
 		return
 
 	user = frappe.session.user
-	if not (_is_resubmit(doc, user) or _is_own_edit(doc, user) or is_unrestricted(user) or set(VALIDATOR_ROLES) & set(frappe.get_roles(user))):
+	if not (_is_resubmit(doc, user) or _is_own_edit(doc, user) or may_check(doc, user)):
 		frappe.throw(
 			_("Only a State Manager or a Coordinator can validate a record."), frappe.PermissionError
 		)

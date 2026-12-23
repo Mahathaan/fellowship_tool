@@ -42,7 +42,10 @@ class LLPSession(LinkAdopter, Document):
 		Panel discussions, stakeholder meetings and other events are logged on the
 		app's "Additional activity" form, which has no such question. The rule lives
 		here rather than as mandatory_depends_on so the desk and the API agree.
+		A record imported without the answer can still be corrected elsewhere.
 		"""
+		if not any(self.has_value_changed(f) for f in ("participants_profile", "kind_of_engagement", "status")):
+			return
 		if is_awareness(self.kind_of_engagement) and not self.participants_profile:
 			frappe.throw(_("Choose who took part in the session."), frappe.MandatoryError)
 

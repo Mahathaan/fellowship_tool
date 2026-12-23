@@ -1750,3 +1750,93 @@ An invoice or a reimbursement is waiting for you.,ఒక ఇన్‌వాయ�
 Finance team,ఫైనాన్స్ బృందం
 Invoice,ఇన్‌వాయిస్
 To approve,ఆమోదించాల్సినవి
+Search by client or case number,క్లయింట్ లేదా కేసు నంబర్‌తో వెతకండి
+No case matches.,ఏ కేసూ దొరకలేదు.
+"Search for a colleague’s case, if you stood in for them.","మీరు సహోద్యోగి బదులు వెళ్లి ఉంటే, వారి కేసును వెతకండి."
+Case update,కేసు తాజా సమాచారం
+"What happened at a hearing, and the next date","విచారణలో ఏం జరిగింది, తదుపరి తేదీ ఏమిటి"
+Case updated,కేసు సమాచారం చేర్చబడింది
+The case and its calendar entry now follow the next date you gave.,"కేసు, దాని క్యాలెండర్ నమోదు ఇప్పుడు మీరు ఇచ్చిన తదుపరి తేదీకి మారాయి."
+The next date moves the case and its calendar entry.,"తదుపరి తేదీ ప్రకారం కేసు, దాని క్యాలెండర్ నమోదు మారుతాయి."
+Hearing Date,విచారణ తేదీ
+Last Hearing Date,గత విచారణ తేదీ
+What happened in court?,కోర్టులో ఏం జరిగింది?
+Next date,తదుపరి తేదీ
+Leave empty if the court gave none.,కోర్టు తేదీ ఇవ్వకపోతే ఖాళీగా వదిలేయండి.
+Have you told the client?,మీరు క్లయింట్‌కు చెప్పారా?
+For example: the order sheet,ఉదాహరణకు: ఆర్డర్ షీట్
+Add a case update,కేసు తాజా సమాచారం చేర్చండి
+Choose the case.,కేసును ఎంచుకోండి.
+Choose the date of the hearing.,విచారణ తేదీని ఎంచుకోండి.
+Describe what happened in court.,కోర్టులో ఏం జరిగిందో రాయండి.
+The next date must be after this hearing.,తదుపరి తేదీ ఈ విచారణ తర్వాత ఉండాలి.
+Add your case update,మీ కేసు తాజా సమాచారం చేర్చండి
+hearing on {0},{0}న విచారణ
+1 hearing without an update,1 విచారణ సమాచారం రాలేదు
+{0} hearings without an update,{0} విచారణల సమాచారం రాలేదు
+hearings passed with no case update,"విచారణలు అయిపోయాయి, కేసు సమాచారం రాలేదు"
+Hearings without an update,సమాచారం రాని విచారణలు
+The hearing date has passed and nobody has said what happened.,"విచారణ తేదీ దాటింది, ఏం జరిగిందో ఎవరూ చెప్పలేదు."
+Every case is up to date,అన్ని కేసుల సమాచారం తాజాగా ఉంది
+Sensitive case: show initials instead of the name,సున్నితమైన కేసు: పేరు బదులు మొదటి అక్షరాలు మాత్రమే చూపించండి
+"Clients aged 18 or younger are shown by initials, never by name.","18 ఏళ్లు లేదా అంతకంటే తక్కువ వయసున్న క్లయింట్ల పేరు కనిపించదు, మొదటి అక్షరాలు మాత్రమే కనిపిస్తాయి."
+"Shown by initials, because the client is 18 or younger or the case is sensitive.","మొదటి అక్షరాలు మాత్రమే కనిపిస్తాయి, ఎందుకంటే క్లయింట్ వయసు 18 లేదా తక్కువ, లేదా కేసు సున్నితమైనది."
+{0} can log in now. Is another fellow leaving? You can give them that work.,{0} ఇప్పుడు లాగిన్ అవ్వవచ్చు. మరో ఫెలో వెళ్లిపోతున్నారా? వారి పనిని వీరికి ఇవ్వవచ్చు.
+Move work,పని బదిలీ చేయండి
+Give a leaving fellow’s open work to another fellow. Finished work stays with the fellow who did it.,వెళ్లిపోతున్న ఫెలో మిగిలిన పనిని మరో ఫెలోకు ఇవ్వండి. పూర్తయిన పని దాన్ని చేసిన ఫెలో వద్దే ఉంటుంది.
+1 record moved to {1}.,1 రికార్డు {1}కు బదిలీ అయింది.
+{0} records moved to {1}.,{0} రికార్డులు {1}కు బదిలీ అయ్యాయి.
+This fellow has no open work.,ఈ ఫెలోకు మిగిలిన పని లేదు.
+Moving…,బదిలీ అవుతోంది…
+Move 1 record to {1},1 రికార్డును {1}కు బదిలీ చేయండి
+Move {0} records to {1},{0} రికార్డులను {1}కు బదిలీ చేయండి
+Choose who takes over,ఎవరు చేపడతారో ఎంచుకోండి
+Planned sessions,ప్లాన్ చేసిన సెషన్లు
+Records State Managers file themselves appear here.,రాష్ట్ర మేనేజర్ల సొంత రికార్డులు ఇక్కడ కనిపిస్తాయి.
+Sent back for a correction. The comments below say what to change.,సవరణ కోసం తిరిగి పంపబడింది. ఏం మార్చాలో కింది వ్యాఖ్యలు చెబుతాయి.
+"If all is well, tap Validate. To send it back, tick what needs fixing or write feedback.","అంతా సరిగా ఉంటే “ధృవీకరించండి” నొక్కండి. తిరిగి పంపడానికి, సరిచేయాల్సిన దాన్ని గుర్తించండి లేదా అభిప్రాయం రాయండి."
+Tick a field or write what needs fixing.,ఒక సమాచారాన్ని గుర్తించండి లేదా ఏం సరిచేయాలో రాయండి.
+A flagged record was fixed.,తిరిగి పంపిన ఒక రికార్డు సరిచేయబడింది.
+A record was sent for checking.,తనిఖీ కోసం ఒక రికార్డు వచ్చింది.
+The Central Team checks records filed by a State Manager.,రాష్ట్ర మేనేజర్ల సొంత రికార్డులను కేంద్ర బృందం తనిఖీ చేస్తుంది.
+"This session has not been held yet, so there is nothing to check.","ఈ సెషన్ ఇంకా జరగలేదు, కాబట్టి తనిఖీ చేయడానికి ఏమీ లేదు."
+You cannot change this record.,మీరు ఈ రికార్డును మార్చలేరు.
+Only a State Manager can move a fellow's work.,రాష్ట్ర మేనేజర్ మాత్రమే ఫెలో పనిని బదిలీ చేయగలరు.
+Choose two different fellows.,ఇద్దరు వేర్వేరు ఫెలోలను ఎంచుకోండి.
+Work can only move to a fellow in the same state.,పనిని అదే రాష్ట్రంలోని ఫెలోకు మాత్రమే బదిలీ చేయవచ్చు.
+Choose what to move.,ఏం బదిలీ చేయాలో ఎంచుకోండి.
+Some of this work has changed since you opened the page. Open it again.,మీరు పేజీ తెరిచిన తర్వాత కొంత పని మారింది. మళ్లీ తెరవండి.
+Choose a fellow of your state.,మీ రాష్ట్ర ఫెలోను ఎంచుకోండి.
+Work moved to you,మీకు పని బదిలీ అయింది
+Your State Manager gave you work from another fellow.,మీ రాష్ట్ర మేనేజర్ మరో ఫెలో పనిని మీకు ఇచ్చారు.
+You cannot add a case update.,మీరు కేసు తాజా సమాచారం చేర్చలేరు.
+A hearing date has passed. Say what happened in court.,విచారణ తేదీ దాటింది. కోర్టులో ఏం జరిగిందో చెప్పండి.
+Cases without an update,సమాచారం రాని కేసులు
+Some hearings have passed with no update from the fellow.,కొన్ని విచారణలు అయిపోయినా ఫెలో సమాచారం ఇవ్వలేదు.
+A colleague added an update to one of your cases.,సహోద్యోగి ఒకరు మీ కేసుల్లో ఒకదానికి తాజా సమాచారం చేర్చారు.
+This case is in another state.,ఈ కేసు వేరే రాష్ట్రానిది.
+Finance Team,ఫైనాన్స్ బృందం
+Only fellows and State Managers are paid through the app.,"యాప్ ద్వారా ఫెలోలకు, రాష్ట్ర మేనేజర్లకు మాత్రమే చెల్లింపు జరుగుతుంది."
+This is not your account.,ఇది మీ ఖాతా కాదు.
+Only the person who sent this can change it.,దీన్ని పంపిన వారు మాత్రమే మార్చగలరు.
+This was not sent back to you.,ఇది మీకు తిరిగి పంపబడలేదు.
+You cannot open this list.,మీరు ఈ జాబితాను తెరవలేరు.
+Choose a month.,నెలను ఎంచుకోండి.
+You cannot approve this one.,మీరు దీన్ని ఆమోదించలేరు.
+Only something waiting for approval can be approved.,ఆమోదం కోసం వేచి ఉన్నదాన్ని మాత్రమే ఆమోదించవచ్చు.
+Say what needs fixing.,ఏం సరిచేయాలో రాయండి.
+You cannot send this one back.,మీరు దీన్ని తిరిగి పంపలేరు.
+Only something waiting for approval can be sent back.,ఆమోదం కోసం వేచి ఉన్నదాన్ని మాత్రమే తిరిగి పంపవచ్చు.
+Only the finance team marks payments.,చెల్లింపులను ఫైనాన్స్ బృందం మాత్రమే గుర్తిస్తుంది.
+Only an approved claim can be marked as paid.,ఆమోదించిన క్లెయిమ్‌ను మాత్రమే చెల్లించినట్లు గుర్తించవచ్చు.
+Choose at least one.,కనీసం ఒకదాన్ని ఎంచుకోండి.
+Nothing to download.,డౌన్‌లోడ్ చేయడానికి ఏమీ లేదు.
+Amount,మొత్తం
+Submitted on,పంపిన తేదీ
+Approved by,ఆమోదించిన వారు
+Paid on,చెల్లించిన తేదీ
+Upload the file to this claim.,ఫైల్‌ను ఈ క్లెయిమ్‌కే అప్‌లోడ్ చేయండి.
+Choose one of your own bank accounts.,మీ సొంత బ్యాంకు ఖాతాను ఎంచుకోండి.
+Choose one of your own records.,మీ సొంత రికార్డును ఎంచుకోండి.
+Fellow who is leaving,వెళ్లిపోతున్న ఫెలో
+Fellow who takes over,పని చేపట్టే ఫెలో

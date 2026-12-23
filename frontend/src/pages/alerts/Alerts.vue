@@ -35,7 +35,10 @@ import { RouterLink } from 'vue-router'
 import Icon from '../../components/Icon.vue'
 import { attention, loadAlerts, dismissApproval } from '../../lib/alerts'
 import { KIND_LABEL, DOCTYPE_SLUG, recordLink, waitingLine } from '../../lib/records'
+import { session } from '../../session'
 import { t, fmt, day } from '../../i18n'
+
+const isFellow = session.user?.role === 'Samvidhaan Fellow'
 
 const SEEN = 'alerts:seen'
 const error = ref('')
@@ -139,6 +142,22 @@ const items = computed(() => {
       to: recordLink(c.parent_doctype, c.parent_name),
     })
   }
+  if (isFellow) {
+    for (const o of attention.overdue) {
+      out.push({
+        key: 'o' + o.name, fresh: true, at: `${todayIso} 00:00:00`, icon: 'calendar', tone: 'bad',
+        title: t('Add your case update'),
+        body: [o.client_name, t('hearing on {0}', fmt(day(o.hearing), { day: 'numeric', month: 'short' })), o.court].filter(Boolean).join(' · '),
+        to: { path: '/add/case-update', query: { case: o.name } },
+      })
+    }
+  } else if (attention.overdue_total) {
+    out.push({
+      key: 'overdue', fresh: true, at: `${todayIso} 00:00:00`, icon: 'calendar', tone: 'bad',
+      title: t(attention.overdue_total === 1 ? '1 hearing without an update' : '{0} hearings without an update', attention.overdue_total),
+      body: t('The hearing date has passed and nobody has said what happened.'), to: '/office/hearings-due',
+    })
+  }
   for (const h of attention.hearings) {
     out.push({
       // Sorted as of this morning, after anything that arrived today.
@@ -158,8 +177,8 @@ const items = computed(() => {
       to: recordLink(v.doctype, v.name),
     })
   }
-  // Hearings show their day, not a time they were "posted".
-  return out.map((a) => ({ ...a, when: a.key[0] === 'h' ? '' : when(a.at) }))
+  // What is true all day, like a hearing or a count, has no time it was "posted".
+  return out.map((a) => ({ ...a, when: String(a.at).endsWith(' 00:00:00') ? '' : when(a.at) }))
     .sort((x, y) => String(y.at).localeCompare(String(x.at)))
 })
 

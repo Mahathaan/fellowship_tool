@@ -14,6 +14,11 @@
       <Field :label="t('Age')" id="age" :error="t(errors.age || '')">
         <input id="age" v-model="c.age" class="box" inputmode="numeric" pattern="[0-9]*" :aria-invalid="!!errors.age" />
       </Field>
+      <p v-if="minor" class="hint">{{ t('Clients aged 18 or younger are shown by initials, never by name.') }}</p>
+      <label v-else class="hide">
+        <input v-model="c.hide_name" type="checkbox" />
+        <span>{{ t('Sensitive case: show initials instead of the name') }}</span>
+      </label>
       <Field :label="t('Gender')" id="gender" group>
         <Choices v-model="c.gender" name="gender" :options="local(GENDER)" />
       </Field>
@@ -97,11 +102,12 @@ const router = useRouter()
 const user = session.user
 
 const c = reactive({
-  client_name: '', age: '', gender: '', contact_number: '', occupation: '',
+  client_name: '', hide_name: false, age: '', gender: '', contact_number: '', occupation: '',
   state: user.state || '', district: '',
   how_they_reached_us: route.query.session ? 'Awareness Session' : '',
   created_from_awareness: route.query.session || '',
 })
+const minor = computed(() => Number(c.age) > 0 && Number(c.age) <= 18)
 const errors = ref({})
 const failure = ref('')
 const busy = ref(false)
@@ -139,7 +145,7 @@ async function save() {
   busy.value = true
   failure.value = ''
   const id = store.uid()
-  const doc = { ...c, age: c.age ? Number(c.age) : null, first_fellow: user.user }
+  const doc = { ...c, hide_name: c.hide_name ? 1 : 0, age: c.age ? Number(c.age) : null, first_fellow: user.user }
   try {
     const result = await queue({ id, doctype: 'Client', doc, files: [] })
     const name = result === 'sent' ? await store.get(`name:${id}`) : `local:${id}`
@@ -164,6 +170,9 @@ function leave(client) {
 <style scoped>
 .form-page { min-height: 100dvh; display: flex; flex-direction: column; }
 .form { flex: 1; gap: 1.75rem; padding-bottom: 2.5rem; }
+.hide { display: flex; align-items: center; gap: 0.75rem; font-weight: 600; cursor: pointer; }
+.hide input { width: 1.5rem; height: 1.5rem; margin: 0; flex: none; }
+.hint { color: var(--muted-foreground); }
 .title { display: flex; flex-direction: column; gap: 0.5rem; }
 .actions {
   position: sticky; bottom: 0; z-index: 1; display: flex; gap: 0.75rem; width: 100%; max-width: 28rem; margin: 0 auto;

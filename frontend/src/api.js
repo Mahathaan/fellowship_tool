@@ -104,11 +104,14 @@ export const addComment = (parent_doctype, parent_name, comment_text, parent_com
   call(`${PWA}.add_comment`, { parent_doctype, parent_name, comment_text, parent_comment })
 export const calendar = (from_date, to_date) => call(`${PWA}.calendar`, { from_date, to_date })
 const VALIDATION = 'fellowship_tool.nyaaya_fellowship.validation'
-export const decide = (slug, name, decision, flags, feedback) => call(`${VALIDATION}.decide`, { slug, name, decision, flags, feedback })
+export const decide = (slug, name, decision, fields, feedback) => call(`${VALIDATION}.decide`, { slug, name, decision, fields, feedback })
 export const resubmit = (slug, name, values) => call(`${VALIDATION}.resubmit`, { slug, name, values })
 const CLIENTS = 'fellowship_tool.nyaaya_fellowship.clients'
 export const listClients = (args) => call(`${CLIENTS}.clients`, args)
 export const getClient = (name) => call(`${CLIENTS}.client`, { name })
+export const hideClientName = (name, hide) => call(`${CLIENTS}.hide_name`, { name, hide: hide ? 1 : 0 })
+export const caseUpdates = (method) => call(`fellowship_tool.nyaaya_fellowship.case_updates.${method}`)
+export const handover = (method, args) => call(`fellowship_tool.nyaaya_fellowship.handover.${method}`, args)
 export const getCase = (name) => call(`${CLIENTS}.case`, { name })
 const VIDEOS = 'fellowship_tool.nyaaya_fellowship.videos'
 export const myVideos = () => call(`${VIDEOS}.my_videos`)

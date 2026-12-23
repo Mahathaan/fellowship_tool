@@ -27,6 +27,10 @@
         {{ t('Sent back to {0} to fix {1}.', rec.fellow_name || t('the fellow'), rec.flags.map((f) => f.label).join(', ')) }}
       </div>
 
+      <div v-else-if="rec.validation_status === 'Flagged'" class="callout">
+        {{ t('Sent back for a correction. The comments below say what to change.') }}
+      </div>
+
       <section v-if="rec.can_fix" class="fixes">
         <FixField v-for="f in rec.flags" :id="'fix-' + f.fieldname" :key="f.fieldname" v-model="fixes[f.fieldname]"
           :flag="f" @update:file="files[f.fieldname] = $event" />

@@ -20,6 +20,13 @@
         <div><dt>{{ t('Stage') }}</dt><dd>{{ t(LAYER_LABEL[c.layer] || c.layer) }}</dd></div>
       </dl>
 
+      <label v-if="c.can_hide_name" class="hide">
+        <input type="checkbox" :checked="c.name_hidden" :disabled="hiding" @change="setHidden($event.target.checked)" />
+        <span>{{ t('Sensitive case: show initials instead of the name') }}</span>
+      </label>
+      <p v-else-if="c.name_hidden" class="muted">{{ t('Shown by initials, because the client is 18 or younger or the case is sensitive.') }}</p>
+      <p v-if="hideError" class="error" role="alert">{{ hideError }}</p>
+
       <section>
         <h2 class="section-title">{{ t('Journey') }}</h2>
         <ol v-if="c.journey.length || c.next" class="journey">
@@ -71,7 +78,7 @@ import { useRoute, useRouter } from 'vue-router'
 import BackButton from '../../components/BackButton.vue'
 import RecordRow from '../../components/RecordRow.vue'
 import StateBlock from '../../components/StateBlock.vue'
-import { getClient } from '../../api'
+import { getClient, hideClientName } from '../../api'
 import { KIND_LABEL, LAYER_LABEL, recordLink } from '../../lib/records'
 import { t, fmt, day, tv } from '../../i18n'
 
@@ -95,6 +102,20 @@ async function load() {
     error.value = e.message
   }
 }
+const hiding = ref(false)
+const hideError = ref('')
+async function setHidden(hide) {
+  hiding.value = true
+  hideError.value = ''
+  try {
+    c.value.client_name = (await hideClientName(c.value.name, hide)).client_name
+    c.value.name_hidden = hide
+  } catch (e) {
+    hideError.value = e.message
+  } finally {
+    hiding.value = false
+  }
+}
 const back = () => (window.history.state?.back ? router.back() : router.replace('/clients'))
 onMounted(load)
 </script>
@@ -109,6 +130,8 @@ onMounted(load)
 .card dd { margin: 2px 0 0; font-weight: 600; }
 .card a { color: inherit; }
 section { display: flex; flex-direction: column; gap: 0.75rem; }
+.hide { display: flex; align-items: center; gap: 0.75rem; min-height: 3rem; font-weight: 600; cursor: pointer; }
+.hide input { width: 1.5rem; height: 1.5rem; margin: 0; flex: none; }
 .journey { list-style: none; margin: 0; padding: 0; }
 .journey li { position: relative; padding: 0 0 1.25rem 1.75rem; }
 .journey li:not(:last-child)::before { content: ''; position: absolute; left: 6px; top: 14px; bottom: 0; width: 2px; background: var(--border); }

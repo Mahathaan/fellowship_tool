@@ -3,7 +3,7 @@
 import { reactive } from 'vue'
 import { alerts, markApprovalSeen } from '../api'
 
-export const attention = reactive({ count: 0, approvals: [], comments: [], hearings: [], validated: [], flagged: [], questions: [], waiting: [], validations: 0, partners: 0, applications: 0, finance: { to_approve: 0, sent_back: 0 }, loaded: false })
+export const attention = reactive({ count: 0, approvals: [], comments: [], hearings: [], validated: [], flagged: [], questions: [], waiting: [], overdue: [], overdue_total: 0, validations: 0, partners: 0, applications: 0, finance: { to_approve: 0, sent_back: 0 }, loaded: false })
 
 export async function loadAlerts() {
   const a = await alerts()
@@ -19,6 +19,8 @@ export async function loadAlerts() {
   attention.partners = a.partners || 0
   attention.applications = a.applications || 0
   attention.finance = a.finance || { to_approve: 0, sent_back: 0 }
+  attention.overdue = a.overdue || []
+  attention.overdue_total = a.overdue_total || 0
   attention.loaded = true
 }
 

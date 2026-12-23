@@ -1750,3 +1750,93 @@ An invoice or a reimbursement is waiting for you.,ଗୋଟିଏ ଇନଭଏ�
 Finance team,ଅର୍ଥ ଦଳ
 Invoice,ଇନଭଏସ
 To approve,ଅନୁମୋଦନ ବାକି
+Search by client or case number,କ୍ଲାଏଣ୍ଟ କିମ୍ବା ମାମଲା ନମ୍ବରରେ ଖୋଜନ୍ତୁ
+No case matches.,କୌଣସି ମାମଲା ମିଳିଲା ନାହିଁ।
+"Search for a colleague’s case, if you stood in for them.","ଆପଣ ସହକର୍ମୀଙ୍କ ବଦଳରେ ଯାଇଥିଲେ, ତାଙ୍କ ମାମଲା ଖୋଜନ୍ତୁ।"
+Case update,ମାମଲାର ନୂଆ ସୂଚନା
+"What happened at a hearing, and the next date","ଶୁଣାଣିରେ କ'ଣ ହେଲା, ଏବଂ ପରବର୍ତ୍ତୀ ତାରିଖ"
+Case updated,ମାମଲାର ସୂଚନା ଯୋଡ଼ାଗଲା
+The case and its calendar entry now follow the next date you gave.,ମାମଲା ଓ ତାହାର କ୍ୟାଲେଣ୍ଡର ତାରିଖ ଏବେ ଆପଣ ଦେଇଥିବା ପରବର୍ତ୍ତୀ ତାରିଖରେ ଅଛି।
+The next date moves the case and its calendar entry.,ପରବର୍ତ୍ତୀ ତାରିଖ ଅନୁସାରେ ମାମଲା ଓ ତାହାର କ୍ୟାଲେଣ୍ଡର ତାରିଖ ବଦଳେ।
+Hearing Date,ଶୁଣାଣି ତାରିଖ
+Last Hearing Date,ଗତ ଶୁଣାଣି ତାରିଖ
+What happened in court?,କୋର୍ଟରେ କ'ଣ ହେଲା?
+Next date,ପରବର୍ତ୍ତୀ ତାରିଖ
+Leave empty if the court gave none.,କୋର୍ଟ ତାରିଖ ଦେଇ ନଥିଲେ ଖାଲି ରଖନ୍ତୁ।
+Have you told the client?,ଆପଣ କ୍ଲାଏଣ୍ଟଙ୍କୁ ଜଣାଇଛନ୍ତି କି?
+For example: the order sheet,ଯେପରି: ଆଦେଶର ନକଲ
+Add a case update,ମାମଲାର ନୂଆ ସୂଚନା ଯୋଡ଼ନ୍ତୁ
+Choose the case.,ମାମଲା ବାଛନ୍ତୁ।
+Choose the date of the hearing.,ଶୁଣାଣି ତାରିଖ ବାଛନ୍ତୁ।
+Describe what happened in court.,କୋର୍ଟରେ କ'ଣ ହେଲା ଲେଖନ୍ତୁ।
+The next date must be after this hearing.,ପରବର୍ତ୍ତୀ ତାରିଖ ଏହି ଶୁଣାଣି ପରର ହେବା ଉଚିତ।
+Add your case update,ଆପଣଙ୍କ ମାମଲାର ନୂଆ ସୂଚନା ଯୋଡ଼ନ୍ତୁ
+hearing on {0},{0} ରେ ଶୁଣାଣି
+1 hearing without an update,1ଟି ଶୁଣାଣିର ସୂଚନା ଆସିନାହିଁ
+{0} hearings without an update,{0}ଟି ଶୁଣାଣିର ସୂଚନା ଆସିନାହିଁ
+hearings passed with no case update,"ଶୁଣାଣି ହୋଇଗଲା, ମାମଲାର ସୂଚନା ଆସିନାହିଁ"
+Hearings without an update,ସୂଚନା ଆସିନଥିବା ଶୁଣାଣି
+The hearing date has passed and nobody has said what happened.,"ଶୁଣାଣି ତାରିଖ ଗଡ଼ିଗଲା, କ'ଣ ହେଲା କେହି ଜଣାଇନାହାନ୍ତି।"
+Every case is up to date,ସବୁ ମାମଲାର ସୂଚନା ଅଛି
+Sensitive case: show initials instead of the name,ସମ୍ବେଦନଶୀଳ ମାମଲା: ନାମ ବଦଳରେ କେବଳ ଆଦ୍ୟାକ୍ଷର ଦେଖାନ୍ତୁ
+"Clients aged 18 or younger are shown by initials, never by name.","18 ବର୍ଷ କିମ୍ବା ତା'ଠାରୁ କମ୍ ବୟସର କ୍ଲାଏଣ୍ଟଙ୍କ ନାମ ନୁହେଁ, କେବଳ ଆଦ୍ୟାକ୍ଷର ଦେଖାଯାଏ।"
+"Shown by initials, because the client is 18 or younger or the case is sensitive.","କେବଳ ଆଦ୍ୟାକ୍ଷର ଦେଖାଯାଏ, କାରଣ କ୍ଲାଏଣ୍ଟଙ୍କ ବୟସ 18 କିମ୍ବା କମ୍ ଅଥବା ମାମଲାଟି ସମ୍ବେଦନଶୀଳ।"
+{0} can log in now. Is another fellow leaving? You can give them that work.,{0} ଏବେ ଲଗ୍ ଇନ୍ କରିପାରିବେ। ଅନ୍ୟ କେହି ଫେଲୋ ଯାଉଛନ୍ତି କି? ତାଙ୍କ କାମ ଏହାଙ୍କୁ ଦେଇପାରିବେ।
+Move work,କାମ ହସ୍ତାନ୍ତର କରନ୍ତୁ
+Give a leaving fellow’s open work to another fellow. Finished work stays with the fellow who did it.,ଯାଉଥିବା ଫେଲୋଙ୍କ ବାକି କାମ ଅନ୍ୟ ଫେଲୋଙ୍କୁ ଦିଅନ୍ତୁ। ଶେଷ ହୋଇଥିବା କାମ ଯିଏ କରିଛନ୍ତି ତାଙ୍କ ପାଖରେ ରହେ।
+1 record moved to {1}.,1ଟି ରେକର୍ଡ {1}ଙ୍କୁ ଦିଆଗଲା।
+{0} records moved to {1}.,{0}ଟି ରେକର୍ଡ {1}ଙ୍କୁ ଦିଆଗଲା।
+This fellow has no open work.,ଏହି ଫେଲୋଙ୍କର କୌଣସି କାମ ବାକି ନାହିଁ।
+Moving…,ହସ୍ତାନ୍ତର ହେଉଛି…
+Move 1 record to {1},1ଟି ରେକର୍ଡ {1}ଙ୍କୁ ଦିଅନ୍ତୁ
+Move {0} records to {1},{0}ଟି ରେକର୍ଡ {1}ଙ୍କୁ ଦିଅନ୍ତୁ
+Choose who takes over,କିଏ ଦାୟିତ୍ୱ ନେବେ ବାଛନ୍ତୁ
+Planned sessions,ଯୋଜନା ହୋଇଥିବା ଅଧିବେଶନ
+Records State Managers file themselves appear here.,ରାଜ୍ୟ ପରିଚାଳକଙ୍କ ନିଜ ରେକର୍ଡ ଏଠାରେ ଦେଖାଯାଏ।
+Sent back for a correction. The comments below say what to change.,ସଂଶୋଧନ ପାଇଁ ଫେରାଇ ଦିଆଗଲା। କ'ଣ ବଦଳାଇବାକୁ ହେବ ତଳ ମନ୍ତବ୍ୟରେ ଅଛି।
+"If all is well, tap Validate. To send it back, tick what needs fixing or write feedback.","ସବୁ ଠିକ୍ ଥିଲେ “ଯାଞ୍ଚ କରନ୍ତୁ” ଦବାନ୍ତୁ। ଫେରାଇବାକୁ, ଯାହା ଠିକ୍ କରିବାକୁ ହେବ ସେଥିରେ ଚିହ୍ନ ଦିଅନ୍ତୁ କିମ୍ବା ମତାମତ ଲେଖନ୍ତୁ।"
+Tick a field or write what needs fixing.,କୌଣସି ତଥ୍ୟରେ ଚିହ୍ନ ଦିଅନ୍ତୁ କିମ୍ବା କ'ଣ ଠିକ୍ କରିବାକୁ ହେବ ଲେଖନ୍ତୁ।
+A flagged record was fixed.,ଫେରାଇ ଦିଆଯାଇଥିବା ଗୋଟିଏ ରେକର୍ଡ ଠିକ୍ କରାଗଲା।
+A record was sent for checking.,ଯାଞ୍ଚ ପାଇଁ ଗୋଟିଏ ରେକର୍ଡ ଆସିଛି।
+The Central Team checks records filed by a State Manager.,ରାଜ୍ୟ ପରିଚାଳକଙ୍କ ନିଜ ରେକର୍ଡ କେନ୍ଦ୍ରୀୟ ଦଳ ଯାଞ୍ଚ କରେ।
+"This session has not been held yet, so there is nothing to check.","ଏହି ଅଧିବେଶନ ଏପର୍ଯ୍ୟନ୍ତ ହୋଇନାହିଁ, ତେଣୁ ଯାଞ୍ଚ କରିବାକୁ କିଛି ନାହିଁ।"
+You cannot change this record.,ଆପଣ ଏହି ରେକର୍ଡ ବଦଳାଇପାରିବେ ନାହିଁ।
+Only a State Manager can move a fellow's work.,କେବଳ ରାଜ୍ୟ ପରିଚାଳକ ଫେଲୋଙ୍କ କାମ ହସ୍ତାନ୍ତର କରିପାରିବେ।
+Choose two different fellows.,ଦୁଇଜଣ ଅଲଗା ଫେଲୋ ବାଛନ୍ତୁ।
+Work can only move to a fellow in the same state.,କାମ କେବଳ ସେହି ରାଜ୍ୟର ଫେଲୋଙ୍କୁ ଦିଆଯାଇପାରିବ।
+Choose what to move.,କ'ଣ ହସ୍ତାନ୍ତର କରିବେ ବାଛନ୍ତୁ।
+Some of this work has changed since you opened the page. Open it again.,ଆପଣ ପୃଷ୍ଠା ଖୋଲିବା ପରେ କିଛି କାମ ବଦଳିଛି। ପୁଣି ଖୋଲନ୍ତୁ।
+Choose a fellow of your state.,ଆପଣଙ୍କ ରାଜ୍ୟର ଫେଲୋ ବାଛନ୍ତୁ।
+Work moved to you,ଆପଣଙ୍କୁ କାମ ଦିଆଗଲା
+Your State Manager gave you work from another fellow.,ଆପଣଙ୍କ ରାଜ୍ୟ ପରିଚାଳକ ଅନ୍ୟ ଫେଲୋଙ୍କ କାମ ଆପଣଙ୍କୁ ଦେଇଛନ୍ତି।
+You cannot add a case update.,ଆପଣ ମାମଲାର ନୂଆ ସୂଚନା ଯୋଡ଼ିପାରିବେ ନାହିଁ।
+A hearing date has passed. Say what happened in court.,ଶୁଣାଣି ତାରିଖ ଗଡ଼ିଗଲା। କୋର୍ଟରେ କ'ଣ ହେଲା ଜଣାନ୍ତୁ।
+Cases without an update,ସୂଚନା ଆସିନଥିବା ମାମଲା
+Some hearings have passed with no update from the fellow.,"କିଛି ଶୁଣାଣି ହୋଇଗଲା, ଫେଲୋ ସୂଚନା ଦେଇନାହାନ୍ତି।"
+A colleague added an update to one of your cases.,ଜଣେ ସହକର୍ମୀ ଆପଣଙ୍କ ଗୋଟିଏ ମାମଲାରେ ନୂଆ ସୂଚନା ଯୋଡ଼ିଛନ୍ତି।
+This case is in another state.,ଏହି ମାମଲା ଅନ୍ୟ ରାଜ୍ୟର।
+Finance Team,ଅର୍ଥ ଦଳ
+Only fellows and State Managers are paid through the app.,ଆପ୍ ମାଧ୍ୟମରେ କେବଳ ଫେଲୋ ଓ ରାଜ୍ୟ ପରିଚାଳକଙ୍କୁ ଟଙ୍କା ଦିଆଯାଏ।
+This is not your account.,ଏହା ଆପଣଙ୍କ ଖାତା ନୁହେଁ।
+Only the person who sent this can change it.,ଏହାକୁ କେବଳ ପଠାଇଥିବା ବ୍ୟକ୍ତି ବଦଳାଇପାରିବେ।
+This was not sent back to you.,ଏହା ଆପଣଙ୍କୁ ଫେରାଇ ଦିଆଯାଇ ନଥିଲା।
+You cannot open this list.,ଆପଣ ଏହି ତାଲିକା ଖୋଲିପାରିବେ ନାହିଁ।
+Choose a month.,ମାସ ବାଛନ୍ତୁ।
+You cannot approve this one.,ଆପଣ ଏହାକୁ ଅନୁମୋଦନ କରିପାରିବେ ନାହିଁ।
+Only something waiting for approval can be approved.,ଯାହା ଅନୁମୋଦନ ଅପେକ୍ଷାରେ ଅଛି କେବଳ ତାହା ଅନୁମୋଦନ ହୋଇପାରିବ।
+Say what needs fixing.,କ'ଣ ଠିକ୍ କରିବାକୁ ହେବ ଲେଖନ୍ତୁ।
+You cannot send this one back.,ଆପଣ ଏହାକୁ ଫେରାଇପାରିବେ ନାହିଁ।
+Only something waiting for approval can be sent back.,ଯାହା ଅନୁମୋଦନ ଅପେକ୍ଷାରେ ଅଛି କେବଳ ତାହା ଫେରାଯାଇପାରିବ।
+Only the finance team marks payments.,ଟଙ୍କା ଦେବାର ଚିହ୍ନ କେବଳ ଅର୍ଥ ଦଳ ଦିଏ।
+Only an approved claim can be marked as paid.,କେବଳ ଅନୁମୋଦିତ ଦାବିରେ ଟଙ୍କା ଦେବାର ଚିହ୍ନ ଦିଆଯାଇପାରିବ।
+Choose at least one.,ଅତିକମରେ ଗୋଟିଏ ବାଛନ୍ତୁ।
+Nothing to download.,ଡାଉନଲୋଡ୍ କରିବାକୁ କିଛି ନାହିଁ।
+Amount,ଟଙ୍କାର ପରିମାଣ
+Submitted on,ପଠାଇବା ତାରିଖ
+Approved by,କିଏ ଅନୁମୋଦନ କଲେ
+Paid on,ଟଙ୍କା ଦେବା ତାରିଖ
+Upload the file to this claim.,ଫାଇଲ୍ ଏହି ଦାବିରେ ଅପଲୋଡ୍ କରନ୍ତୁ।
+Choose one of your own bank accounts.,ଆପଣଙ୍କ ନିଜର ବ୍ୟାଙ୍କ ଖାତା ବାଛନ୍ତୁ।
+Choose one of your own records.,ଆପଣଙ୍କ ନିଜର ରେକର୍ଡ ବାଛନ୍ତୁ।
+Fellow who is leaving,ଯାଉଥିବା ଫେଲୋ
+Fellow who takes over,ଦାୟିତ୍ୱ ନେଉଥିବା ଫେଲୋ

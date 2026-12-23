@@ -314,6 +314,8 @@ def _client_for(doc, spec):
 		# created at all — the row is reported instead of being quietly half-made.
 		return None
 
+	from fellowship_tool.nyaaya_fellowship.client_names import initials
+
 	name = (doc.get("client_name") or "").strip()
 	phone = (doc.get("client_phone") or "").strip()
 	# Two records naming the same person, with the same phone, in the same state are
@@ -321,7 +323,7 @@ def _client_for(doc, spec):
 	# Without a phone the name alone is not enough: "Sunita Devi" is many people.
 	if name and phone:
 		existing = frappe.db.get_value(
-			"Client", {"client_name": name, "contact_number": phone, "state": state}, "name"
+			"Client", {"client_name": ("in", (name, initials(name))), "contact_number": phone, "state": state}, "name"
 		)
 		if existing:
 			_deepen_layer(existing, spec["layer"])

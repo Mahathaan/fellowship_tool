@@ -7,6 +7,7 @@
       </div>
       <div class="actions">
         <button type="button" class="btn outline" :disabled="!rows" @click="exportCsv">{{ t('Export') }}</button>
+        <router-link v-if="canMove" to="/office/fellows/handover" class="btn outline">{{ t('Move work') }}</router-link>
         <router-link v-if="canAdd" to="/office/fellows/add" class="btn solid">{{ t('Add fellows') }}</router-link>
       </div>
     </div>
@@ -63,6 +64,7 @@ import { t, fmt, tv } from '../../i18n'
 
 const user = session.user
 const canAdd = ['Project Manager', 'Central Team IT', 'State Manager'].includes(user.role)
+const canMove = ['Central Team IT', 'State Manager'].includes(user.role)
 const seesApplications = ['State Manager', 'Central Team', 'Central Team IT', 'Project Manager'].includes(user.role)
 const rows = ref(null)
 const districts = ref([])

@@ -82,7 +82,7 @@ def _month_stats(month_start):
 		"counselling": _count("Client Counselling", [["date_of_counselling", ">=", month_start]]),
 		"prelitigation": _count("Pre Litigation Support", [["date_of_request", ">=", month_start]]),
 		"cases": _count("New Client Onboarding", []),
-		"waiting": _count_pending(),
+		"waiting": _count_pending(anyone=_role() in NATIONAL),
 	}
 
 

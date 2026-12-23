@@ -189,6 +189,7 @@ import { useRoute, useRouter } from 'vue-router'
 import StateBlock from '../../components/StateBlock.vue'
 import { office } from '../../api'
 import { downloadCsv } from '../../lib/csv'
+import { attention } from '../../lib/alerts'
 import { session } from '../../session'
 import { t, tv, fmt, day } from '../../i18n'
 
@@ -273,6 +274,7 @@ const attentionItems = computed(() => {
     { key: 'quiet', total: a.quiet.total, tone: 'bad', to: '/office/fellows', text: t('fellows with no record in 10 days'), detail: a.quiet.names.join(', ') },
     { key: 'overdue', total: a.overdue.total, tone: 'bad', to: '/office/ask', text: t('Ask Nyaaya answers past their due date'), detail: '' },
     { key: 'hearings', total: a.hearings.total, tone: '', to: '/office/calendar', text: t('hearings in the next 7 days'), detail: '' },
+    { key: 'late', total: attention.overdue_total, tone: 'bad', to: '/office/hearings-due', text: t('hearings passed with no case update'), detail: '' },
   ].filter((x) => x.total)
 })
 

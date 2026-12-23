@@ -1750,3 +1750,93 @@ An invoice or a reimbursement is waiting for you.,ಒಂದು ಇನ್‌ವ�
 Finance team,ಹಣಕಾಸು ತಂಡ
 Invoice,ಇನ್‌ವಾಯ್ಸ್
 To approve,ಅನುಮೋದಿಸಬೇಕು
+Search by client or case number,ಕ್ಲೈಂಟ್ ಅಥವಾ ಪ್ರಕರಣ ಸಂಖ್ಯೆಯಿಂದ ಹುಡುಕಿ
+No case matches.,ಯಾವ ಪ್ರಕರಣವೂ ಸಿಗಲಿಲ್ಲ.
+"Search for a colleague’s case, if you stood in for them.","ನೀವು ಸಹೋದ್ಯೋಗಿಯ ಬದಲು ಹೋಗಿದ್ದರೆ, ಅವರ ಪ್ರಕರಣವನ್ನು ಹುಡುಕಿ."
+Case update,ಪ್ರಕರಣದ ಹೊಸ ಮಾಹಿತಿ
+"What happened at a hearing, and the next date","ವಿಚಾರಣೆಯಲ್ಲಿ ಏನಾಯಿತು, ಮತ್ತು ಮುಂದಿನ ದಿನಾಂಕ"
+Case updated,ಪ್ರಕರಣದ ಮಾಹಿತಿ ಸೇರಿದೆ
+The case and its calendar entry now follow the next date you gave.,ಪ್ರಕರಣ ಮತ್ತು ಅದರ ಕ್ಯಾಲೆಂಡರ್ ನಮೂದು ಈಗ ನೀವು ಕೊಟ್ಟ ಮುಂದಿನ ದಿನಾಂಕದಲ್ಲಿವೆ.
+The next date moves the case and its calendar entry.,ಮುಂದಿನ ದಿನಾಂಕದಂತೆ ಪ್ರಕರಣ ಮತ್ತು ಅದರ ಕ್ಯಾಲೆಂಡರ್ ನಮೂದು ಬದಲಾಗುತ್ತವೆ.
+Hearing Date,ವಿಚಾರಣೆಯ ದಿನಾಂಕ
+Last Hearing Date,ಹಿಂದಿನ ವಿಚಾರಣೆಯ ದಿನಾಂಕ
+What happened in court?,ನ್ಯಾಯಾಲಯದಲ್ಲಿ ಏನಾಯಿತು?
+Next date,ಮುಂದಿನ ದಿನಾಂಕ
+Leave empty if the court gave none.,ನ್ಯಾಯಾಲಯ ದಿನಾಂಕ ಕೊಡದಿದ್ದರೆ ಖಾಲಿ ಬಿಡಿ.
+Have you told the client?,ನೀವು ಕ್ಲೈಂಟ್‌ಗೆ ತಿಳಿಸಿದ್ದೀರಾ?
+For example: the order sheet,ಉದಾಹರಣೆಗೆ: ಆದೇಶದ ಹಾಳೆ
+Add a case update,ಪ್ರಕರಣದ ಹೊಸ ಮಾಹಿತಿ ಸೇರಿಸಿ
+Choose the case.,ಪ್ರಕರಣವನ್ನು ಆಯ್ಕೆಮಾಡಿ.
+Choose the date of the hearing.,ವಿಚಾರಣೆಯ ದಿನಾಂಕವನ್ನು ಆಯ್ಕೆಮಾಡಿ.
+Describe what happened in court.,ನ್ಯಾಯಾಲಯದಲ್ಲಿ ಏನಾಯಿತು ಎಂದು ಬರೆಯಿರಿ.
+The next date must be after this hearing.,ಮುಂದಿನ ದಿನಾಂಕ ಈ ವಿಚಾರಣೆಯ ನಂತರ ಇರಬೇಕು.
+Add your case update,ನಿಮ್ಮ ಪ್ರಕರಣದ ಹೊಸ ಮಾಹಿತಿ ಸೇರಿಸಿ
+hearing on {0},{0} ರಂದು ವಿಚಾರಣೆ
+1 hearing without an update,1 ವಿಚಾರಣೆಯ ಮಾಹಿತಿ ಬಂದಿಲ್ಲ
+{0} hearings without an update,{0} ವಿಚಾರಣೆಗಳ ಮಾಹಿತಿ ಬಂದಿಲ್ಲ
+hearings passed with no case update,"ವಿಚಾರಣೆಗಳು ಮುಗಿದಿವೆ, ಪ್ರಕರಣದ ಮಾಹಿತಿ ಬಂದಿಲ್ಲ"
+Hearings without an update,ಮಾಹಿತಿ ಬಾರದ ವಿಚಾರಣೆಗಳು
+The hearing date has passed and nobody has said what happened.,"ವಿಚಾರಣೆಯ ದಿನಾಂಕ ಕಳೆದಿದೆ, ಏನಾಯಿತು ಎಂದು ಯಾರೂ ತಿಳಿಸಿಲ್ಲ."
+Every case is up to date,ಎಲ್ಲ ಪ್ರಕರಣಗಳ ಮಾಹಿತಿ ಇದೆ
+Sensitive case: show initials instead of the name,ಸೂಕ್ಷ್ಮ ಪ್ರಕರಣ: ಹೆಸರಿನ ಬದಲು ಮೊದಲಕ್ಷರಗಳನ್ನು ಮಾತ್ರ ತೋರಿಸಿ
+"Clients aged 18 or younger are shown by initials, never by name.","18 ವರ್ಷ ಅಥವಾ ಅದಕ್ಕಿಂತ ಕಡಿಮೆ ವಯಸ್ಸಿನ ಕ್ಲೈಂಟ್‌ಗಳ ಹೆಸರು ಕಾಣುವುದಿಲ್ಲ, ಮೊದಲಕ್ಷರಗಳು ಮಾತ್ರ ಕಾಣುತ್ತವೆ."
+"Shown by initials, because the client is 18 or younger or the case is sensitive.","ಮೊದಲಕ್ಷರಗಳು ಮಾತ್ರ ಕಾಣುತ್ತವೆ, ಏಕೆಂದರೆ ಕ್ಲೈಂಟ್‌ಗೆ 18 ವರ್ಷ ಅಥವಾ ಕಡಿಮೆ ವಯಸ್ಸು ಅಥವಾ ಪ್ರಕರಣ ಸೂಕ್ಷ್ಮವಾಗಿದೆ."
+{0} can log in now. Is another fellow leaving? You can give them that work.,{0} ಈಗ ಲಾಗಿನ್ ಆಗಬಹುದು. ಬೇರೆ ಫೆಲೋ ಹೊರಡುತ್ತಿದ್ದಾರೆಯೇ? ಅವರ ಕೆಲಸವನ್ನು ಇವರಿಗೆ ಕೊಡಬಹುದು.
+Move work,ಕೆಲಸ ವರ್ಗಾಯಿಸಿ
+Give a leaving fellow’s open work to another fellow. Finished work stays with the fellow who did it.,ಹೊರಡುವ ಫೆಲೋ ಅವರ ಬಾಕಿ ಕೆಲಸವನ್ನು ಬೇರೆ ಫೆಲೋಗೆ ಕೊಡಿ. ಮುಗಿದ ಕೆಲಸ ಅದನ್ನು ಮಾಡಿದ ಫೆಲೋ ಬಳಿಯೇ ಉಳಿಯುತ್ತದೆ.
+1 record moved to {1}.,1 ದಾಖಲೆಯನ್ನು {1} ಅವರಿಗೆ ವರ್ಗಾಯಿಸಲಾಗಿದೆ.
+{0} records moved to {1}.,{0} ದಾಖಲೆಗಳನ್ನು {1} ಅವರಿಗೆ ವರ್ಗಾಯಿಸಲಾಗಿದೆ.
+This fellow has no open work.,ಈ ಫೆಲೋ ಅವರಿಗೆ ಬಾಕಿ ಕೆಲಸವಿಲ್ಲ.
+Moving…,ವರ್ಗಾಯಿಸಲಾಗುತ್ತಿದೆ…
+Move 1 record to {1},1 ದಾಖಲೆಯನ್ನು {1} ಅವರಿಗೆ ವರ್ಗಾಯಿಸಿ
+Move {0} records to {1},{0} ದಾಖಲೆಗಳನ್ನು {1} ಅವರಿಗೆ ವರ್ಗಾಯಿಸಿ
+Choose who takes over,ಯಾರು ವಹಿಸಿಕೊಳ್ಳುತ್ತಾರೆ ಎಂದು ಆಯ್ಕೆಮಾಡಿ
+Planned sessions,ಯೋಜಿತ ಅಧಿವೇಶನಗಳು
+Records State Managers file themselves appear here.,ರಾಜ್ಯ ವ್ಯವಸ್ಥಾಪಕರ ಸ್ವಂತ ದಾಖಲೆಗಳು ಇಲ್ಲಿ ಕಾಣುತ್ತವೆ.
+Sent back for a correction. The comments below say what to change.,ತಿದ್ದುಪಡಿಗಾಗಿ ಹಿಂದಿರುಗಿಸಲಾಗಿದೆ. ಏನು ಬದಲಿಸಬೇಕು ಎಂದು ಕೆಳಗಿನ ಟಿಪ್ಪಣಿಗಳು ಹೇಳುತ್ತವೆ.
+"If all is well, tap Validate. To send it back, tick what needs fixing or write feedback.","ಎಲ್ಲವೂ ಸರಿಯಿದ್ದರೆ “ಪರಿಶೀಲಿಸಿ” ಒತ್ತಿ. ಹಿಂದಿರುಗಿಸಲು, ಸರಿಪಡಿಸಬೇಕಾದುದನ್ನು ಗುರುತಿಸಿ ಅಥವಾ ಅಭಿಪ್ರಾಯ ಬರೆಯಿರಿ."
+Tick a field or write what needs fixing.,ಒಂದು ಮಾಹಿತಿಯನ್ನು ಗುರುತಿಸಿ ಅಥವಾ ಏನು ಸರಿಪಡಿಸಬೇಕು ಎಂದು ಬರೆಯಿರಿ.
+A flagged record was fixed.,ಹಿಂದಿರುಗಿಸಿದ ದಾಖಲೆಯೊಂದನ್ನು ಸರಿಪಡಿಸಲಾಗಿದೆ.
+A record was sent for checking.,ಪರಿಶೀಲನೆಗಾಗಿ ಒಂದು ದಾಖಲೆ ಬಂದಿದೆ.
+The Central Team checks records filed by a State Manager.,ರಾಜ್ಯ ವ್ಯವಸ್ಥಾಪಕರ ಸ್ವಂತ ದಾಖಲೆಗಳನ್ನು ಕೇಂದ್ರ ತಂಡ ಪರಿಶೀಲಿಸುತ್ತದೆ.
+"This session has not been held yet, so there is nothing to check.","ಈ ಅಧಿವೇಶನ ಇನ್ನೂ ನಡೆದಿಲ್ಲ, ಆದ್ದರಿಂದ ಪರಿಶೀಲಿಸಲು ಏನೂ ಇಲ್ಲ."
+You cannot change this record.,ನೀವು ಈ ದಾಖಲೆಯನ್ನು ಬದಲಿಸಲಾಗುವುದಿಲ್ಲ.
+Only a State Manager can move a fellow's work.,ರಾಜ್ಯ ವ್ಯವಸ್ಥಾಪಕರು ಮಾತ್ರ ಫೆಲೋ ಕೆಲಸವನ್ನು ವರ್ಗಾಯಿಸಬಹುದು.
+Choose two different fellows.,ಇಬ್ಬರು ಬೇರೆ ಬೇರೆ ಫೆಲೋಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ.
+Work can only move to a fellow in the same state.,ಕೆಲಸವನ್ನು ಅದೇ ರಾಜ್ಯದ ಫೆಲೋಗೆ ಮಾತ್ರ ವರ್ಗಾಯಿಸಬಹುದು.
+Choose what to move.,ಏನು ವರ್ಗಾಯಿಸಬೇಕು ಎಂದು ಆಯ್ಕೆಮಾಡಿ.
+Some of this work has changed since you opened the page. Open it again.,ನೀವು ಪುಟ ತೆರೆದ ನಂತರ ಕೆಲವು ಕೆಲಸ ಬದಲಾಗಿದೆ. ಮತ್ತೆ ತೆರೆಯಿರಿ.
+Choose a fellow of your state.,ನಿಮ್ಮ ರಾಜ್ಯದ ಫೆಲೋ ಅವರನ್ನು ಆಯ್ಕೆಮಾಡಿ.
+Work moved to you,ನಿಮಗೆ ಕೆಲಸ ವರ್ಗಾಯಿಸಲಾಗಿದೆ
+Your State Manager gave you work from another fellow.,ನಿಮ್ಮ ರಾಜ್ಯ ವ್ಯವಸ್ಥಾಪಕರು ಬೇರೆ ಫೆಲೋ ಕೆಲಸವನ್ನು ನಿಮಗೆ ಕೊಟ್ಟಿದ್ದಾರೆ.
+You cannot add a case update.,ನೀವು ಪ್ರಕರಣದ ಹೊಸ ಮಾಹಿತಿ ಸೇರಿಸಲಾಗುವುದಿಲ್ಲ.
+A hearing date has passed. Say what happened in court.,ವಿಚಾರಣೆಯ ದಿನಾಂಕ ಕಳೆದಿದೆ. ನ್ಯಾಯಾಲಯದಲ್ಲಿ ಏನಾಯಿತು ಎಂದು ತಿಳಿಸಿ.
+Cases without an update,ಮಾಹಿತಿ ಬಾರದ ಪ್ರಕರಣಗಳು
+Some hearings have passed with no update from the fellow.,"ಕೆಲವು ವಿಚಾರಣೆಗಳು ಮುಗಿದಿವೆ, ಫೆಲೋ ಮಾಹಿತಿ ಕೊಟ್ಟಿಲ್ಲ."
+A colleague added an update to one of your cases.,ಸಹೋದ್ಯೋಗಿಯೊಬ್ಬರು ನಿಮ್ಮ ಒಂದು ಪ್ರಕರಣಕ್ಕೆ ಹೊಸ ಮಾಹಿತಿ ಸೇರಿಸಿದ್ದಾರೆ.
+This case is in another state.,ಈ ಪ್ರಕರಣ ಬೇರೆ ರಾಜ್ಯದ್ದು.
+Finance Team,ಹಣಕಾಸು ತಂಡ
+Only fellows and State Managers are paid through the app.,ಆ್ಯಪ್ ಮೂಲಕ ಫೆಲೋಗಳು ಮತ್ತು ರಾಜ್ಯ ವ್ಯವಸ್ಥಾಪಕರಿಗೆ ಮಾತ್ರ ಪಾವತಿಸಲಾಗುತ್ತದೆ.
+This is not your account.,ಇದು ನಿಮ್ಮ ಖಾತೆಯಲ್ಲ.
+Only the person who sent this can change it.,ಇದನ್ನು ಕಳುಹಿಸಿದವರು ಮಾತ್ರ ಬದಲಿಸಬಹುದು.
+This was not sent back to you.,ಇದನ್ನು ನಿಮಗೆ ಹಿಂದಿರುಗಿಸಿರಲಿಲ್ಲ.
+You cannot open this list.,ನೀವು ಈ ಪಟ್ಟಿಯನ್ನು ತೆರೆಯಲಾಗುವುದಿಲ್ಲ.
+Choose a month.,ತಿಂಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ.
+You cannot approve this one.,ನೀವು ಇದನ್ನು ಅನುಮೋದಿಸಲಾಗುವುದಿಲ್ಲ.
+Only something waiting for approval can be approved.,ಅನುಮೋದನೆಗಾಗಿ ಕಾಯುತ್ತಿರುವುದನ್ನು ಮಾತ್ರ ಅನುಮೋದಿಸಬಹುದು.
+Say what needs fixing.,ಏನು ಸರಿಪಡಿಸಬೇಕು ಎಂದು ಬರೆಯಿರಿ.
+You cannot send this one back.,ನೀವು ಇದನ್ನು ಹಿಂದಿರುಗಿಸಲಾಗುವುದಿಲ್ಲ.
+Only something waiting for approval can be sent back.,ಅನುಮೋದನೆಗಾಗಿ ಕಾಯುತ್ತಿರುವುದನ್ನು ಮಾತ್ರ ಹಿಂದಿರುಗಿಸಬಹುದು.
+Only the finance team marks payments.,ಪಾವತಿಯನ್ನು ಹಣಕಾಸು ತಂಡ ಮಾತ್ರ ಗುರುತಿಸುತ್ತದೆ.
+Only an approved claim can be marked as paid.,ಅನುಮೋದಿತ ಕ್ಲೇಮ್ ಅನ್ನು ಮಾತ್ರ ಪಾವತಿಯಾಗಿದೆ ಎಂದು ಗುರುತಿಸಬಹುದು.
+Choose at least one.,ಕನಿಷ್ಠ ಒಂದನ್ನು ಆಯ್ಕೆಮಾಡಿ.
+Nothing to download.,ಡೌನ್‌ಲೋಡ್ ಮಾಡಲು ಏನೂ ಇಲ್ಲ.
+Amount,ಮೊತ್ತ
+Submitted on,ಕಳುಹಿಸಿದ ದಿನಾಂಕ
+Approved by,ಅನುಮೋದಿಸಿದವರು
+Paid on,ಪಾವತಿಸಿದ ದಿನಾಂಕ
+Upload the file to this claim.,ಫೈಲ್ ಅನ್ನು ಈ ಕ್ಲೇಮ್‌ಗೆ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ.
+Choose one of your own bank accounts.,ನಿಮ್ಮದೇ ಬ್ಯಾಂಕ್ ಖಾತೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ.
+Choose one of your own records.,ನಿಮ್ಮದೇ ದಾಖಲೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ.
+Fellow who is leaving,ಹೊರಡುವ ಫೆಲೋ
+Fellow who takes over,ವಹಿಸಿಕೊಳ್ಳುವ ಫೆಲೋ

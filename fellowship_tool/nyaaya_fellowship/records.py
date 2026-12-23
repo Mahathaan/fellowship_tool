@@ -9,7 +9,9 @@ import frappe
 from frappe import _
 from frappe.utils import getdate
 
+from fellowship_tool.nyaaya_fellowship import client_names
 from fellowship_tool.nyaaya_fellowship.doctype.llp_session.llp_session import is_awareness
+from fellowship_tool.nyaaya_fellowship.permissions import may_check
 
 # The app's name for each kind of record, as it appears in URLs and filter chips.
 # "activity" is an LLP Session that is not an awareness session.
@@ -111,7 +113,10 @@ def _filters(doctype, kind):
 def _search(doctype, search):
 	if not search:
 		return None
-	return [[f, "like", f"%{search}%"] for f in SEARCH_FIELDS[doctype]]
+	found = [[f, "like", f"%{search}%"] for f in SEARCH_FIELDS[doctype]]
+	if doctype in client_names.COPIES and (clients := client_names.matching(search)):
+		found.append(["client", "in", clients])
+	return found
 
 
 def _row(doctype, r):
@@ -166,6 +171,8 @@ def record(slug, name):
 
 	meta = frappe.get_meta(doctype)
 
+	# The parties to a case usually include the client.
+	private = {"petitioner", "respondent"} if client_names.is_hidden(doc.get("client")) else set()
 	sections, documents = [], []
 	current = {"title": "", "rows": []}
 	for df in meta.fields:
@@ -174,7 +181,7 @@ def record(slug, name):
 				sections.append(current)
 			current = {"title": _(df.label or ""), "rows": []}
 			continue
-		if df.fieldtype in LAYOUT or df.hidden or df.fieldname in HIDDEN or df.fieldtype.startswith("Table"):
+		if df.fieldtype in LAYOUT or df.hidden or df.fieldname in HIDDEN | private or df.fieldtype.startswith("Table"):
 			continue
 		value = doc.get(df.fieldname)
 		# An unset count reads as 0 in the database; say nothing rather than "0".
@@ -254,7 +261,7 @@ def delete_record(slug, name):
 
 def _checks(doc, meta):
 	"""Open flags, with what the fellow needs to fix each one, and who may act."""
-	from fellowship_tool.nyaaya_fellowship.validation import CHECKED, EDITABLE, can_validate, open_flags
+	from fellowship_tool.nyaaya_fellowship.validation import CHECKED, EDITABLE, open_flags
 
 	if doc.doctype not in CHECKED:
 		return {"flags": [], "can_fix": False, "can_validate": False}
@@ -281,10 +288,10 @@ def _checks(doc, meta):
 	flagged = doc.get("validation_status") == "Flagged"
 	return {
 		"flags": flags,
-		"can_fix": flagged and doc.get("fellow") == frappe.session.user,
-		"can_validate": doc.get("validation_status") in ("Pending", "Flagged") and can_validate()
+		"can_fix": flagged and bool(flags) and doc.get("fellow") == frappe.session.user,
+		"can_validate": doc.get("validation_status") in ("Pending", "Flagged")
 		and doc.get("status") != "Planned"
-		and doc.get("fellow") != frappe.session.user,
+		and may_check(doc),
 	}
 
 
