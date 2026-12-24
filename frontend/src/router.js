@@ -43,6 +43,7 @@ const routes = [
       { path: 'fellows', component: () => import('./pages/office/Fellows.vue') },
       { path: 'fellows/add', component: () => import('./pages/office/AddFellows.vue') },
       { path: 'fellows/handover', component: () => import('./pages/office/Handover.vue') },
+      { path: 'fellows/of/:user', component: () => import('./pages/office/Fellow.vue') },
       { path: 'hearings-due', component: () => import('./pages/office/HearingsDue.vue') },
       { path: 'fellows/applications', component: () => import('./pages/office/Applications.vue') },
       { path: 'partners', component: () => import('./pages/office/Partners.vue') },

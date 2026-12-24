@@ -733,7 +733,11 @@ def unread_comments(parent_doctype=None):
 UPCOMING_WINDOW_DAYS = 7
 
 
-def _session_rows(start, end, limit=200):
+def _by(fellow):
+	return [["fellow", "=", fellow]] if fellow else []
+
+
+def _session_rows(start, end, limit=200, fellow=None):
 	"""Sessions falling in a date range, from either date they can carry.
 
 	`scheduled_date` is the planned one and `session_date` the day it was held, and
@@ -747,7 +751,7 @@ def _session_rows(start, end, limit=200):
 	for date_field, upper in (("scheduled_date", f"{end} 23:59:59"), ("session_date", end)):
 		for r in frappe.get_list(
 			"LLP Session",
-			filters=[[date_field, ">=", start], [date_field, "<=", upper]],
+			filters=[[date_field, ">=", start], [date_field, "<=", upper], *_by(fellow)],
 			fields=["name", "fellow", "state", "topic", "venue", "status", f"`{date_field}` as date"],
 			order_by=f"`{date_field}` asc",
 			limit=limit,
@@ -758,7 +762,7 @@ def _session_rows(start, end, limit=200):
 	return sorted(rows.values(), key=lambda r: str(r.date))
 
 
-def _planned_sessions(start, end):
+def _planned_sessions(start, end, fellow=None):
 	return [
 		{
 			"kind": "session",
@@ -770,7 +774,7 @@ def _planned_sessions(start, end):
 			"detail": r.venue or "",
 			"fellow": r.fellow,
 		}
-		for r in _session_rows(start, end)
+		for r in _session_rows(start, end, fellow=fellow)
 	]
 
 
@@ -830,6 +834,7 @@ def _hearing_rows(start, end, limit=200):
 				"state": r.state,
 				"district": r.district or "",
 				"court": r.forum or "",
+				"client_name": "",
 				"case_number": r.case_number or "",
 				"case_title": r.case_title or "",
 				"stage": "",
@@ -841,7 +846,7 @@ def _hearing_rows(start, end, limit=200):
 		filters=[["next_hearing_date", ">=", start], ["next_hearing_date", "<=", end]],
 		fields=[
 			"name", "fellow", "state", "district_block_location as district",
-			"court_name", "case_number", "case_stage", "next_hearing_date",
+			"client_name", "court_name", "case_number", "case_stage", "next_hearing_date",
 		],
 		order_by="next_hearing_date asc",
 		limit=limit,
@@ -858,6 +863,7 @@ def _hearing_rows(start, end, limit=200):
 				"state": r.state,
 				"district": r.district or "",
 				"court": r.court_name or "",
+				"client_name": r.client_name or "",
 				"case_number": r.case_number or "",
 				"case_title": "",
 				"stage": r.case_stage or "",
@@ -866,18 +872,20 @@ def _hearing_rows(start, end, limit=200):
 	return sorted(rows.values(), key=lambda r: r["date"])
 
 
-def _hearing_events(start, end):
+def _hearing_events(start, end, fellow=None):
 	return [
 		{
 			"kind": "hearing",
 			"doctype": r["doctype"],
 			"name": r["name"],
 			"date": r["date"],
-			"title": r["court"] or r["case_title"] or r["name"],
+			"title": r["court"] or r["case_title"] or r["client_name"] or r["name"],
 			"detail": r["case_number"],
 			"fellow": r["fellow"],
 		}
-		for r in _hearing_rows(start, end)
+		# Whose hearing it is comes from the case, so one fellow's are picked out here.
+		for r in _hearing_rows(start, end, limit=0 if fellow else 200)
+		if not fellow or r["fellow"] == fellow
 	]
 
 
@@ -886,12 +894,12 @@ def _hearing_events(start, end):
 FOLLOW_UP_DOCTYPES = ("Client Counselling", "Pre Litigation Support")
 
 
-def _follow_ups(start, end):
+def _follow_ups(start, end, fellow=None):
 	events = []
 	for doctype in FOLLOW_UP_DOCTYPES:
 		for r in frappe.get_list(
 			doctype,
-			filters=[["follow_up_date", ">=", start], ["follow_up_date", "<=", end]],
+			filters=[["follow_up_date", ">=", start], ["follow_up_date", "<=", end], *_by(fellow)],
 			fields=["name", "fellow", "client", "follow_up_date"],
 			order_by="follow_up_date asc",
 			limit=200,
@@ -921,19 +929,20 @@ def _client_name(client):
 CALENDAR_SOURCES = (
 	("counselling", "Client Counselling", "date_of_counselling", "client", "venue_location"),
 	("prelitigation", "Pre Litigation Support", "date_of_request", "client", "support_requested"),
+	("onboarding", "New Client Onboarding", "date_of_allotment", "client", "court_name"),
 	("video", "Video Documentation", "deadline", "video_title", "status"),
 	("question", "Ask Nyaaya Question", "due_date", "question", "status"),
 )
 
 
-def _dated_records(start, end):
-	"""The plain one-date-per-record work: counselling, pre-litigation, and the
+def _dated_records(start, end, fellow=None):
+	"""The plain one-date-per-record work: counselling, pre-litigation, new cases, and the
 	deadlines a fellow owes on videos and questions."""
 	events = []
 	for kind, doctype, date_field, title_field, detail_field in CALENDAR_SOURCES:
 		for r in frappe.get_list(
 			doctype,
-			filters=[[date_field, ">=", start], [date_field, "<=", end]],
+			filters=[[date_field, ">=", start], [date_field, "<=", end], *_by(fellow)],
 			fields=["name", "fellow", f"`{date_field}` as date", f"`{title_field}` as title",
 				f"`{detail_field}` as detail"],
 			order_by=f"`{date_field}` asc",
@@ -957,8 +966,9 @@ def _dated_records(start, end):
 
 
 @frappe.whitelist()
-def calendar(from_date, to_date):
-	"""Every dated thing in a range, for the calendar screen.
+def calendar(from_date, to_date, fellow=None):
+	"""Every dated thing in a range, for the calendar screen: everyone's the reader
+	may see, or one `fellow`'s.
 
 	Not only hearings: an awareness session, a counselling, a pre-litigation
 	request, a follow-up due, a video deadline and a question deadline are all
@@ -970,12 +980,22 @@ def calendar(from_date, to_date):
 	through `frappe.get_list`.
 	"""
 	events = (
-		_planned_sessions(from_date, to_date)
-		+ _hearing_events(from_date, to_date)
-		+ _follow_ups(from_date, to_date)
-		+ _dated_records(from_date, to_date)
+		_planned_sessions(from_date, to_date, fellow)
+		+ _hearing_events(from_date, to_date, fellow)
+		+ _follow_ups(from_date, to_date, fellow)
+		+ _dated_records(from_date, to_date, fellow)
 	)
-	events.sort(key=lambda e: e["date"])
+	people = {
+		u.name: u
+		for u in frappe.get_all(
+			"User", filters={"name": ["in", list({e["fellow"] for e in events if e["fellow"]}) or ["-"]]},
+			fields=["name", "full_name", "assigned_state"],
+		)
+	}
+	for e in events:
+		who = people.get(e["fellow"]) or {}
+		e["fellow_name"], e["state"] = who.get("full_name") or "", who.get("assigned_state") or ""
+	events.sort(key=lambda e: (e["date"], e["fellow_name"]))
 	return events
 
 

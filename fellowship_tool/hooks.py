@@ -265,8 +265,9 @@ website_route_rules = [
 scheduler_events = {
 	"daily": [
 		"fellowship_tool.nyaaya_fellowship.hearings.refresh_hearings",
-		"fellowship_tool.nyaaya_fellowship.push.daily",
 	],
+	# Site time. The evening before, not midnight: that is when tomorrow is planned.
+	"cron": {"0 18 * * *": ["fellowship_tool.nyaaya_fellowship.push.daily"]},
 }
 
 # scheduler_events = {

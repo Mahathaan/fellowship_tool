@@ -21,14 +21,14 @@
       <table v-if="shown.length" v-cards class="table">
         <thead><tr><th>{{ t('Record') }}</th><th>{{ t('Type') }}</th><th>{{ t('Fellow') }}</th><th>{{ t('District') }}</th><th>{{ t('Submitted') }}</th><th>{{ t('Waiting') }}</th><th></th></tr></thead>
         <tbody>
-          <tr v-for="r in shown" :key="r.doctype + r.name">
+          <tr v-for="r in shown" :key="r.doctype + r.name" class="clickable" @click="$router.push(checkLink(r))">
             <td class="strong">{{ r.title || r.name }}</td>
             <td>{{ t(TYPE[r.kind]) }}</td>
             <td>{{ r.fellow_name }}</td>
             <td>{{ r.district }}</td>
             <td>{{ fmt(new Date(String(r.creation).replace(' ', 'T')), { day: 'numeric', month: 'short' }) }}</td>
             <td><span v-if="wait(r) >= 5" class="tag warn">{{ waitLabel(r) }}</span><template v-else>{{ waitLabel(r) }}</template></td>
-            <td><RouterLink :to="`/office/validate/${DOCTYPE_SLUG[r.doctype]}/${encodeURIComponent(r.name)}`">{{ t('Review') }}</RouterLink></td>
+            <td><RouterLink :to="checkLink(r)" @click.stop>{{ t('Review') }}</RouterLink></td>
           </tr>
         </tbody>
       </table>
@@ -61,6 +61,7 @@ const total = ref(0)
 const kind = ref('')
 const error = ref('')
 const shown = computed(() => (rows.value || []).filter((r) => !kind.value || r.kind === kind.value))
+const checkLink = (r) => `/office/validate/${DOCTYPE_SLUG[r.doctype]}/${encodeURIComponent(r.name)}`
 const wait = (r) => Math.max(0, Math.floor((Date.now() - new Date(String(r.waiting_since || r.creation).replace(' ', 'T'))) / 864e5))
 const waitLabel = (r) => (wait(r) === 0 ? t('Today') : t(wait(r) === 1 ? '1 day' : '{0} days', wait(r)))
 

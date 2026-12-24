@@ -65,10 +65,10 @@ AWARENESS_LIKE = "%awareness session%"
 
 
 @frappe.whitelist()
-def records(kind=None, search=None, start=0, limit=30, status=None):
+def records(kind=None, search=None, start=0, limit=30, status=None, fellow=None):
 	"""One page of the caller's records, newest first, and how many there are.
 
-	`status="flagged"` keeps only records sent back for fixing."""
+	`status="flagged"` keeps only records sent back for fixing; `fellow` one person's."""
 	start, limit = int(start or 0), min(int(limit or 30), 100)
 	doctypes = [KIND_DOCTYPE[kind]] if kind in KIND_DOCTYPE else list(SLUG)
 	search = (search or "").strip()
@@ -76,6 +76,8 @@ def records(kind=None, search=None, start=0, limit=30, status=None):
 	rows, total = [], 0
 	for doctype in doctypes:
 		filters, or_filters = _filters(doctype, kind), _search(doctype, search)
+		if fellow:
+			filters = [*filters, ["fellow", "=", fellow]]
 		meta = frappe.get_meta(doctype)
 		if status == "flagged":
 			if not meta.has_field("validation_status"):

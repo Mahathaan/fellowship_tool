@@ -241,6 +241,10 @@ def case(name):
 		)
 		if doc.get(field)
 	]
+	today = getdate(nowdate())
+	dates = [getdate(d) for d in (doc.next_hearing_date, doc.last_hearing_date, *(u.next_date for u in updates)) if d]
+	coming = min((d for d in dates if d >= today), default=None)
+	last = max((d for d in dates if d < today), default=None)
 	case_type = doc.case_type_other if doc.case_type == "Other" and doc.case_type_other else doc.case_type
 	if doc.case_type and frappe.db.exists("Case Type", doc.case_type) and doc.case_type != "Other":
 		case_type = frappe.db.get_value("Case Type", doc.case_type, "label") or doc.case_type
@@ -249,7 +253,12 @@ def case(name):
 		"title": title,
 		"case_type": _(case_type) if case_type else "",
 		"court": doc.court_name or "",
-		"next_hearing": str(doc.next_hearing_date or ""),
+		"next_hearing": str(coming or ""),
+		"last_hearing": str(last or ""),
+		# The last date has gone by and nobody has given the next one.
+		"needs_date": bool(last and not coming and "disposed" not in (doc.case_stage or "").lower()),
+		"mine": doc.fellow == frappe.session.user,
+		"fellow_name": frappe.utils.get_fullname(doc.fellow) if doc.fellow else "",
 		"stage": doc.case_stage or "",
 		"cnr_number": doc.cnr_number or "",
 		"case_number": doc.case_number or "",

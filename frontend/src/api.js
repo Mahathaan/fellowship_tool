@@ -102,7 +102,7 @@ export const deleteRecord = (slug, name) => call(`${RECORDS}.delete_record`, { s
 export const getComments = (parent_doctype, parent_name) => call(`${PWA}.get_comments`, { parent_doctype, parent_name })
 export const addComment = (parent_doctype, parent_name, comment_text, parent_comment) =>
   call(`${PWA}.add_comment`, { parent_doctype, parent_name, comment_text, parent_comment })
-export const calendar = (from_date, to_date) => call(`${PWA}.calendar`, { from_date, to_date })
+export const calendar = (from_date, to_date, fellow) => call(`${PWA}.calendar`, { from_date, to_date, fellow })
 const VALIDATION = 'fellowship_tool.nyaaya_fellowship.validation'
 export const decide = (slug, name, decision, fields, feedback) => call(`${VALIDATION}.decide`, { slug, name, decision, fields, feedback })
 export const resubmit = (slug, name, values) => call(`${VALIDATION}.resubmit`, { slug, name, values })

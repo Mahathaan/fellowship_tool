@@ -33,8 +33,8 @@
       <table v-cards class="table">
         <thead><tr><th>{{ t('Fellow') }}</th><th>{{ t('District') }}</th><th>{{ t('Partner organisations') }}</th><th>{{ t('This month') }}</th><th>{{ t('Needs attention') }}</th><th>{{ t('Last active') }}</th></tr></thead>
         <tbody>
-          <tr v-for="f in shown" :key="f.user">
-            <td class="strong">{{ f.full_name }}<span v-if="user.role !== 'State Manager' && f.state" class="muted"> · {{ tv(f.state) }}</span></td>
+          <tr v-for="f in shown" :key="f.user" class="clickable" @click="$router.push(fellowLink(f))">
+            <td class="strong"><RouterLink :to="fellowLink(f)" @click.stop>{{ f.full_name }}</RouterLink><span v-if="user.role !== 'State Manager' && f.state" class="muted"> · {{ tv(f.state) }}</span></td>
             <td>{{ tv(f.district) || '—' }}</td>
             <td>{{ f.partners.join(', ') || '—' }}</td>
             <td>{{ t(f.records === 1 ? '1 record' : '{0} records', f.records) }}</td>
@@ -66,6 +66,7 @@ const user = session.user
 const canAdd = ['Project Manager', 'Central Team IT', 'State Manager'].includes(user.role)
 const canMove = ['Central Team IT', 'State Manager'].includes(user.role)
 const seesApplications = ['State Manager', 'Central Team', 'Central Team IT', 'Project Manager'].includes(user.role)
+const fellowLink = (f) => `/office/fellows/of/${encodeURIComponent(f.user)}`
 const rows = ref(null)
 const districts = ref([])
 const district = ref('')
