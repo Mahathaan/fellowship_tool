@@ -8,6 +8,7 @@ language the app speaks.
 import frappe
 from frappe import _
 
+from fellowship_tool.nyaaya_fellowship import whatsapp
 from fellowship_tool.nyaaya_fellowship.pwa import _app_role
 from fellowship_tool.nyaaya_fellowship.setup import FELLOW_ROLE
 
@@ -64,6 +65,7 @@ def me():
 		"district": frappe.db.get_value("District", district, "district_name") if district else "",
 		"bar_council_id": row.get("bar_council_id") or "",
 		"language": row.get("language") or "en",
+		"whatsapp": whatsapp.choice(user),
 		"languages": [{"value": code, "label": label} for code, label in LANGUAGES],
 	}
 	if not out["is_fellow"]:

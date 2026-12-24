@@ -60,6 +60,7 @@ def setup_roles_and_fields():
 	_ensure_roles()
 	_ensure_assigned_state_field()
 	_ensure_assigned_coordinator_field()
+	ensure_whatsapp_field()
 	_ensure_onboarding_fields()
 
 
@@ -87,6 +88,22 @@ def _ensure_assigned_state_field():
 			"fieldtype": "Data",
 			"insert_after": "mobile_no",
 			"description": "State this fellow or manager works in. Must match a State record. Scopes what they can see.",
+		},
+		ignore_validate=True,
+	)
+
+
+def ensure_whatsapp_field():
+	"""Whether this person said yes to WhatsApp alerts; blank until they are asked."""
+	create_custom_field(
+		"User",
+		{
+			"fieldname": "whatsapp_alerts",
+			"label": "WhatsApp Alerts",
+			"fieldtype": "Select",
+			"options": "\nOn\nOff",
+			"insert_after": "assigned_state",
+			"description": "Set by the person in the app. Do not turn it on for them.",
 		},
 		ignore_validate=True,
 	)

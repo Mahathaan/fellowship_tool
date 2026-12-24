@@ -58,6 +58,12 @@ export async function loadUser() {
   return user
 }
 
+// They answered: not asked again, even before the server is next reached.
+export function asked() {
+  session.user.ask_whatsapp = false
+  keep({ ...session.user })
+}
+
 function remember({ csrf_token, ...user }) {
   window.csrf_token = csrf_token
   keep(user)
@@ -71,7 +77,10 @@ async function confirm(known) {
     remember(user)
     // Someone else, a new role or another language: start again as that.
     if (['user', 'role', 'state', 'lang'].some((k) => user[k] !== known[k])) window.location.reload()
-    else setLanguage(user.lang, user.messages)
+    else {
+      Object.assign(session.user, user)
+      setLanguage(user.lang, user.messages)
+    }
   } catch (e) {
     if (e.status !== 401 && e.status !== 403) return // no signal, or the server is busy
     await forgetUser()

@@ -76,6 +76,7 @@ export const whoAmI = (have) => call(`${PWA}.bootstrap`, have ? { have } : null,
 export const dashboard = () => call(`${PWA}.dashboard`, null, { get: true })
 export const alerts = () => call(`${PWA}.alerts`, null, { get: true })
 export const markApprovalSeen = (name) => call(`${PWA}.mark_approval_seen`, { name })
+export const chooseWhatsapp = (on) => call('fellowship_tool.nyaaya_fellowship.whatsapp.choose', { on: on ? 1 : 0 })
 export const logout = () => call('logout')
 
 // After a change, what the phone remembers of the lists is out of date.

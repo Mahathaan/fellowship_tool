@@ -14,6 +14,7 @@
       </div>
     </div>
 
+    <WhatsAppAsk />
     <OutboxNotice v-if="isManager" />
     <StateBlock v-if="error" kind="error" :message="error" @retry="load" />
     <StateBlock v-else-if="!d" kind="loading" />
@@ -86,6 +87,7 @@
 import { ref, computed, onMounted } from 'vue'
 import StateBlock from '../../components/StateBlock.vue'
 import OutboxNotice from '../../components/OutboxNotice.vue'
+import WhatsAppAsk from '../../components/WhatsAppAsk.vue'
 import NationalHome from './NationalHome.vue'
 import { office } from '../../api'
 import { DOCTYPE_SLUG } from '../../lib/records'

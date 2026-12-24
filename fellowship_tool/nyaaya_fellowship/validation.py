@@ -11,7 +11,7 @@ import frappe
 from frappe import _
 from frappe.utils import now_datetime
 
-from fellowship_tool.nyaaya_fellowship import push
+from fellowship_tool.nyaaya_fellowship import push, whatsapp
 from fellowship_tool.nyaaya_fellowship.permissions import (
 	FLAGGED,
 	PENDING,
@@ -139,6 +139,8 @@ def decide(slug, name, decision, fields=None, feedback=None):
 		"A manager sent a record back with fields to fix." if decision == FLAGGED else "A manager checked your record.",
 		f"/fellowship/records/{slug}/{doc.name}",
 	)
+	if decision == FLAGGED:
+		whatsapp.notify([doc.fellow], "fellowship_record_sent_back", f"/fellowship/records/{slug}/{doc.name}")
 	return {"name": doc.name, "validation_status": doc.validation_status}
 
 

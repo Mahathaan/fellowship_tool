@@ -139,7 +139,8 @@ def _push(sub, payload, private_key):
 def daily():
 	"""Every evening: tomorrow's hearings and follow-ups to the fellow who owns each,
 	and the day as a whole to those who look after them."""
-	from fellowship_tool.nyaaya_fellowship import case_updates, tomorrow as day_ahead
+	from fellowship_tool.nyaaya_fellowship import case_updates, whatsapp
+	from fellowship_tool.nyaaya_fellowship import tomorrow as day_ahead
 	from fellowship_tool.nyaaya_fellowship.pwa import _follow_ups, _hearing_rows
 
 	tomorrow = add_days(nowdate(), 1)
@@ -147,5 +148,6 @@ def daily():
 	follow_ups = {e["fellow"] for e in _follow_ups(tomorrow, tomorrow)}
 	case_updates.remind()
 	notify(hearings, "Hearing tomorrow", "You have a hearing tomorrow. Open the calendar.", "/fellowship/calendar")
+	whatsapp.notify(hearings, "fellowship_hearing_tomorrow", f"/fellowship/calendar?day={tomorrow}")
 	notify(follow_ups - hearings, "Follow-up due tomorrow", "Someone is waiting to hear from you tomorrow.", "/fellowship/calendar")
 	day_ahead.tell_managers()

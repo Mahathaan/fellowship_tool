@@ -1,1 +1,0 @@
-import{_ as a}from"./Icon-BuuXr1aH.js";import{t as o}from"./core-DpRj02Z-.js";import{o as n,c as r,f as s,n as c,t as m,u as i}from"./vendor-BTfJ6fiu.js";const b={__name:"BackButton",emits:["back"],setup(p){return(e,t)=>(n(),r("button",{class:"back",type:"button",onClick:t[0]||(t[0]=k=>e.$emit("back"))},[s(a,{name:"back"}),c(" "+m(i(o)("Back")),1)]))}};export{b as _};

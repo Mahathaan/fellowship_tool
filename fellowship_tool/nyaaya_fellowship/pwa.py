@@ -15,6 +15,7 @@ import frappe
 from frappe import _
 from frappe.utils import add_days, get_first_day, get_last_day, nowdate
 
+from fellowship_tool.nyaaya_fellowship import whatsapp
 from fellowship_tool.nyaaya_fellowship.permissions import is_unrestricted
 from fellowship_tool.nyaaya_fellowship.setup import (
 	CENTRAL_ROLE,
@@ -88,6 +89,8 @@ def bootstrap(have=None):
 		"roles": roles,
 		"state": frappe.db.get_value("User", user, "assigned_state") or "",
 		"lang": frappe.local.lang,
+		# Asked once, on the home screen.
+		"ask_whatsapp": whatsapp.choice(user) == "",
 		"messages": None if have == version else messages,
 		"version": version,
 		# The page may come from the phone's own store, with an old token in it.

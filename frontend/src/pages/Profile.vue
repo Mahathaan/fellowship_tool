@@ -34,6 +34,15 @@
         <p v-if="pushError" class="error" role="alert">{{ pushError }}</p>
       </div>
 
+      <div v-if="me.whatsapp !== null && me.whatsapp !== undefined" class="field">
+        <span class="label">{{ t('WhatsApp alerts') }}</span>
+        <p class="hint">{{ t('We message you when a hearing or a record needs you. We never name a client.') }}</p>
+        <button type="button" class="primary outline" :disabled="waBusy" @click="toggleWhatsapp">
+          {{ me.whatsapp === 'On' ? t('Turn off WhatsApp alerts') : t('Turn on WhatsApp alerts') }}
+        </button>
+        <p v-if="waError" class="error" role="alert">{{ waError }}</p>
+      </div>
+
       <ul v-if="session.user?.role === 'State Manager'" class="links">
         <li><RouterLink to="/finance">{{ t('Finance') }}<Icon name="chevron" :size="20" /></RouterLink></li>
         <li><RouterLink to="/lists">{{ t('Lists for {0}', tv(me.state)) }}<Icon name="chevron" :size="20" /></RouterLink></li>
@@ -69,11 +78,11 @@ import { ref, computed, onMounted } from 'vue'
 import { useRoute } from 'vue-router'
 import Icon from '../components/Icon.vue'
 import SelectBox from '../components/form/SelectBox.vue'
-import { logout, call, isOffline } from '../api'
+import { logout, call, chooseWhatsapp, isOffline } from '../api'
 import * as store from '../lib/store'
 import * as push from '../lib/push'
 import { t, tv } from '../i18n'
-import { session, forgetUser } from '../session'
+import { session, asked, forgetUser } from '../session'
 
 const ACCOUNT = 'fellowship_tool.nyaaya_fellowship.account'
 const GCAL = 'fellowship_tool.nyaaya_fellowship.gcal'
@@ -168,6 +177,21 @@ async function disconnect() {
     calError.value = e.message
   } finally {
     calBusy.value = false
+  }
+}
+
+const waBusy = ref(false)
+const waError = ref('')
+async function toggleWhatsapp() {
+  waBusy.value = true
+  waError.value = ''
+  try {
+    me.value.whatsapp = await chooseWhatsapp(me.value.whatsapp !== 'On')
+    asked()
+  } catch (e) {
+    waError.value = e.message
+  } finally {
+    waBusy.value = false
   }
 }
 
