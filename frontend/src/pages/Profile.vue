@@ -174,7 +174,7 @@ async function disconnect() {
 async function out() {
   busy.value = true
   await logout().catch(() => {})
-  forgetUser()
+  await forgetUser()
   window.location.replace('/fellowship/login')
 }
 

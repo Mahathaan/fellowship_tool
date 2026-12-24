@@ -43,6 +43,7 @@ import { ref, computed, onMounted } from 'vue'
 import { useRoute } from 'vue-router'
 import StateBlock from '../../components/StateBlock.vue'
 import { office } from '../../api'
+import { seen } from '../../lib/seen'
 import { DOCTYPE_SLUG } from '../../lib/records'
 import { session } from '../../session'
 import { t, fmt } from '../../i18n'
@@ -68,9 +69,10 @@ const waitLabel = (r) => (wait(r) === 0 ? t('Today') : t(wait(r) === 1 ? '1 day'
 async function load() {
   error.value = ''
   try {
-    const res = await office('queue')
-    rows.value = res.records
-    total.value = res.total
+    await seen('queue', () => office('queue'), (res) => {
+      rows.value = res.records
+      total.value = res.total
+    })
   } catch (e) {
     error.value = e.message
   }

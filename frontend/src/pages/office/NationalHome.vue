@@ -188,6 +188,7 @@ import { ref, computed, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import StateBlock from '../../components/StateBlock.vue'
 import { office } from '../../api'
+import { seen } from '../../lib/seen'
 import { downloadCsv } from '../../lib/csv'
 import { attention } from '../../lib/alerts'
 import { session } from '../../session'
@@ -310,15 +311,15 @@ async function load() {
   error.value = ''
   loading.value = true
   try {
-    const res = await office('national', {
+    const args = {
       state: q.value.state || null,
       district: q.value.district || null,
       period: q.value.period,
       from_date: q.value.from || null,
       to_date: q.value.to || null,
-    })
+    }
     // A slower answer to an earlier choice must not overwrite the current one.
-    if (mine === ticket) d.value = res
+    await seen(`national:${Object.values(args).join(':')}`, () => office('national', args), (v) => { if (mine === ticket) d.value = v })
   } catch (e) {
     if (mine === ticket) error.value = e.message
   } finally {

@@ -44,7 +44,19 @@ const frappePage = {
 export default defineConfig(({ command }) => ({
   base: command === 'build' ? '/assets/fellowship_tool/app/' : '/fellowship/',
   plugins: [vue(), frappePage],
-  build: { outDir, emptyOutDir: true },
+  build: {
+    outDir,
+    emptyOutDir: true,
+    rollupOptions: {
+      output: {
+        // The entry names every file, so it changes with each build. Screens that import
+        // from it would change too, and phones would download the whole app again.
+        manualChunks: (id) =>
+          id.includes('node_modules') || /(preload-helper|export-helper)/.test(id) ? (id.endsWith('.css') ? undefined : 'vendor')
+            : /\/src\/(api|i18n|session|lib\/(seen|store))\.js$/.test(id) ? 'core' : undefined,
+      },
+    },
+  },
   server: {
     proxy: Object.fromEntries(
       ['/api', '/files'].map((p) => [

@@ -1,5 +1,6 @@
 import { createRouter, createWebHistory } from 'vue-router'
 import { session, loadUser } from './session'
+import { updated } from './lib/pwa'
 
 const FORMS = {
   awareness: 'Awareness session',
@@ -144,3 +145,26 @@ router.beforeEach(async (to) => {
     if (MIRRORED.some((re) => re.test(to.path))) return { path: '/office' + to.path, query: to.query }
   }
 })
+
+const reopen = (to) => window.location.assign(router.resolve(to).href)
+
+// Move to a newer build between screens: only on the way to one of the main ones,
+// never into or out of a form.
+router.beforeEach((to, from) => {
+  const main = (r) => ['/', '/office'].includes(r.matched[0]?.path)
+  if (updated && main(from) && main(to) && to.path !== from.path) {
+    reopen(to)
+    return false
+  }
+})
+
+// A screen of a build the server no longer has: open it afresh, once.
+router.onError((e, to) => {
+  if (!/dynamically imported module|module script|preload/i.test(e.message)) return
+  try {
+    if (sessionStorage.getItem('reopened') === to.fullPath) return
+    sessionStorage.setItem('reopened', to.fullPath)
+  } catch {}
+  reopen(to)
+})
+router.afterEach((to, from, failure) => { if (!failure) try { sessionStorage.removeItem('reopened') } catch {} })

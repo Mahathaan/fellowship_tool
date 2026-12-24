@@ -102,8 +102,7 @@
    "fieldname": "account",
    "fieldtype": "Link",
    "label": "Pay into",
-   "options": "Bank Account Detail",
-   "reqd": 1
+   "options": "Bank Account Detail"
   },
   {
    "fieldname": "bills",

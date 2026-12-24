@@ -12,7 +12,7 @@
   <Field :label="t('Total of the bills, in rupees')" id="amount" required :error="t(errors.amount || '')">
     <input id="amount" v-model="d.amount" class="box" type="number" min="1" step="0.01" inputmode="decimal" :aria-invalid="!!errors.amount" />
   </Field>
-  <PayInto :d="d" :errors="errors" />
+  <PayInto :d="d" />
 </template>
 
 <script setup>

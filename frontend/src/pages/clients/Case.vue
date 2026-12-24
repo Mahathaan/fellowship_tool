@@ -68,6 +68,7 @@ import { useRoute, useRouter } from 'vue-router'
 import BackButton from '../../components/BackButton.vue'
 import StateBlock from '../../components/StateBlock.vue'
 import { getCase } from '../../api'
+import { seen } from '../../lib/seen'
 import { t, fmt, day, tv } from '../../i18n'
 
 const route = useRoute()
@@ -81,7 +82,7 @@ const long = (d) => fmt(day(d), { day: 'numeric', month: 'short', year: 'numeric
 async function load() {
   error.value = ''
   try {
-    k.value = await getCase(route.params.name)
+    await seen(`case:${route.params.name}`, () => getCase(route.params.name), (v) => { k.value = v })
     await nextTick()
     heading.value?.focus()
   } catch (e) {

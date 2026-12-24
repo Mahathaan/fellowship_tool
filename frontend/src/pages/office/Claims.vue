@@ -47,7 +47,8 @@
           <input type="checkbox" :checked="picked.has(c.name)" :aria-label="t('Select {0}', `${c.person_name}, ${kindOf(c)}`)" @change="toggle(c.name)" />
           <div class="who"><strong>{{ c.person_name }}</strong><span>{{ tv(c.state) }}{{ c.from_manager ? ` · ${t('State manager')}` : '' }}</span></div>
           <div class="what"><strong>{{ kindOf(c) }}</strong><span>{{ aboutOf(c) }}</span></div>
-          <div v-if="payer" class="bank"><strong>{{ c.account.account_number }}</strong><span>{{ c.account.account_name }} · {{ c.account.ifsc }}</span></div>
+          <div v-if="payer && !c.account.name" class="bank"><span>{{ t('No bank account added yet.') }}</span></div>
+          <div v-else-if="payer" class="bank"><strong>{{ c.account.account_number }}</strong><span>{{ c.account.account_name }} · {{ c.account.ifsc }}</span></div>
           <div class="when"><strong>{{ rupees(c.amount) || t('See the file') }}</strong>
             <span>{{ view === 'paid' ? t('paid {0}', on(c.paid_on)) : payer ? t('approved {0}', on(c.decided_on)) : t('sent {0}', on(c.submitted_on)) }}</span></div>
           <span v-if="view === 'all'" class="tag" :class="{ good: 'good', bad: 'bad', info: 'info' }[TONE[c.status]]">{{ t(c.status) }}</span>

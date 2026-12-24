@@ -89,6 +89,7 @@ import OutboxNotice from '../../components/OutboxNotice.vue'
 import NationalHome from './NationalHome.vue'
 import { office } from '../../api'
 import { DOCTYPE_SLUG } from '../../lib/records'
+import { seen } from '../../lib/seen'
 import { downloadCsv } from '../../lib/csv'
 import { session } from '../../session'
 import { t, fmt, day, tv } from '../../i18n'
@@ -126,7 +127,7 @@ function exportFellows() {
 async function load() {
   error.value = ''
   try {
-    d.value = await office('home')
+    await seen('office', () => office('home'), (v) => { d.value = v })
   } catch (e) {
     error.value = e.message
   }

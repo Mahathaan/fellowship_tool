@@ -1,5 +1,6 @@
 import { reactive } from 'vue'
-import { whoAmI, isOffline } from './api'
+import { whoAmI } from './api'
+import { forgetAll } from './lib/seen'
 import { setLanguage } from './i18n'
 
 // Login-flow state, and who is signed in.
@@ -12,8 +13,8 @@ export const session = reactive({
   checked: false,
 })
 
-// The last answer to "who am I", kept on the phone so the app opens without
-// signal. A signed-out answer from the server clears it; no signal keeps it.
+// The last answer to "who am I", kept on the phone so the app opens at once, with
+// or without signal. A signed-out answer from the server clears it.
 const KEPT = 'fellowship.user'
 const kept = () => {
   try {
@@ -28,26 +29,54 @@ const keep = (user) => {
     else localStorage.removeItem(KEPT)
   } catch {}
 }
-export const forgetUser = () => {
+export async function forgetUser() {
   keep(null)
-  try {
-    localStorage.removeItem('finance')
-  } catch {}
+  await forgetAll()
 }
 
+function enter(user) {
+  session.user = user
+  session.checked = true
+  setLanguage(user.lang, user.messages)
+}
+
+// The app opens as whoever used it last, and the server confirms it meanwhile.
 export async function loadUser() {
-  if (!session.checked) {
-    try {
-      session.user = await whoAmI()
-      keep(session.user)
-    } catch (e) {
-      session.user = isOffline(e) ? kept() : null
-      if (!session.user) keep(null)
-    }
-    if (session.user) setLanguage(session.user.lang, session.user.messages)
-    session.checked = true
+  if (session.checked) return session.user
+  const known = kept()
+  if (known) {
+    enter(known)
+    confirm(known)
+    return known
   }
-  return session.user
+  const user = await whoAmI().catch(() => null)
+  if (user) {
+    remember(user)
+    enter(user)
+  }
+  session.checked = true
+  return user
+}
+
+function remember({ csrf_token, ...user }) {
+  window.csrf_token = csrf_token
+  keep(user)
+}
+
+async function confirm(known) {
+  try {
+    const user = await whoAmI(known.version)
+    user.messages ??= known.messages
+    if (user.user !== known.user) await forgetUser()
+    remember(user)
+    // Someone else, a new role or another language: start again as that.
+    if (['user', 'role', 'state', 'lang'].some((k) => user[k] !== known[k])) window.location.reload()
+    else setLanguage(user.lang, user.messages)
+  } catch (e) {
+    if (e.status !== 401 && e.status !== 403) return // no signal, or the server is busy
+    await forgetUser()
+    window.location.replace('/fellowship/login')
+  }
 }
 
 export const pretty = (ten) => (ten ? `+91 ${ten.slice(0, 5)} ${ten.slice(5)}` : '')

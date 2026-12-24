@@ -1679,8 +1679,6 @@ Waiting for the finance team,ಹಣಕಾಸು ತಂಡಕ್ಕಾಗಿ ಕ�
 Waiting for the central team,ಕೇಂದ್ರ ತಂಡಕ್ಕಾಗಿ ಕಾಯಲಾಗುತ್ತಿದೆ
 Waiting for the state manager,ರಾಜ್ಯ ವ್ಯವಸ್ಥಾಪಕರಿಗಾಗಿ ಕಾಯಲಾಗುತ್ತಿದೆ
 My invoices and claims,ನನ್ನ ಇನ್‌ವಾಯ್ಸ್ ಮತ್ತು ಕ್ಲೇಮ್‌ಗಳು
-"First, tell us where to pay you","ಮೊದಲು, ಎಲ್ಲಿ ಪಾವತಿಸಬೇಕು ಎಂದು ತಿಳಿಸಿ"
-You fill this once. Then you can send invoices and claims.,ಇದನ್ನು ಒಮ್ಮೆ ಮಾತ್ರ ತುಂಬಬೇಕು. ನಂತರ ಇನ್‌ವಾಯ್ಸ್ ಮತ್ತು ಕ್ಲೇಮ್ ಕಳುಹಿಸಬಹುದು.
 Add bank account,ಬ್ಯಾಂಕ್ ಖಾತೆ ಸೇರಿಸಿ
 Add invoice,ಇನ್‌ವಾಯ್ಸ್ ಸೇರಿಸಿ
 Claim a reimbursement,ವೆಚ್ಚ ಮರುಪಾವತಿ ಕೇಳಿ
@@ -1700,7 +1698,6 @@ What was it for?,ಇದು ಯಾವುದಕ್ಕಾಗಿ?
 You have no records of this kind yet.,ಈ ರೀತಿಯ ದಾಖಲೆಗಳು ನಿಮ್ಮಲ್ಲಿ ಇನ್ನೂ ಇಲ್ಲ.
 Add as many as you need,ಬೇಕಾದಷ್ಟು ಸೇರಿಸಿ
 "Total of the bills, in rupees","ಬಿಲ್‌ಗಳ ಒಟ್ಟು ಮೊತ್ತ, ರೂಪಾಯಿಗಳಲ್ಲಿ"
-Choose where to pay you.,ಎಲ್ಲಿ ಪಾವತಿಸಬೇಕು ಎಂದು ಆಯ್ಕೆಮಾಡಿ.
 Enter the date on the invoice.,ಇನ್‌ವಾಯ್ಸ್‌ನಲ್ಲಿರುವ ದಿನಾಂಕ ನಮೂದಿಸಿ.
 The invoice date cannot be in the future.,ಇನ್‌ವಾಯ್ಸ್ ದಿನಾಂಕ ಮುಂದಿನದಾಗಿರಬಾರದು.
 Choose what the bills were for.,ಬಿಲ್‌ಗಳು ಯಾವುದಕ್ಕಾಗಿ ಎಂದು ಆಯ್ಕೆಮಾಡಿ.
@@ -1848,3 +1845,5 @@ Case updates due,ಪ್ರಕರಣದ ಅಪ್‌ಡೇಟ್‌ಗಳು ಬ�
 Coming up tomorrow,ನಾಳೆ ಏನಿದೆ
 On the calendar: {0}. Fellows: {1}. Tap to see who has what.,ಕ್ಯಾಲೆಂಡರ್‌ನಲ್ಲಿ: {0}. ಫೆಲೋಗಳು: {1}. ಯಾರಿಗೆ ಏನಿದೆ ಎಂದು ನೋಡಲು ಟ್ಯಾಪ್ ಮಾಡಿ.
 This fellow is not in your team.,ಈ ಫೆಲೋ ನಿಮ್ಮ ತಂಡದಲ್ಲಿಲ್ಲ.
+No bank account added yet.,ಇನ್ನೂ ಯಾವುದೇ ಬ್ಯಾಂಕ್ ಖಾತೆ ಸೇರಿಸಿಲ್ಲ.
+You can send claims without one. The finance team needs it to pay you.,ಇದಿಲ್ಲದೆಯೂ ನೀವು ಕ್ಲೈಮ್‌ಗಳನ್ನು ಕಳುಹಿಸಬಹುದು. ನಿಮಗೆ ಹಣ ಪಾವತಿಸಲು ಹಣಕಾಸು ತಂಡಕ್ಕೆ ಇದು ಬೇಕು.

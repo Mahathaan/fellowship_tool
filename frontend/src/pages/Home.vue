@@ -151,6 +151,7 @@ import Icon from '../components/Icon.vue'
 import OutboxNotice from '../components/OutboxNotice.vue'
 import { dashboard } from '../api'
 import { attention, dismissApproval } from '../lib/alerts'
+import { seen } from '../lib/seen'
 import * as store from '../lib/store'
 import { session } from '../session'
 import { waitingLine, KIND_LABEL } from '../lib/records'
@@ -243,7 +244,7 @@ const counts = computed(() => {
 async function load() {
   error.value = ''
   try {
-    data.value = await dashboard()
+    await seen('home', dashboard, (v) => { data.value = v })
   } catch (e) {
     error.value = e.message
   }

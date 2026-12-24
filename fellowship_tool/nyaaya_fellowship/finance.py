@@ -16,7 +16,6 @@ import zipfile
 import frappe
 from frappe import _
 from frappe.utils import cint, flt, get_last_day, now_datetime
-from frappe.utils.xlsxutils import make_xlsx
 
 from fellowship_tool.nyaaya_fellowship import notify, push
 from fellowship_tool.nyaaya_fellowship.doctype.finance_claim.finance_claim import RECORD_OF
@@ -96,6 +95,9 @@ def save_account(account_name, account_number, ifsc, name=None, is_default=0):
 		old.db_set({"retired": 1, "is_default": 0})
 		for claim in frappe.get_all(CLAIM, filters={"account": old.name, "status": ("!=", PAID)}, pluck="name"):
 			frappe.db.set_value(CLAIM, claim, "account", new.name)
+	# Sent before there was an account: these can now be paid.
+	for claim in frappe.get_all(CLAIM, filters={"person": user, "account": ("is", "not set"), "status": ("!=", PAID)}, pluck="name"):
+		frappe.db.set_value(CLAIM, claim, "account", new.name)
 	return _accounts(user)
 
 
@@ -323,17 +325,25 @@ def download(view, names=None, **filters):
 
 
 def _sheet(rows):
+	from frappe.utils.xlsxutils import make_xlsx  # slow to load, and only a download needs it
+
 	head = [_("Number"), _("From"), _("State"), _("Type"), _("What it was for"), _("Invoice date"), _("Amount"),
 		_("Status"), _("Submitted on"), _("Approved by"), _("Paid on"), _("Name on the account"), _("Account number"), _("IFSC code")]
 	body = [
 		[r["name"], r["person_name"], r["state"], _(r["claim_type"]), _(r["category"] or ""), r["invoice_date"], r["amount"] or "",
 			_(r["status"]), r["submitted_on"][:10], r["decided_by_name"] if r["status"] in (APPROVED, PAID) else "", r["paid_on"][:10],
-			r["account"]["account_name"], r["account"].get("account_number") or f"···· {r['account']['last_four']}", r["account"]["ifsc"]]
+			*_bank_cells(r["account"])]
 		for r in rows
 	]
 	# Text a person typed must not run as a formula when the sheet is opened.
 	body = [[f"'{c}" if isinstance(c, str) and c[:1] in "=+-@" and c else c for c in row] for row in body]
 	return make_xlsx([head, *body], "Claims")
+
+
+def _bank_cells(a):
+	if not a["name"]:
+		return ["", "", ""]
+	return [a["account_name"], a.get("account_number") or f"···· {a['last_four']}", a["ifsc"]]
 
 
 def _safe(name):

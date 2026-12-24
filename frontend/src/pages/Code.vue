@@ -66,7 +66,7 @@ import { useRouter } from 'vue-router'
 import OtpBoxes from '../components/OtpBoxes.vue'
 import BackButton from '../components/BackButton.vue'
 import { sendCode, verifyCode } from '../api'
-import { session, pretty } from '../session'
+import { session, pretty, forgetUser } from '../session'
 
 const router = useRouter()
 const code = ref('')
@@ -104,6 +104,8 @@ async function submit() {
       busy.value = false
       return
     }
+    // Whoever used this phone before leaves nothing behind but their unsent work.
+    await forgetUser()
     // A full load picks up the new session cookie and its CSRF token.
     window.location.replace('/fellowship/welcome')
   } catch (e) {

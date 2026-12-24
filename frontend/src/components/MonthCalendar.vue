@@ -38,7 +38,7 @@
       <p v-else-if="!loading" class="empty">{{ t('Nothing on this day.') }}</p>
     </section>
 
-    <p v-if="loading" class="empty" aria-busy="true">{{ t('Loading…') }}</p>
+    <p v-if="loading && !events.length" class="empty" aria-busy="true">{{ t('Loading…') }}</p>
   </div>
 </template>
 
@@ -85,11 +85,13 @@ const pickedEvents = computed(() => byDay.value[picked.value] || [])
 let ticket = 0
 async function load() {
   const mine = ++ticket
+  events.value = []
   loading.value = true
   error.value = ''
   try {
-    const res = await loadRange(iso(month.value), iso(new Date(month.value.getFullYear(), month.value.getMonth() + 1, 0)), props.fellow)
-    if (mine === ticket) ({ events: events.value, stale: stale.value } = res)
+    const end = new Date(month.value.getFullYear(), month.value.getMonth() + 1, 0)
+    const old = await loadRange(iso(month.value), iso(end), props.fellow, (list) => { if (mine === ticket) events.value = list })
+    if (mine === ticket) stale.value = old
   } catch (e) {
     if (mine !== ticket) return
     events.value = []

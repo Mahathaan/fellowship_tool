@@ -79,6 +79,7 @@ import BackButton from '../../components/BackButton.vue'
 import RecordRow from '../../components/RecordRow.vue'
 import StateBlock from '../../components/StateBlock.vue'
 import { getClient, hideClientName } from '../../api'
+import { seen } from '../../lib/seen'
 import { KIND_LABEL, LAYER_LABEL, recordLink } from '../../lib/records'
 import { t, fmt, day, tv } from '../../i18n'
 
@@ -95,7 +96,7 @@ const stepLink = (s) => (s.doctype === 'New Client Onboarding' ? `/cases/${encod
 async function load() {
   error.value = ''
   try {
-    c.value = await getClient(route.params.name)
+    await seen(`client:${route.params.name}`, () => getClient(route.params.name), (v) => { c.value = v })
     await nextTick()
     heading.value?.focus()
   } catch (e) {

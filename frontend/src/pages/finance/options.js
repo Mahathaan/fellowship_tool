@@ -5,10 +5,7 @@ const today = () => new Date().toLocaleDateString('en-CA')
 export const blankInvoice = (account) => ({ invoice_date: '', files: [], account })
 export const blankClaim = (account) => ({ category: '', record_name: '', files: [], amount: '', account })
 
-const common = (d, what) => ({
-  ...(d.files.length ? {} : { files: what }),
-  ...(d.account ? {} : { account: 'Choose where to pay you.' }),
-})
+const common = (d, what) => (d.files.length ? {} : { files: what })
 
 export const checkInvoice = (_step, d) => ({
   ...(!d.invoice_date ? { invoice_date: 'Enter the date on the invoice.' } : d.invoice_date > today() ? { invoice_date: 'The invoice date cannot be in the future.' } : {}),

@@ -8,7 +8,7 @@
   <Field :label="t('Invoice')" id="files" required group :error="t(errors.files || '')">
     <Files v-model="d.files" accept="image/*,application/pdf" :action="t('Take a photo or choose a file')" :hint="t('PDF, JPG or PNG, up to 10 MB each')" />
   </Field>
-  <PayInto :d="d" :errors="errors" />
+  <PayInto :d="d" />
 </template>
 
 <script setup>

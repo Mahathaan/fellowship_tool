@@ -59,8 +59,13 @@ export function setupPwa() {
   }, 3000)
 }
 
+// A newer build has taken over since this page was opened.
+export let updated = false
+
 export function registerServiceWorker() {
   if (!('serviceWorker' in navigator)) return
+  // The very first worker also "takes over", from nothing.
+  if (navigator.serviceWorker.controller) navigator.serviceWorker.addEventListener('controllerchange', () => { updated = true })
   window.addEventListener('load', () => {
     navigator.serviceWorker.register('/fellowship-sw.js', { scope: '/fellowship' }).catch(() => {})
   })

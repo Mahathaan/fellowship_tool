@@ -1679,8 +1679,6 @@ Waiting for the finance team,वित्त टीमची प्रतीक�
 Waiting for the central team,केंद्रीय टीमची प्रतीक्षा
 Waiting for the state manager,राज्य व्यवस्थापकाची प्रतीक्षा
 My invoices and claims,माझी इनव्हॉइस आणि दावे
-"First, tell us where to pay you",आधी पैसे कुठे द्यायचे ते सांगा
-You fill this once. Then you can send invoices and claims.,हे एकदाच भरायचे आहे. मग तुम्ही इनव्हॉइस आणि दावे पाठवू शकता.
 Add bank account,बँक खाते जोडा
 Add invoice,इनव्हॉइस जोडा
 Claim a reimbursement,खर्चाच्या परतफेडीचा दावा करा
@@ -1700,7 +1698,6 @@ What was it for?,हे कशासाठी होते?
 You have no records of this kind yet.,या प्रकारची तुमची एकही नोंद अजून नाही.
 Add as many as you need,हवी तितकी जोडा
 "Total of the bills, in rupees","बिलांची एकूण रक्कम, रुपयांत"
-Choose where to pay you.,पैसे कुठे द्यायचे ते निवडा.
 Enter the date on the invoice.,इनव्हॉइसवरील तारीख लिहा.
 The invoice date cannot be in the future.,इनव्हॉइसची तारीख पुढची असू शकत नाही.
 Choose what the bills were for.,बिले कशासाठी होती ते निवडा.
@@ -1848,3 +1845,5 @@ Case updates due,प्रकरणांची माहिती बाकी
 Coming up tomorrow,उद्या काय आहे
 On the calendar: {0}. Fellows: {1}. Tap to see who has what.,कॅलेंडरवर: {0}. फेलो: {1}. कोणाचे काय आहे ते पाहण्यासाठी टॅप करा.
 This fellow is not in your team.,हे फेलो तुमच्या टीममध्ये नाहीत.
+No bank account added yet.,अजून बँक खाते जोडलेले नाही.
+You can send claims without one. The finance team needs it to pay you.,तुम्ही याशिवायही दावे पाठवू शकता. पैसे देण्यासाठी वित्त टीमला याची गरज लागेल.

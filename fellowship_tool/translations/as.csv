@@ -1679,8 +1679,6 @@ Waiting for the finance team,বিত্ত দলৰ অপেক্ষাত
 Waiting for the central team,কেন্দ্ৰীয় দলৰ অপেক্ষাত
 Waiting for the state manager,ৰাজ্যিক মেনেজাৰৰ অপেক্ষাত
 My invoices and claims,মোৰ ইনভইচ আৰু দাবী
-"First, tell us where to pay you",প্ৰথমে কওক ক'ত টকা দিম
-You fill this once. Then you can send invoices and claims.,ইয়াক এবাৰেই ভৰাব লাগে। তাৰ পিছত ইনভইচ আৰু দাবী পঠাব পাৰিব।
 Add bank account,বেংক একাউণ্ট যোগ কৰক
 Add invoice,ইনভইচ যোগ কৰক
 Claim a reimbursement,খৰচ ঘূৰাই বিচাৰক
@@ -1700,7 +1698,6 @@ What was it for?,ই কিহৰ বাবে আছিল?
 You have no records of this kind yet.,এনে ধৰণৰ ৰেকৰ্ড আপোনাৰ এতিয়াও নাই।
 Add as many as you need,যিমান লাগে সিমান যোগ কৰক
 "Total of the bills, in rupees","বিলৰ মুঠ, টকাত"
-Choose where to pay you.,ক'ত টকা দিম বাছক।
 Enter the date on the invoice.,ইনভইচৰ তাৰিখ লিখক।
 The invoice date cannot be in the future.,ইনভইচৰ তাৰিখ ভৱিষ্যতৰ হ'ব নোৱাৰে।
 Choose what the bills were for.,বিলবোৰ কিহৰ বাবে আছিল বাছক।
@@ -1848,3 +1845,5 @@ Case updates due,গোচৰৰ আপডেট বাকী
 Coming up tomorrow,কাইলৈ কি কি আছে
 On the calendar: {0}. Fellows: {1}. Tap to see who has what.,কেলেণ্ডাৰত: {0}। ফেল’: {1}। কাৰ কি আছে চাবলৈ টেপ কৰক।
 This fellow is not in your team.,এই ফেল’ আপোনাৰ দলত নাই।
+No bank account added yet.,এতিয়ালৈকে কোনো বেংক একাউণ্ট যোগ কৰা হোৱা নাই।
+You can send claims without one. The finance team needs it to pay you.,ইয়াৰ অবিহনেও আপুনি দাবী পঠিয়াব পাৰে। আপোনাক ধন দিবলৈ বিত্ত দলক এইটো লাগিব।

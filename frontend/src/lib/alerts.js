@@ -2,11 +2,13 @@
 // (the notices), so clearing a notice clears the dot too.
 import { reactive } from 'vue'
 import { alerts, markApprovalSeen } from '../api'
+import { seen } from './seen'
 
 export const attention = reactive({ count: 0, approvals: [], comments: [], hearings: [], validated: [], flagged: [], questions: [], waiting: [], overdue: [], overdue_total: 0, validations: 0, partners: 0, applications: 0, finance: { to_approve: 0, sent_back: 0 }, loaded: false })
 
-export async function loadAlerts() {
-  const a = await alerts()
+export const loadAlerts = () => (attention.loaded ? alerts().then(show) : seen('alerts', alerts, show))
+
+function show(a) {
   attention.count = a.count
   attention.approvals = a.approvals || []
   attention.comments = a.comments || []
