@@ -24,7 +24,7 @@
         </ul>
       </section>
       <p v-if="!loading && !agenda.length && !error" class="empty">{{ t('Nothing in the next 60 days.') }}</p>
-      <p v-if="loading" class="empty" aria-busy="true">{{ t('Loading…') }}</p>
+      <p v-if="loading && !agenda.length" class="empty" aria-busy="true">{{ t('Loading…') }}</p>
     </template>
 
     <RouterLink to="/add/awareness" class="plan"><Icon name="plus" />{{ t('Plan a session') }}</RouterLink>
@@ -68,7 +68,7 @@ async function load() {
   loading.value = true
   error.value = ''
   try {
-    ({ events: events.value, stale: stale.value } = await loadRange(todayIso, iso(end)))
+    stale.value = await loadRange(todayIso, iso(end), null, (list) => { events.value = list })
   } catch (e) {
     events.value = []
     error.value = e.message

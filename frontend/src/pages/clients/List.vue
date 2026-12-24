@@ -23,7 +23,7 @@
           :status="{ label: LAYER_LABEL[c.layer] || c.layer, tone: 'info' }" />
       </li>
     </ul>
-    <StateBlock v-if="loading" kind="loading" />
+    <StateBlock v-if="loading && !rows.length" kind="loading" />
     <StateBlock v-else-if="!error && !rows.length" kind="empty"
       :title="search ? t('No client matches “{0}”', search) : t('No clients yet')"
       :message="search ? t('Check the spelling, or search by phone number.') : t('Clients you add, or flag at an awareness session, appear here.')" />
@@ -38,8 +38,8 @@ import BackButton from '../../components/BackButton.vue'
 import Icon from '../../components/Icon.vue'
 import RecordRow from '../../components/RecordRow.vue'
 import StateBlock from '../../components/StateBlock.vue'
-import { listClients, isOffline } from '../../api'
-import * as store from '../../lib/store'
+import { listClients } from '../../api'
+import { seen } from '../../lib/seen'
 import { LAYER_LABEL } from '../../lib/records'
 import { t, fmt, day } from '../../i18n'
 
@@ -50,7 +50,6 @@ const total = ref(null)
 const loading = ref(false)
 const error = ref('')
 const stale = ref(false)
-const CACHE = 'clients:last'
 
 const short = (d) => fmt(day(d), { day: 'numeric', month: 'short' })
 const sub = (c) => (c.next_hearing ? t('Next hearing {0}', short(c.next_hearing)) : [c.place, c.since && t('since {0}', short(c.since))].filter(Boolean).join(' · '))
@@ -62,20 +61,15 @@ async function load(more = false) {
   error.value = ''
   const args = { search: search.value.trim() || null, start: more ? rows.value.length : 0, limit: 30 }
   try {
-    const res = await listClients(args)
-    if (mine !== ticket) return
-    rows.value = more ? [...rows.value, ...res.clients] : res.clients
-    total.value = res.total
-    stale.value = false
-    if (!args.search && !args.start) store.set(CACHE, res).catch(() => {})
+    const show = (res) => {
+      if (mine !== ticket) return
+      rows.value = more ? [...rows.value, ...res.clients] : res.clients
+      total.value = res.total
+    }
+    const old = args.search || more ? show(await listClients(args)) : await seen('clients', () => listClients(args), show)
+    if (mine === ticket) stale.value = !!old
   } catch (e) {
-    if (mine !== ticket) return
-    const cached = !args.search && isOffline(e) ? await store.get(CACHE).catch(() => null) : null
-    if (cached) {
-      rows.value = cached.clients
-      total.value = cached.total
-      stale.value = true
-    } else error.value = e.message
+    if (mine === ticket) error.value = e.message
   } finally {
     if (mine === ticket) loading.value = false
   }

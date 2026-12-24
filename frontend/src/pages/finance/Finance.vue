@@ -7,14 +7,9 @@
       <h1>{{ manager ? t('My invoices and claims') : t('Finance') }}</h1>
     </header>
 
-    <div v-if="money.accounts.length" class="add">
+    <div class="add">
       <RouterLink to="/add/invoice" class="button solid">{{ t('Add invoice') }}</RouterLink>
       <RouterLink to="/add/reimbursement" class="button">{{ t('Claim a reimbursement') }}</RouterLink>
-    </div>
-    <div v-else-if="money.fresh" class="callout first">
-      <strong>{{ t('First, tell us where to pay you') }}</strong>
-      <p>{{ t('You fill this once. Then you can send invoices and claims.') }}</p>
-      <RouterLink to="/finance/account" class="button solid">{{ t('Add bank account') }}</RouterLink>
     </div>
 
     <OutboxNotice />
@@ -36,15 +31,16 @@
       <p v-else-if="!error" class="empty" aria-busy="true">{{ t('Loading…') }}</p>
     </section>
 
-    <section v-if="money.accounts.length">
+    <section>
       <h2 class="section-title">{{ t('Bank accounts') }}</h2>
+      <p v-if="!money.accounts.length && money.fresh" class="empty">{{ t('You can send claims without one. The finance team needs it to pay you.') }}</p>
       <ul class="rows">
         <li v-for="a in money.accounts" :key="a.name" class="account">
           <span><strong>{{ accountLabel(a) }}</strong><small>{{ a.ifsc }}{{ a.is_default ? ` · ${t('Used unless you choose another')}` : '' }}</small></span>
           <RouterLink :to="{ path: '/finance/account', query: { edit: a.name } }">{{ t('Change') }}</RouterLink>
         </li>
       </ul>
-      <RouterLink to="/finance/account" class="more">{{ t('Add another account') }}</RouterLink>
+      <RouterLink to="/finance/account" class="more">{{ money.accounts.length ? t('Add another account') : t('Add bank account') }}</RouterLink>
     </section>
   </main>
 </template>

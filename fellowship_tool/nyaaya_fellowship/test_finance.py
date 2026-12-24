@@ -222,3 +222,15 @@ class TestFinance(FrappeTestCase):
 		self.assertNotIn(doc.name, names(person=RAVI))
 		self.assertNotIn(doc.name, names(month="2020-01"))
 		self.assertRaises(frappe.ValidationError, names, month="x' or 1=1")
+
+	def test_a_claim_needs_no_account_until_it_is_paid(self):
+		frappe.set_user(RAVI)
+		for a in finance.mine()["accounts"]:
+			frappe.db.set_value("Bank Account Detail", a["name"], "retired", 1)
+		doc = frappe.get_doc({
+			"doctype": "Finance Claim", "claim_type": "Invoice", "invoice_date": "2026-12-01", "person": RAVI,
+		}).insert()
+		self.assertIsNone(finance.claim(doc.name)["account"]["name"])
+		self.assertEqual(finance._bank_cells(finance.claim(doc.name)["account"]), ["", "", ""])
+		added = finance.save_account("Ravi", NUMBER, "ABCD0123456")[0]["name"]
+		self.assertEqual(frappe.db.get_value("Finance Claim", doc.name, "account"), added)

@@ -1679,8 +1679,6 @@ Waiting for the finance team,ଅର୍ଥ ଦଳର ଅପେକ୍ଷାରେ
 Waiting for the central team,କେନ୍ଦ୍ରୀୟ ଦଳର ଅପେକ୍ଷାରେ
 Waiting for the state manager,ରାଜ୍ୟ ପରିଚାଳକଙ୍କ ଅପେକ୍ଷାରେ
 My invoices and claims,ମୋର ଇନଭଏସ ଓ ଦାବି
-"First, tell us where to pay you",ପ୍ରଥମେ କୁହନ୍ତୁ କେଉଁଠି ଟଙ୍କା ଦେବୁ
-You fill this once. Then you can send invoices and claims.,ଏହା ଥରେ ମାତ୍ର ଭରିବେ। ତା'ପରେ ଇନଭଏସ ଓ ଦାବି ପଠାଇପାରିବେ।
 Add bank account,ବ୍ୟାଙ୍କ ଖାତା ଯୋଡ଼ନ୍ତୁ
 Add invoice,ଇନଭଏସ ଯୋଡ଼ନ୍ତୁ
 Claim a reimbursement,ଖର୍ଚ୍ଚ ଫେରସ୍ତ ଦାବି କରନ୍ତୁ
@@ -1700,7 +1698,6 @@ What was it for?,ଏହା କାହିଁକି ଥିଲା?
 You have no records of this kind yet.,ଏହି ପ୍ରକାରର ରେକର୍ଡ ଆପଣଙ୍କର ଏପର୍ଯ୍ୟନ୍ତ ନାହିଁ।
 Add as many as you need,ଯେତେ ଦରକାର ଯୋଡ଼ନ୍ତୁ
 "Total of the bills, in rupees","ବିଲର ମୋଟ, ଟଙ୍କାରେ"
-Choose where to pay you.,କେଉଁଠି ଟଙ୍କା ଦେବୁ ବାଛନ୍ତୁ।
 Enter the date on the invoice.,ଇନଭଏସର ତାରିଖ ଲେଖନ୍ତୁ।
 The invoice date cannot be in the future.,ଇନଭଏସ ତାରିଖ ଭବିଷ୍ୟତର ହୋଇପାରିବ ନାହିଁ।
 Choose what the bills were for.,ବିଲଗୁଡ଼ିକ କାହିଁକି ଥିଲା ବାଛନ୍ତୁ।
@@ -1848,3 +1845,5 @@ Case updates due,ମାମଲା ଅପଡେଟ୍ ବାକି
 Coming up tomorrow,କାଲି କ’ଣ ଅଛି
 On the calendar: {0}. Fellows: {1}. Tap to see who has what.,କ୍ୟାଲେଣ୍ଡରରେ: {0}। ଫେଲୋ: {1}। କାହାର କ’ଣ ଅଛି ଦେଖିବାକୁ ଟ୍ୟାପ୍ କରନ୍ତୁ।
 This fellow is not in your team.,ଏହି ଫେଲୋ ଆପଣଙ୍କ ଦଳରେ ନାହାଁନ୍ତି।
+No bank account added yet.,ଏପର୍ଯ୍ୟନ୍ତ କୌଣସି ବ୍ୟାଙ୍କ ଖାତା ଯୋଡ଼ାଯାଇନାହିଁ।
+You can send claims without one. The finance team needs it to pay you.,ଏହା ବିନା ମଧ୍ୟ ଆପଣ ଦାବି ପଠାଇପାରିବେ। ଆପଣଙ୍କୁ ଅର୍ଥ ଦେବାକୁ ଅର୍ଥ ଦଳକୁ ଏହା ଦରକାର।

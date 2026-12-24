@@ -61,7 +61,8 @@ class FinanceClaim(Document):
 			frappe.throw(_("Upload the file to this claim."), frappe.PermissionError)
 
 	def _check_account(self):
-		if frappe.db.get_value("Bank Account Detail", self.account, "user") != self.person:
+		# Optional: it can be added any time before the finance team pays.
+		if self.account and frappe.db.get_value("Bank Account Detail", self.account, "user") != self.person:
 			frappe.throw(_("Choose one of your own bank accounts."))
 
 	def _check_invoice(self):

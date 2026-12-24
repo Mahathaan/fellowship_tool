@@ -1679,8 +1679,6 @@ Waiting for the finance team,ਵਿੱਤ ਟੀਮ ਦੀ ਉਡੀਕ ਹੈ
 Waiting for the central team,ਕੇਂਦਰੀ ਟੀਮ ਦੀ ਉਡੀਕ ਹੈ
 Waiting for the state manager,ਰਾਜ ਮੈਨੇਜਰ ਦੀ ਉਡੀਕ ਹੈ
 My invoices and claims,ਮੇਰੇ ਇਨਵੌਇਸ ਅਤੇ ਦਾਅਵੇ
-"First, tell us where to pay you",ਪਹਿਲਾਂ ਦੱਸੋ ਕਿ ਭੁਗਤਾਨ ਕਿੱਥੇ ਕਰਨਾ ਹੈ
-You fill this once. Then you can send invoices and claims.,ਇਹ ਇੱਕ ਵਾਰ ਹੀ ਭਰਨਾ ਹੈ। ਫਿਰ ਤੁਸੀਂ ਇਨਵੌਇਸ ਅਤੇ ਦਾਅਵੇ ਭੇਜ ਸਕਦੇ ਹੋ।
 Add bank account,ਬੈਂਕ ਖਾਤਾ ਜੋੜੋ
 Add invoice,ਇਨਵੌਇਸ ਜੋੜੋ
 Claim a reimbursement,ਖਰਚੇ ਦੀ ਵਾਪਸੀ ਮੰਗੋ
@@ -1700,7 +1698,6 @@ What was it for?,ਇਹ ਕਿਸ ਲਈ ਸੀ?
 You have no records of this kind yet.,ਇਸ ਕਿਸਮ ਦਾ ਤੁਹਾਡਾ ਕੋਈ ਰਿਕਾਰਡ ਅਜੇ ਨਹੀਂ ਹੈ।
 Add as many as you need,ਜਿੰਨੇ ਚਾਹੀਦੇ ਹਨ ਜੋੜੋ
 "Total of the bills, in rupees","ਬਿੱਲਾਂ ਦਾ ਕੁੱਲ, ਰੁਪਏ ਵਿੱਚ"
-Choose where to pay you.,ਚੁਣੋ ਕਿ ਭੁਗਤਾਨ ਕਿੱਥੇ ਕਰਨਾ ਹੈ।
 Enter the date on the invoice.,ਇਨਵੌਇਸ ਦੀ ਮਿਤੀ ਭਰੋ।
 The invoice date cannot be in the future.,ਇਨਵੌਇਸ ਦੀ ਮਿਤੀ ਅੱਗੇ ਦੀ ਨਹੀਂ ਹੋ ਸਕਦੀ।
 Choose what the bills were for.,ਚੁਣੋ ਕਿ ਬਿੱਲ ਕਿਸ ਲਈ ਸਨ।
@@ -1848,3 +1845,5 @@ Case updates due,ਮਾਮਲੇ ਦੇ ਅੱਪਡੇਟ ਬਾਕੀ
 Coming up tomorrow,ਕੱਲ੍ਹ ਕੀ-ਕੀ ਹੈ
 On the calendar: {0}. Fellows: {1}. Tap to see who has what.,"ਕੈਲੰਡਰ ਵਿੱਚ: {0}। ਫੈਲੋ: {1}। ਕਿਸ ਦਾ ਕੀ ਹੈ, ਦੇਖਣ ਲਈ ਟੈਪ ਕਰੋ।"
 This fellow is not in your team.,ਇਹ ਫੈਲੋ ਤੁਹਾਡੀ ਟੀਮ ਵਿੱਚ ਨਹੀਂ ਹੈ।
+No bank account added yet.,ਹਾਲੇ ਕੋਈ ਬੈਂਕ ਖਾਤਾ ਨਹੀਂ ਜੋੜਿਆ ਗਿਆ।
+You can send claims without one. The finance team needs it to pay you.,ਤੁਸੀਂ ਇਸ ਤੋਂ ਬਿਨਾਂ ਵੀ ਦਾਅਵੇ ਭੇਜ ਸਕਦੇ ਹੋ। ਤੁਹਾਨੂੰ ਭੁਗਤਾਨ ਕਰਨ ਲਈ ਵਿੱਤ ਟੀਮ ਨੂੰ ਇਸ ਦੀ ਲੋੜ ਹੋਵੇਗੀ।

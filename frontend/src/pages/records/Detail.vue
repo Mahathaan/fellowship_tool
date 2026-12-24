@@ -149,7 +149,7 @@ import BackButton from '../../components/BackButton.vue'
 import Icon from '../../components/Icon.vue'
 import FixField from '../../components/form/FixField.vue'
 import { getRecord, getComments, addComment, resubmit, uploadFile, deleteRecord } from '../../api'
-import { KIND_LABEL, badge } from '../../lib/records'
+import { DOCTYPE_SLUG, KIND_LABEL, badge } from '../../lib/records'
 import { size } from '../../lib/image'
 import { t, fmt, day, tv } from '../../i18n'
 
@@ -257,21 +257,22 @@ Comment.props = ['c']
 
 async function load() {
   error.value = ''
+  loadComments()
   try {
     rec.value = await getRecord(route.params.slug, route.params.name)
     fixes.value = Object.fromEntries((rec.value.flags || []).map((f) => [f.fieldname, f.value ?? '']))
     await nextTick()
     heading.value?.focus()
-    loadComments()
   } catch (e) {
     error.value = e.message
   }
 }
 
+const DOCTYPE = Object.fromEntries(Object.entries(DOCTYPE_SLUG).map(([doctype, slug]) => [slug, doctype]))
 async function loadComments() {
   commentsError.value = ''
   try {
-    comments.value = await getComments(rec.value.doctype, rec.value.name)
+    comments.value = await getComments(DOCTYPE[route.params.slug], route.params.name)
   } catch (e) {
     commentsError.value = e.message
   }

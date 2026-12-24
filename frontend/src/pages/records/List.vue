@@ -77,7 +77,8 @@ import Icon from '../../components/Icon.vue'
 import RecordRow from '../../components/RecordRow.vue'
 import StateBlock from '../../components/StateBlock.vue'
 import OfflineBanner from '../../components/OfflineBanner.vue'
-import { listRecords, isOffline } from '../../api'
+import { listRecords } from '../../api'
+import { seen } from '../../lib/seen'
 import * as store from '../../lib/store'
 import { KIND_LABEL, badge, draftSummary, outboxSummary, groupByWhen } from '../../lib/records'
 import { t, fmt, day } from '../../i18n'
@@ -113,7 +114,6 @@ const EMPTY_FOR = {
   },
 }
 const EMPTY = computed(() => EMPTY_FOR[overseer ? 'overseer' : 'fellow'][show.value === 'flagged' ? 'flagged' : 'any'])
-const CACHE = 'records:last'
 
 const search = ref('')
 const kind = ref(KINDS.some((k) => k.value === route.query.kind) ? route.query.kind : '')
@@ -151,23 +151,17 @@ async function load(more = false) {
   }
   const plain = !args.kind && !args.search && !args.status && !args.start
   try {
-    const res = await listRecords(args)
-    if (mine !== ticket) return
-    rows.value = more ? [...rows.value, ...res.records] : res.records
-    total.value = res.total
-    stale.value = false
-    if (plain) store.set(CACHE, res).catch(() => {})
+    const show = (res) => {
+      if (mine !== ticket) return
+      rows.value = more ? [...rows.value, ...res.records] : res.records
+      total.value = res.total
+    }
+    const old = plain ? await seen('records', () => listRecords(args), show) : show(await listRecords(args))
+    if (mine === ticket) stale.value = !!old
   } catch (e) {
     if (mine !== ticket) return
-    const cached = plain && isOffline(e) ? await store.get(CACHE).catch(() => null) : null
-    if (cached) {
-      rows.value = cached.records
-      total.value = cached.total
-      stale.value = true
-    } else {
-      error.value = e.message
-      if (!more) rows.value = []
-    }
+    error.value = e.message
+    if (!more) rows.value = []
   } finally {
     if (mine === ticket) loading.value = false
   }

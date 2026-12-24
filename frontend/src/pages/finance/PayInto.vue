@@ -1,6 +1,6 @@
 <template>
-  <Field :label="t('Pay into')" id="account" required :error="t(errors.account || '')">
-    <SelectBox v-if="money.accounts.length" id="account" v-model="d.account" :options="accountOptions()" :invalid="!!errors.account" />
+  <Field :label="t('Pay into')" id="account" :hint="money.accounts.length ? '' : t('You can send claims without one. The finance team needs it to pay you.')">
+    <SelectBox v-if="money.accounts.length" id="account" v-model="d.account" :options="accountOptions()" />
     <RouterLink to="/finance/account" class="new">{{ money.accounts.length ? t('Add another account') : t('Add bank account') }}</RouterLink>
   </Field>
 </template>
@@ -12,7 +12,7 @@ import SelectBox from '../../components/form/SelectBox.vue'
 import { money, accountOptions } from '../../lib/finance'
 import { t } from '../../i18n'
 
-const props = defineProps({ d: Object, errors: Object })
+const props = defineProps({ d: Object })
 // An account corrected since this draft was started is replaced by a new one.
 watchEffect(() => {
   if (money.accounts.length && !money.accounts.some((a) => a.name === props.d.account))

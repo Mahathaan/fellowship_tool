@@ -27,7 +27,8 @@
         <section v-if="!c.own">
           <h2 class="section-title">{{ t('Pay into') }}</h2>
           <p v-if="c.account.changed" class="callout warn">{{ t('The bank account was changed after this was approved. Check with them before you pay.') }}</p>
-          <dl class="card">
+          <p v-if="!c.account.name" class="empty">{{ t('No bank account added yet.') }}</p>
+          <dl v-else class="card">
             <div><dt>{{ t('Name on the account') }}</dt><dd>{{ c.account.account_name }}</dd></div>
             <div><dt>{{ t('Account number') }}</dt><dd>{{ c.account.account_number || `···· ${c.account.last_four}` }}</dd></div>
             <div><dt>{{ t('IFSC code') }}</dt><dd>{{ c.account.ifsc }}</dd></div>

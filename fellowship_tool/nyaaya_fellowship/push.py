@@ -13,9 +13,9 @@ import json
 import frappe
 from frappe import _
 from frappe.utils import add_days, get_url, nowdate
-from py_vapid import Vapid02
-from py_vapid.utils import b64urlencode
-from pywebpush import WebPushException, webpush
+
+# pywebpush and py_vapid load inside the functions that send: they bring in a whole
+# HTTP client, and nearly every request imports this module without sending anything.
 
 TTL = 24 * 3600
 SUBJECT = "mailto:friends@mahathaan.com"
@@ -25,6 +25,7 @@ MAX_ENDPOINT = 1000
 
 def _encode(key):
 	from cryptography.hazmat.primitives.serialization import Encoding, PublicFormat
+	from py_vapid.utils import b64urlencode
 
 	return b64urlencode(key.public_bytes(Encoding.X962, PublicFormat.UncompressedPoint))
 
@@ -33,6 +34,9 @@ def _settings():
 	"""The signing keys. Created on first use so no one ever handles the private half."""
 	settings = frappe.get_single("Push Settings")
 	if not settings.public_key:
+		from py_vapid import Vapid02
+		from py_vapid.utils import b64urlencode
+
 		vapid = Vapid02()
 		vapid.generate_keys()
 		settings.public_key = _encode(vapid.public_key)
@@ -111,6 +115,8 @@ def send(users, title, body, path, args=()):
 
 
 def _push(sub, payload, private_key):
+	from pywebpush import WebPushException, webpush
+
 	try:
 		webpush(
 			{"endpoint": sub.endpoint, "keys": {"p256dh": sub.p256dh, "auth": sub.auth}},

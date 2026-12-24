@@ -57,6 +57,7 @@
 import { ref, computed, onMounted } from 'vue'
 import StateBlock from '../../components/StateBlock.vue'
 import { office } from '../../api'
+import { seen } from '../../lib/seen'
 import { downloadCsv } from '../../lib/csv'
 import { session } from '../../session'
 import { attention } from '../../lib/alerts'
@@ -83,9 +84,10 @@ function exportCsv() {
 async function load() {
   error.value = ''
   try {
-    const res = await office('fellows')
-    rows.value = res.fellows
-    districts.value = res.districts
+    await seen('fellows', () => office('fellows'), (res) => {
+      rows.value = res.fellows
+      districts.value = res.districts
+    })
   } catch (e) {
     error.value = e.message
   }

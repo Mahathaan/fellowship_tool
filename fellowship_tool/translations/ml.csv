@@ -1679,8 +1679,6 @@ Waiting for the finance team,ധനകാര്യ ടീമിനായി ക�
 Waiting for the central team,കേന്ദ്ര ടീമിനായി കാത്തിരിക്കുന്നു
 Waiting for the state manager,സംസ്ഥാന മാനേജർക്കായി കാത്തിരിക്കുന്നു
 My invoices and claims,എന്റെ ഇൻവോയ്‌സുകളും ക്ലെയിമുകളും
-"First, tell us where to pay you","ആദ്യം, എവിടെ പണം നൽകണമെന്ന് പറയുക"
-You fill this once. Then you can send invoices and claims.,ഇത് ഒരിക്കൽ മാത്രം പൂരിപ്പിച്ചാൽ മതി. പിന്നെ ഇൻവോയ്‌സുകളും ക്ലെയിമുകളും അയയ്ക്കാം.
 Add bank account,ബാങ്ക് അക്കൗണ്ട് ചേർക്കുക
 Add invoice,ഇൻവോയ്‌സ് ചേർക്കുക
 Claim a reimbursement,ചെലവ് തിരികെ ആവശ്യപ്പെടുക
@@ -1700,7 +1698,6 @@ What was it for?,ഇത് എന്തിനായിരുന്നു?
 You have no records of this kind yet.,ഇത്തരം രേഖകൾ നിങ്ങൾക്ക് ഇതുവരെ ഇല്ല.
 Add as many as you need,ആവശ്യമുള്ളത്ര ചേർക്കുക
 "Total of the bills, in rupees","ബില്ലുകളുടെ ആകെ തുക, രൂപയിൽ"
-Choose where to pay you.,എവിടെ പണം നൽകണമെന്ന് തിരഞ്ഞെടുക്കുക.
 Enter the date on the invoice.,ഇൻവോയ്‌സിലെ തീയതി എഴുതുക.
 The invoice date cannot be in the future.,ഇൻവോയ്‌സ് തീയതി ഭാവിയിലാകരുത്.
 Choose what the bills were for.,ബില്ലുകൾ എന്തിനായിരുന്നു എന്ന് തിരഞ്ഞെടുക്കുക.
@@ -1848,3 +1845,5 @@ Case updates due,കേസ് അപ്ഡേറ്റുകൾ ബാക്ക�
 Coming up tomorrow,നാളെ എന്തൊക്കെ
 On the calendar: {0}. Fellows: {1}. Tap to see who has what.,കലണ്ടറിൽ: {0}. ഫെലോകൾ: {1}. ആർക്ക് എന്താണെന്ന് കാണാൻ ടാപ്പ് ചെയ്യുക.
 This fellow is not in your team.,ഈ ഫെലോ നിങ്ങളുടെ ടീമിലില്ല.
+No bank account added yet.,ഇതുവരെ ബാങ്ക് അക്കൗണ്ട് ചേർത്തിട്ടില്ല.
+You can send claims without one. The finance team needs it to pay you.,ഇതില്ലാതെയും ക്ലെയിമുകൾ അയയ്ക്കാം. പണം നൽകാൻ ഫിനാൻസ് ടീമിന് ഇത് ആവശ്യമാണ്.

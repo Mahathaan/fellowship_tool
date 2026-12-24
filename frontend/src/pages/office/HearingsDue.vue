@@ -34,6 +34,7 @@
 import { ref, onMounted } from 'vue'
 import StateBlock from '../../components/StateBlock.vue'
 import { caseUpdates } from '../../api'
+import { seen } from '../../lib/seen'
 import { session } from '../../session'
 import { t, tv, fmt, day } from '../../i18n'
 
@@ -45,7 +46,7 @@ const error = ref('')
 async function load() {
   error.value = ''
   try {
-    rows.value = await caseUpdates('overdue')
+    await seen('overdue', () => caseUpdates('overdue'), (v) => { rows.value = v })
   } catch (e) {
     error.value = e.message
   }

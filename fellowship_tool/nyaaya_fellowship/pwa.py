@@ -6,6 +6,9 @@ records, a State Manager's only their state, and so on. One round trip per
 screen — fellows load this on 2G.
 """
 
+import hashlib
+import json
+
 import requests
 
 import frappe
@@ -68,10 +71,16 @@ VALIDATOR_ROLES_UI = (MANAGER_ROLE, COORDINATOR_ROLE, IT_ROLE)
 
 
 @frappe.whitelist()
-def bootstrap():
-	"""Who am I: the app decides its landing page from `role`."""
+def bootstrap(have=None):
+	"""Who am I: the app decides its landing page from `role`.
+
+	The translations are the bulk of this answer, so a phone says which ones it
+	`have`s and gets None for `messages` when they are still the same."""
 	user = frappe.session.user
 	roles = frappe.get_roles(user)
+	# English needs none.
+	messages = {} if frappe.local.lang == "en" else frappe.translate.get_all_translations(frappe.local.lang)
+	version = hashlib.md5(json.dumps(messages, sort_keys=True).encode(), usedforsecurity=False).hexdigest()
 	return {
 		"user": user,
 		"full_name": frappe.utils.get_fullname(user),
@@ -79,8 +88,10 @@ def bootstrap():
 		"roles": roles,
 		"state": frappe.db.get_value("User", user, "assigned_state") or "",
 		"lang": frappe.local.lang,
-		# The app's own strings, in the user's language. English needs none.
-		"messages": {} if frappe.local.lang == "en" else frappe.translate.get_all_translations(frappe.local.lang),
+		"messages": None if have == version else messages,
+		"version": version,
+		# The page may come from the phone's own store, with an old token in it.
+		"csrf_token": frappe.sessions.get_csrf_token(),
 	}
 
 

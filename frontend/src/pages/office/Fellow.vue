@@ -3,17 +3,16 @@
 <template>
   <div class="office-page">
     <BackButton @back="back" />
-    <StateBlock v-if="error && !fellow" kind="error" :message="error" @retry="open" />
-    <StateBlock v-else-if="!fellow" kind="loading" />
+    <StateBlock v-if="error && !fellow && !rows.length" kind="error" :message="error" @retry="open" />
     <template v-else>
-      <div class="head">
+      <div v-if="fellow" class="head">
         <div>
           <h1>{{ fellow.full_name }}</h1>
           <p class="sub">{{ [tv(fellow.state), total !== null && t(total === 1 ? '1 record' : '{0} records', total)].filter(Boolean).join(' · ') }}</p>
         </div>
       </div>
       <div class="columns">
-        <section :aria-label="t('Calendar')"><MonthCalendar :fellow="fellow.user" /></section>
+        <section :aria-label="t('Calendar')"><MonthCalendar :fellow="user" /></section>
         <section class="block">
           <h2 class="section-title">{{ t('All records') }}</h2>
           <div class="filters">
@@ -46,6 +45,7 @@ import MonthCalendar from '../../components/MonthCalendar.vue'
 import RecordRow from '../../components/RecordRow.vue'
 import StateBlock from '../../components/StateBlock.vue'
 import { office, listRecords } from '../../api'
+import { seen } from '../../lib/seen'
 import { KIND_LABEL, badge } from '../../lib/records'
 import { t, tv, fmt, day } from '../../i18n'
 
@@ -53,6 +53,7 @@ const KINDS = ['awareness', 'counselling', 'prelitigation', 'onboarding', 'activ
 const PAGE = 30
 const route = useRoute()
 const router = useRouter()
+const user = route.params.user
 const fellow = ref(null)
 const rows = ref([])
 const total = ref(null)
@@ -69,7 +70,7 @@ async function load(more = false) {
   loading.value = true
   error.value = ''
   try {
-    const res = await listRecords({ fellow: fellow.value.user, kind: kind.value || null, start: rows.value.length, limit: PAGE })
+    const res = await listRecords({ fellow: user, kind: kind.value || null, start: rows.value.length, limit: PAGE })
     if (mine !== ticket) return
     rows.value.push(...res.records)
     total.value = res.total
@@ -81,9 +82,9 @@ async function load(more = false) {
 }
 async function open() {
   error.value = ''
+  load()
   try {
-    fellow.value = await office('fellow', { user: route.params.user })
-    load()
+    await seen(`fellow:${user}`, () => office('fellow', { user }), (v) => { fellow.value = v })
   } catch (e) {
     error.value = e.message
   }
