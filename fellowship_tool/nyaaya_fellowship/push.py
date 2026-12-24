@@ -76,9 +76,9 @@ def unsubscribe(endpoint):
 	frappe.db.delete("Push Subscription", {"endpoint_hash": key, "user": frappe.session.user})
 
 
-def notify(users, title, body, path="/fellowship/alerts"):
+def notify(users, title, body, path="/fellowship/alerts", args=()):
 	"""Queue a push to `users`. `title` and `body` are English message ids; each
-	person gets them in their own language. Never raises: a notification is never
+	person gets them in their own language, with `args` in the gaps of `body`. Never raises: a notification is never
 	a reason to fail the save that caused it."""
 	users = sorted({u for u in users if u and u != frappe.session.user})
 	if not users or frappe.flags.in_import or frappe.flags.in_test:
@@ -92,19 +92,20 @@ def notify(users, title, body, path="/fellowship/alerts"):
 			title=title,
 			body=body,
 			path=path,
+			args=args,
 		)
 	except Exception:
 		frappe.log_error(title="Push enqueue failed", message=frappe.get_traceback())
 
 
-def send(users, title, body, path):
+def send(users, title, body, path, args=()):
 	private_key = _settings().get_password("private_key")
 	for user in users:
 		subs = frappe.get_all("Push Subscription", filters={"user": user}, fields=["name", "endpoint", "p256dh", "auth"])
 		if not subs:
 			continue
 		lang = frappe.db.get_value("User", user, "language") or None
-		payload = json.dumps({"title": _(title, lang=lang), "body": _(body, lang=lang), "url": get_url(path)})
+		payload = json.dumps({"title": _(title, lang=lang), "body": _(body, lang=lang).format(*args), "url": get_url(path)})
 		for sub in subs:
 			_push(sub, payload, private_key)
 
@@ -130,8 +131,9 @@ def _push(sub, payload, private_key):
 
 
 def daily():
-	"""Tomorrow's hearings and follow-ups, to the fellow who owns each."""
-	from fellowship_tool.nyaaya_fellowship import case_updates
+	"""Every evening: tomorrow's hearings and follow-ups to the fellow who owns each,
+	and the day as a whole to those who look after them."""
+	from fellowship_tool.nyaaya_fellowship import case_updates, tomorrow as day_ahead
 	from fellowship_tool.nyaaya_fellowship.pwa import _follow_ups, _hearing_rows
 
 	tomorrow = add_days(nowdate(), 1)
@@ -140,3 +142,4 @@ def daily():
 	case_updates.remind()
 	notify(hearings, "Hearing tomorrow", "You have a hearing tomorrow. Open the calendar.", "/fellowship/calendar")
 	notify(follow_ups - hearings, "Follow-up due tomorrow", "Someone is waiting to hear from you tomorrow.", "/fellowship/calendar")
+	day_ahead.tell_managers()

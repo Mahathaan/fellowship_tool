@@ -50,6 +50,24 @@
       <p v-else class="empty">{{ t('Nothing is waiting for you.') }}</p>
     </section>
 
+    <section v-if="attention.overdue.length">
+      <div class="section-head">
+        <h2 class="section-title">{{ t('Case updates due') }}</h2>
+        <RouterLink v-if="attention.overdue_total > 3" to="/alerts" class="more">{{ t('See all {0}', attention.overdue_total) }}</RouterLink>
+      </div>
+      <ul class="rows">
+        <li v-for="o in attention.overdue.slice(0, 3)" :key="o.name">
+          <RouterLink :to="{ path: '/add/case-update', query: { case: o.name } }" class="record">
+            <span class="text">
+              <strong>{{ o.client_name }}</strong>
+              <span class="muted small">{{ [t('hearing on {0}', fmt(day(o.hearing), { day: 'numeric', month: 'short' })), o.court].filter(Boolean).join(' · ') }}</span>
+            </span>
+            <span class="status bad">{{ t('Overdue') }}</span>
+          </RouterLink>
+        </li>
+      </ul>
+    </section>
+
     <section v-if="toAct.length">
       <h2 class="section-title">{{ t('Waiting for you') }}</h2>
       <ul class="rows">

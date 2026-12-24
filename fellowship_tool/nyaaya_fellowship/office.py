@@ -118,6 +118,21 @@ def fellows(district=None):
 	return {"fellows": rows, "districts": sorted({r["district"] for r in rows if r["district"]})}
 
 
+@frappe.whitelist()
+def fellow(user):
+	"""Whose page this is, for someone who looks after them."""
+	role = _role()
+	team = _team_fellows(role if role in (MANAGER_ROLE, COORDINATOR_ROLE) else IT_ROLE)
+	found = next((f for f in team if f.name == user), None)
+	if not found:
+		frappe.throw(_("This fellow is not in your team."), frappe.PermissionError)
+	return {
+		"user": found.name,
+		"full_name": found.full_name or found.name,
+		"state": frappe.db.get_value("User", user, "assigned_state") or "",
+	}
+
+
 def _fellow_rows(role, month_start):
 	fellows = _team_fellows(role if role in (MANAGER_ROLE, COORDINATOR_ROLE) else IT_ROLE)
 	if not fellows:

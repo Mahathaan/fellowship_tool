@@ -16,14 +16,14 @@
         <th v-if="!user.state">{{ t('State') }}</th><th>{{ t('Hearing date') }}</th><th></th>
       </tr></thead>
       <tbody>
-        <tr v-for="r in rows" :key="r.name">
+        <tr v-for="r in rows" :key="r.name" class="clickable" @click="$router.push(caseLink(r))">
           <td class="strong">{{ r.client_name }}</td>
           <td>{{ r.case_number || '—' }}</td>
           <td>{{ r.court || '—' }}</td>
           <td>{{ r.fellow_name }}</td>
           <td v-if="!user.state">{{ tv(r.state) }}</td>
           <td>{{ fmt(day(r.hearing), { day: 'numeric', month: 'short', year: 'numeric' }) }}</td>
-          <td><RouterLink :to="`/office/cases/${encodeURIComponent(r.name)}`">{{ t('Open case') }}</RouterLink></td>
+          <td><RouterLink :to="caseLink(r)" @click.stop>{{ t('Open case') }}</RouterLink></td>
         </tr>
       </tbody>
     </table>
@@ -38,6 +38,7 @@ import { session } from '../../session'
 import { t, tv, fmt, day } from '../../i18n'
 
 const user = session.user
+const caseLink = (r) => `/office/cases/${encodeURIComponent(r.name)}`
 const rows = ref(null)
 const error = ref('')
 

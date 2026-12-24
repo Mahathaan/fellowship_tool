@@ -13,14 +13,15 @@
         <p class="sub">{{ [tv(k.case_type), k.court].filter(Boolean).join(' · ') }}</p>
       </header>
 
-      <div class="next">
-        <p class="label">{{ t('Next hearing') }}</p>
-        <p class="when">{{ k.next_hearing ? fmt(day(k.next_hearing), { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' }) : t('Not known yet') }}</p>
+      <div class="next" :class="{ passed: k.needs_date }">
+        <p class="label">{{ t(k.last_hearing && !k.next_hearing ? 'Last hearing' : 'Next hearing') }}</p>
+        <p class="when">{{ hearing ? fmt(day(hearing), { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' }) : t('Not known yet') }}</p>
+        <p v-if="k.needs_date">{{ k.mine ? t('This date has passed. Add a case update with the next date.') : t('This date has passed. Check with {0} for the next hearing date.', k.fellow_name) }}</p>
         <p v-if="k.stage" class="muted">{{ t('Stage: {0}', k.stage) }}</p>
       </div>
-      <p class="note">{{ t('Hearing dates are checked with eCourts every day.') }}</p>
+      <p v-if="k.cnr_number" class="note">{{ t('Hearing dates are checked with eCourts every day.') }}</p>
 
-      <dl class="card">
+      <dl v-if="k.cnr_number || k.case_number || k.date_of_filing" class="card">
         <div v-if="k.cnr_number"><dt>{{ t('CNR number') }}</dt><dd>{{ k.cnr_number }}</dd></div>
         <div v-if="k.case_number"><dt>{{ t('Case number') }}</dt><dd>{{ k.case_number }}</dd></div>
         <div v-if="k.date_of_filing"><dt>{{ t('Filed on') }}</dt><dd>{{ long(k.date_of_filing) }}</dd></div>
@@ -62,7 +63,7 @@
 </template>
 
 <script setup>
-import { ref, onMounted, nextTick } from 'vue'
+import { ref, computed, onMounted, nextTick } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import BackButton from '../../components/BackButton.vue'
 import StateBlock from '../../components/StateBlock.vue'
@@ -74,6 +75,7 @@ const router = useRouter()
 const k = ref(null)
 const error = ref('')
 const heading = ref(null)
+const hearing = computed(() => k.value.next_hearing || k.value.last_hearing)
 const long = (d) => fmt(day(d), { day: 'numeric', month: 'short', year: 'numeric' })
 
 async function load() {
@@ -99,6 +101,8 @@ onMounted(load)
 .next { padding: 1rem 1.125rem; border-radius: 5px; background: #e7f1f2; display: flex; flex-direction: column; gap: 0.375rem; }
 .next .label { color: var(--primary); font-family: var(--font-label); font-weight: 500; }
 .next .when { font-family: var(--font-serif); font-size: 1.375rem; font-weight: 700; }
+.next.passed { background: #fdf3e4; }
+.next.passed .label { color: var(--warning); }
 .card { margin: 0; padding: 1rem; border: 1px solid var(--border); border-radius: 5px; display: flex; flex-direction: column; gap: 0.875rem; }
 .card dt { color: var(--muted-foreground); font-size: 0.875rem; }
 .card dd { margin: 2px 0 0; font-weight: 600; }
