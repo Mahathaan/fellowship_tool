@@ -1,28 +1,21 @@
-"""Email the people who check a record when a fellow sends one in.
+"""Tell the people who check a record when a fellow sends one in.
 
 A record is waiting for a check when it is Pending and has something to check:
 a pre-litigation request once its action is in, an awareness session once it
-has happened. The email goes out the moment a fellow's save makes a record
+has happened. The alert goes out the moment a fellow's save makes a record
 waiting (a new record, a planned session marked conducted, a flagged record
 fixed), to the State Managers of the record's state and the fellow's
-Coordinator, with a link straight to the check screen.
+Coordinator.
 """
 
 import frappe
-from frappe import _
-from frappe.utils import get_url
 
-from fellowship_tool.nyaaya_fellowship import push
+from fellowship_tool.nyaaya_fellowship import push, whatsapp
 from fellowship_tool.nyaaya_fellowship.permissions import checked_by_central
 from fellowship_tool.nyaaya_fellowship.records import SLUG
 from fellowship_tool.nyaaya_fellowship.setup import CENTRAL_ROLE, MANAGER_ROLE
 
-LABEL = {
-	"LLP Session": "Awareness session",
-	"Client Counselling": "Client counselling",
-	"Pre Litigation Support": "Pre-litigation support",
-	"New Client Onboarding": "New client onboarding",
-}
+CHECKED = ("LLP Session", "Client Counselling", "Pre Litigation Support", "New Client Onboarding")
 
 
 def _waiting(doc):
@@ -64,7 +57,7 @@ def recipients(doc):
 
 def record_waiting(doc, method=None):
 	"""`on_update` on the checked DocTypes."""
-	if doc.doctype not in LABEL or frappe.flags.in_import or frappe.flags.in_test:
+	if doc.doctype not in CHECKED or frappe.flags.in_import or frappe.flags.in_test:
 		return
 	# Only a fellow sending in their own work; edits by managers or imports stay quiet.
 	if doc.get("fellow") != frappe.session.user:
@@ -72,38 +65,14 @@ def record_waiting(doc, method=None):
 	if not _waiting(doc) or _waiting(doc.get_doc_before_save()):
 		return
 
-	to = recipients(doc)
-	if not to:
-		return
-	# No client names in email: the link opens the record behind the app's login.
-	# Each person reads it in the language they chose in the app.
 	before = doc.get_doc_before_save()
 	fixed = bool(before and before.validation_status == "Flagged")
-	fellow = frappe.utils.get_fullname(doc.fellow)
-	link = get_url(f"/fellowship/validate/{SLUG[doc.doctype]}/{doc.name}")
+	to = recipients(doc)
 	push.notify(
 		to,
 		"Record to check again" if fixed else "New record to check",
 		"A flagged record was fixed." if fixed else "A record was sent for checking.",
 		f"/fellowship/validate/{SLUG[doc.doctype]}/{doc.name}",
 	)
-	for user in to:
-		lang = frappe.db.get_value("User", user, "language") or None
-		kind = _(LABEL[doc.doctype], lang=lang)
-		if fixed:
-			subject = _("{0} fixed a flagged record", lang=lang).format(fellow)
-			line = _("{0} fixed the fields you flagged on a record: {1}, {2}.", lang=lang).format(fellow, kind, doc.name)
-		else:
-			subject = _("New record to check from {0}", lang=lang).format(fellow)
-			line = _("{0} sent a record for checking: {1}, {2}.", lang=lang).format(fellow, kind, doc.name)
-		message = '<p>{}</p><p><a href="{}">{}</a></p>'.format(
-			frappe.utils.escape_html(line), link, _("Open it in the app", lang=lang)
-		)
-		try:
-			frappe.sendmail(
-				recipients=[user], subject=subject, message=message,
-				reference_doctype=doc.doctype, reference_name=doc.name,
-			)
-		except Exception:
-			# A mail problem must never stop a fellow's record from saving.
-			frappe.log_error(title="Record email failed", message=frappe.get_traceback())
+	# A fellow often sends several in a row: one message covers them.
+	whatsapp.notify(to, "fellowship_records_to_check", "/fellowship/office/validation", quiet_hours=3)

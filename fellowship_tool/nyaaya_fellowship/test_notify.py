@@ -22,28 +22,25 @@ class TestNotify(FrappeTestCase):
 		self.assertTrue(notify._waiting(_doc("Pre Litigation Support", action_taken="RTI filed")))
 		self.assertFalse(notify._waiting(None))
 
-	def test_fellow_never_emails_themselves(self):
+	def test_fellow_is_never_told_about_their_own_record(self):
 		self.assertNotIn("Administrator", notify.recipients(_doc(state="Bihar")))
 
-	def test_sends_once_when_a_record_starts_waiting(self):
+	def test_tells_once_when_a_record_starts_waiting(self):
 		doc = _doc(state="Bihar")
 		frappe.flags.in_test = False
 		try:
 			with (
 				patch.object(notify, "recipients", return_value=["manager@example.com"]),
 				patch.object(type(doc), "get_doc_before_save", return_value=None),
-				patch("frappe.sendmail") as send,
+				patch.object(notify.push, "notify") as phone,
+				patch.object(notify.whatsapp, "notify") as chat,
 			):
 				notify.record_waiting(doc)
-				self.assertEqual(send.call_count, 1)
-				self.assertIn("/fellowship/validate/counselling/", send.call_args.kwargs["message"])
-				self.assertNotIn(doc.get("client_name") or "-", send.call_args.kwargs["subject"])
-
-				# Saved again while still waiting: no second email.
-				send.reset_mock()
+				self.assertEqual((phone.call_count, chat.call_count), (1, 1))
+				# Saved again while still waiting: nothing new to say.
 				with patch.object(type(doc), "get_doc_before_save", return_value=_doc(state="Bihar")):
 					notify.record_waiting(doc)
-				send.assert_not_called()
+				self.assertEqual((phone.call_count, chat.call_count), (1, 1))
 		finally:
 			frappe.flags.in_test = True
 
@@ -51,8 +48,8 @@ class TestNotify(FrappeTestCase):
 		doc = _doc(fellow="someone@example.com")
 		frappe.flags.in_test = False
 		try:
-			with patch("frappe.sendmail") as send:
+			with patch.object(notify.push, "notify") as phone:
 				notify.record_waiting(doc)
-			send.assert_not_called()
+			phone.assert_not_called()
 		finally:
 			frappe.flags.in_test = True

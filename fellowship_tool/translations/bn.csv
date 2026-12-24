@@ -1238,11 +1238,6 @@ Nothing flagged,কিছুই ফ্ল্যাগ করা নেই
 Records you send back to a fellow stay here until they fix them.,আপনি ফেলোকে ফেরত পাঠানো রেকর্ড ঠিক না হওয়া পর্যন্ত এখানে থাকে।
 No records here yet,এখনও এখানে কোনো রেকর্ড নেই
 Records your fellows add will show here.,"আপনার ফেলোরা যে রেকর্ড যোগ করবেন, তা এখানে দেখা যাবে।"
-{0} fixed a flagged record,{0} ফ্ল্যাগ করা রেকর্ড ঠিক করেছেন
-"{0} fixed the fields you flagged on a record: {1}, {2}.","আপনার ফ্ল্যাগ করা ঘরগুলো {0} ঠিক করেছেন: {1}, {2}।"
-New record to check from {0},{0}-এর কাছ থেকে যাচাইয়ের জন্য নতুন রেকর্ড
-"{0} sent a record for checking: {1}, {2}.","{0} যাচাইয়ের জন্য রেকর্ড পাঠিয়েছেন: {1}, {2}।"
-Open it in the app,অ্যাপে খুলুন
 Not in the list? Add it,তালিকায় নেই? যোগ করুন
 Name of the organisation,সংস্থার নাম
 Your state manager checks a new name before it joins the list.,নতুন নাম তালিকায় যোগ হওয়ার আগে আপনার রাজ্য ম্যানেজার তা যাচাই করেন।
@@ -1847,3 +1842,10 @@ On the calendar: {0}. Fellows: {1}. Tap to see who has what.,ক্যালে�
 This fellow is not in your team.,এই ফেলো আপনার দলে নেই।
 No bank account added yet.,এখনও কোনো ব্যাঙ্ক অ্যাকাউন্ট যোগ করা হয়নি।
 You can send claims without one. The finance team needs it to pay you.,এটি ছাড়াও আপনি দাবি পাঠাতে পারেন। আপনাকে টাকা দিতে ফাইন্যান্স টিমের এটি লাগবে।
+Get alerts on WhatsApp?,WhatsApp-এ সতর্কবার্তা চান?
+We message you when a hearing or a record needs you. We never name a client.,কোনো শুনানি বা রেকর্ডে আপনাকে দরকার হলে আমরা বার্তা পাঠাই। আমরা কখনও মক্কেলের নাম লিখি না।
+"Yes, message me","হ্যাঁ, বার্তা পাঠান"
+No thanks,"না, ধন্যবাদ"
+WhatsApp alerts,WhatsApp সতর্কবার্তা
+Turn on WhatsApp alerts,WhatsApp সতর্কবার্তা চালু করুন
+Turn off WhatsApp alerts,WhatsApp সতর্কবার্তা বন্ধ করুন
