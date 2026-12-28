@@ -5,6 +5,8 @@
       <p class="intro">{{ [tv(user.role), tv(user.state)].filter(Boolean).join(' · ') }}</p>
     </header>
 
+    <WhatsAppAsk />
+
     <ul v-if="attention.approvals.length" class="notices">
       <li v-for="a in attention.approvals" :key="a.name" class="notice" :class="a.approval_status === 'Approved' ? 'good' : 'bad'" role="status">
         <span class="text">
@@ -149,6 +151,7 @@
 import { ref, computed, onMounted } from 'vue'
 import Icon from '../components/Icon.vue'
 import OutboxNotice from '../components/OutboxNotice.vue'
+import WhatsAppAsk from '../components/WhatsAppAsk.vue'
 import { dashboard } from '../api'
 import { attention, dismissApproval } from '../lib/alerts'
 import { seen } from '../lib/seen'

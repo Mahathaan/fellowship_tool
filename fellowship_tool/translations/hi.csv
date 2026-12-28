@@ -1238,11 +1238,6 @@ Nothing flagged,कुछ फ़्लैग नहीं है
 Records you send back to a fellow stay here until they fix them.,"आप जो रिकॉर्ड फ़ेलो को वापस भेजते हैं, वे सुधरने तक यहाँ रहते हैं।"
 No records here yet,अभी यहाँ कोई रिकॉर्ड नहीं
 Records your fellows add will show here.,"आपके फ़ेलो जो रिकॉर्ड जोड़ेंगे, वे यहाँ दिखेंगे।"
-{0} fixed a flagged record,{0} ने फ़्लैग किया गया रिकॉर्ड सुधारा
-"{0} fixed the fields you flagged on a record: {1}, {2}.","{0} ने रिकॉर्ड में आपके फ़्लैग किए गए फ़ील्ड सुधारे: {1}, {2}।"
-New record to check from {0},{0} से जाँच के लिए नया रिकॉर्ड
-"{0} sent a record for checking: {1}, {2}.","{0} ने जाँच के लिए रिकॉर्ड भेजा: {1}, {2}।"
-Open it in the app,ऐप में खोलें
 Not in the list? Add it,सूची में नहीं है? जोड़ें
 Name of the organisation,संगठन का नाम
 Your state manager checks a new name before it joins the list.,नया नाम सूची में जुड़ने से पहले आपके राज्य प्रबंधक उसे जाँचते हैं।
@@ -1847,3 +1842,10 @@ On the calendar: {0}. Fellows: {1}. Tap to see who has what.,"कैलेंड
 This fellow is not in your team.,यह फ़ेलो आपकी टीम में नहीं है।
 No bank account added yet.,अभी कोई बैंक खाता नहीं जोड़ा गया।
 You can send claims without one. The finance team needs it to pay you.,आप इसके बिना भी दावे भेज सकते हैं। भुगतान के लिए वित्त टीम को इसकी ज़रूरत होगी।
+Get alerts on WhatsApp?,WhatsApp पर सूचनाएँ पाएँ?
+We message you when a hearing or a record needs you. We never name a client.,"जब किसी सुनवाई या रिकॉर्ड को आपकी ज़रूरत हो, हम आपको संदेश भेजते हैं। हम किसी क्लाइंट का नाम कभी नहीं लिखते।"
+"Yes, message me","हाँ, संदेश भेजें"
+No thanks,"नहीं, धन्यवाद"
+WhatsApp alerts,WhatsApp सूचनाएँ
+Turn on WhatsApp alerts,WhatsApp सूचनाएँ चालू करें
+Turn off WhatsApp alerts,WhatsApp सूचनाएँ बंद करें

@@ -8,3 +8,4 @@ fellowship_tool.nyaaya_fellowship.patches.seed_form_options
 fellowship_tool.nyaaya_fellowship.patches.seed_case_types
 fellowship_tool.nyaaya_fellowship.patches.seed_video_topics
 fellowship_tool.nyaaya_fellowship.patches.hide_minor_names
+fellowship_tool.nyaaya_fellowship.patches.add_whatsapp_alerts

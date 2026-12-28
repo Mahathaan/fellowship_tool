@@ -1238,11 +1238,6 @@ Nothing flagged,ఫ్లాగ్ చేసినవి ఏవీ లేవు
 Records you send back to a fellow stay here until they fix them.,మీరు ఫెలోకు తిరిగి పంపిన రికార్డులు సరిచేసే వరకు ఇక్కడ ఉంటాయి.
 No records here yet,ఇక్కడ ఇంకా రికార్డులు లేవు
 Records your fellows add will show here.,మీ ఫెలోలు జోడించే రికార్డులు ఇక్కడ కనిపిస్తాయి.
-{0} fixed a flagged record,ఫ్లాగ్ చేసిన రికార్డును {0} సరిచేశారు
-"{0} fixed the fields you flagged on a record: {1}, {2}.","మీరు ఫ్లాగ్ చేసిన ఫీల్డ్‌లను {0} సరిచేశారు: {1}, {2}."
-New record to check from {0},{0} నుండి తనిఖీకి కొత్త రికార్డు
-"{0} sent a record for checking: {1}, {2}.","{0} తనిఖీ కోసం రికార్డు పంపారు: {1}, {2}."
-Open it in the app,యాప్‌లో తెరవండి
 Not in the list? Add it,జాబితాలో లేదా? జోడించండి
 Name of the organisation,సంస్థ పేరు
 Your state manager checks a new name before it joins the list.,కొత్త పేరు జాబితాలో చేరే ముందు మీ రాష్ట్ర మేనేజర్ దాన్ని తనిఖీ చేస్తారు.
@@ -1847,3 +1842,10 @@ On the calendar: {0}. Fellows: {1}. Tap to see who has what.,క్యాలె�
 This fellow is not in your team.,ఈ ఫెలో మీ బృందంలో లేరు.
 No bank account added yet.,ఇంకా బ్యాంకు ఖాతా జోడించలేదు.
 You can send claims without one. The finance team needs it to pay you.,ఇది లేకుండా కూడా మీరు క్లెయిమ్‌లు పంపవచ్చు. మీకు చెల్లించడానికి ఫైనాన్స్ బృందానికి ఇది అవసరం.
+Get alerts on WhatsApp?,WhatsApp లో హెచ్చరికలు కావాలా?
+We message you when a hearing or a record needs you. We never name a client.,ఏదైనా విచారణకు లేదా రికార్డుకు మీ అవసరం ఉన్నప్పుడు మేము సందేశం పంపుతాము. క్లయింట్ పేరును ఎప్పుడూ రాయము.
+"Yes, message me","అవును, సందేశం పంపండి"
+No thanks,"వద్దు, ధన్యవాదాలు"
+WhatsApp alerts,WhatsApp హెచ్చరికలు
+Turn on WhatsApp alerts,WhatsApp హెచ్చరికలను ఆన్ చేయండి
+Turn off WhatsApp alerts,WhatsApp హెచ్చరికలను ఆఫ్ చేయండి

@@ -59,18 +59,11 @@ class TestShrutikaFeedback(December):
 		day = add_days(nowdate(), 1)
 		self.case(next_hearing_date=day)
 		self.case(client=self.client(fellow=FAR), fellow=FAR, next_hearing_date=day)
-		frappe.get_doc({
-			"doctype": "Push Subscription", "endpoint_hash": frappe.generate_hash(), "user": CENTRAL,
-			"endpoint": "https://push.example.com/x", "p256dh": "k", "auth": "a",
-		}).insert(ignore_permissions=True)
 		with patch.object(notify, "central_team", return_value={CENTRAL}), \
-			patch.object(tomorrow.push, "notify") as phone, patch("frappe.sendmail") as mail:
+			patch.object(tomorrow.push, "notify"), patch.object(tomorrow.whatsapp, "notify") as chat:
 			tomorrow.tell_managers()
-		mails = {c.kwargs["recipients"][0]: c.kwargs["message"] for c in mail.call_args_list}
-		self.assertIn(frappe.utils.get_fullname(ASHA), mails[MANAGER])
-		self.assertNotIn(frappe.utils.get_fullname(FAR), mails[MANAGER])
-		self.assertNotIn("Sunita", mails[MANAGER])
-		self.assertNotIn(CENTRAL, mails)
-		central = next(c for c in phone.call_args_list if CENTRAL in c.args[0])
-		self.assertGreaterEqual(central.kwargs["args"][1], 2)
-		self.assertTrue(central.args[3].endswith(day))
+		manager = next(c for c in chat.call_args_list if MANAGER in c.args[0])
+		central = next(c for c in chat.call_args_list if CENTRAL in c.args[0])
+		self.assertTrue(central.args[2].endswith(day))
+		# The other state's fellow counts for the centre only.
+		self.assertGreater(central.kwargs["args"][1], manager.kwargs["args"][1])

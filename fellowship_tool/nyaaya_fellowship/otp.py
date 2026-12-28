@@ -29,13 +29,12 @@ from frappe import _
 from frappe.rate_limiter import rate_limit
 from frappe.utils import cint
 
+from fellowship_tool.nyaaya_fellowship import whatsapp
+
 MSG91_SEND = "https://control.msg91.com/api/v5/otp"
 MSG91_VERIFY = "https://control.msg91.com/api/v5/otp/verify"
 MSG91_TIMEOUT = 10
 
-GRAPH_URL = "https://graph.facebook.com"
-GRAPH_VERSION = "v23.0"
-WHATSAPP_TIMEOUT = 10
 # Meta's "re-engagement" error: free-form text only reaches someone who has
 # messaged the business number in the last 24 hours. Templates are exempt.
 WA_OUTSIDE_WINDOW = 131047
@@ -183,14 +182,16 @@ def _application(number):
 # ---------- numbers and users ----------
 
 
-def _normalise(mobile):
-	"""`+91 80153 20210`, `918015320210`, `08015320210` -> `8015320210`."""
+def normalised(mobile):
+	"""`+91 80153 20210`, `918015320210`, `08015320210` -> `8015320210`; None if it is no mobile number."""
 	digits = re.sub(r"\D", "", str(mobile or ""))
 	if len(digits) > 10 and digits[:-10] in ALLOWED_PREFIXES:
 		digits = digits[-10:]
-	if not re.fullmatch(r"[6-9]\d{9}", digits):
-		frappe.throw(_(ERR_NUMBER))
-	return digits
+	return digits if re.fullmatch(r"[6-9]\d{9}", digits) else None
+
+
+def _normalise(mobile):
+	return normalised(mobile) or frappe.throw(_(ERR_NUMBER))
 
 
 def _find_user(number):
@@ -366,32 +367,14 @@ def _whatsapp_send(number, code):
 			},
 		}
 
-	url = f"{GRAPH_URL}/{_conf('whatsapp_api_version') or GRAPH_VERSION}/{_conf('whatsapp_phone_number_id')}/messages"
-	try:
-		res = requests.post(
-			url,
-			json={"messaging_product": "whatsapp", "to": f"91{number}", **message},
-			headers={"Authorization": f"Bearer {_conf('whatsapp_token')}"},
-			timeout=WHATSAPP_TIMEOUT,
-		)
-		body = res.json()
-	except (requests.RequestException, ValueError) as e:
-		_log_whatsapp({"error": {"message": type(e).__name__}})
-		frappe.throw(_(ERR_SEND))
-
-	if res.ok and body.get("messages"):
+	error = whatsapp.post(number, message)
+	if not error:
 		return
-	_log_whatsapp(body)
-	frappe.throw(_(ERR_SEND))
-
-
-def _log_whatsapp(body):
-	"""Record why Meta refused. Never the token, never a code."""
-	err = body.get("error") or {}
-	said = f"{err.get('code', '')} {err.get('message', '')}".strip()[:500]
-	if err.get("code") == WA_OUTSIDE_WINDOW:
+	said = whatsapp.describe(error)
+	if error.get("code") == WA_OUTSIDE_WINDOW:
 		said += " (the person must message the business number first, or set whatsapp_template_name)"
 	frappe.log_error(title="WhatsApp OTP send failed", message=f"Meta said: {said}")
+	frappe.throw(_(ERR_SEND))
 
 
 # ---------- codes we generate (WhatsApp and dev) ----------

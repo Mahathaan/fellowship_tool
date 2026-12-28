@@ -18,6 +18,8 @@
       </div>
     </div>
 
+    <WhatsAppAsk />
+
     <div v-if="q.period === 'custom'" class="dates">
       <label>{{ t('From') }} <input type="date" :value="q.from" @change="setDates($event.target.value, q.to)" /></label>
       <label>{{ t('To') }} <input type="date" :value="q.to" @change="setDates(q.from, $event.target.value)" /></label>
@@ -187,6 +189,7 @@
 import { ref, computed, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import StateBlock from '../../components/StateBlock.vue'
+import WhatsAppAsk from '../../components/WhatsAppAsk.vue'
 import { office } from '../../api'
 import { seen } from '../../lib/seen'
 import { downloadCsv } from '../../lib/csv'

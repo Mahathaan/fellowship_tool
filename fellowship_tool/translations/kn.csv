@@ -1238,11 +1238,6 @@ Nothing flagged,ಫ್ಲ್ಯಾಗ್ ಮಾಡಿದ್ದು ಏನೂ ಇ�
 Records you send back to a fellow stay here until they fix them.,ನೀವು ಫೆಲೋಗೆ ಹಿಂತಿರುಗಿಸಿದ ದಾಖಲೆಗಳು ಸರಿಪಡಿಸುವವರೆಗೆ ಇಲ್ಲಿರುತ್ತವೆ.
 No records here yet,ಇಲ್ಲಿ ಇನ್ನೂ ದಾಖಲೆಗಳಿಲ್ಲ
 Records your fellows add will show here.,ನಿಮ್ಮ ಫೆಲೋಗಳು ಸೇರಿಸುವ ದಾಖಲೆಗಳು ಇಲ್ಲಿ ಕಾಣಿಸುತ್ತವೆ.
-{0} fixed a flagged record,ಫ್ಲ್ಯಾಗ್ ಮಾಡಿದ ದಾಖಲೆಯನ್ನು {0} ಸರಿಪಡಿಸಿದ್ದಾರೆ
-"{0} fixed the fields you flagged on a record: {1}, {2}.","ನೀವು ಫ್ಲ್ಯಾಗ್ ಮಾಡಿದ ಕ್ಷೇತ್ರಗಳನ್ನು {0} ಸರಿಪಡಿಸಿದ್ದಾರೆ: {1}, {2}."
-New record to check from {0},{0} ಅವರಿಂದ ಪರಿಶೀಲನೆಗೆ ಹೊಸ ದಾಖಲೆ
-"{0} sent a record for checking: {1}, {2}.","{0} ಪರಿಶೀಲನೆಗೆ ದಾಖಲೆ ಕಳುಹಿಸಿದ್ದಾರೆ: {1}, {2}."
-Open it in the app,ಆ್ಯಪ್‌ನಲ್ಲಿ ತೆರೆಯಿರಿ
 Not in the list? Add it,ಪಟ್ಟಿಯಲ್ಲಿ ಇಲ್ಲವೇ? ಸೇರಿಸಿ
 Name of the organisation,ಸಂಸ್ಥೆಯ ಹೆಸರು
 Your state manager checks a new name before it joins the list.,ಹೊಸ ಹೆಸರು ಪಟ್ಟಿಗೆ ಸೇರುವ ಮೊದಲು ನಿಮ್ಮ ರಾಜ್ಯ ವ್ಯವಸ್ಥಾಪಕರು ಅದನ್ನು ಪರಿಶೀಲಿಸುತ್ತಾರೆ.
@@ -1847,3 +1842,10 @@ On the calendar: {0}. Fellows: {1}. Tap to see who has what.,ಕ್ಯಾಲೆ�
 This fellow is not in your team.,ಈ ಫೆಲೋ ನಿಮ್ಮ ತಂಡದಲ್ಲಿಲ್ಲ.
 No bank account added yet.,ಇನ್ನೂ ಯಾವುದೇ ಬ್ಯಾಂಕ್ ಖಾತೆ ಸೇರಿಸಿಲ್ಲ.
 You can send claims without one. The finance team needs it to pay you.,ಇದಿಲ್ಲದೆಯೂ ನೀವು ಕ್ಲೈಮ್‌ಗಳನ್ನು ಕಳುಹಿಸಬಹುದು. ನಿಮಗೆ ಹಣ ಪಾವತಿಸಲು ಹಣಕಾಸು ತಂಡಕ್ಕೆ ಇದು ಬೇಕು.
+Get alerts on WhatsApp?,WhatsApp ನಲ್ಲಿ ಸೂಚನೆಗಳು ಬೇಕೇ?
+We message you when a hearing or a record needs you. We never name a client.,ವಿಚಾರಣೆ ಅಥವಾ ದಾಖಲೆಗೆ ನಿಮ್ಮ ಅಗತ್ಯವಿದ್ದಾಗ ನಾವು ಸಂದೇಶ ಕಳುಹಿಸುತ್ತೇವೆ. ನಾವು ಎಂದಿಗೂ ಕ್ಲೈಂಟ್ ಹೆಸರನ್ನು ಬರೆಯುವುದಿಲ್ಲ.
+"Yes, message me","ಹೌದು, ಸಂದೇಶ ಕಳುಹಿಸಿ"
+No thanks,"ಬೇಡ, ಧನ್ಯವಾದ"
+WhatsApp alerts,WhatsApp ಸೂಚನೆಗಳು
+Turn on WhatsApp alerts,WhatsApp ಸೂಚನೆಗಳನ್ನು ಆನ್ ಮಾಡಿ
+Turn off WhatsApp alerts,WhatsApp ಸೂಚನೆಗಳನ್ನು ಆಫ್ ಮಾಡಿ

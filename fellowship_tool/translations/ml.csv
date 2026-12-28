@@ -1238,11 +1238,6 @@ Nothing flagged,ഫ്ലാഗ് ചെയ്തതൊന്നുമില്
 Records you send back to a fellow stay here until they fix them.,നിങ്ങൾ ഫെലോയ്ക്ക് തിരിച്ചയച്ച രേഖകൾ തിരുത്തുന്നതുവരെ ഇവിടെ ഉണ്ടാകും.
 No records here yet,ഇവിടെ ഇതുവരെ രേഖകളില്ല
 Records your fellows add will show here.,നിങ്ങളുടെ ഫെലോമാർ ചേർക്കുന്ന രേഖകൾ ഇവിടെ കാണും.
-{0} fixed a flagged record,ഫ്ലാഗ് ചെയ്ത രേഖ {0} തിരുത്തി
-"{0} fixed the fields you flagged on a record: {1}, {2}.","നിങ്ങൾ ഫ്ലാഗ് ചെയ്ത ഫീൽഡുകൾ {0} തിരുത്തി: {1}, {2}."
-New record to check from {0},{0}-ൽ നിന്ന് പരിശോധനയ്ക്ക് പുതിയ രേഖ
-"{0} sent a record for checking: {1}, {2}.","{0} പരിശോധനയ്ക്കായി രേഖ അയച്ചു: {1}, {2}."
-Open it in the app,ആപ്പിൽ തുറക്കുക
 Not in the list? Add it,പട്ടികയിൽ ഇല്ലേ? ചേർക്കുക
 Name of the organisation,സ്ഥാപനത്തിന്റെ പേര്
 Your state manager checks a new name before it joins the list.,പുതിയ പേര് പട്ടികയിൽ ചേരുന്നതിനു മുമ്പ് നിങ്ങളുടെ സംസ്ഥാന മാനേജർ അത് പരിശോധിക്കും.
@@ -1847,3 +1842,10 @@ On the calendar: {0}. Fellows: {1}. Tap to see who has what.,കലണ്ടറ�
 This fellow is not in your team.,ഈ ഫെലോ നിങ്ങളുടെ ടീമിലില്ല.
 No bank account added yet.,ഇതുവരെ ബാങ്ക് അക്കൗണ്ട് ചേർത്തിട്ടില്ല.
 You can send claims without one. The finance team needs it to pay you.,ഇതില്ലാതെയും ക്ലെയിമുകൾ അയയ്ക്കാം. പണം നൽകാൻ ഫിനാൻസ് ടീമിന് ഇത് ആവശ്യമാണ്.
+Get alerts on WhatsApp?,WhatsApp-ൽ അറിയിപ്പുകൾ വേണോ?
+We message you when a hearing or a record needs you. We never name a client.,ഒരു വിചാരണയ്ക്കോ രേഖയ്ക്കോ നിങ്ങളെ ആവശ്യമുള്ളപ്പോൾ ഞങ്ങൾ സന്ദേശം അയയ്ക്കും. ക്ലയന്റിന്റെ പേര് ഒരിക്കലും എഴുതില്ല.
+"Yes, message me","അതെ, സന്ദേശം അയയ്ക്കൂ"
+No thanks,"വേണ്ട, നന്ദി"
+WhatsApp alerts,WhatsApp അറിയിപ്പുകൾ
+Turn on WhatsApp alerts,WhatsApp അറിയിപ്പുകൾ ഓണാക്കുക
+Turn off WhatsApp alerts,WhatsApp അറിയിപ്പുകൾ ഓഫാക്കുക

@@ -9,7 +9,7 @@ import frappe
 from frappe import _
 from frappe.utils import date_diff, getdate, nowdate
 
-from fellowship_tool.nyaaya_fellowship import notify, push
+from fellowship_tool.nyaaya_fellowship import notify, push, whatsapp
 from fellowship_tool.nyaaya_fellowship.permissions import assigned_state
 
 CASE = "New Client Onboarding"
@@ -106,7 +106,9 @@ def remind():
 	due = [r for r in overdue() if r["days"] <= REMIND_FOR and r["days"] % REMIND_EVERY == 1]
 	if not due:
 		return
-	push.notify({r["fellow"] for r in due}, "Add your case update", "A hearing date has passed. Say what happened in court.", "/fellowship/alerts")
+	fellows = {r["fellow"] for r in due}
+	push.notify(fellows, "Add your case update", "A hearing date has passed. Say what happened in court.", "/fellowship/alerts")
+	whatsapp.notify(fellows, "fellowship_case_update_due", "/fellowship/alerts")
 	push.notify(notify.central_team(), "Cases without an update", "Some hearings have passed with no update from the fellow.", "/fellowship/office/hearings-due")
 
 

@@ -1238,11 +1238,6 @@ Nothing flagged,একো ফ্লেগ কৰা নাই
 Records you send back to a fellow stay here until they fix them.,আপুনি ফেল'লৈ ঘূৰাই পঠিওৱা ৰেকৰ্ড শুধৰোৱালৈকে ইয়াত থাকে।
 No records here yet,এতিয়াও ইয়াত কোনো ৰেকৰ্ড নাই
 Records your fellows add will show here.,আপোনাৰ ফেল'সকলে যোগ কৰা ৰেকৰ্ড ইয়াত দেখা যাব।
-{0} fixed a flagged record,{0}এ ফ্লেগ কৰা ৰেকৰ্ড শুধৰালে
-"{0} fixed the fields you flagged on a record: {1}, {2}.","আপুনি ফ্লেগ কৰা ঘৰবোৰ {0}এ শুধৰালে: {1}, {2}।"
-New record to check from {0},{0}ৰ পৰা পৰীক্ষাৰ বাবে নতুন ৰেকৰ্ড
-"{0} sent a record for checking: {1}, {2}.","{0}এ পৰীক্ষাৰ বাবে ৰেকৰ্ড পঠিয়ালে: {1}, {2}।"
-Open it in the app,এপত খোলক
 Not in the list? Add it,তালিকাত নাই? যোগ কৰক
 Name of the organisation,সংস্থাৰ নাম
 Your state manager checks a new name before it joins the list.,নতুন নাম তালিকাত যোগ হোৱাৰ আগতে আপোনাৰ ৰাজ্যিক মেনেজাৰে তাক পৰীক্ষা কৰে।
@@ -1847,3 +1842,10 @@ On the calendar: {0}. Fellows: {1}. Tap to see who has what.,কেলেণ্�
 This fellow is not in your team.,এই ফেল’ আপোনাৰ দলত নাই।
 No bank account added yet.,এতিয়ালৈকে কোনো বেংক একাউণ্ট যোগ কৰা হোৱা নাই।
 You can send claims without one. The finance team needs it to pay you.,ইয়াৰ অবিহনেও আপুনি দাবী পঠিয়াব পাৰে। আপোনাক ধন দিবলৈ বিত্ত দলক এইটো লাগিব।
+Get alerts on WhatsApp?,WhatsAppত জাননী লাগে নেকি?
+We message you when a hearing or a record needs you. We never name a client.,কোনো শুনানি বা ৰেকৰ্ডত আপোনাক লাগিলে আমি বাৰ্তা পঠিয়াওঁ। আমি কেতিয়াও ক্লায়েণ্টৰ নাম নিলিখোঁ।
+"Yes, message me","হয়, বাৰ্তা পঠিয়াওক"
+No thanks,"নালাগে, ধন্যবাদ"
+WhatsApp alerts,WhatsApp জাননী
+Turn on WhatsApp alerts,WhatsApp জাননী অন কৰক
+Turn off WhatsApp alerts,WhatsApp জাননী অফ কৰক
