@@ -29,15 +29,17 @@ ONBOARDABLE_ROLES = (FELLOW_ROLE, MANAGER_ROLE, COORDINATOR_ROLE, CENTRAL_ROLE, 
 # Who may onboard others and assign roles.
 ADMIN_ROLES = (PM_ROLE, IT_ROLE, "System Manager")
 
-# The fellowship's three states, with the districts the fellows actually work in
-# (from the fellow roster) plus the districts already present in the reporting
-# forms, so no imported record is orphaned.
+# All 31 districts of Karnataka. For the other two states, the districts the fellows
+# work in (from the fellow roster) plus those already present in the reporting forms,
+# so no imported record is orphaned; a State Manager adds more in Lists.
 DISTRICTS = {
 	"Karnataka": (
 		"Bengaluru Urban", "Belagavi", "Chikkaballapur", "Chitradurga", "Davanagere",
 		"Dharwad", "Dakshina Kannada", "Hassan", "Kalaburagi", "Uttara Kannada",
 		"Koppal", "Raichur", "Mysuru", "Ballari", "Vijayanagara", "Shivamogga",
 		"Tumakuru", "Bagalkote", "Haveri", "Gadag", "Yadgir", "Bidar", "Vijayapura",
+		"Bengaluru Rural", "Bengaluru South (Ramanagara)", "Chamarajanagar", "Chikkamagaluru",
+		"Kodagu", "Kolar", "Mandya", "Udupi",
 	),
 	"Bihar": (
 		"Patna", "Aurangabad", "Buxar", "Rohtas", "Bhojpur", "Nalanda", "Gaya",
