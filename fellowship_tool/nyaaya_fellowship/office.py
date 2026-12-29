@@ -115,7 +115,10 @@ def fellows(district=None):
 	rows = _fellow_rows(role, str(get_first_day(nowdate())))
 	if district:
 		rows = [r for r in rows if r["district"] == district]
-	return {"fellows": rows, "districts": sorted({r["district"] for r in rows if r["district"]})}
+	# A manager picks from the whole state; nationally, only the districts with someone in them.
+	state = frappe.db.get_value("User", frappe.session.user, "assigned_state") if role in (MANAGER_ROLE, COORDINATOR_ROLE) else None
+	all_of = frappe.get_all("District", filters={"state": state}, pluck="district_name") if state else []
+	return {"fellows": rows, "districts": sorted({*all_of, *(r["district"] for r in rows if r["district"])})}
 
 
 @frappe.whitelist()

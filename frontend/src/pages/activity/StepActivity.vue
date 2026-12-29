@@ -9,10 +9,7 @@
   </div>
 
   <Field :label="t('Date')" id="date" required :error="t(errors.date || '')">
-    <div class="with-icon">
-      <input id="date" v-model="d.date" type="date" class="box" :max="today" :aria-invalid="!!errors.date" />
-      <Icon name="calendar" />
-    </div>
+    <DateBox id="date" v-model="d.date" :max="today" :aria-invalid="!!errors.date" />
   </Field>
 
   <Field :label="t('Venue')" id="venue" required :error="t(errors.venue || '')">
@@ -35,10 +32,10 @@
 <script setup>
 import { computed } from 'vue'
 import Field from '../../components/form/Field.vue'
+import DateBox from '../../components/form/DateBox.vue'
 import Choices from '../../components/form/Choices.vue'
 import PartnerPicker from '../../components/form/PartnerPicker.vue'
 import Files from '../../components/form/Files.vue'
-import Icon from '../../components/Icon.vue'
 import { formOptions } from '../../lib/formOptions'
 import { activityKinds } from './options'
 import { t } from '../../i18n'

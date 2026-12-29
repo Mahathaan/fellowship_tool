@@ -3,19 +3,13 @@
     <CasePicker id="case" v-model="d.onboarding" :cases="ctx.cases.value" :invalid="!!errors.onboarding" />
   </Field>
   <Field :label="t('Hearing date')" id="hearing" required :error="t(errors.hearing_date || '')">
-    <div class="with-icon">
-      <input id="hearing" v-model="d.hearing_date" type="date" class="box" :max="today" :aria-invalid="!!errors.hearing_date" />
-      <Icon name="calendar" />
-    </div>
+    <DateBox id="hearing" v-model="d.hearing_date" :max="today" :aria-invalid="!!errors.hearing_date" />
   </Field>
   <Field :label="t('What happened in court?')" id="happened" required :error="t(errors.update_comment || '')">
     <textarea id="happened" v-model="d.update_comment" class="box" :aria-invalid="!!errors.update_comment"></textarea>
   </Field>
   <Field :label="t('Next date')" id="next" :hint="t('Leave empty if the court gave none.')" :error="t(errors.next_date || '')">
-    <div class="with-icon">
-      <input id="next" v-model="d.next_date" type="date" class="box" :min="d.hearing_date" :aria-invalid="!!errors.next_date" />
-      <Icon name="calendar" />
-    </div>
+    <DateBox id="next" v-model="d.next_date" :min="d.hearing_date" :aria-invalid="!!errors.next_date" />
   </Field>
   <Field :label="t('Have you told the client?')" id="told" group>
     <Choices v-model="d.client_informed" name="told" pair :options="[{ value: 'Yes', label: t('Yes') }, { value: 'No', label: t('No') }]" />
@@ -28,10 +22,10 @@
 <script setup>
 import { watch } from 'vue'
 import Field from '../../components/form/Field.vue'
+import DateBox from '../../components/form/DateBox.vue'
 import Files from '../../components/form/Files.vue'
 import Choices from '../../components/form/Choices.vue'
 import CasePicker from '../../components/form/CasePicker.vue'
-import Icon from '../../components/Icon.vue'
 import { t } from '../../i18n'
 
 const props = defineProps({ d: Object, errors: Object, ctx: Object })

@@ -37,7 +37,7 @@
         </div>
         <div>
           <label for="ndue">{{ t('Answer by') }}</label>
-          <input id="ndue" v-model="nq.due_date" type="date" class="box" :min="today" />
+          <DateBox id="ndue" v-model="nq.due_date" :min="today" />
         </div>
       </div>
       <p v-if="nqFailure" class="error" role="alert">{{ nqFailure }}</p>
@@ -87,6 +87,7 @@
 <script setup>
 import { ref, reactive, onMounted } from 'vue'
 import StateBlock from '../../components/StateBlock.vue'
+import DateBox from '../../components/form/DateBox.vue'
 import { office } from '../../api'
 import { downloadCsv } from '../../lib/csv'
 import { t, fmt, day, tv } from '../../i18n'

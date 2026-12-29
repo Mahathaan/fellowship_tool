@@ -234,8 +234,6 @@ Add photos,புகைப்படங்களைச் சேர்
 "JPG or PNG, up to 10 MB each","JPG அல்லது PNG, ஒவ்வொன்றும் 10 MB வரை"
 Add videos,வீடியோக்களைச் சேர்
 Up to 5 minutes each,ஒவ்வொன்றும் 5 நிமிடங்கள் வரை
-Add a photo of the sheet,தாளின் புகைப்படத்தைச் சேர்
-Take a clear photo of the signed sheet,கையொப்பமிட்ட தாளைத் தெளிவாகப் புகைப்படம் எடுக்கவும்
 Did someone at this session need more help? Add them as a client after you submit.,இந்த அமர்வில் யாருக்காவது கூடுதல் உதவி தேவைப்பட்டதா? சமர்ப்பித்த பிறகு அவர்களை வாடிக்கையாளராகச் சேர்க்கவும்.
 Number of attendees,கலந்துகொண்டவர்களின் எண்ணிக்கை
 "What did participants learn, ask or show interest in?","பங்கேற்பாளர்கள் என்ன கற்றுக்கொண்டனர், என்ன கேட்டனர் அல்லது எதில் ஆர்வம் காட்டினர்?"
@@ -1087,9 +1085,7 @@ Unknown kind of record.,அறியப்படாத பதிவு வகை
 Name not recorded,பெயர் பதிவு செய்யப்படவில்லை
 Unknown report: {0},அறியப்படாத அறிக்கை: {0}
 eCourts lookup is not configured. Enter the case details manually.,eCourts தேடல் அமைக்கப்படவில்லை. வழக்கு விவரங்களைக் கையால் உள்ளிடவும்.
-Could not reach eCourts. Enter the case details manually.,eCourts-ஐ அணுக முடியவில்லை. வழக்கு விவரங்களைக் கையால் உள்ளிடவும்.
 "No case found for CNR {0}. Check the number, or enter the case manually.","CNR {0}-க்கு வழக்கு எதுவும் கிடைக்கவில்லை. எண்ணைச் சரிபார்க்கவும், அல்லது வழக்கைக் கையால் உள்ளிடவும்."
-eCourts returned an error ({0}). Enter the case details manually.,eCourts பிழை தந்தது ({0}). வழக்கு விவரங்களைக் கையால் உள்ளிடவும்.
 eCourts replied in an unexpected format. Enter the case details manually.,eCourts எதிர்பாராத வடிவில் பதிலளித்தது. வழக்கு விவரங்களைக் கையால் உள்ளிடவும்.
 Only the fellow who made the request can mark it as seen.,கோரிக்கை வைத்த ஃபெலோ மட்டுமே இதைப் பார்த்ததாகக் குறிக்க முடியும்.
 Attended,கலந்துகொண்டார்
@@ -1811,7 +1807,6 @@ Finance Team,நிதிக் குழு
 Only fellows and State Managers are paid through the app.,செயலி மூலம் ஃபெலோக்களுக்கும் மாநில மேலாளர்களுக்கும் மட்டுமே பணம் செலுத்தப்படும்.
 This is not your account.,இது உங்கள் கணக்கு அல்ல.
 Only the person who sent this can change it.,இதை அனுப்பியவர் மட்டுமே மாற்ற முடியும்.
-This was not sent back to you.,இது உங்களுக்குத் திருப்பி அனுப்பப்படவில்லை.
 You cannot open this list.,இந்தப் பட்டியலை நீங்கள் திறக்க முடியாது.
 Choose a month.,மாதத்தைத் தேர்ந்தெடுக்கவும்.
 You cannot approve this one.,இதற்கு நீங்கள் ஒப்புதல் தர முடியாது.
@@ -1849,3 +1844,15 @@ No thanks,"வேண்டாம், நன்றி"
 WhatsApp alerts,WhatsApp அறிவிப்புகள்
 Turn on WhatsApp alerts,WhatsApp அறிவிப்புகளை இயக்கு
 Turn off WhatsApp alerts,WhatsApp அறிவிப்புகளை நிறுத்து
+A clear photo or a PDF of the signed sheet,கையொப்பமிட்ட தாளின் தெளிவான புகைப்படம் அல்லது PDF
+Add the attendance sheet,வருகைத் தாளைச் சேர்க்கவும்
+Court lookup is not working right now. Type the case details yourself.,நீதிமன்றத் தகவல் இப்போது கிடைக்கவில்லை. வழக்கு விவரங்களை நீங்களே எழுதவும்.
+Enter your name.,உங்கள் பெயரை எழுதவும்.
+No comments yet.,இன்னும் கருத்துகள் இல்லை.
+Only a validated record can be reopened.,சரிபார்க்கப்பட்ட பதிவை மட்டுமே மீண்டும் திறக்க முடியும்.
+Something wrong? Change it,ஏதேனும் தவறா? மாற்றவும்
+These need no approval. Open a case to read more or leave a comment.,இவற்றுக்கு ஒப்புதல் தேவையில்லை. மேலும் படிக்க அல்லது கருத்து எழுத வழக்கைத் திறக்கவும்.
+"This changed after you opened it. Open it again, then approve.","நீங்கள் திறந்த பிறகு இது மாறியுள்ளது. மீண்டும் திறந்து, பிறகு ஒப்புதல் அளிக்கவும்."
+"This is already approved, so it cannot be changed.","இது ஏற்கனவே ஒப்புதல் பெற்றது, எனவே மாற்ற முடியாது."
+Validated by mistake? Reopen it,தவறுதலாகச் சரிபார்த்தீர்களா? மீண்டும் திறக்கவும்
+You cannot reopen this record.,இந்தப் பதிவை நீங்கள் மீண்டும் திறக்க முடியாது.

@@ -49,6 +49,11 @@
         {{ t('Check this record') }}
       </RouterLink>
 
+      <div v-if="rec.can_reopen" class="undo">
+        <button type="button" class="link" :disabled="reopening" @click="undo">{{ t('Validated by mistake? Reopen it') }}</button>
+        <p v-if="reopenError" class="error" role="alert">{{ reopenError }}</p>
+      </div>
+
       <div v-if="rec.outcome === 'Moved to Litigation' && rec.client" class="callout act">
         <p>{{ t('This request moved to litigation. Take the case to court to keep its hearings and documents together.') }}</p>
         <RouterLink :to="{ path: '/add/onboarding', query: { client: rec.client } }" class="button primary">{{ t('Take the case to court') }}</RouterLink>
@@ -113,25 +118,7 @@
         </div>
       </section>
 
-      <section class="comments">
-        <h2 class="section-title">{{ t('Comments') }}</h2>
-        <p v-if="commentsError" class="error" role="alert">{{ commentsError }}</p>
-        <p v-else-if="!threads.length" class="empty">{{ t('No comments yet. Your state manager’s questions about this record will appear here.') }}</p>
-        <ul class="thread">
-          <li v-for="c in threads" :key="c.name">
-            <Comment :c="c" />
-            <ul v-if="c.replies.length" class="replies">
-              <li v-for="r in c.replies" :key="r.name"><Comment :c="r" /></li>
-            </ul>
-          </li>
-        </ul>
-        <form class="reply" @submit.prevent="send">
-          <label class="sr" for="reply">{{ threads.length ? t('Write a reply') : t('Write a comment') }}</label>
-          <textarea id="reply" v-model="draft" class="box" rows="1" :placeholder="threads.length ? t('Write a reply') : t('Write a comment')"></textarea>
-          <button type="submit" class="link send" :disabled="sending || !draft.trim()">{{ sending ? t('Sending…') : t('Send') }}</button>
-        </form>
-        <p v-if="sendError" class="error" role="alert">{{ sendError }}</p>
-      </section>
+      <Comments :doctype="rec.doctype" :name="rec.name" :empty="t('No comments yet. Your state manager’s questions about this record will appear here.')" />
     </template>
   </main>
   <footer v-if="rec?.can_fix" class="actions">
@@ -143,13 +130,14 @@
 </template>
 
 <script setup>
-import { ref, computed, h, onMounted, nextTick } from 'vue'
+import { ref, computed, onMounted, nextTick } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import BackButton from '../../components/BackButton.vue'
 import Icon from '../../components/Icon.vue'
+import Comments from '../../components/Comments.vue'
 import FixField from '../../components/form/FixField.vue'
-import { getRecord, getComments, addComment, resubmit, uploadFile, deleteRecord } from '../../api'
-import { DOCTYPE_SLUG, KIND_LABEL, badge } from '../../lib/records'
+import { getRecord, reopen, resubmit, uploadFile, deleteRecord } from '../../api'
+import { KIND_LABEL, badge } from '../../lib/records'
 import { size } from '../../lib/image'
 import { t, fmt, day, tv } from '../../i18n'
 
@@ -157,11 +145,6 @@ const route = useRoute()
 const router = useRouter()
 const rec = ref(null)
 const error = ref('')
-const comments = ref([])
-const commentsError = ref('')
-const draft = ref('')
-const sending = ref(false)
-const sendError = ref('')
 const heading = ref(null)
 const fixes = ref({})
 const files = ref({})
@@ -170,6 +153,8 @@ const fixError = ref('')
 const confirming = ref(false)
 const removing = ref(false)
 const removeError = ref('')
+const reopening = ref(false)
+const reopenError = ref('')
 
 // While the fellow is fixing, the flagged fields are inputs above, not repeated below.
 const flaggedNames = computed(() => new Set((rec.value?.flags || []).map((f) => f.fieldname)))
@@ -240,24 +225,8 @@ const host = (url) => {
   }
 }
 
-// One level of replies under each comment, as the server stores them.
-const threads = computed(() => {
-  const top = comments.value.filter((c) => !c.parent_comment).map((c) => ({ ...c, replies: [] }))
-  const byName = Object.fromEntries(top.map((c) => [c.name, c]))
-  for (const c of comments.value) if (c.parent_comment) (byName[c.parent_comment]?.replies || top).push({ ...c, replies: [] })
-  return top
-})
-
-const Comment = (props) =>
-  h('div', { class: 'comment' }, [
-    h('p', { class: 'who' }, [h('strong', props.c.author_name || props.c.author), ' ', h('span', when(props.c.posted_at) + ', ' + fmt(new Date(String(props.c.posted_at).replace(' ', 'T')), { hour: 'numeric', minute: '2-digit' }))]),
-    h('p', { class: 'body' }, props.c.comment_text),
-  ])
-Comment.props = ['c']
-
 async function load() {
   error.value = ''
-  loadComments()
   try {
     rec.value = await getRecord(route.params.slug, route.params.name)
     fixes.value = Object.fromEntries((rec.value.flags || []).map((f) => [f.fieldname, f.value ?? '']))
@@ -268,31 +237,16 @@ async function load() {
   }
 }
 
-const DOCTYPE = Object.fromEntries(Object.entries(DOCTYPE_SLUG).map(([doctype, slug]) => [slug, doctype]))
-async function loadComments() {
-  commentsError.value = ''
+// Back to the check screen, where it can be sent back or validated again.
+async function undo() {
+  reopening.value = true
+  reopenError.value = ''
   try {
-    comments.value = await getComments(DOCTYPE[route.params.slug], route.params.name)
+    await reopen(rec.value.slug, rec.value.name)
+    router.push(`/validate/${rec.value.slug}/${encodeURIComponent(rec.value.name)}`)
   } catch (e) {
-    commentsError.value = e.message
-  }
-}
-
-// A reply joins the latest conversation; with none yet it starts one.
-async function send() {
-  const text = draft.value.trim()
-  if (!text) return
-  sending.value = true
-  sendError.value = ''
-  try {
-    const parent = threads.value.at(-1)?.name
-    const posted = await addComment(rec.value.doctype, rec.value.name, text, parent)
-    comments.value = [...comments.value, posted]
-    draft.value = ''
-  } catch (e) {
-    sendError.value = e.message
-  } finally {
-    sending.value = false
+    reopenError.value = e.message
+    reopening.value = false
   }
 }
 
@@ -322,6 +276,8 @@ onMounted(load)
 .remove .choices { display: flex; gap: 0.75rem; margin-top: 0.75rem; }
 .remove .choices button { flex: 1; min-height: 3.25rem; }
 .danger-fill { background: var(--danger); color: #fff; }
+.undo { margin-top: -1rem; }
+.undo .link { min-height: 3rem; font-weight: 600; }
 .jumps { display: flex; gap: 1.25rem; margin-top: -0.5rem; }
 .jumps a { color: var(--primary); font-weight: 600; text-underline-offset: 3px; padding: 0.25rem 0; }
 .card .flagged dt, .card .flagged dd { color: var(--danger); }
@@ -356,14 +312,4 @@ section { display: flex; flex-direction: column; gap: 0.75rem; }
 .muted { color: var(--muted-foreground); flex: none; }
 .view { color: var(--primary); font-weight: 600; text-underline-offset: 3px; padding: 0.5rem 0; flex: none; }
 
-.thread, .replies { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 1rem; }
-.replies { margin-top: 0.875rem; padding-left: 1rem; border-left: 3px solid var(--border); }
-.comments :deep(.who) { font-size: 0.875rem; color: var(--muted-foreground); }
-.comments :deep(.who strong) { color: var(--foreground); font-size: 1rem; }
-.comments :deep(.body) { margin-top: 2px; line-height: 1.5; white-space: pre-line; overflow-wrap: anywhere; }
-.reply { position: relative; display: flex; }
-.reply .box { padding-right: 5rem; min-height: 3.5rem; resize: vertical; }
-.send { position: absolute; z-index: 1; right: 1rem; top: 50%; translate: 0 -50%; font-weight: 700; text-decoration: none; }
-.empty { color: var(--muted-foreground); }
-.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 </style>

@@ -266,7 +266,7 @@ def _checks(doc, meta):
 	from fellowship_tool.nyaaya_fellowship.validation import CHECKED, EDITABLE, open_flags
 
 	if doc.doctype not in CHECKED:
-		return {"flags": [], "can_fix": False, "can_validate": False}
+		return {"flags": [], "can_fix": False, "can_validate": False, "can_reopen": False}
 	flags = []
 	for f in open_flags(doc.doctype, doc.name):
 		df = meta.get_field(f.fieldname)
@@ -294,6 +294,7 @@ def _checks(doc, meta):
 		"can_validate": doc.get("validation_status") in ("Pending", "Flagged")
 		and doc.get("status") != "Planned"
 		and may_check(doc),
+		"can_reopen": doc.get("validation_status") == "Validated" and may_check(doc),
 	}
 
 

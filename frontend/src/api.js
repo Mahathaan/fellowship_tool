@@ -126,6 +126,7 @@ export const addComment = (parent_doctype, parent_name, comment_text, parent_com
 export const calendar = (from_date, to_date, fellow) => call(`${PWA}.calendar`, { from_date, to_date, fellow })
 const VALIDATION = 'fellowship_tool.nyaaya_fellowship.validation'
 export const decide = (slug, name, decision, fields, feedback) => change(`${VALIDATION}.decide`, { slug, name, decision, fields, feedback })
+export const reopen = (slug, name) => change(`${VALIDATION}.reopen`, { slug, name })
 export const resubmit = (slug, name, values) => change(`${VALIDATION}.resubmit`, { slug, name, values })
 const CLIENTS = 'fellowship_tool.nyaaya_fellowship.clients'
 export const listClients = (args) => call(`${CLIENTS}.clients`, args)

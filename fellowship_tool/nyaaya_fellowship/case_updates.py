@@ -7,7 +7,7 @@ and reminders follow it.
 
 import frappe
 from frappe import _
-from frappe.utils import date_diff, getdate, nowdate
+from frappe.utils import cint, date_diff, getdate, nowdate
 
 from fellowship_tool.nyaaya_fellowship import notify, push, whatsapp
 from fellowship_tool.nyaaya_fellowship.permissions import assigned_state
@@ -98,6 +98,31 @@ def overdue():
 			"days": date_diff(today, held),
 		}
 		for held, r in late
+	]
+
+
+@frappe.whitelist()
+def recent(limit=50):
+	"""The newest updates on cases the caller looks after. To read and comment on, not to approve."""
+	rows = frappe.get_list(
+		UPDATE,
+		filters=[["onboarding", "is", "set"]],
+		fields=["name", "onboarding", "client_name", "fellow", "hearing_date", "next_date", "update_comment", "reported_on", "creation"],
+		order_by="creation desc",
+		limit=min(cint(limit) or 50, 100),
+	)
+	names = _full_names(r.fellow for r in rows)
+	return [
+		{
+			"name": r.name,
+			"case": r.onboarding,
+			"client_name": r.client_name or r.onboarding,
+			"fellow_name": names.get(r.fellow, ""),
+			"hearing": str(r.hearing_date or r.reported_on or r.creation)[:10],
+			"next_date": str(r.next_date or ""),
+			"text": (r.update_comment or "")[:200],
+		}
+		for r in rows
 	]
 
 

@@ -9,17 +9,14 @@
     <Choices v-model="d.next" name="next" :options="NEXT.map((o) => ({ value: o.value, label: t(o.label) }))" />
   </Field>
   <Field v-if="d.next && d.next !== 'none'" :label="t('Follow-up date')" id="follow-date">
-    <div class="with-icon">
-      <input id="follow-date" v-model="d.follow_up_date" type="date" class="box" :min="today" />
-      <Icon name="calendar" />
-    </div>
+    <DateBox id="follow-date" v-model="d.follow_up_date" :min="today" />
   </Field>
 </template>
 
 <script setup>
 import Field from '../../components/form/Field.vue'
+import DateBox from '../../components/form/DateBox.vue'
 import Choices from '../../components/form/Choices.vue'
-import Icon from '../../components/Icon.vue'
 import { NEXT } from './options'
 import { t } from '../../i18n'
 

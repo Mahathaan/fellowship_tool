@@ -234,8 +234,6 @@ Add photos,ଫଟୋ ଯୋଡ଼ନ୍ତୁ
 "JPG or PNG, up to 10 MB each","JPG କିମ୍ବା PNG, ପ୍ରତ୍ୟେକ 10 MB ପର୍ଯ୍ୟନ୍ତ"
 Add videos,ଭିଡିଓ ଯୋଡ଼ନ୍ତୁ
 Up to 5 minutes each,ପ୍ରତ୍ୟେକ 5 ମିନିଟ୍ ପର୍ଯ୍ୟନ୍ତ
-Add a photo of the sheet,ପତ୍ରର ଫଟୋ ଯୋଡ଼ନ୍ତୁ
-Take a clear photo of the signed sheet,ଦସ୍ତଖତ ହୋଇଥିବା ପତ୍ରର ସ୍ପଷ୍ଟ ଫଟୋ ନିଅନ୍ତୁ
 Did someone at this session need more help? Add them as a client after you submit.,ଏହି ସେସନରେ କାହାକୁ ଅଧିକ ସାହାଯ୍ୟ ଦରକାର ଥିଲା କି? ଦାଖଲ ପରେ ସେମାନଙ୍କୁ କ୍ଲାଏଣ୍ଟ ଭାବେ ଯୋଡ଼ନ୍ତୁ।
 Number of attendees,ଉପସ୍ଥିତ ଲୋକଙ୍କ ସଂଖ୍ୟା
 "What did participants learn, ask or show interest in?","ଅଂଶଗ୍ରହଣକାରୀମାନେ କ'ଣ ଶିଖିଲେ, କ'ଣ ପଚାରିଲେ କିମ୍ବା କେଉଁଥିରେ ଆଗ୍ରହ ଦେଖାଇଲେ?"
@@ -1087,9 +1085,7 @@ Unknown kind of record.,ଅଜଣା ରେକର୍ଡ ପ୍ରକାର।
 Name not recorded,ନାମ ଲେଖାଯାଇନାହିଁ
 Unknown report: {0},ଅଜଣା ରିପୋର୍ଟ: {0}
 eCourts lookup is not configured. Enter the case details manually.,eCourts ଖୋଜା ସେଟ୍ ହୋଇନାହିଁ। ମାମଲା ବିବରଣୀ ହାତରେ ଲେଖନ୍ତୁ।
-Could not reach eCourts. Enter the case details manually.,eCourts ରେ ପହଞ୍ଚିହେଲା ନାହିଁ। ମାମଲା ବିବରଣୀ ହାତରେ ଲେଖନ୍ତୁ।
 "No case found for CNR {0}. Check the number, or enter the case manually.","CNR {0} ପାଇଁ କୌଣସି ମାମଲା ମିଳିଲା ନାହିଁ। ନମ୍ବର ଯାଞ୍ଚ କରନ୍ତୁ, କିମ୍ବା ମାମଲା ହାତରେ ଲେଖନ୍ତୁ।"
-eCourts returned an error ({0}). Enter the case details manually.,eCourts ତ୍ରୁଟି ଦେଲା ({0})। ମାମଲା ବିବରଣୀ ହାତରେ ଲେଖନ୍ତୁ।
 eCourts replied in an unexpected format. Enter the case details manually.,eCourts ଅପ୍ରତ୍ୟାଶିତ ରୂପରେ ଉତ୍ତର ଦେଲା। ମାମଲା ବିବରଣୀ ହାତରେ ଲେଖନ୍ତୁ।
 Only the fellow who made the request can mark it as seen.,କେବଳ ଅନୁରୋଧକାରୀ ଫେଲୋ ହିଁ ଏହାକୁ ଦେଖାଯାଇଛି ବୋଲି ଚିହ୍ନିତ କରିପାରିବେ।
 Attended,ଉପସ୍ଥିତ ଥିଲେ
@@ -1811,7 +1807,6 @@ Finance Team,ଅର୍ଥ ଦଳ
 Only fellows and State Managers are paid through the app.,ଆପ୍ ମାଧ୍ୟମରେ କେବଳ ଫେଲୋ ଓ ରାଜ୍ୟ ପରିଚାଳକଙ୍କୁ ଟଙ୍କା ଦିଆଯାଏ।
 This is not your account.,ଏହା ଆପଣଙ୍କ ଖାତା ନୁହେଁ।
 Only the person who sent this can change it.,ଏହାକୁ କେବଳ ପଠାଇଥିବା ବ୍ୟକ୍ତି ବଦଳାଇପାରିବେ।
-This was not sent back to you.,ଏହା ଆପଣଙ୍କୁ ଫେରାଇ ଦିଆଯାଇ ନଥିଲା।
 You cannot open this list.,ଆପଣ ଏହି ତାଲିକା ଖୋଲିପାରିବେ ନାହିଁ।
 Choose a month.,ମାସ ବାଛନ୍ତୁ।
 You cannot approve this one.,ଆପଣ ଏହାକୁ ଅନୁମୋଦନ କରିପାରିବେ ନାହିଁ।
@@ -1849,3 +1844,15 @@ No thanks,"ନା, ଧନ୍ୟବାଦ"
 WhatsApp alerts,WhatsApp ସୂଚନା
 Turn on WhatsApp alerts,WhatsApp ସୂଚନା ଚାଲୁ କରନ୍ତୁ
 Turn off WhatsApp alerts,WhatsApp ସୂଚନା ବନ୍ଦ କରନ୍ତୁ
+A clear photo or a PDF of the signed sheet,ଦସ୍ତଖତ ଥିବା ସିଟର ସ୍ପଷ୍ଟ ଫଟୋ କିମ୍ବା PDF
+Add the attendance sheet,ଉପସ୍ଥାନ ସିଟ ଯୋଡ଼ନ୍ତୁ
+Court lookup is not working right now. Type the case details yourself.,କୋର୍ଟର ସୂଚନା ବର୍ତ୍ତମାନ ମିଳୁନାହିଁ। ମାମଲାର ବିବରଣୀ ନିଜେ ଲେଖନ୍ତୁ।
+Enter your name.,ଆପଣଙ୍କ ନାମ ଲେଖନ୍ତୁ।
+No comments yet.,ଏପର୍ଯ୍ୟନ୍ତ କୌଣସି ମନ୍ତବ୍ୟ ନାହିଁ।
+Only a validated record can be reopened.,କେବଳ ଯାଞ୍ଚ ହୋଇଥିବା ରେକର୍ଡ ପୁଣି ଖୋଲାଯାଇପାରିବ।
+Something wrong? Change it,କିଛି ଭୁଲ ଅଛି? ବଦଳାନ୍ତୁ
+These need no approval. Open a case to read more or leave a comment.,ଏଗୁଡ଼ିକ ପାଇଁ ଅନୁମୋଦନ ଦରକାର ନାହିଁ। ଅଧିକ ପଢ଼ିବା କିମ୍ବା ମନ୍ତବ୍ୟ ଦେବା ପାଇଁ ମାମଲା ଖୋଲନ୍ତୁ।
+"This changed after you opened it. Open it again, then approve.","ଆପଣ ଖୋଲିବା ପରେ ଏହା ବଦଳିଛି। ପୁଣି ଖୋଲନ୍ତୁ, ତା’ପରେ ଅନୁମୋଦନ କରନ୍ତୁ।"
+"This is already approved, so it cannot be changed.","ଏହା ପୂର୍ବରୁ ଅନୁମୋଦିତ ହୋଇସାରିଛି, ତେଣୁ ବଦଳାଯାଇପାରିବ ନାହିଁ।"
+Validated by mistake? Reopen it,ଭୁଲରେ ଯାଞ୍ଚ ହୋଇଗଲା? ପୁଣି ଖୋଲନ୍ତୁ
+You cannot reopen this record.,ଆପଣ ଏହି ରେକର୍ଡ ପୁଣି ଖୋଲିପାରିବେ ନାହିଁ।

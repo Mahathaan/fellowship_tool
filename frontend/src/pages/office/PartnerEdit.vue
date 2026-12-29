@@ -33,7 +33,7 @@
           <input id="place" v-model="form.place" class="box" autocomplete="off" />
         </Field>
         <Field :label="t('Working together since')" id="partnership_since">
-          <input id="partnership_since" v-model="form.partnership_since" type="date" class="box" />
+          <DateBox id="partnership_since" v-model="form.partnership_since" />
         </Field>
       </div>
       <Field :label="t('Address')" id="contact_address">
@@ -84,6 +84,7 @@
 import { computed, ref, onMounted, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import Field from '../../components/form/Field.vue'
+import DateBox from '../../components/form/DateBox.vue'
 import SelectBox from '../../components/form/SelectBox.vue'
 import StateBlock from '../../components/StateBlock.vue'
 import { partners, getList } from '../../api'

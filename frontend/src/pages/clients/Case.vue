@@ -58,6 +58,8 @@
         </dl>
         <RouterLink :to="`/records/onboarding/${encodeURIComponent(k.name)}`" class="link-row">{{ t('See the full onboarding record') }}</RouterLink>
       </section>
+
+      <Comments doctype="New Client Onboarding" :name="k.name" :empty="t('No comments yet.')" />
     </template>
   </main>
 </template>
@@ -66,6 +68,7 @@
 import { ref, computed, onMounted, nextTick } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import BackButton from '../../components/BackButton.vue'
+import Comments from '../../components/Comments.vue'
 import StateBlock from '../../components/StateBlock.vue'
 import { getCase } from '../../api'
 import { seen } from '../../lib/seen'

@@ -234,8 +234,6 @@ Add photos,ছবি যোগ করুন
 "JPG or PNG, up to 10 MB each","JPG বা PNG, প্রতিটি 10 MB পর্যন্ত"
 Add videos,ভিডিও যোগ করুন
 Up to 5 minutes each,প্রতিটি 5 মিনিট পর্যন্ত
-Add a photo of the sheet,তালিকার ছবি যোগ করুন
-Take a clear photo of the signed sheet,স্বাক্ষর করা তালিকার পরিষ্কার ছবি তুলুন
 Did someone at this session need more help? Add them as a client after you submit.,এই সেশনে কারও কি আরও সাহায্য দরকার ছিল? জমা দেওয়ার পরে তাঁদের ক্লায়েন্ট হিসেবে যোগ করুন।
 Number of attendees,উপস্থিত লোকের সংখ্যা
 "What did participants learn, ask or show interest in?","অংশগ্রহণকারীরা কী শিখেছেন, কী জিজ্ঞাসা করেছেন বা কীসে আগ্রহ দেখিয়েছেন?"
@@ -1087,9 +1085,7 @@ Unknown kind of record.,অজানা রেকর্ডের ধরন।
 Name not recorded,নাম লেখা নেই
 Unknown report: {0},অজানা রিপোর্ট: {0}
 eCourts lookup is not configured. Enter the case details manually.,eCourts খোঁজা সেট করা নেই। মামলার বিবরণ হাতে লিখুন।
-Could not reach eCourts. Enter the case details manually.,eCourts-এ পৌঁছানো গেল না। মামলার বিবরণ হাতে লিখুন।
 "No case found for CNR {0}. Check the number, or enter the case manually.","CNR {0}-এর কোনো মামলা পাওয়া যায়নি। নম্বর দেখুন, বা মামলা হাতে লিখুন।"
-eCourts returned an error ({0}). Enter the case details manually.,eCourts ত্রুটি দিয়েছে ({0})। মামলার বিবরণ হাতে লিখুন।
 eCourts replied in an unexpected format. Enter the case details manually.,eCourts অপ্রত্যাশিত রূপে উত্তর দিয়েছে। মামলার বিবরণ হাতে লিখুন।
 Only the fellow who made the request can mark it as seen.,শুধু অনুরোধকারী ফেলোই এটিকে দেখা হয়েছে চিহ্নিত করতে পারেন।
 Attended,উপস্থিত ছিলেন
@@ -1811,7 +1807,6 @@ Finance Team,অর্থ দল
 Only fellows and State Managers are paid through the app.,অ্যাপ থেকে শুধু ফেলো ও রাজ্য ম্যানেজারদের টাকা দেওয়া হয়।
 This is not your account.,এটি আপনার অ্যাকাউন্ট নয়।
 Only the person who sent this can change it.,যিনি পাঠিয়েছেন শুধু তিনিই এটি বদলাতে পারেন।
-This was not sent back to you.,এটি আপনাকে ফেরত পাঠানো হয়নি।
 You cannot open this list.,আপনি এই তালিকা খুলতে পারবেন না।
 Choose a month.,মাস বেছে নিন।
 You cannot approve this one.,আপনি এটি অনুমোদন করতে পারবেন না।
@@ -1849,3 +1844,15 @@ No thanks,"না, ধন্যবাদ"
 WhatsApp alerts,WhatsApp সতর্কবার্তা
 Turn on WhatsApp alerts,WhatsApp সতর্কবার্তা চালু করুন
 Turn off WhatsApp alerts,WhatsApp সতর্কবার্তা বন্ধ করুন
+A clear photo or a PDF of the signed sheet,স্বাক্ষর করা শিটের স্পষ্ট ছবি বা PDF
+Add the attendance sheet,উপস্থিতির শিট যোগ করুন
+Court lookup is not working right now. Type the case details yourself.,আদালতের তথ্য এখন পাওয়া যাচ্ছে না। মামলার বিবরণ নিজে লিখুন।
+Enter your name.,আপনার নাম লিখুন।
+No comments yet.,এখনও কোনো মন্তব্য নেই।
+Only a validated record can be reopened.,শুধু যাচাই করা রেকর্ড আবার খোলা যায়।
+Something wrong? Change it,কিছু ভুল আছে? বদলান
+These need no approval. Open a case to read more or leave a comment.,এগুলোর অনুমোদন লাগে না। আরও পড়তে বা মন্তব্য করতে মামলাটি খুলুন।
+"This changed after you opened it. Open it again, then approve.","আপনি খোলার পরে এটি বদলেছে। আবার খুলুন, তারপর অনুমোদন করুন।"
+"This is already approved, so it cannot be changed.","এটি আগেই অনুমোদিত হয়েছে, তাই বদলানো যাবে না।"
+Validated by mistake? Reopen it,ভুল করে যাচাই করেছেন? আবার খুলুন
+You cannot reopen this record.,আপনি এই রেকর্ডটি আবার খুলতে পারবেন না।
