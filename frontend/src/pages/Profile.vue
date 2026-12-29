@@ -10,6 +10,12 @@
     <p v-if="calendarNote" class="callout" :class="calendarNote.tone" role="status">{{ calendarNote.text }}</p>
 
     <template v-if="me">
+      <form v-if="me.is_fellow" class="mine" @submit.prevent="saveDetails">
+        <Field :label="t('Name')" id="name" required><input id="name" v-model="mine.full_name" class="box" autocomplete="name" /></Field>
+        <Field :label="t('Bar Council ID')" id="bar"><input id="bar" v-model="mine.bar_council_id" class="box" autocomplete="off" /></Field>
+        <p v-if="detailsError" class="error" role="alert">{{ detailsError }}</p>
+        <button v-if="edited" type="submit" class="primary" :disabled="savingDetails || !mine.full_name.trim()">{{ savingDetails ? t('Saving…') : t('Save changes') }}</button>
+      </form>
       <div v-for="f in fields" :key="f.label" class="field">
         <span class="label">{{ t(f.label) }}</span>
         <p class="box readonly">{{ tv(f.value) || '—' }}</p>
@@ -74,9 +80,10 @@
 </template>
 
 <script setup>
-import { ref, computed, onMounted } from 'vue'
+import { ref, reactive, computed, onMounted } from 'vue'
 import { useRoute } from 'vue-router'
 import Icon from '../components/Icon.vue'
+import Field from '../components/form/Field.vue'
 import SelectBox from '../components/form/SelectBox.vue'
 import { logout, call, chooseWhatsapp, isOffline } from '../api'
 import * as store from '../lib/store'
@@ -110,13 +117,36 @@ const calendarNote = computed(() =>
 const fields = computed(() => {
   const m = me.value
   return [
-    { label: 'Name', value: m.full_name },
+    ...(m.is_fellow ? [] : [{ label: 'Name', value: m.full_name }]),
     { label: 'Phone number', value: m.mobile_no },
     { label: 'Role', value: m.role },
     { label: m.is_fellow ? 'State and district' : 'State', value: [m.state, m.is_fellow && m.district].filter(Boolean).join(' · ') },
-    ...(m.is_fellow ? [{ label: 'Bar Council ID', value: m.bar_council_id }] : []),
   ]
 })
+
+// Their own to correct. The rest is set for them: the number is how they log in.
+const mine = reactive({ full_name: '', bar_council_id: '' })
+const savingDetails = ref(false)
+const detailsError = ref('')
+const edited = computed(() => mine.full_name.trim() !== me.value.full_name || mine.bar_council_id.trim() !== me.value.bar_council_id)
+function show(account) {
+  me.value = account
+  Object.assign(mine, { full_name: account.full_name, bar_council_id: account.bar_council_id || '' })
+}
+async function saveDetails() {
+  savingDetails.value = true
+  detailsError.value = ''
+  try {
+    const saved = await call(`${ACCOUNT}.set_details`, { ...mine })
+    session.user.full_name = saved.full_name
+    show({ ...me.value, ...saved, bar_council_id: saved.bar_council_id || '' })
+    store.set('account', { ...me.value }).catch(() => {})
+  } catch (e) {
+    detailsError.value = e.message
+  } finally {
+    savingDetails.value = false
+  }
+}
 
 async function togglePush() {
   pushBusy.value = true
@@ -133,11 +163,11 @@ async function togglePush() {
 async function load() {
   error.value = ''
   try {
-    me.value = await call(`${ACCOUNT}.me`)
+    show(await call(`${ACCOUNT}.me`))
     store.set('account', me.value).catch(() => {})
   } catch (e) {
     const cached = isOffline(e) ? await store.get('account').catch(() => null) : null
-    if (cached) me.value = cached
+    if (cached) show(cached)
     else error.value = e.message
   }
 }
@@ -211,6 +241,7 @@ onMounted(() => {
 <style scoped>
 .account { gap: 1.5rem; padding-bottom: 2rem; min-height: 0; }
 .field { display: flex; flex-direction: column; gap: 0.5rem; }
+.mine { display: flex; flex-direction: column; gap: 1.5rem; }
 .label { font-family: var(--font-label); font-weight: 500; color: var(--primary); line-height: 1.5; }
 .readonly { margin: 0; background: var(--secondary); border-color: var(--border); color: var(--foreground); }
 .hint { font-size: 0.875rem; color: var(--muted-foreground); line-height: 1.4; }

@@ -49,8 +49,9 @@
           <RouterLink v-if="c.record_link" :to="c.record_link" class="more">{{ t('Open the record') }}</RouterLink>
         </section>
 
-        <template v-if="c.can_fix">
-          <Field v-if="c.claim_type === 'Invoice'" :label="t('Invoice date')" id="fix-date"><input id="fix-date" v-model="fix.invoice_date" type="date" class="box" /></Field>
+        <button v-if="c.can_change && !changing" type="button" class="link" @click="changing = true">{{ t('Something wrong? Change it') }}</button>
+        <template v-if="c.can_fix || changing">
+          <Field v-if="c.claim_type === 'Invoice'" :label="t('Invoice date')" id="fix-date"><DateBox id="fix-date" v-model="fix.invoice_date" /></Field>
           <Field v-else :label="t('Total of the bills, in rupees')" id="fix-amount"><input id="fix-amount" v-model="fix.amount" type="number" min="1" step="0.01" class="box" /></Field>
           <Field :label="t('Add a new file')" id="fix-files" group>
             <Files v-model="fix.files" accept="image/*,application/pdf" :action="t('Take a photo or choose a file')" :hint="t('The files already sent stay with it.')" />
@@ -72,11 +73,15 @@
       </template>
       <template v-else>
         <button type="button" class="primary outline" :disabled="busy" @click="startReturn">{{ t('Send back') }}</button>
-        <button type="button" class="primary" :disabled="busy" @click="act('approve', { names: [c.name] })">{{ t('Approve') }}</button>
+        <button type="button" class="primary" :disabled="busy" @click="act('approve', { names: [c.name], seen: { [c.name]: c.modified } })">{{ t('Approve') }}</button>
       </template>
     </footer>
     <footer v-else-if="c?.can_pay" class="actions">
       <button type="button" class="primary" :disabled="busy" @click="act('mark_paid', { names: [c.name] })">{{ t('Mark as paid') }}</button>
+    </footer>
+    <footer v-else-if="changing" class="actions">
+      <button type="button" class="primary outline" :disabled="busy" @click="load">{{ t('Cancel') }}</button>
+      <button type="button" class="primary" :disabled="busy" @click="again">{{ busy ? t('Saving…') : t('Save changes') }}</button>
     </footer>
     <footer v-else-if="c?.can_fix" class="actions">
       <button type="button" class="primary" :disabled="busy" @click="again">{{ busy ? t('Sending…') : t('Send again') }}</button>
@@ -90,6 +95,7 @@ import { useRoute, useRouter } from 'vue-router'
 import BackButton from '../../components/BackButton.vue'
 import StateBlock from '../../components/StateBlock.vue'
 import Field from '../../components/form/Field.vue'
+import DateBox from '../../components/form/DateBox.vue'
 import Files from '../../components/form/Files.vue'
 import SelectBox from '../../components/form/SelectBox.vue'
 import { finance, financeZip, uploadFile } from '../../api'
@@ -108,6 +114,7 @@ const error = ref('')
 const failure = ref('')
 const busy = ref(false)
 const returning = ref(false)
+const changing = ref(false)
 const reason = ref('')
 const reasonBox = ref(null)
 const copied = ref(false)
@@ -127,8 +134,9 @@ async function load() {
   error.value = ''
   try {
     c.value = await finance('claim', { name: route.params.name })
+    changing.value = false
     Object.assign(fix, { amount: c.value.amount, invoice_date: c.value.invoice_date, account: c.value.account.name })
-    if (c.value.can_fix) loadMine().catch(() => {})
+    if (c.value.can_fix || c.value.can_change) loadMine().catch(() => {})
   } catch (e) {
     error.value = e.message
   }

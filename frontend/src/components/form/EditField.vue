@@ -4,6 +4,7 @@
     <SelectBox v-if="f.options" :id="id" :model-value="modelValue || ''" :options="f.options" :no-blank="f.required && !!modelValue" @update:model-value="set" />
     <textarea v-else-if="LONG.includes(f.type)" :id="id" class="box" :value="modelValue" :aria-invalid="!!error" @input="set($event.target.value)"></textarea>
     <input v-else-if="isFile" :id="id" type="file" class="box" @change="$emit('file', $event.target.files[0] || null)" />
+    <DateBox v-else-if="type === 'date'" :id="id" :model-value="shown" :aria-invalid="!!error" @update:model-value="set" />
     <input v-else :id="id" class="box" :type="type" :min="type === 'number' ? 0 : undefined" :value="shown" :aria-invalid="!!error" autocomplete="off"
       @input="set($event.target.value)" />
   </Field>
@@ -11,6 +12,7 @@
 
 <script setup>
 import { computed } from 'vue'
+import DateBox from './DateBox.vue'
 import Field from './Field.vue'
 import SelectBox from './SelectBox.vue'
 import { t } from '../../i18n'

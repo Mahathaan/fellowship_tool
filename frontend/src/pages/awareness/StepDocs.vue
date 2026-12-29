@@ -7,8 +7,8 @@
       :hint="t('Video, audio, photo or document. Videos up to 5 minutes each.')" :max-mb="100" />
   </Field>
   <Field :label="t('Attendance sheet')" id="attendance" group>
-    <Files v-model="d.attendance_sheet" accept="image/*" :action="t('Add a photo of the sheet')"
-      :hint="t('Take a clear photo of the signed sheet')" />
+    <Files v-model="d.attendance_sheet" accept="image/*,application/pdf" :action="t('Add the attendance sheet')"
+      :hint="t('A clear photo or a PDF of the signed sheet')" />
   </Field>
   <p class="callout dark">{{ t('Did someone at this session need more help? Add them as a client after you submit.') }}</p>
 </template>

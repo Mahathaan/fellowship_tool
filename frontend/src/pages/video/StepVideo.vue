@@ -12,10 +12,7 @@
   </Field>
 
   <Field :label="t('My target date')" id="deadline" required :error="t(errors.deadline || '')">
-    <div class="with-icon">
-      <input id="deadline" v-model="d.deadline" type="date" class="box" :aria-invalid="!!errors.deadline" />
-      <Icon name="calendar" />
-    </div>
+    <DateBox id="deadline" v-model="d.deadline" :aria-invalid="!!errors.deadline" />
   </Field>
 
   <Field :label="t(d.kind === 'Audio' ? 'Link to the audio' : 'Link to the video')" id="link" required :error="t(errors.raw_video_url || '')"
@@ -35,9 +32,9 @@
 
 <script setup>
 import Field from '../../components/form/Field.vue'
+import DateBox from '../../components/form/DateBox.vue'
 import Choices from '../../components/form/Choices.vue'
 import SelectBox from '../../components/form/SelectBox.vue'
-import Icon from '../../components/Icon.vue'
 import { KINDS } from './options'
 import { formOptions } from '../../lib/formOptions'
 import { t } from '../../i18n'

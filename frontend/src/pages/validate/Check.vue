@@ -133,7 +133,7 @@ async function send(decision) {
   try {
     const flags = Object.entries(picked).map(([fieldname, note]) => ({ fieldname, note }))
     await decide(rec.value.slug, rec.value.name, decision, decision === 'Flagged' ? flags : [], feedback.value)
-    router.replace({ path: '/validate', query: { done: decision === 'Validated' ? 'validated' : 'sent', title: rec.value.title } })
+    router.replace({ path: '/validate', query: { done: decision === 'Validated' ? 'validated' : 'sent', title: rec.value.title, record: `${rec.value.slug}/${encodeURIComponent(rec.value.name)}` } })
   } catch (e) {
     failure.value = e.message
   } finally {

@@ -234,8 +234,6 @@ Add photos,ਫ਼ੋਟੋਆਂ ਜੋੜੋ
 "JPG or PNG, up to 10 MB each","JPG ਜਾਂ PNG, ਹਰੇਕ 10 MB ਤੱਕ"
 Add videos,ਵੀਡੀਓ ਜੋੜੋ
 Up to 5 minutes each,ਹਰੇਕ 5 ਮਿੰਟ ਤੱਕ
-Add a photo of the sheet,ਸ਼ੀਟ ਦੀ ਫ਼ੋਟੋ ਜੋੜੋ
-Take a clear photo of the signed sheet,ਦਸਤਖ਼ਤ ਵਾਲੀ ਸ਼ੀਟ ਦੀ ਸਾਫ਼ ਫ਼ੋਟੋ ਲਓ
 Did someone at this session need more help? Add them as a client after you submit.,ਕੀ ਇਸ ਸੈਸ਼ਨ ਵਿੱਚ ਕਿਸੇ ਨੂੰ ਹੋਰ ਮਦਦ ਚਾਹੀਦੀ ਸੀ? ਜਮ੍ਹਾਂ ਕਰਨ ਤੋਂ ਬਾਅਦ ਉਹਨਾਂ ਨੂੰ ਕਲਾਇੰਟ ਵਜੋਂ ਜੋੜੋ।
 Number of attendees,ਹਾਜ਼ਰ ਲੋਕਾਂ ਦੀ ਗਿਣਤੀ
 "What did participants learn, ask or show interest in?","ਭਾਗੀਦਾਰਾਂ ਨੇ ਕੀ ਸਿੱਖਿਆ, ਕੀ ਪੁੱਛਿਆ ਜਾਂ ਕਿਸ ਵਿੱਚ ਦਿਲਚਸਪੀ ਦਿਖਾਈ?"
@@ -1087,9 +1085,7 @@ Unknown kind of record.,ਅਣਜਾਣ ਰਿਕਾਰਡ ਕਿਸਮ।
 Name not recorded,ਨਾਮ ਦਰਜ ਨਹੀਂ
 Unknown report: {0},ਅਣਜਾਣ ਰਿਪੋਰਟ: {0}
 eCourts lookup is not configured. Enter the case details manually.,eCourts ਖੋਜ ਸੈੱਟ ਨਹੀਂ ਹੈ। ਕੇਸ ਦੇ ਵੇਰਵੇ ਹੱਥ ਨਾਲ ਭਰੋ।
-Could not reach eCourts. Enter the case details manually.,eCourts ਤੱਕ ਪਹੁੰਚ ਨਹੀਂ ਹੋ ਸਕੀ। ਕੇਸ ਦੇ ਵੇਰਵੇ ਹੱਥ ਨਾਲ ਭਰੋ।
 "No case found for CNR {0}. Check the number, or enter the case manually.","CNR {0} ਦਾ ਕੋਈ ਕੇਸ ਨਹੀਂ ਮਿਲਿਆ। ਨੰਬਰ ਜਾਂਚੋ, ਜਾਂ ਕੇਸ ਹੱਥ ਨਾਲ ਭਰੋ।"
-eCourts returned an error ({0}). Enter the case details manually.,eCourts ਨੇ ਗ਼ਲਤੀ ਦਿੱਤੀ ({0})। ਕੇਸ ਦੇ ਵੇਰਵੇ ਹੱਥ ਨਾਲ ਭਰੋ।
 eCourts replied in an unexpected format. Enter the case details manually.,eCourts ਦਾ ਜਵਾਬ ਅਣਕਿਆਸੇ ਰੂਪ ਵਿੱਚ ਆਇਆ। ਕੇਸ ਦੇ ਵੇਰਵੇ ਹੱਥ ਨਾਲ ਭਰੋ।
 Only the fellow who made the request can mark it as seen.,ਸਿਰਫ਼ ਬੇਨਤੀ ਕਰਨ ਵਾਲਾ ਫ਼ੈਲੋ ਹੀ ਇਸਨੂੰ ਦੇਖਿਆ ਨਿਸ਼ਾਨਬੱਧ ਕਰ ਸਕਦਾ ਹੈ।
 Attended,ਹਾਜ਼ਰ ਹੋਏ
@@ -1811,7 +1807,6 @@ Finance Team,ਵਿੱਤ ਟੀਮ
 Only fellows and State Managers are paid through the app.,ਐਪ ਰਾਹੀਂ ਸਿਰਫ਼ ਫ਼ੈਲੋ ਅਤੇ ਰਾਜ ਪ੍ਰਬੰਧਕਾਂ ਨੂੰ ਭੁਗਤਾਨ ਹੁੰਦਾ ਹੈ।
 This is not your account.,ਇਹ ਤੁਹਾਡਾ ਖਾਤਾ ਨਹੀਂ ਹੈ।
 Only the person who sent this can change it.,ਇਸਨੂੰ ਸਿਰਫ਼ ਭੇਜਣ ਵਾਲਾ ਵਿਅਕਤੀ ਬਦਲ ਸਕਦਾ ਹੈ।
-This was not sent back to you.,ਇਹ ਤੁਹਾਨੂੰ ਵਾਪਸ ਨਹੀਂ ਭੇਜਿਆ ਗਿਆ ਸੀ।
 You cannot open this list.,ਤੁਸੀਂ ਇਹ ਸੂਚੀ ਨਹੀਂ ਖੋਲ੍ਹ ਸਕਦੇ।
 Choose a month.,ਮਹੀਨਾ ਚੁਣੋ।
 You cannot approve this one.,ਤੁਸੀਂ ਇਸਨੂੰ ਮਨਜ਼ੂਰ ਨਹੀਂ ਕਰ ਸਕਦੇ।
@@ -1849,3 +1844,15 @@ No thanks,"ਨਹੀਂ, ਧੰਨਵਾਦ"
 WhatsApp alerts,WhatsApp ਸੂਚਨਾਵਾਂ
 Turn on WhatsApp alerts,WhatsApp ਸੂਚਨਾਵਾਂ ਚਾਲੂ ਕਰੋ
 Turn off WhatsApp alerts,WhatsApp ਸੂਚਨਾਵਾਂ ਬੰਦ ਕਰੋ
+A clear photo or a PDF of the signed sheet,ਦਸਤਖ਼ਤ ਵਾਲੀ ਸ਼ੀਟ ਦੀ ਸਾਫ਼ ਫ਼ੋਟੋ ਜਾਂ PDF
+Add the attendance sheet,ਹਾਜ਼ਰੀ ਸ਼ੀਟ ਜੋੜੋ
+Court lookup is not working right now. Type the case details yourself.,ਅਦਾਲਤ ਦੀ ਜਾਣਕਾਰੀ ਇਸ ਵੇਲੇ ਨਹੀਂ ਮਿਲ ਰਹੀ। ਕੇਸ ਦੇ ਵੇਰਵੇ ਆਪ ਲਿਖੋ।
+Enter your name.,ਆਪਣਾ ਨਾਮ ਲਿਖੋ।
+No comments yet.,ਅਜੇ ਕੋਈ ਟਿੱਪਣੀ ਨਹੀਂ।
+Only a validated record can be reopened.,ਸਿਰਫ਼ ਤਸਦੀਕ ਕੀਤਾ ਰਿਕਾਰਡ ਹੀ ਮੁੜ ਖੋਲ੍ਹਿਆ ਜਾ ਸਕਦਾ ਹੈ।
+Something wrong? Change it,ਕੁਝ ਗਲਤ ਹੈ? ਬਦਲੋ
+These need no approval. Open a case to read more or leave a comment.,ਇਹਨਾਂ ਨੂੰ ਮਨਜ਼ੂਰੀ ਦੀ ਲੋੜ ਨਹੀਂ। ਹੋਰ ਪੜ੍ਹਨ ਜਾਂ ਟਿੱਪਣੀ ਕਰਨ ਲਈ ਕੇਸ ਖੋਲ੍ਹੋ।
+"This changed after you opened it. Open it again, then approve.","ਤੁਹਾਡੇ ਖੋਲ੍ਹਣ ਤੋਂ ਬਾਅਦ ਇਹ ਬਦਲ ਗਿਆ ਹੈ। ਮੁੜ ਖੋਲ੍ਹੋ, ਫਿਰ ਮਨਜ਼ੂਰ ਕਰੋ।"
+"This is already approved, so it cannot be changed.","ਇਹ ਪਹਿਲਾਂ ਹੀ ਮਨਜ਼ੂਰ ਹੋ ਚੁੱਕਾ ਹੈ, ਇਸ ਲਈ ਬਦਲਿਆ ਨਹੀਂ ਜਾ ਸਕਦਾ।"
+Validated by mistake? Reopen it,ਗਲਤੀ ਨਾਲ ਤਸਦੀਕ ਹੋ ਗਿਆ? ਮੁੜ ਖੋਲ੍ਹੋ
+You cannot reopen this record.,ਤੁਸੀਂ ਇਹ ਰਿਕਾਰਡ ਮੁੜ ਨਹੀਂ ਖੋਲ੍ਹ ਸਕਦੇ।

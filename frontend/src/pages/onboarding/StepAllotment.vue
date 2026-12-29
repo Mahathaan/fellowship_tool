@@ -8,10 +8,7 @@
   </Field>
 
   <Field :label="t('Date of allotment of case')" id="date" required :error="t(errors.date_of_allotment || '')">
-    <div class="with-icon">
-      <input id="date" v-model="d.date_of_allotment" type="date" class="box" :max="today" :aria-invalid="!!errors.date_of_allotment" />
-      <Icon name="calendar" />
-    </div>
+    <DateBox id="date" v-model="d.date_of_allotment" :max="today" :aria-invalid="!!errors.date_of_allotment" />
   </Field>
 
   <Field :label="t('Case referred by')" id="referred">
@@ -42,9 +39,9 @@
 <script setup>
 import { ref, watch } from 'vue'
 import Field from '../../components/form/Field.vue'
+import DateBox from '../../components/form/DateBox.vue'
 import SelectBox from '../../components/form/SelectBox.vue'
 import ClientPicker from '../../components/form/ClientPicker.vue'
-import Icon from '../../components/Icon.vue'
 import { MODE } from './options'
 import { t } from '../../i18n'
 

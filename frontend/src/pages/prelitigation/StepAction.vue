@@ -22,19 +22,16 @@
   </Field>
   <div v-if="d.follow_up_required === 'Yes'" class="reveal">
     <Field :label="t('Follow-up date')" id="follow-date">
-      <div class="with-icon">
-        <input id="follow-date" v-model="d.follow_up_date" type="date" class="box" :min="today" />
-        <Icon name="calendar" />
-      </div>
+      <DateBox id="follow-date" v-model="d.follow_up_date" :min="today" />
     </Field>
   </div>
 </template>
 
 <script setup>
 import Field from '../../components/form/Field.vue'
+import DateBox from '../../components/form/DateBox.vue'
 import Files from '../../components/form/Files.vue'
 import Choices from '../../components/form/Choices.vue'
-import Icon from '../../components/Icon.vue'
 import { onMounted } from 'vue'
 import { STATUS, YES_NO } from './options'
 import { call } from '../../api'

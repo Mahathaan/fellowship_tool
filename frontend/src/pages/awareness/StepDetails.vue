@@ -27,11 +27,8 @@
   </Field>
 
   <Field :label="t('Date of the session')" id="date" required :error="t(errors.date || '')">
-    <div class="with-icon">
-      <input id="date" v-model="d.date" type="date" class="box" :aria-invalid="!!errors.date"
+    <DateBox id="date" v-model="d.date" :aria-invalid="!!errors.date"
         :min="d.held === 'no' ? today : undefined" :max="d.held === 'yes' ? today : undefined" />
-      <Icon name="calendar" />
-    </div>
   </Field>
 
   <Field :label="t('Venue')" id="venue" required :error="t(errors.venue || '')">
@@ -49,10 +46,10 @@
 
 <script setup>
 import Field from '../../components/form/Field.vue'
+import DateBox from '../../components/form/DateBox.vue'
 import Choices from '../../components/form/Choices.vue'
 import SelectBox from '../../components/form/SelectBox.vue'
 import PartnerPicker from '../../components/form/PartnerPicker.vue'
-import Icon from '../../components/Icon.vue'
 import { HELD, RESOURCE } from './options'
 import { t } from '../../i18n'
 

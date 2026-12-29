@@ -1,8 +1,8 @@
 """The app's My account screen: who the user is, and their language.
 
-Name, number, role, place and enrolment are set by a manager in the desk, so
-they are read-only here; the only thing a user changes for themselves is the
-language the app speaks.
+A fellow corrects their own name and Bar Council ID, and everyone picks the
+language the app speaks. Number, role and place are set for them: the number is
+how they log in, and the state decides what they can see.
 """
 
 import frappe
@@ -83,6 +83,21 @@ def set_language(lang):
 	frappe.db.set_value("User", frappe.session.user, "language", lang, update_modified=False)
 	frappe.clear_cache(user=frappe.session.user)
 	return {"language": lang}
+
+
+@frappe.whitelist(methods=["POST"])
+def set_details(full_name, bar_council_id=None):
+	"""A fellow corrects their own name and enrolment number. Nothing else can be set here."""
+	if _app_role(frappe.get_roles()) != FELLOW_ROLE:
+		frappe.throw(_("Ask Nyaaya’s IT team to change this"), frappe.PermissionError)
+	name = " ".join(str(full_name or "").split())
+	if not name:
+		frappe.throw(_("Enter your name."))
+	user = frappe.get_doc("User", frappe.session.user)
+	# Frappe builds full_name from the parts; the app keeps the whole name in the first.
+	user.update({"first_name": name, "middle_name": "", "last_name": "", "bar_council_id": str(bar_council_id or "").strip()})
+	user.save(ignore_permissions=True)
+	return {"full_name": user.full_name, "bar_council_id": user.bar_council_id}
 
 
 def _pretty(mobile):

@@ -62,6 +62,18 @@ def _comment(doc, text):
 	return add_comment(doc.doctype, doc.name, text)
 
 
+@frappe.whitelist(methods=["POST"])
+def reopen(slug, name):
+	"""Undo a validation given by mistake: the record waits for a check again."""
+	doc = _doc(slug, name)
+	if not may_check(doc):
+		frappe.throw(_("You cannot reopen this record."), frappe.PermissionError)
+	if doc.validation_status != VALIDATED:
+		frappe.throw(_("Only a validated record can be reopened."))
+	write_only(doc, {"validation_status": PENDING})
+	return {"name": doc.name, "validation_status": doc.validation_status}
+
+
 def write_only(doc, values):
 	"""Save `values` and nothing else, with a history entry. A full save judges every
 	other answer by today's rules, and imported records do not meet them all."""

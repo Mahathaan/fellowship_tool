@@ -242,7 +242,7 @@ def ecourts_case(cnr):
 			timeout=20,
 		)
 	except requests.RequestException:
-		frappe.throw(_("Could not reach eCourts. Enter the case details manually."))
+		frappe.throw(_("Court lookup is not working right now. Type the case details yourself."))
 
 	# The API distinguishes "no such case" from every other failure, and so must
 	# the message: telling a fellow the network is down when they mistyped a digit
@@ -250,9 +250,9 @@ def ecourts_case(cnr):
 	if r.status_code == 404:
 		frappe.throw(_("No case found for CNR {0}. Check the number, or enter the case manually.").format(cnr))
 	if not r.ok:
-		frappe.throw(
-			_("eCourts returned an error ({0}). Enter the case details manually.").format(r.status_code)
-		)
+		# 401 and 402 are ours to fix (the key, the plan): say so in the log, not to the fellow.
+		frappe.logger("ecourts").error(f"eCourts lookup failed: HTTP {r.status_code}")
+		frappe.throw(_("Court lookup is not working right now. Type the case details yourself."))
 	return map_ecourts_case(r.json())
 
 

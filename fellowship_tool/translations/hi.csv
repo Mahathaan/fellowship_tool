@@ -234,8 +234,6 @@ Add photos,फ़ोटो जोड़ें
 "JPG or PNG, up to 10 MB each","JPG या PNG, हर एक 10 MB तक"
 Add videos,वीडियो जोड़ें
 Up to 5 minutes each,हर एक 5 मिनट तक
-Add a photo of the sheet,पत्रक की फ़ोटो जोड़ें
-Take a clear photo of the signed sheet,हस्ताक्षर वाले पत्रक की साफ़ फ़ोटो लें
 Did someone at this session need more help? Add them as a client after you submit.,क्या इस सत्र में किसी को और मदद चाहिए थी? जमा करने के बाद उन्हें क्लाइंट के रूप में जोड़ें।
 Number of attendees,उपस्थित लोगों की संख्या
 "What did participants learn, ask or show interest in?","प्रतिभागियों ने क्या सीखा, क्या पूछा या किसमें रुचि दिखाई?"
@@ -1087,9 +1085,7 @@ Unknown kind of record.,रिकॉर्ड का प्रकार पह�
 Name not recorded,नाम दर्ज नहीं
 Unknown report: {0},अज्ञात रिपोर्ट: {0}
 eCourts lookup is not configured. Enter the case details manually.,eCourts खोज अभी सेट नहीं है। मामले का विवरण खुद भरें।
-Could not reach eCourts. Enter the case details manually.,eCourts से संपर्क नहीं हो सका। मामले का विवरण खुद भरें।
 "No case found for CNR {0}. Check the number, or enter the case manually.","CNR {0} का कोई मामला नहीं मिला। नंबर जाँचें, या मामला खुद भरें।"
-eCourts returned an error ({0}). Enter the case details manually.,eCourts ने त्रुटि लौटाई ({0})। मामले का विवरण खुद भरें।
 eCourts replied in an unexpected format. Enter the case details manually.,eCourts का जवाब अनपेक्षित रूप में आया। मामले का विवरण खुद भरें।
 Only the fellow who made the request can mark it as seen.,केवल अनुरोध करने वाले फ़ेलो ही इसे देखा हुआ चिह्नित कर सकते हैं।
 Attended,शामिल हुए
@@ -1811,7 +1807,6 @@ Finance Team,वित्त टीम
 Only fellows and State Managers are paid through the app.,ऐप से केवल फ़ेलो और राज्य प्रबंधकों को भुगतान होता है।
 This is not your account.,यह आपका खाता नहीं है।
 Only the person who sent this can change it.,इसे केवल भेजने वाला व्यक्ति बदल सकता है।
-This was not sent back to you.,यह आपको वापस नहीं भेजा गया था।
 You cannot open this list.,आप यह सूची नहीं खोल सकते।
 Choose a month.,महीना चुनें।
 You cannot approve this one.,आप इसे मंज़ूर नहीं कर सकते।
@@ -1849,3 +1844,15 @@ No thanks,"नहीं, धन्यवाद"
 WhatsApp alerts,WhatsApp सूचनाएँ
 Turn on WhatsApp alerts,WhatsApp सूचनाएँ चालू करें
 Turn off WhatsApp alerts,WhatsApp सूचनाएँ बंद करें
+A clear photo or a PDF of the signed sheet,हस्ताक्षर वाली शीट की साफ़ फ़ोटो या PDF
+Add the attendance sheet,उपस्थिति शीट जोड़ें
+Court lookup is not working right now. Type the case details yourself.,अदालत की जानकारी अभी नहीं मिल पा रही है। मामले का विवरण खुद लिखें।
+Enter your name.,अपना नाम लिखें।
+No comments yet.,अभी कोई टिप्पणी नहीं।
+Only a validated record can be reopened.,केवल सत्यापित रिकॉर्ड ही दोबारा खोला जा सकता है।
+Something wrong? Change it,कुछ गलत है? इसे बदलें
+These need no approval. Open a case to read more or leave a comment.,इन्हें मंज़ूरी की ज़रूरत नहीं है। और पढ़ने या टिप्पणी करने के लिए मामला खोलें।
+"This changed after you opened it. Open it again, then approve.","आपके खोलने के बाद इसमें बदलाव हुआ है। इसे फिर से खोलें, फिर मंज़ूरी दें।"
+"This is already approved, so it cannot be changed.","यह पहले ही मंज़ूर हो चुका है, इसलिए इसे बदला नहीं जा सकता।"
+Validated by mistake? Reopen it,गलती से सत्यापित हो गया? दोबारा खोलें
+You cannot reopen this record.,आप यह रिकॉर्ड दोबारा नहीं खोल सकते।

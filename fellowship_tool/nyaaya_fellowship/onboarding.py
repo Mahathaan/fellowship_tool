@@ -6,9 +6,9 @@ parallel "Fellow Profile" DocType would only duplicate them and drift. What
 Frappe lacks (Bar Council ID, preferred channel, the partner org a point of
 contact speaks for) is added as Custom Fields in `setup.py`.
 
-Two entry points: `onboard_user` for a Project Manager creating an account, and
-`update_my_profile` for the signed-in user completing their own. Role assignment
-lives only in the first — a user must never be able to widen their own access.
+`onboard_user` is for a Project Manager creating an account; what a person may
+correct about themselves is in account.py. Role assignment
+lives only here — a user must never be able to widen their own access.
 """
 
 import frappe
@@ -20,10 +20,6 @@ from fellowship_tool.nyaaya_fellowship.setup import (
 	ONBOARDABLE_ROLES,
 	PARTNER_ROLE,
 )
-
-# Fields a user may set on themselves. Anything not listed here — roles,
-# assigned_state, assigned_coordinator — is set by a Project Manager only.
-SELF_EDITABLE = ("full_name", "mobile_no", "location", "language", "preferred_channel", "bar_council_id")
 
 
 def validate_user(doc, method=None):
@@ -71,27 +67,6 @@ def onboard_user(email, full_name, role, mobile_no=None, **extra):
 	user.append("roles", {"role": role})
 	user.insert(ignore_permissions=True)
 	return {"user": user.name, "role": role}
-
-
-@frappe.whitelist()
-def my_profile():
-	user = frappe.get_doc("User", frappe.session.user)
-	return {
-		"user": user.name,
-		"roles": [row.role for row in user.roles],
-		"assigned_state": user.get("assigned_state") or "",
-		**{field: user.get(field) or "" for field in SELF_EDITABLE},
-	}
-
-
-@frappe.whitelist()
-def update_my_profile(**values):
-	user = frappe.get_doc("User", frappe.session.user)
-	for field in SELF_EDITABLE:
-		if field in values:
-			user.set(field, _normalise_mobile(values[field]) if field == "mobile_no" else values[field])
-	user.save(ignore_permissions=True)
-	return my_profile()
 
 
 def _normalise_mobile(value):

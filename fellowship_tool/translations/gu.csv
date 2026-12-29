@@ -234,8 +234,6 @@ Add photos,ફોટા ઉમેરો
 "JPG or PNG, up to 10 MB each","JPG અથવા PNG, દરેક 10 MB સુધી"
 Add videos,વીડિયો ઉમેરો
 Up to 5 minutes each,દરેક 5 મિનિટ સુધી
-Add a photo of the sheet,પત્રકનો ફોટો ઉમેરો
-Take a clear photo of the signed sheet,સહી કરેલા પત્રકનો સ્પષ્ટ ફોટો લો
 Did someone at this session need more help? Add them as a client after you submit.,શું આ સત્રમાં કોઈને વધુ મદદની જરૂર હતી? સબમિટ કર્યા પછી તેમને ક્લાયન્ટ તરીકે ઉમેરો.
 Number of attendees,હાજર લોકોની સંખ્યા
 "What did participants learn, ask or show interest in?","સહભાગીઓએ શું શીખ્યું, શું પૂછ્યું અથવા શેમાં રસ દર્શાવ્યો?"
@@ -1087,9 +1085,7 @@ Unknown kind of record.,અજાણ્યો રેકોર્ડ પ્રક
 Name not recorded,નામ નોંધાયું નથી
 Unknown report: {0},અજાણ્યો અહેવાલ: {0}
 eCourts lookup is not configured. Enter the case details manually.,eCourts શોધ સેટ નથી. કેસની વિગતો હાથથી ભરો.
-Could not reach eCourts. Enter the case details manually.,eCourts સુધી પહોંચી શકાયું નહીં. કેસની વિગતો હાથથી ભરો.
 "No case found for CNR {0}. Check the number, or enter the case manually.","CNR {0} માટે કોઈ કેસ મળ્યો નથી. નંબર તપાસો, અથવા કેસ હાથથી ભરો."
-eCourts returned an error ({0}). Enter the case details manually.,eCourts એ ભૂલ આપી ({0}). કેસની વિગતો હાથથી ભરો.
 eCourts replied in an unexpected format. Enter the case details manually.,eCourts નો જવાબ અણધાર્યા સ્વરૂપમાં આવ્યો. કેસની વિગતો હાથથી ભરો.
 Only the fellow who made the request can mark it as seen.,ફક્ત વિનંતી કરનાર ફેલો જ આને જોયેલું ચિહ્નિત કરી શકે.
 Attended,હાજર રહ્યા
@@ -1811,7 +1807,6 @@ Finance Team,નાણાં ટીમ
 Only fellows and State Managers are paid through the app.,એપ દ્વારા ફક્ત ફેલો અને રાજ્ય મેનેજરોને ચૂકવણી થાય છે.
 This is not your account.,આ તમારું ખાતું નથી.
 Only the person who sent this can change it.,આને ફક્ત મોકલનાર વ્યક્તિ બદલી શકે છે.
-This was not sent back to you.,આ તમને પાછું મોકલાયું ન હતું.
 You cannot open this list.,તમે આ યાદી ખોલી શકતા નથી.
 Choose a month.,મહિનો પસંદ કરો.
 You cannot approve this one.,તમે આને મંજૂર કરી શકતા નથી.
@@ -1849,3 +1844,15 @@ No thanks,"ના, આભાર"
 WhatsApp alerts,WhatsApp સૂચનાઓ
 Turn on WhatsApp alerts,WhatsApp સૂચનાઓ ચાલુ કરો
 Turn off WhatsApp alerts,WhatsApp સૂચનાઓ બંધ કરો
+A clear photo or a PDF of the signed sheet,સહી કરેલી શીટનો સ્પષ્ટ ફોટો અથવા PDF
+Add the attendance sheet,હાજરી પત્રક ઉમેરો
+Court lookup is not working right now. Type the case details yourself.,કોર્ટની માહિતી હાલ મળતી નથી. કેસની વિગતો જાતે લખો.
+Enter your name.,તમારું નામ લખો.
+No comments yet.,હજી કોઈ ટિપ્પણી નથી.
+Only a validated record can be reopened.,ફક્ત ચકાસેલો રેકોર્ડ ફરી ખોલી શકાય છે.
+Something wrong? Change it,કંઈક ખોટું છે? બદલો
+These need no approval. Open a case to read more or leave a comment.,આને મંજૂરીની જરૂર નથી. વધુ વાંચવા અથવા ટિપ્પણી કરવા કેસ ખોલો.
+"This changed after you opened it. Open it again, then approve.","તમે ખોલ્યા પછી આમાં ફેરફાર થયો છે. ફરી ખોલો, પછી મંજૂર કરો."
+"This is already approved, so it cannot be changed.","આ પહેલેથી મંજૂર થઈ ગયું છે, તેથી બદલી શકાતું નથી."
+Validated by mistake? Reopen it,ભૂલથી ચકાસાઈ ગયું? ફરી ખોલો
+You cannot reopen this record.,તમે આ રેકોર્ડ ફરી ખોલી શકતા નથી.

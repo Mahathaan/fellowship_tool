@@ -137,7 +137,9 @@ async function run(work) {
   }
 }
 const doing = (method, names) => run(async () => {
-  await finance(method, { names })
+  // What was on screen when they approved: a claim changed since is refused.
+  const seen = Object.fromEntries(data.value.rows.filter((r) => names.includes(r.name)).map((r) => [r.name, r.modified]))
+  await finance(method, method === 'approve' ? { names, seen } : { names })
   await load()
   if (!payer) loadAlerts().catch(() => {})
 })

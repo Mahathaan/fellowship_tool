@@ -8,10 +8,7 @@
   </Field>
 
   <Field :label="t('Date of counselling')" id="date" required :error="t(errors.date_of_counselling || '')">
-    <div class="with-icon">
-      <input id="date" v-model="d.date_of_counselling" type="date" class="box" :max="today" :aria-invalid="!!errors.date_of_counselling" />
-      <Icon name="calendar" />
-    </div>
+    <DateBox id="date" v-model="d.date_of_counselling" :max="today" :aria-invalid="!!errors.date_of_counselling" />
   </Field>
 
   <Field :label="t('Partner organisation')" id="partner">
@@ -40,10 +37,10 @@
 <script setup>
 import { ref, watch } from 'vue'
 import Field from '../../components/form/Field.vue'
+import DateBox from '../../components/form/DateBox.vue'
 import SelectBox from '../../components/form/SelectBox.vue'
 import PartnerPicker from '../../components/form/PartnerPicker.vue'
 import ClientPicker from '../../components/form/ClientPicker.vue'
-import Icon from '../../components/Icon.vue'
 import { VENUE, MODE } from './options'
 import { t } from '../../i18n'
 

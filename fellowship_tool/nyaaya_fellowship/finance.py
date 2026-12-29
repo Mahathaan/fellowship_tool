@@ -30,7 +30,7 @@ MAX_DOWNLOAD = 300
 FIELDS = (
 	"name", "claim_type", "person", "state", "from_manager", "invoice_date", "category", "record_doctype",
 	"record_name", "amount", "account", "status", "reason", "submitted_on", "decided_by", "decided_on",
-	"paid_by", "paid_on",
+	"paid_by", "paid_on", "modified",
 )
 
 
@@ -123,12 +123,13 @@ def my_records():
 
 @frappe.whitelist(methods=["POST"])
 def send_again(name, amount=None, invoice_date=None, account=None):
-	"""The owner fixed a claim that was sent back. New files are already uploaded."""
+	"""The owner corrected a claim: one that was sent back, or one nobody has approved yet.
+	New files are already uploaded."""
 	doc = frappe.get_doc(CLAIM, name, for_update=True)
 	if doc.person != frappe.session.user:
 		frappe.throw(_("Only the person who sent this can change it."), frappe.PermissionError)
-	if doc.status != SENT_BACK:
-		frappe.throw(_("This was not sent back to you."))
+	if doc.status not in (SUBMITTED, SENT_BACK):
+		frappe.throw(_("This is already approved, so it cannot be changed."))
 	if amount is not None:
 		doc.amount = flt(amount)
 	if invoice_date:
@@ -136,8 +137,9 @@ def send_again(name, amount=None, invoice_date=None, account=None):
 	if account:
 		doc.account = account
 	doc.save()
-	_move(doc, SUBMITTED, reason=None, submitted_on=now_datetime(), decided_by=None, decided_on=None)
-	tell_approvers(doc)
+	if doc.status == SENT_BACK:
+		_move(doc, SUBMITTED, reason=None, submitted_on=now_datetime(), decided_by=None, decided_on=None)
+		tell_approvers(doc)
 	return {"status": doc.status}
 
 
@@ -203,6 +205,7 @@ def claim(name):
 		"can_decide": doc.status == SUBMITTED and _may_decide(doc),
 		"can_pay": doc.status == APPROVED and _pays() and not own,
 		"can_fix": own and doc.status == SENT_BACK,
+		"can_change": own and doc.status == SUBMITTED,
 	})
 	if doc.record_name and (own or _may_decide(doc)) and frappe.db.exists(doc.record_doctype, doc.record_name):
 		row["record_link"] = f"/records/{SLUG[doc.record_doctype]}/{doc.record_name}"
@@ -210,8 +213,16 @@ def claim(name):
 
 
 @frappe.whitelist(methods=["POST"])
-def approve(names):
-	return _each(names, _approve)
+def approve(names, seen=None):
+	"""`seen` is {claim: modified} as the approver had it: a claim changed since must be looked at again."""
+	seen = frappe.parse_json(seen) if isinstance(seen, str) else (seen or {})
+
+	def step(doc):
+		if doc.name in seen and str(doc.modified) != str(seen[doc.name]):
+			frappe.throw(_("This changed after you opened it. Open it again, then approve."))
+		_approve(doc)
+
+	return _each(names, step)
 
 
 def _approve(doc):
@@ -389,6 +400,7 @@ def _described(rows, full_account=False):
 			**{k: r[k] for k in ("name", "claim_type", "person", "state", "from_manager", "category", "status", "reason")},
 			"amount": flt(r.amount),
 			"invoice_date": str(r.invoice_date or ""),
+			"modified": str(r.modified),
 			**{k: str(r[k] or "")[:19] for k in ("submitted_on", "decided_on", "paid_on")},
 			"person_name": names.get(r.person) or r.person,
 			"decided_by_name": names.get(r.decided_by) or "",

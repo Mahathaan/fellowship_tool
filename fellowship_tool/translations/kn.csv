@@ -234,8 +234,6 @@ Add photos,ಫೋಟೋಗಳನ್ನು ಸೇರಿಸಿ
 "JPG or PNG, up to 10 MB each","JPG ಅಥವಾ PNG, ಪ್ರತಿಯೊಂದೂ 10 MB ವರೆಗೆ"
 Add videos,ವೀಡಿಯೊಗಳನ್ನು ಸೇರಿಸಿ
 Up to 5 minutes each,ಪ್ರತಿಯೊಂದೂ 5 ನಿಮಿಷಗಳವರೆಗೆ
-Add a photo of the sheet,ಹಾಳೆಯ ಫೋಟೋ ಸೇರಿಸಿ
-Take a clear photo of the signed sheet,ಸಹಿ ಮಾಡಿದ ಹಾಳೆಯ ಸ್ಪಷ್ಟ ಫೋಟೋ ತೆಗೆಯಿರಿ
 Did someone at this session need more help? Add them as a client after you submit.,ಈ ಸೆಷನ್‌ನಲ್ಲಿ ಯಾರಿಗಾದರೂ ಹೆಚ್ಚಿನ ನೆರವು ಬೇಕಿತ್ತೇ? ಸಲ್ಲಿಸಿದ ನಂತರ ಅವರನ್ನು ಕ್ಲೈಂಟ್ ಆಗಿ ಸೇರಿಸಿ.
 Number of attendees,ಹಾಜರಾದವರ ಸಂಖ್ಯೆ
 "What did participants learn, ask or show interest in?","ಭಾಗವಹಿಸಿದವರು ಏನು ಕಲಿತರು, ಏನು ಕೇಳಿದರು ಅಥವಾ ಯಾವುದರಲ್ಲಿ ಆಸಕ್ತಿ ತೋರಿದರು?"
@@ -1087,9 +1085,7 @@ Unknown kind of record.,ಗೊತ್ತಿಲ್ಲದ ದಾಖಲೆ ಪ್ರ
 Name not recorded,ಹೆಸರು ದಾಖಲಾಗಿಲ್ಲ
 Unknown report: {0},ಗೊತ್ತಿಲ್ಲದ ವರದಿ: {0}
 eCourts lookup is not configured. Enter the case details manually.,eCourts ಹುಡುಕಾಟ ಹೊಂದಿಸಿಲ್ಲ. ಪ್ರಕರಣದ ವಿವರಗಳನ್ನು ಕೈಯಿಂದ ನಮೂದಿಸಿ.
-Could not reach eCourts. Enter the case details manually.,eCourts ತಲುಪಲು ಆಗಲಿಲ್ಲ. ಪ್ರಕರಣದ ವಿವರಗಳನ್ನು ಕೈಯಿಂದ ನಮೂದಿಸಿ.
 "No case found for CNR {0}. Check the number, or enter the case manually.","CNR {0} ಗೆ ಯಾವುದೇ ಪ್ರಕರಣ ಸಿಗಲಿಲ್ಲ. ಸಂಖ್ಯೆ ಪರಿಶೀಲಿಸಿ, ಅಥವಾ ಪ್ರಕರಣವನ್ನು ಕೈಯಿಂದ ನಮೂದಿಸಿ."
-eCourts returned an error ({0}). Enter the case details manually.,eCourts ದೋಷ ನೀಡಿತು ({0}). ಪ್ರಕರಣದ ವಿವರಗಳನ್ನು ಕೈಯಿಂದ ನಮೂದಿಸಿ.
 eCourts replied in an unexpected format. Enter the case details manually.,eCourts ಅನಿರೀಕ್ಷಿತ ರೂಪದಲ್ಲಿ ಉತ್ತರಿಸಿತು. ಪ್ರಕರಣದ ವಿವರಗಳನ್ನು ಕೈಯಿಂದ ನಮೂದಿಸಿ.
 Only the fellow who made the request can mark it as seen.,ವಿನಂತಿ ಮಾಡಿದ ಫೆಲೋ ಮಾತ್ರ ಇದನ್ನು ನೋಡಲಾಗಿದೆ ಎಂದು ಗುರುತಿಸಬಹುದು.
 Attended,ಹಾಜರಾದರು
@@ -1811,7 +1807,6 @@ Finance Team,ಹಣಕಾಸು ತಂಡ
 Only fellows and State Managers are paid through the app.,ಆ್ಯಪ್ ಮೂಲಕ ಫೆಲೋಗಳು ಮತ್ತು ರಾಜ್ಯ ವ್ಯವಸ್ಥಾಪಕರಿಗೆ ಮಾತ್ರ ಪಾವತಿಸಲಾಗುತ್ತದೆ.
 This is not your account.,ಇದು ನಿಮ್ಮ ಖಾತೆಯಲ್ಲ.
 Only the person who sent this can change it.,ಇದನ್ನು ಕಳುಹಿಸಿದವರು ಮಾತ್ರ ಬದಲಿಸಬಹುದು.
-This was not sent back to you.,ಇದನ್ನು ನಿಮಗೆ ಹಿಂದಿರುಗಿಸಿರಲಿಲ್ಲ.
 You cannot open this list.,ನೀವು ಈ ಪಟ್ಟಿಯನ್ನು ತೆರೆಯಲಾಗುವುದಿಲ್ಲ.
 Choose a month.,ತಿಂಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ.
 You cannot approve this one.,ನೀವು ಇದನ್ನು ಅನುಮೋದಿಸಲಾಗುವುದಿಲ್ಲ.
@@ -1849,3 +1844,15 @@ No thanks,"ಬೇಡ, ಧನ್ಯವಾದ"
 WhatsApp alerts,WhatsApp ಸೂಚನೆಗಳು
 Turn on WhatsApp alerts,WhatsApp ಸೂಚನೆಗಳನ್ನು ಆನ್ ಮಾಡಿ
 Turn off WhatsApp alerts,WhatsApp ಸೂಚನೆಗಳನ್ನು ಆಫ್ ಮಾಡಿ
+A clear photo or a PDF of the signed sheet,ಸಹಿ ಮಾಡಿದ ಹಾಳೆಯ ಸ್ಪಷ್ಟ ಫೋಟೋ ಅಥವಾ PDF
+Add the attendance sheet,ಹಾಜರಾತಿ ಹಾಳೆಯನ್ನು ಸೇರಿಸಿ
+Court lookup is not working right now. Type the case details yourself.,ನ್ಯಾಯಾಲಯದ ಮಾಹಿತಿ ಈಗ ಸಿಗುತ್ತಿಲ್ಲ. ಪ್ರಕರಣದ ವಿವರಗಳನ್ನು ನೀವೇ ಬರೆಯಿರಿ.
+Enter your name.,ನಿಮ್ಮ ಹೆಸರನ್ನು ಬರೆಯಿರಿ.
+No comments yet.,ಇನ್ನೂ ಯಾವುದೇ ಕಾಮೆಂಟ್‌ಗಳಿಲ್ಲ.
+Only a validated record can be reopened.,ಪರಿಶೀಲಿಸಿದ ದಾಖಲೆಯನ್ನು ಮಾತ್ರ ಮತ್ತೆ ತೆರೆಯಬಹುದು.
+Something wrong? Change it,ಏನಾದರೂ ತಪ್ಪಾಗಿದೆಯೇ? ಬದಲಾಯಿಸಿ
+These need no approval. Open a case to read more or leave a comment.,ಇವುಗಳಿಗೆ ಅನುಮೋದನೆ ಬೇಕಿಲ್ಲ. ಹೆಚ್ಚು ಓದಲು ಅಥವಾ ಕಾಮೆಂಟ್ ಮಾಡಲು ಪ್ರಕರಣವನ್ನು ತೆರೆಯಿರಿ.
+"This changed after you opened it. Open it again, then approve.","ನೀವು ತೆರೆದ ನಂತರ ಇದು ಬದಲಾಗಿದೆ. ಮತ್ತೆ ತೆರೆದು, ನಂತರ ಅನುಮೋದಿಸಿ."
+"This is already approved, so it cannot be changed.","ಇದು ಈಗಾಗಲೇ ಅನುಮೋದನೆಯಾಗಿದೆ, ಆದ್ದರಿಂದ ಬದಲಾಯಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ."
+Validated by mistake? Reopen it,ತಪ್ಪಾಗಿ ಪರಿಶೀಲಿಸಿದಿರಾ? ಮತ್ತೆ ತೆರೆಯಿರಿ
+You cannot reopen this record.,ನೀವು ಈ ದಾಖಲೆಯನ್ನು ಮತ್ತೆ ತೆರೆಯಲು ಸಾಧ್ಯವಿಲ್ಲ.

@@ -234,8 +234,6 @@ Add photos,ഫോട്ടോകൾ ചേർക്കുക
 "JPG or PNG, up to 10 MB each","JPG അല്ലെങ്കിൽ PNG, ഓരോന്നും 10 MB വരെ"
 Add videos,വീഡിയോകൾ ചേർക്കുക
 Up to 5 minutes each,ഓരോന്നും 5 മിനിറ്റ് വരെ
-Add a photo of the sheet,ഷീറ്റിന്റെ ഫോട്ടോ ചേർക്കുക
-Take a clear photo of the signed sheet,ഒപ്പിട്ട ഷീറ്റിന്റെ വ്യക്തമായ ഫോട്ടോ എടുക്കുക
 Did someone at this session need more help? Add them as a client after you submit.,ഈ സെഷനിൽ ആർക്കെങ്കിലും കൂടുതൽ സഹായം വേണമായിരുന്നോ? സമർപ്പിച്ച ശേഷം അവരെ ക്ലയന്റായി ചേർക്കുക.
 Number of attendees,പങ്കെടുത്തവരുടെ എണ്ണം
 "What did participants learn, ask or show interest in?","പങ്കെടുത്തവർ എന്ത് പഠിച്ചു, എന്ത് ചോദിച്ചു, അല്ലെങ്കിൽ എന്തിൽ താൽപ്പര്യം കാണിച്ചു?"
@@ -1087,9 +1085,7 @@ Unknown kind of record.,അജ്ഞാത റെക്കോർഡ് തരം
 Name not recorded,പേര് രേഖപ്പെടുത്തിയിട്ടില്ല
 Unknown report: {0},അജ്ഞാത റിപ്പോർട്ട്: {0}
 eCourts lookup is not configured. Enter the case details manually.,eCourts തിരയൽ സജ്ജമാക്കിയിട്ടില്ല. കേസ് വിവരങ്ങൾ കൈകൊണ്ട് നൽകുക.
-Could not reach eCourts. Enter the case details manually.,eCourts-ൽ എത്താനായില്ല. കേസ് വിവരങ്ങൾ കൈകൊണ്ട് നൽകുക.
 "No case found for CNR {0}. Check the number, or enter the case manually.","CNR {0}-ന് കേസൊന്നും കണ്ടെത്തിയില്ല. നമ്പർ പരിശോധിക്കുക, അല്ലെങ്കിൽ കേസ് കൈകൊണ്ട് നൽകുക."
-eCourts returned an error ({0}). Enter the case details manually.,eCourts ഒരു പിശക് നൽകി ({0}). കേസ് വിവരങ്ങൾ കൈകൊണ്ട് നൽകുക.
 eCourts replied in an unexpected format. Enter the case details manually.,eCourts അപ്രതീക്ഷിത രൂപത്തിൽ മറുപടി നൽകി. കേസ് വിവരങ്ങൾ കൈകൊണ്ട് നൽകുക.
 Only the fellow who made the request can mark it as seen.,അപേക്ഷ നൽകിയ ഫെലോയ്ക്ക് മാത്രമേ ഇത് കണ്ടതായി അടയാളപ്പെടുത്താനാകൂ.
 Attended,പങ്കെടുത്തു
@@ -1811,7 +1807,6 @@ Finance Team,ധനകാര്യ ടീം
 Only fellows and State Managers are paid through the app.,ആപ്പ് വഴി ഫെലോകൾക്കും സംസ്ഥാന മാനേജർമാർക്കും മാത്രമാണ് പണം നൽകുന്നത്.
 This is not your account.,ഇത് നിങ്ങളുടെ അക്കൗണ്ടല്ല.
 Only the person who sent this can change it.,ഇത് അയച്ച ആൾക്ക് മാത്രമേ മാറ്റാനാവൂ.
-This was not sent back to you.,ഇത് നിങ്ങൾക്ക് തിരിച്ചയച്ചതല്ല.
 You cannot open this list.,നിങ്ങൾക്ക് ഈ പട്ടിക തുറക്കാനാവില്ല.
 Choose a month.,മാസം തിരഞ്ഞെടുക്കുക.
 You cannot approve this one.,നിങ്ങൾക്ക് ഇത് അംഗീകരിക്കാനാവില്ല.
@@ -1849,3 +1844,15 @@ No thanks,"വേണ്ട, നന്ദി"
 WhatsApp alerts,WhatsApp അറിയിപ്പുകൾ
 Turn on WhatsApp alerts,WhatsApp അറിയിപ്പുകൾ ഓണാക്കുക
 Turn off WhatsApp alerts,WhatsApp അറിയിപ്പുകൾ ഓഫാക്കുക
+A clear photo or a PDF of the signed sheet,ഒപ്പിട്ട ഷീറ്റിന്റെ വ്യക്തമായ ഫോട്ടോ അല്ലെങ്കിൽ PDF
+Add the attendance sheet,ഹാജർ ഷീറ്റ് ചേർക്കുക
+Court lookup is not working right now. Type the case details yourself.,കോടതി വിവരങ്ങൾ ഇപ്പോൾ ലഭിക്കുന്നില്ല. കേസിന്റെ വിവരങ്ങൾ നിങ്ങൾ തന്നെ എഴുതുക.
+Enter your name.,നിങ്ങളുടെ പേര് എഴുതുക.
+No comments yet.,ഇതുവരെ അഭിപ്രായങ്ങളില്ല.
+Only a validated record can be reopened.,പരിശോധിച്ച രേഖ മാത്രമേ വീണ്ടും തുറക്കാനാകൂ.
+Something wrong? Change it,എന്തെങ്കിലും തെറ്റുണ്ടോ? മാറ്റുക
+These need no approval. Open a case to read more or leave a comment.,ഇവയ്ക്ക് അംഗീകാരം ആവശ്യമില്ല. കൂടുതൽ വായിക്കാനോ അഭിപ്രായം എഴുതാനോ കേസ് തുറക്കുക.
+"This changed after you opened it. Open it again, then approve.",നിങ്ങൾ തുറന്ന ശേഷം ഇത് മാറിയിട്ടുണ്ട്. വീണ്ടും തുറന്ന് അംഗീകരിക്കുക.
+"This is already approved, so it cannot be changed.","ഇത് ഇതിനകം അംഗീകരിച്ചതാണ്, അതിനാൽ മാറ്റാനാകില്ല."
+Validated by mistake? Reopen it,അബദ്ധത്തിൽ പരിശോധിച്ചതായി രേഖപ്പെടുത്തിയോ? വീണ്ടും തുറക്കുക
+You cannot reopen this record.,നിങ്ങൾക്ക് ഈ രേഖ വീണ്ടും തുറക്കാനാകില്ല.

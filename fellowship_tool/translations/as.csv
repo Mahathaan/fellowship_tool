@@ -234,8 +234,6 @@ Add photos,ফটো যোগ কৰক
 "JPG or PNG, up to 10 MB each","JPG বা PNG, প্ৰতিটো 10 MB লৈকে"
 Add videos,ভিডিঅ' যোগ কৰক
 Up to 5 minutes each,প্ৰতিটো 5 মিনিটলৈকে
-Add a photo of the sheet,তালিকাৰ ফটো যোগ কৰক
-Take a clear photo of the signed sheet,চহী কৰা তালিকাৰ স্পষ্ট ফটো লওক
 Did someone at this session need more help? Add them as a client after you submit.,এই ছেছনত কাৰোবাক অধিক সহায়ৰ প্ৰয়োজন আছিল নেকি? দাখিল কৰাৰ পিছত তেওঁলোকক ক্লায়েণ্ট হিচাপে যোগ কৰক।
 Number of attendees,উপস্থিত লোকৰ সংখ্যা
 "What did participants learn, ask or show interest in?","অংশগ্ৰহণকাৰীসকলে কি শিকিলে, কি সুধিলে বা কিহত আগ্ৰহ দেখুৱালে?"
@@ -1087,9 +1085,7 @@ Unknown kind of record.,অজ্ঞাত ৰেকৰ্ডৰ প্ৰকা
 Name not recorded,নাম লিখা হোৱা নাই
 Unknown report: {0},অজ্ঞাত প্ৰতিবেদন: {0}
 eCourts lookup is not configured. Enter the case details manually.,eCourts সন্ধান ছেট কৰা হোৱা নাই। গোচৰৰ বিৱৰণ হাতেৰে লিখক।
-Could not reach eCourts. Enter the case details manually.,eCourtsলৈ যাব পৰা নগ'ল। গোচৰৰ বিৱৰণ হাতেৰে লিখক।
 "No case found for CNR {0}. Check the number, or enter the case manually.","CNR {0}ৰ কোনো গোচৰ পোৱা নগ'ল। নম্বৰ চাওক, নহয় গোচৰ হাতেৰে লিখক।"
-eCourts returned an error ({0}). Enter the case details manually.,eCourtsএ ত্ৰুটি দিলে ({0})। গোচৰৰ বিৱৰণ হাতেৰে লিখক।
 eCourts replied in an unexpected format. Enter the case details manually.,eCourtsএ অপ্ৰত্যাশিত ৰূপত উত্তৰ দিলে। গোচৰৰ বিৱৰণ হাতেৰে লিখক।
 Only the fellow who made the request can mark it as seen.,কেৱল অনুৰোধ কৰা ফেল'এহে ইয়াক দেখা বুলি চিহ্নিত কৰিব পাৰে।
 Attended,উপস্থিত আছিল
@@ -1811,7 +1807,6 @@ Finance Team,বিত্ত দল
 Only fellows and State Managers are paid through the app.,এপৰ জৰিয়তে কেৱল ফেল' আৰু ৰাজ্যিক পৰিচালকক টকা দিয়া হয়।
 This is not your account.,এইটো আপোনাৰ একাউণ্ট নহয়।
 Only the person who sent this can change it.,যিয়ে পঠিয়াইছে কেৱল তেওঁহে ইয়াক সলাব পাৰে।
-This was not sent back to you.,এইটো আপোনালৈ ঘূৰাই পঠিওৱা হোৱা নাছিল।
 You cannot open this list.,আপুনি এই তালিকা খুলিব নোৱাৰে।
 Choose a month.,মাহ বাছক।
 You cannot approve this one.,আপুনি ইয়াক অনুমোদন কৰিব নোৱাৰে।
@@ -1849,3 +1844,15 @@ No thanks,"নালাগে, ধন্যবাদ"
 WhatsApp alerts,WhatsApp জাননী
 Turn on WhatsApp alerts,WhatsApp জাননী অন কৰক
 Turn off WhatsApp alerts,WhatsApp জাননী অফ কৰক
+A clear photo or a PDF of the signed sheet,স্বাক্ষৰ কৰা শ্বীটৰ স্পষ্ট ফটো বা PDF
+Add the attendance sheet,উপস্থিতিৰ শ্বীট যোগ কৰক
+Court lookup is not working right now. Type the case details yourself.,আদালতৰ তথ্য এতিয়া পোৱা নাই। গোচৰৰ বিৱৰণ নিজে লিখক।
+Enter your name.,আপোনাৰ নাম লিখক।
+No comments yet.,এতিয়ালৈকে কোনো মন্তব্য নাই।
+Only a validated record can be reopened.,কেৱল পৰীক্ষা কৰা ৰেকৰ্ডহে পুনৰ খুলিব পাৰি।
+Something wrong? Change it,কিবা ভুল আছে? সলনি কৰক
+These need no approval. Open a case to read more or leave a comment.,এইবোৰৰ অনুমোদনৰ প্ৰয়োজন নাই। অধিক পঢ়িবলৈ বা মন্তব্য দিবলৈ গোচৰটো খোলক।
+"This changed after you opened it. Open it again, then approve.","আপুনি খোলাৰ পিছত এইটো সলনি হৈছে। পুনৰ খোলক, তাৰ পিছত অনুমোদন কৰক।"
+"This is already approved, so it cannot be changed.","এইটো ইতিমধ্যে অনুমোদিত হৈছে, সেয়ে সলনি কৰিব নোৱাৰি।"
+Validated by mistake? Reopen it,ভুলতে পৰীক্ষিত হ’ল নেকি? পুনৰ খোলক
+You cannot reopen this record.,আপুনি এই ৰেকৰ্ডটো পুনৰ খুলিব নোৱাৰে।

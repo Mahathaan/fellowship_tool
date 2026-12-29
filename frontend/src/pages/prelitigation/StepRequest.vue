@@ -17,19 +17,16 @@
   </Field>
 
   <Field :label="t('Date assistance was sought')" id="date" required :error="t(errors.date_of_request || '')">
-    <div class="with-icon">
-      <input id="date" v-model="d.date_of_request" type="date" class="box" :max="today" :aria-invalid="!!errors.date_of_request" />
-      <Icon name="calendar" />
-    </div>
+    <DateBox id="date" v-model="d.date_of_request" :max="today" :aria-invalid="!!errors.date_of_request" />
   </Field>
 </template>
 
 <script setup>
 import { ref, watch } from 'vue'
 import Field from '../../components/form/Field.vue'
+import DateBox from '../../components/form/DateBox.vue'
 import PartnerPicker from '../../components/form/PartnerPicker.vue'
 import ClientPicker from '../../components/form/ClientPicker.vue'
-import Icon from '../../components/Icon.vue'
 import { t } from '../../i18n'
 
 const props = defineProps({ d: Object, errors: Object, ctx: Object })

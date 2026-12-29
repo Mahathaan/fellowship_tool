@@ -34,16 +34,14 @@
     <input id="stage" v-model="d.case_stage" class="box" />
   </Field>
   <Field :label="t('Next hearing date')" id="hearing">
-    <div class="with-icon">
-      <input id="hearing" v-model="d.next_hearing_date" type="date" class="box" />
-      <Icon name="calendar" />
-    </div>
+    <DateBox id="hearing" v-model="d.next_hearing_date" />
   </Field>
 </template>
 
 <script setup>
 import { ref, computed } from 'vue'
 import Field from '../../components/form/Field.vue'
+import DateBox from '../../components/form/DateBox.vue'
 import SelectBox from '../../components/form/SelectBox.vue'
 import Icon from '../../components/Icon.vue'
 import { joinParties } from './options'

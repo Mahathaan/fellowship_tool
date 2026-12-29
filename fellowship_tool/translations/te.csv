@@ -234,8 +234,6 @@ Add photos,ఫోటోలు జోడించండి
 "JPG or PNG, up to 10 MB each","JPG లేదా PNG, ఒక్కొక్కటి 10 MB వరకు"
 Add videos,వీడియోలు జోడించండి
 Up to 5 minutes each,ఒక్కొక్కటి 5 నిమిషాల వరకు
-Add a photo of the sheet,పత్రం ఫోటో జోడించండి
-Take a clear photo of the signed sheet,సంతకాలు ఉన్న పత్రాన్ని స్పష్టంగా ఫోటో తీయండి
 Did someone at this session need more help? Add them as a client after you submit.,ఈ సెషన్‌లో ఎవరికైనా మరింత సహాయం కావాలా? సమర్పించిన తర్వాత వారిని క్లయింట్‌గా జోడించండి.
 Number of attendees,హాజరైనవారి సంఖ్య
 "What did participants learn, ask or show interest in?","పాల్గొన్నవారు ఏమి నేర్చుకున్నారు, ఏమి అడిగారు లేదా దేనిపై ఆసక్తి చూపారు?"
@@ -1087,9 +1085,7 @@ Unknown kind of record.,తెలియని రికార్డ్ రకం
 Name not recorded,పేరు నమోదు కాలేదు
 Unknown report: {0},తెలియని నివేదిక: {0}
 eCourts lookup is not configured. Enter the case details manually.,eCourts శోధన సెట్ చేయలేదు. కేసు వివరాలు చేతితో నమోదు చేయండి.
-Could not reach eCourts. Enter the case details manually.,eCourtsను చేరుకోలేకపోయాం. కేసు వివరాలు చేతితో నమోదు చేయండి.
 "No case found for CNR {0}. Check the number, or enter the case manually.","CNR {0}కి కేసు దొరకలేదు. నంబర్ తనిఖీ చేయండి, లేదా కేసు చేతితో నమోదు చేయండి."
-eCourts returned an error ({0}). Enter the case details manually.,eCourts లోపం ఇచ్చింది ({0}). కేసు వివరాలు చేతితో నమోదు చేయండి.
 eCourts replied in an unexpected format. Enter the case details manually.,eCourts ఊహించని రూపంలో జవాబిచ్చింది. కేసు వివరాలు చేతితో నమోదు చేయండి.
 Only the fellow who made the request can mark it as seen.,అభ్యర్థన చేసిన ఫెలో మాత్రమే దీన్ని చూసినట్లు గుర్తించగలరు.
 Attended,హాజరయ్యారు
@@ -1811,7 +1807,6 @@ Finance Team,ఫైనాన్స్ బృందం
 Only fellows and State Managers are paid through the app.,"యాప్ ద్వారా ఫెలోలకు, రాష్ట్ర మేనేజర్లకు మాత్రమే చెల్లింపు జరుగుతుంది."
 This is not your account.,ఇది మీ ఖాతా కాదు.
 Only the person who sent this can change it.,దీన్ని పంపిన వారు మాత్రమే మార్చగలరు.
-This was not sent back to you.,ఇది మీకు తిరిగి పంపబడలేదు.
 You cannot open this list.,మీరు ఈ జాబితాను తెరవలేరు.
 Choose a month.,నెలను ఎంచుకోండి.
 You cannot approve this one.,మీరు దీన్ని ఆమోదించలేరు.
@@ -1849,3 +1844,15 @@ No thanks,"వద్దు, ధన్యవాదాలు"
 WhatsApp alerts,WhatsApp హెచ్చరికలు
 Turn on WhatsApp alerts,WhatsApp హెచ్చరికలను ఆన్ చేయండి
 Turn off WhatsApp alerts,WhatsApp హెచ్చరికలను ఆఫ్ చేయండి
+A clear photo or a PDF of the signed sheet,సంతకం చేసిన షీట్ యొక్క స్పష్టమైన ఫోటో లేదా PDF
+Add the attendance sheet,హాజరు షీట్‌ను జోడించండి
+Court lookup is not working right now. Type the case details yourself.,కోర్టు సమాచారం ప్రస్తుతం అందడం లేదు. కేసు వివరాలను మీరే రాయండి.
+Enter your name.,మీ పేరు రాయండి.
+No comments yet.,ఇంకా వ్యాఖ్యలు లేవు.
+Only a validated record can be reopened.,ధృవీకరించిన రికార్డును మాత్రమే మళ్లీ తెరవవచ్చు.
+Something wrong? Change it,ఏదైనా తప్పుగా ఉందా? మార్చండి
+These need no approval. Open a case to read more or leave a comment.,వీటికి ఆమోదం అవసరం లేదు. మరింత చదవడానికి లేదా వ్యాఖ్య రాయడానికి కేసును తెరవండి.
+"This changed after you opened it. Open it again, then approve.","మీరు తెరిచిన తర్వాత ఇది మారింది. మళ్లీ తెరిచి, ఆపై ఆమోదించండి."
+"This is already approved, so it cannot be changed.","ఇది ఇప్పటికే ఆమోదించబడింది, కాబట్టి మార్చలేరు."
+Validated by mistake? Reopen it,పొరపాటున ధృవీకరించారా? మళ్లీ తెరవండి
+You cannot reopen this record.,మీరు ఈ రికార్డును మళ్లీ తెరవలేరు.

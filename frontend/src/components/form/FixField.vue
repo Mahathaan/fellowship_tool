@@ -20,6 +20,7 @@
     </select>
     <input v-else-if="FILE.includes(flag.type)" :id="id" type="file" class="box" aria-invalid="true"
       @change="$emit('update:file', $event.target.files[0] || null)" />
+    <DateBox v-else-if="flag.type === 'Date'" :id="id" :model-value="String(modelValue ?? '')" aria-invalid="true" @update:model-value="$emit('update:modelValue', $event)" />
     <input v-else :id="id" class="box" :type="inputType" :inputmode="NUMBER.includes(flag.type) ? 'decimal' : undefined"
       :value="inputValue" aria-invalid="true" @input="$emit('update:modelValue', fromInput($event.target.value))" />
 
@@ -33,6 +34,7 @@
 <script setup>
 import { computed } from 'vue'
 import Icon from '../Icon.vue'
+import DateBox from './DateBox.vue'
 import { t } from '../../i18n'
 
 const props = defineProps({ flag: Object, modelValue: [String, Number], id: String })
@@ -42,7 +44,7 @@ const LONG = ['Small Text', 'Text', 'Long Text', 'Text Editor']
 const NUMBER = ['Int', 'Float', 'Currency']
 const FILE = ['Attach', 'Attach Image']
 const inputType = computed(() =>
-  NUMBER.includes(props.flag.type) ? 'number' : props.flag.type === 'Date' ? 'date' : props.flag.type === 'Datetime' ? 'datetime-local' : props.flag.type === 'Phone' ? 'tel' : 'text',
+  NUMBER.includes(props.flag.type) ? 'number' : props.flag.type === 'Datetime' ? 'datetime-local' : props.flag.type === 'Phone' ? 'tel' : 'text',
 )
 // The server writes "2026-11-05 11:00:00"; the browser's control wants "2026-11-05T11:00".
 const inputValue = computed(() =>
